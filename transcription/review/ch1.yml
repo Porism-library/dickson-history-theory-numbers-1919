@@ -1,0 +1,3 @@
+entry: ch1
+decisions: []
+summary: "The only reviewer (claude) reported no findings, and there was no checks file. A spot check of PDF 60 against the scan (Euler's ∫m notation, the ≦ signs, the displays and the faint mark after 'm<6', read as a comma with a comment) found it in agreement, so the transcription and conventions are left unchanged."

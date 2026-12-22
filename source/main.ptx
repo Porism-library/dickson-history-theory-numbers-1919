@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Leonard Eugene Dickson, History of the theory of numbers, Washington, Carnegie Institution of Washington, 1919. -->
+<!-- Catalog record: books/dickson-history-theory-numbers-1919.yml.  Scan: internet-archive historyoftheoryo01dick. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-dickson-history-theory-numbers-1919">
+        <title>History of the theory of numbers</title>
+        <subtitle>Volume I: Divisibility and primality</subtitle>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Leonard Eugene Dickson</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages iii-xii -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Perfect, multiply perfect, and amicable numbers, printed pages 3-50 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Formulas for the number and sum of divisors, problems of Fermat and Wallis, printed pages 51-58 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Fermat's and Wilson's theorems, generalizations and converses; symmetric functions of 1, 2, ..., p-1 modulo p, printed pages 59-103 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Residue of (u^(p-1)-1)/p modulo p, printed pages 105-112 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Euler's φ-function, generalizations, Farey series, printed pages 113-158 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Periodic decimal fractions; periodic fractions; factors of 10^n ± 1, printed pages 159-179 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Primitive roots, binomial congruences, printed pages 181-222 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Higher congruences, printed pages 223-262 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. Divisibility of factorials and multinomial coefficients, printed pages 263-278 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Sum and number of divisors, printed pages 279-325 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. Miscellaneous theorems on divisibility, greatest common divisor, least common multiple, printed pages 327-336 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. Criteria for divisibility by a given number, printed pages 337-346 -->
+        <xi:include href="entries/ch12.ptx"/>
+        <!-- Original: XIII. Factor tables, lists of primes, printed pages 347-356 -->
+        <xi:include href="entries/ch13.ptx"/>
+        <!-- Original: XIV. Methods of factoring, printed pages 357-374 -->
+        <xi:include href="entries/ch14.ptx"/>
+        <!-- Original: XV. Fermat numbers F_n = 2^(2^n) + 1, printed pages 375-380 -->
+        <xi:include href="entries/ch15.ptx"/>
+        <!-- Original: XVI. Factors of a^n ± b^n, printed pages 381-391 -->
+        <xi:include href="entries/ch16.ptx"/>
+        <!-- Original: XVII. Recurring series; Lucas' u_n, v_n, printed pages 393-411 -->
+        <xi:include href="entries/ch17.ptx"/>
+        <!-- Original: XVIII. Theory of prime numbers, printed pages 413-440 -->
+        <xi:include href="entries/ch18.ptx"/>
+        <!-- Original: XIX. Inversion of functions; Möbius' function μ(n); numerical integrals and derivatives, printed pages 441-451 -->
+        <xi:include href="entries/ch19.ptx"/>
+        <!-- Original: XX. Properties of the digits of numbers, printed pages 453-465 -->
+        <xi:include href="entries/ch20.ptx"/>
+
+        <backmatter>
+            <!-- Original: Author index, printed pages 467-483 -->
+            <xi:include href="entries/author-index.ptx"/>
+            <!-- Original: Subject index, printed pages 484-486 -->
+            <xi:include href="entries/subject-index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>

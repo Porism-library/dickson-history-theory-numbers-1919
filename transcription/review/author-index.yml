@@ -1,0 +1,17 @@
+entry: author-index
+decisions:
+  - pdf_page: 487
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page is a three-column name index with no displayed formulas; the only mathematics (1, 2, ..., p-1 modulo p) is inline in the Ch. III heading."
+  - pdf_page: 499
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page is a three-column name index with no displayed formulas at all (Ch. XVIII heading has no mathematics); nothing should be an md."
+summary: "The claude reviewer found no errors; the two automatic checks asking for displays on pages 487 and 499 are false alarms, since those index pages print no displayed formulas. The transcription is unchanged."

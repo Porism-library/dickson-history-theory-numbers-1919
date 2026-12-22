@@ -1055,8 +1055,8 @@ C. Runge<!-- Original: footnote 81 --><fn xml:id="ch10-fn-81"><pubtitle>Acta Mat
 E. Catalan<!-- Original: footnote 82 --><fn xml:id="ch10-fn-82"><pubtitle>Mém. soc. roy. sc. Liège</pubtitle>, (2), 12, 1885, 18<ndash/>20; <pubtitle>Mélanges Math.</pubtitle>, 1868, 18.</fn> noted that, if <m>x_{np}</m> is the number of ways of decomposing a product of <m>n</m> distinct primes into <m>p</m> factors <m>\gt 1</m>, order being immaterial,
 <md>
 <mrow>x_{np}=px_{n-1\,p}+x_{n-1\,p-1}\amp =\left\{p^{n-1}-\binom{p-1}{1}(p-1)^{n-1}+\binom{p-1}{2}(p-2)^{n-1}-\dots\pm 1\right\}</mrow>
-<mrow>\amp \qquad \div\{(p-1)!\}.</mrow>
-</md>
+<mrow>\amp \qquad \div\{(p-1!\}.</mrow>
+</md><!-- Misprint kept as printed: the page has "(p-1!" without the closing parenthesis; (p-1)! is meant. -->
 </p>
 
 <p>
@@ -1249,7 +1249,7 @@ summed for the divisors <m>d</m> of <m>n</m>. Then
 </p>
 
 <p>
-E. Busche<!-- Original: footnote 95 --><fn xml:id="ch10-fn-95"><pubtitle>Jour. für Math.</pubtitle>, 100, 1887, 459<ndash/>464. Cf. Busche.<xref ref="ch10-fn-103" text="custom"><m>{}^{103}</m></xref></fn><!-- The last digit of the mark after "Cf. Busche." is blurred (103 or 108); 103 is Busche's footnote in this chapter. --> employed two complementary divisors <m>\delta_m</m> and <m>\delta_m'</m> of <m>m</m>, an arbitrary function <m>f</m>, and a function <m>y=\Phi(x)</m> increasing with <m>x</m> whose inverse function is <m>x=\psi(y)</m>. Then
+E. Busche<!-- Original: footnote 95 --><fn xml:id="ch10-fn-95"><pubtitle>Jour. für Math.</pubtitle>, 100, 1887, 459<ndash/>464. Cf. Busche.<xref ref="ch10-fn-103" text="custom"><m>{}^{103}</m></xref></fn><!-- The last digit of the mark after "Cf. Busche." is blurred (103 or 108); 103 is Busche's footnote in this chapter. --> employed two complementary divisors <m>\delta_m</m> and <m>\delta_m'</m> of <m>m</m>, an arbitrary function <m>f</m>, and a function <m>y=\Phi(x)</m> increasing with <m>x</m> whose inverse function is <m>x=y\psi(y)</m><!-- Misprint kept as printed: the page has "x=yψ(y)"; x=ψ(y) is meant. -->. Then
 <md>
 <mrow>\sum_{x=1}^{a}\{f([\psi(x)], x)-f(0, x)\}=\Sigma\{f(\delta'_m, \delta_m)-f(\delta'_m-1, \delta_m)\},</mrow>
 </md>
@@ -2103,8 +2103,8 @@ and found asymptotic formulæ for
 </md><!-- The lower limit of the first sum is printed "=1" with no j (checked at 600 dpi); kept as printed. -->
 for <m>a=0</m> or 1, where
 <md>
-<mrow>D_v(n)=\sum_{j=1}^{n}\tau(jv)=\Sigma\mu(d)\tau\left(\frac{v}{d}\right)D_1\left(\frac{n}{d}\right),</mrow>
-</md>
+<mrow>D_r(n)=\sum_{j=1}^{n}\tau(jv)=\Sigma\mu(d)\tau\left(\frac{v}{d}\right)D_1\left(\frac{n}{d}\right),</mrow>
+</md><!-- Misprint kept as printed: the subscript of D here is a Latin r (D_r(n)), where the list above prints D_v(n); D_v is meant. -->
 summed for the divisors <m>d</m> of <m>v</m>. If <m>\delta</m> is a common divisor of <m>u</m>, <m>v</m>,
 <md>
 <mrow>\tau(uv)=\sum_{1}^{\infty}\mu(n)\tau\left(\frac{u}{n}\right)\tau\left(\frac{v}{n}\right)=\Sigma\mu(\delta)\tau\left(\frac{u}{\delta}\right)\tau\left(\frac{v}{\delta}\right).</mrow>

@@ -1,0 +1,24 @@
+entry: ch10
+decisions:
+  - pdf_page: 320
+    where: "Catalan (footnote 82), display for x_{np}, second line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints ÷{(p−1!} with no closing parenthesis. Now kept as printed, with a comment saying (p−1)! is meant."
+  - pdf_page: 324
+    where: "Busche (footnote 95), 'whose inverse function is x=ψ(y)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the group before (y) is two glyphs wide, a y followed by ψ, against the single narrow ψ in [ψ(x)] in the display just below. The page prints x=yψ(y). Now kept as printed, with a comment saying x=ψ(y) is meant."
+  - pdf_page: 342
+    where: "Ramanujan (footnote 177), definition display D_v(n)=Σ τ(jv)=…"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the subscript in the defining display is a Latin r: a stem with an arm, not the v-shape of D_v(n) in the list above. Now D_r(n), kept as printed, with a comment saying D_v is meant."
+summary: "All three findings hold up on the page. In each case a misprint (a missing parenthesis, 'yψ(y)', and D_r for D_v) had been silently corrected. Each is now kept as printed, with an XML comment giving the intended reading."

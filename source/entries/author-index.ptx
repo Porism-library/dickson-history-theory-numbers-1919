@@ -1,7 +1,2550 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: AUTHOR INDEX. (unnumbered; printed pages 467-483) -->
+<!-- Layout: the original sets each chapter's names in three columns, the columns read down, -->
+<!-- with a blank line between initial letters.  Each chapter's heading is a titled paragraphs -->
+<!-- (unnumbered, as printed), and its names one ul in three columns; the blank lines between -->
+<!-- letters are typography and are not kept.  The page numbers of the index are kept as printed text. -->
 <appendix xml:id="author-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Author index</title>
-    <p>
-        Not yet transcribed (printed pages 467-483).
-    </p>
+
+<!-- page 467 (PDF 485) -->
+<p>
+The numbers refer to pages. Those in parenthesis relate to cross-references. Those in brackets refer to editors or translators. The other numbers refer to actual reports.
+</p>
+
+<!-- Original: Ch. I. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch1">
+<title>Ch. I. Perfect, Multiply Perfect, and Amicable Numbers</title>
+<p>
+<ul cols="3">
+<li>Alçafâ, 39</li>
+<li>Alcuin, 4</li>
+<li>Alkalacadi, 40</li>
+<li>Allemanno, 39</li>
+<li>Ankin, 5</li>
+<li>Anonymous, 47</li>
+<li>Aristotle, 38</li>
+<li>Astius, [3]</li>
+<li>Aubry, 31, 33</li>
+<li>Augustinus, 4</li>
+<li>Azulai, 39</li>
+<li>Bachet, 10</li>
+<li>Bachmann, 33</li>
+<li>Baëza, 9</li>
+<li>Ball, 12, 32</li>
+<li>Ben Kalonymos, 39</li>
+<li>Ben Korrah, 5, 39</li>
+<li>Bezdiček, 32, 48</li>
+<li>Bickmore, 28</li>
+<li>Boethius, 4 (5<ndash/>7, 11)</li>
+<li>Bourlet, 28 (29)</li>
+<li>Bovillus, 7 (6, 10, 32)</li>
+<li>Bradwardin, 6</li>
+<li>Brassinne, [12, 36]</li>
+<li>Brocki, 11</li>
+<li>Bronckhorst, 8</li>
+<li>Broscius, 11, 13, 36 (41)</li>
+<li>Bullialdo, [3]</li>
+<li>Bungus, 9, 40 (10<ndash/>15)</li>
+<li>Capella, 11</li>
+<li>Cardan, 8, 40 (11, 14)</li>
+<li>Carmichael, 29, 37, 38 (35)</li>
+<li>Carvallo, 22, 24 (26)</li>
+<li>Catalan, 22, 24, 26, 27, 32, 48 (28, 49)</li>
+<li>Cataldi, 10 (7)</li>
+<li>Cesàro, 26</li>
+<li>Chevrel, 27, 48</li>
+<li>Christie, 27</li>
+<li>Chuquet, 6, 40</li>
+<li>Ciamberlini, 29</li>
+<li>Cipolla, 29, 33</li>
+<li>Cole, 29 (13, 22, 25, 27, 32)</li>
+<li>Cunningham, 27, 28, 29, 30, 31, 37, 48 (21, 32)</li>
+<li>Curtze, [6]</li>
+<li>De Backer, [11]</li>
+<li>De la Roche, 8, 40</li>
+<li>De Longchamps, 22</li>
+<li>De Neuveglise, 15</li>
+<li>Desboves, 23, 37 (21, 25)</li>
+<li>Descartes, 12, 33, 34<ndash/>36, 40<ndash/>42 (37, 46)</li>
+<li>De Slane, [39]</li>
+<li>De Tovrnes, [8]</li>
+<li>Dickson, 30<ndash/>32, 49, 50</li>
+<li>Dombart, [4]</li>
+<li>Dupuis, 48</li>
+<li>El Madschrîtî, 39</li>
+<li>El Mağrîṭî, 39</li>
+<li>Eneström, 46</li>
+<li>Ens, 11 (16, 19)</li>
+<li>Escott, 50</li>
+<li>Euclid, 3</li>
+<li>Euler, 17<ndash/>19, 41<ndash/>46 (12, 14, 16, 22<ndash/>28, 31, 47<ndash/>50)</li>
+<li>Faber Stapulensis, 6 [5]</li>
+<li>Fauquembergue, 27, 30<ndash/>32 (28, 29)</li>
+<li>Feliciano, 7</li>
+<li>Fermat, 12, 33, 34, 36, 37, 40 (18)</li>
+<li>Ferrari, 33</li>
+<li>Fibonacci (see Leonardo)</li>
+<li>Fitz-Patrick, 27, 33, 48 [28]</li>
+<li>Fontana, 20 (17)</li>
+<li>Fontés, 32 [9]</li>
+<li>Forcadel, 9</li>
+<li>Frenicle, 12, 14, 35 (13, 19, 28, 31)</li>
+<li>Friedlein, [4]</li>
+<li>Frizzo, (4) [8]</li>
+<li>Fuss, 46 [15, 18]</li>
+<li>Genaille, 27</li>
+<li>Gérardin, 29<ndash/>32, 48<ndash/>50 (21)</li>
+<li>Gerhardt, [6]</li>
+<li>Ginsburg, [5, 39]</li>
+<li>Giraud, 33</li>
+<li>Goldbach, 15</li>
+<li>Gosselin, [9]</li>
+<li>Gough, 47</li>
+<li>Goulard, 28</li>
+<li>Graevius, [11]</li>
+<li>Grüson, 20, 47 (16)</li>
+<li>Güdeman, [5]</li>
+<li>Haas, 48</li>
+<li>Halcke, 41</li>
+<li>Hammond, 30</li>
+<li>Hankel, [4]</li>
+<li>Hansch, 17 (18, 19)</li>
+<li>Harris, 16</li>
+<li>Hebrews, 3</li>
+<li>Heilbronner, 18</li>
+<li>Heinlin, 14</li>
+<li>Henischiib, 10</li>
+<li>Henry, [10, 12, 36, 40]</li>
+<li>Hill, 16 [20]</li>
+<li>Hiller, [3]</li>
+<li>Hoche, [3]</li>
+<li>Hrotsvitha, 5</li>
+<li>Hudelot, 25</li>
+<li>Hultsch, 32</li>
+<li>Hunrath, 43</li>
+<li>Hutton, [16, 18, 19, 36, 47]</li>
+<li>Huygens, [14]</li>
+<li>Iamblichus, 4, 38 (15, 32)</li>
+<li>Ibn Albanna, 40</li>
+<li>Ibn el-Hasan, 39</li>
+<li>Ibn Ezra, 5</li>
+<li>Ibn Khaldoun, 39</li>
+<li>Ibn Motot, 5</li>
+<li>Isidorus, 4</li>
+<li>Jacob, 39</li>
+<li>Jordanus, 5 (6, 7)</li>
+<li>Jumeau (see St. Croix)</li>
+<li>Kästner, 16</li>
+<li>Kiseljak, 33</li>
+<li>Klügel, 47</li>
+<li>Kraft, 17<ndash/>19, 41, 50 (8, 9, 20, 46, 47)</li>
+<li>Kraitchik, 22, 25, 47 (32)</li>
+<li>Kummer, [21]</li>
+<li>Landen, 18 (41)</li>
+<li>Landry, 21<ndash/>23 (25)</li>
+<li>Lantz, 11</li>
+<li>Lax, 7</li>
+<li>Lazzarini, 29</li>
+<li>Lebesgue, 20 (23)</li>
+<li>Lefèvre (see Faber)</li>
+<li>Legendre, 36, 47 (27, 35)</li>
+<li>Lehmer, 37 (36)<!-- the closing parenthesis is damaged in the print --></li>
+<li>Leibniz, 15</li>
+<!-- page 468 (PDF 486) -->
+<li>Le Lasseur, (21, 23<ndash/>25, 28, 48)</li>
+<li>Leonardo Pisano, 5</li>
+<li>Leuneschlos, 14</li>
+<li>Leurechon, 11</li>
+<li>Leybourn, 15, 41 [16, 18, 47]</li>
+<li>Libri, [10]</li>
+<li>Liebnecht, 16</li>
+<li>Lionnet, 23 (19)</li>
+<li>Liouville, (19)</li>
+<li>Lucas, 14, 15, 22<ndash/>25, 27, 28, 37, 40 (12, 17, 19, 21, 29<ndash/>32, 35, 36, 48)</li>
+<li>Magnin, [5]</li>
+<li>Mahnke, [15]</li>
+<li>Maier, 17 (20)</li>
+<li>Malcolm, 16</li>
+<li>Mandey, [14]</li>
+<li>Mansion, 24, 26</li>
+<li>Manuscript, 6</li>
+<li>Marre, [6]</li>
+<li>Martinus, 7</li>
+<li>Maser, [36, 47]</li>
+<li>Mason, 32, 38</li>
+<li>Maupin, [7]</li>
+<li>Maurolycus, 9 (20)</li>
+<li>McDonnell, 32</li>
+<li>Meissner, 49</li>
+<li>Mersenne, 12, 13, 33, 35, 36, 40, 41 (14, 15, 18, 20, 22, 25, 27, 28, 31, 32)</li>
+<li>Migne, [4]</li>
+<li>Montucla, 19 (16, 36)</li>
+<li>Moret-Blanc, 23</li>
+<li>Munyos, 4</li>
+<li>Nachshon, 39</li>
+<li>Nassò, 32</li>
+<li>Neomagus, 8</li>
+<li>Nicomachus, 3 (4)</li>
+<li>Niewiadomski, 32</li>
+<li>Nocco, 21 (26)</li>
+<li>Novarese, 25 (26)</li>
+<li>Noviomagus, 8</li>
+<li>Oughtred [11]</li>
+<li>Ozanam, 15<ndash/>17, 36, 41 (19, 20)</li>
+<li>Paciuolo, 6, (10, 19)</li>
+<li>Paganini, 47 (49)</li>
+<li>Pauli, 15</li>
+<li>Peacock, 50</li>
+<li>Peletier, 8</li>
+<li>Pellet, 25</li>
+<li>Pepin, 23, 28, 47</li>
+<li>Perrott, 48</li>
+<li>Pervušin, 25</li>
+<li>Philiatrus, 15</li>
+<li>Philo, 3</li>
+<li>Pistelli, [4]</li>
+<li>Plana, 21 (17, 22, 24, 29)</li>
+<li>Poggendorff, [11]</li>
+<li>Postello, 9</li>
+<li>Poulet, 50</li>
+<li>Powers, 30, 32 (22)</li>
+<li>Prestet, 15</li>
+<li>Pudlowski, 12</li>
+<li>Puteanus, 11 (14)</li>
+<li>Putnam, 30</li>
+<li>Pythagoreans, 4, 5, 38</li>
+<li>Ramesam, 31</li>
+<li>Ramus, 9</li>
+<li>Recorde, 9, 33</li>
+<li>Regius, 7</li>
+<li>Reuschle, 21 (24, 31)</li>
+<li>Ricalde, 32</li>
+<li>Rubin, [3]</li>
+<li>Rudio, 45</li>
+<li>Ruffus, 7</li>
+<li>Saverien, 19</li>
+<li>Schonero, [9]</li>
+<li>Schooten (see Van)</li>
+<li>Schubert, 32</li>
+<li>Schwenter, 11, 40, 50</li>
+<li>Seelhoff, 25, 48 (29)</li>
+<li>Sempilius, 11</li>
+<li>Semple, 11</li>
+<li>Servais, 26 (25)</li>
+<li>Spoletanus, 7</li>
+<li>St. Croix, 34</li>
+<li>Steinschneider, [5, 39]</li>
+<li>Stern, 25 (19)</li>
+<li>Stifel, 8, 40 (11, 17, 41)</li>
+<li>Stone, 41</li>
+<li>Struve, 20, 47</li>
+<li>Studnička, 28</li>
+<li>Stuyvaert, 28</li>
+<li>Suter, [39]</li>
+<li>Sylvester, 26, 27 (19, 31)</li>
+<li>Tacquet, 14</li>
+<li>Tannery, 28</li>
+<li>Tarry, 30</li>
+<li>Tartaglia, 9, 40 (11, 17)</li>
+<li>Tassius, 15</li>
+<li>Taylor, 20, 50</li>
+<li>Tchebychef, 47</li>
+<li>Tennulius, 15 [4]</li>
+<li>Terquem, 20</li>
+<li>Thâbit (see Ben Korrah)</li>
+<li>Theon of Smyrna, 3</li>
+<li>Turčaninov, 29</li>
+<li>Turtschaninov, 29</li>
+<li>Unicornus, 10</li>
+<li>Vaës, 33</li>
+<li>Valentin, 25</li>
+<li>Valla, 6</li>
+<li>Van Etten, 11</li>
+<li>Van Schooten, 14, 41 (42, 47)</li>
+<li>Von Graffenried, 10</li>
+<li>Wantzel, 20 (17)</li>
+<li>Waring, 46</li>
+<li>Wertheim, 33 [10]</li>
+<li>Westerberg, 20</li>
+<li>Westlund, 37, 38</li>
+<li>Willibaldus, 11</li>
+<li>Willichius, 8</li>
+<li>Winsheim, 18 (17)</li>
+<li>Woepcke, [5, 39]</li>
+<li>Wolf, 16 (17)</li>
+<li>Woodall, 30 (28, 32)</li>
+<li>Young, [3]</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. II. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch2">
+<title>Ch. II. Formulas for the Number and Sum of Divisors, Problems of Fermat and Wallis</title>
+<p>
+<ul cols="3">
+<li>Bang, 56</li>
+<li>Bernoulli, 55</li>
+<li>Blaikie, 58</li>
+<li>Brocard, 57</li>
+<li>Brouncker, 54</li>
+<li>Cantor, 53</li>
+<li>Cardan, 51</li>
+<li>Castillionei, 51</li>
+<li>Chalde, 52</li>
+<li>Cunningham, 58</li>
+<li>Deidier, 52</li>
+<li>De Montmort, 52</li>
+<li>Descartes, 52, 53</li>
+<li>Escott, 54</li>
+<li>Euler, 54</li>
+<li>Fauquembergue, 57</li>
+<li>Fermat, 53, 54, 56 (57)</li>
+<li>Fontené, 52</li>
+<li>Frenicle, 53, 55 (56)</li>
+<li>Genocchi, 57</li>
+<li>Gérardin, 57, 58</li>
+<li>Gerono, 56</li>
+<!-- page 469 (PDF 487) -->
+<li>Hain, 52</li>
+<li>Halcke, 58</li>
+<li>Henry, [53, 54, 56]</li>
+<li>Hévélius, 54</li>
+<li>Hoppe, 51</li>
+<li>Kersey, 51</li>
+<li>Kraft, 53</li>
+<li>Kronecker, 54</li>
+<li>Landau, 57</li>
+<li>Lionnet, 52, 58</li>
+<li>Lucas, 55<ndash/>58</li>
+<li>Mersenne, 51, 53</li>
+<li>Minin, 52</li>
+<li>Moreau, 57</li>
+<li>Moret-Blanc, 57</li>
+<li>Newton, 51 (53)</li>
+<li>Ozanam, 56</li>
+<li>Peano, 53</li>
+<li>Plato, 51</li>
+<li>Prestet, 52</li>
+<li>Pujo, 52</li>
+<li>Rudio, 54</li>
+<li>Stifel, 51</li>
+<li>Vacca, 57</li>
+<li>Van Schooten, 51, 55</li>
+<li>Wallis, 51, 53<ndash/>56</li>
+<li>Waring, 52, 54, 55</li>
+<li>Wertheim, 54</li>
+<li>Winsheim, 51</li>
+<li>Wolff, 54</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. III. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch3">
+<title>Ch. III. Fermat's and Wilson's Theorems, Generalizations and Converses; Symmetric Functions of <m>1, 2,\dots, p-1</m> Modulo <m>p</m></title>
+<p>
+<ul cols="3">
+<li>Allardice, 96</li>
+<li>Anton, 75</li>
+<li>Anonymous, 67, 70, 92</li>
+<li>Arévalo, 83</li>
+<li>Arndt, 71, 72 (77, 81, 82)</li>
+<li>Arnoux, 81, 94</li>
+<li>Aubry, 81, 101 (71, 103)</li>
+<li>Axer, 86</li>
+<li>Bachmann, 72, 81, 82, 95 (78)</li>
+<li>Banachiewicz, 94</li>
+<li>Bauer, 88, 89</li>
+<li>Beaufort, 62</li>
+<li>Beaujeux, 75</li>
+<li>Binet, 67</li>
+<li>Birkenmajer, 96</li>
+<li>Blissard, 74</li>
+<li>Borel and Drach, 85, 87 (89)</li>
+<li>Bossut, [63]</li>
+<li>Bottari, 83</li>
+<li>Bouniakowsky, 67, 73, 92, 95 (89, 93)</li>
+<li>Brennecke, 69, 73 (80)</li>
+<li>Bricard, 81 (75, 82)</li>
+<li>Cahen, 80, 103</li>
+<li>Candido, 80</li>
+<li>Cantor, 62</li>
+<li>Capelli, 80, 89</li>
+<li>Caraffa, 69</li>
+<li>Carmichael, 82, 94 (78, 86, 95)</li>
+<li>Carré, 60</li>
+<li>Catalan, 71, 77, 98</li>
+<li>Cauchy, 67, 69, 70, 95 (86)</li>
+<li>Cayley, 76 (75, 83)</li>
+<li>Cesàro, 98</li>
+<li>Chinese, 59, 91</li>
+<li>Cipolla, 93, 94</li>
+<li>Concina, 101</li>
+<li>Cordone, 85</li>
+<li>Crelle, 68, 70, 71, (72)</li>
+<li>Cunningham, 94</li>
+<li>D'Alembert, 63</li>
+<li>Daniëls, 78</li>
+<li>Dedekind, [74]</li>
+<li>De la Hire, 60</li>
+<li>Del Beccaro, 79</li>
+<li>De Paoli, 67 (79, 82)</li>
+<li>D'Escamard, 81</li>
+<li>Desmarest, 73</li>
+<li>Dickson, 80, 85, 89</li>
+<li>Dirichlet, 66, 74 (65, 68, 71, 73, 77, 80, 81, 84)</li>
+<li>D'Ocagne, 79, 98</li>
+<li>Donaldson, 82</li>
+<li>Durège, 73</li>
+<li>Earnshaw, 70</li>
+<li>Eisenstein, 95</li>
+<li>Epstein, (86)</li>
+<li>Escott, 93, 94, 103</li>
+<li>Euler, 60<ndash/>65, 92 (66, 67, 69, 72<ndash/>74, 76, 77, 81<ndash/>83)</li>
+<li>Fergola, 96 (97, 98)</li>
+<li>Fermat, 59 (60, 94)</li>
+<li>Ferrers, 79, 99</li>
+<li>Fontebasso, 74</li>
+<li>Franel, 93</li>
+<li>Frattini, 84</li>
+<li>Frost, 96 (100)</li>
+<li>Garibaldi, 77</li>
+<li>Gauss, 60, 65, 84 (67, 69, 71, 72, 74, 75, 82, 83, 101)</li>
+<li>Gegenbauer, 86, 93, 99</li>
+<li>Genese, 78</li>
+<li>Genty, 64</li>
+<li>Gerhardt, [59]</li>
+<li>Glaisher, 99, 100 (102, 103)</li>
+<li>Goldbach, 92</li>
+<li>Gorini, 70</li>
+<li>Grandi, 85</li>
+<li>Graves, 73</li>
+<li>Gruber, 87</li>
+<li>Grunert, 66<ndash/>68, 71, 72 (65, 73, 81)</li>
+<li>Harris, 81</li>
+<li>Hayashi, 93</li>
+<li>Heal, 77</li>
+<li>Heather, 72</li>
+<li>Hensel, 91, 101</li>
+<li>Horner, 66, 69 (68, 71, 73, 74, 82)</li>
+<li>Illgner, 83</li>
+<li>Irwin, 103</li>
+<li>Ivory, 65 (66<ndash/>69, 71, 74)</li>
+<li>Jacobi, 90 (91)</li>
+<li>Janssen van Raay, 101</li>
+<li>Jeans, 93 (59, 91)</li>
+<li>Jolivald, 93</li>
+<li>Jorcke, 76</li>
+<li>Kantor, 84</li>
+<li>Klügel, [67]</li>
+<li>Koenigs, 85</li>
+<li>Korselt, 93</li>
+<li>Kossett, 93</li>
+<li>Kraft, 60</li>
+<li>Kronecker, 80, 88</li>
+<li>Lacroix, 65, [63]</li>
+<li>Lagrange, 62 (59, 64, 73, 74, 97, 99)</li>
+<li>Laisant, 75 (76, 78)</li>
+<li>Lambert, 61, 92</li>
+<li>Laplace, 63 (67, 73, 82)</li>
+<li>Lebesgue, 74, 96</li>
+<li>Legendre, 64 (80)</li>
+<li>Leibniz, 59, 60, 91 (65, 70, 94)</li>
+<li>Leudesdorf, 96</li>
+<li>LeVavasseur, 88</li>
+<!-- page 470 (PDF 488) -->
+<li>Levi, 79, 93</li>
+<li>Libri, 69 (101)</li>
+<li>Lindsay, 82</li>
+<li>Lionnet, 71, 98</li>
+<li>Lista, 73</li>
+<li>Lottner, 73</li>
+<li>Lucas, 77, 78, 85, 92, 99 (81, 82, 86, 93, 94)</li>
+<li>MacMahon, 78, 85, 86</li>
+<li>Mahnke, 59, 94 (91)</li>
+<li>Maillet, 78, 85</li>
+<li>Malo, 88, 93</li>
+<li>Mansion, 76</li>
+<li>Maser, [65]</li>
+<li>Mason, 102</li>
+<li>Meissner, 102 (101)</li>
+<li>Meyer, 101</li>
+<li>Midy, 69</li>
+<li>Miller, 81</li>
+<li>Minding, 68 (71, 77)</li>
+<li>Minetola, (66)</li>
+<li>Mitchell, 98, (86, 87)</li>
+<li>Monteiro, 100</li>
+<li>Moore, 87 (88, 89)</li>
+<li>Moreau, 80 (67, 81, 86)</li>
+<li>Morehead, 94</li>
+<li>Moret-Blanc, 98</li>
+<li>Nicholson, 81, 101<!-- a stray speck after the comma, not a mark of the text --></li>
+<li>Nielsen, 62, 89, 96, 99, 102, 103 (87)<!-- a stray speck after the parenthesis --></li>
+<li>Niewenglowski, 96</li>
+<li>Osborn, 96, 99</li>
+<li>Ottinger, 75</li>
+<li>Peano, [59]</li>
+<li>Pellet, 85</li>
+<li>Perott, 80, 88, 99 (75)</li>
+<li>Petersen, 75 (76, 80, 81)</li>
+<li>Petr, 81</li>
+<li>Piccioli, 84</li>
+<li>Picquet, 85</li>
+<li>Pincherle, 80</li>
+<li>Plana, 74</li>
+<li>Pocklington, 82</li>
+<li>Poinsot, 71, 95 (72, 76, 101)</li>
+<li>Pollock, 73</li>
+<li>Poselger, 66</li>
+<li>Prompt, 81, 83</li>
+<li>Proth, 92</li>
+<li>Prouhet, 72</li>
+<li>Putnam, 102</li>
+<li>Rawson, 99</li>
+<li>Ricalde, 93</li>
+<li>Rieke, 96</li>
+<li>Rogel, 87</li>
+<li>Sardi, 74, 97</li>
+<li>Sarrus, 92</li>
+<li>Sauer, 89</li>
+<li>Scarpis, 81, 82</li>
+<li>Schaffgotsch, 64 (65)</li>
+<li>Schapira, 93</li>
+<li>Schering, 76 (80, 81)</li>
+<li>Scherk, 90, 91</li>
+<li>Schlömilch, 73</li>
+<li>Schmidt, 79</li>
+<li>Schönemann, 69, 84</li>
+<li>Schubert, 64</li>
+<li>Schuh, 83</li>
+<li>Schumacher, 83</li>
+<li>Serret, 73, 84, 96 (100)</li>
+<li>Sharp, 96</li>
+<li>Sibirani, 100</li>
+<li>Steiner, 90 (91)</li>
+<li>Stern, 74</li>
+<li>Sylvester, 69, 73, 96, 98 (79, 81, 97)</li>
+<li>Talbot, 74</li>
+<li>Tarry, 65</li>
+<li>Tchebychef, 73 (77, 100)</li>
+<li>Terquem, 71</li>
+<li>Thaarup, 92</li>
+<li>Thue, 79, 82</li>
+<li>Toeplitz, 74</li>
+<li>Torelli, 97 (98)</li>
+<li>Tschistjakov, 82</li>
+<li>Unferdinger, (75)</li>
+<li>Vacca, 59</li>
+<li>Valentiner, 96</li>
+<li>Vályi, 86</li>
+<li>Vandiver, 89, 93</li>
+<li>Verhulst, 66</li>
+<li>Von Schaewen, 76</li>
+<li>Von Staudt, 95</li>
+<li>Von Sterneck, 80</li>
+<li>Waring, 62, 64, 95 (81)</li>
+<li>Weber, 80</li>
+<li>Welsch, 95</li>
+<li>Wertheim, 77, 101</li>
+<li>Western, 94</li>
+<li>Westlund, 86, 100</li>
+<li>Weyr, 85</li>
+<li>Wildschütz-Jessen, 84</li>
+<li>Wilson, 62 (59)</li>
+<li>Wolstenholme, 96 (99, 103)</li>
+<li>Zeller, 76</li>
+<li>Zsigmondy, 93</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. IV. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch4">
+<title>Ch. IV. Residue of <m>(u^{p-1}-1)/p</m> Modulo <m>p</m></title>
+<p>
+<ul cols="3">
+<li>Abel, 105</li>
+<li>Aladow, 107</li>
+<li>Bachmann, 109, 111</li>
+<li>Baker, 110</li>
+<li>Bastien, 111</li>
+<li>Beeger, 111</li>
+<li>Brocard, 111</li>
+<li>Cunningham, 107, 110</li>
+<li>De Romilly, 108</li>
+<li>Desmarest, 105 (106)</li>
+<li>Eisenstein, 105 (106)</li>
+<li>Euler, 112 (106)</li>
+<li>Fauquembergue, 111</li>
+<li>Friedmann, 110</li>
+<li>Frobenius, 110 (111)</li>
+<li>Gegenbauer, 106</li>
+<li>Gérardin, 112</li>
+<li>Glaisher, 108, 109</li>
+<li>Grave, 110 (111)</li>
+<li>Hertzer, 110</li>
+<li>Jacobi, 105 (111)</li>
+<li>Janssen van Raay, 110</li>
+<li>Lerch, 109, 110 (112)</li>
+<li>Lucas, 106</li>
+<li>Meissner, 111, 112 (106, 110)<!-- the e of Meissner is worn and looks like c in the print --></li>
+<li>Meyer, 107</li>
+<li>Mirimanoff, 107, 110 (109, 111)</li>
+<li>Nielsen, 112</li>
+<li>Palmström, 108</li>
+<li>Panizza, 106</li>
+<li>Plana, 106 (109, 112)</li>
+<li>Pleskot, 109</li>
+<li>Pollak, 108</li>
+<li>Proth, 106 (111)</li>
+<li>Stern, 106 (109)</li>
+<li>Sylvester, 105 (106<ndash/>110)</li>
+<li>Tamarkine, 110</li>
+<li>Tarry, 111</li>
+<li>Thibault, (105)</li>
+<li>Vandiver, 112 (111)</li>
+<li>Verkaart, 111</li>
+<li>Wieferich, 110 (111)</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- page 471 (PDF 489) -->
+<!-- Original: Ch. V. (heading in small capitals; the function sign is printed as a capital Φ in the small-capital line) -->
+<paragraphs xml:id="author-index-ch5">
+<title>Ch. V. Euler's <m>\phi</m>-Function, Generalizations, Farey Series</title>
+<p>
+<ul cols="3">
+<li>Airy, 157</li>
+<li>Alasia, 119</li>
+<li>Anonymous, 158</li>
+<li>Arndt, 116, 118 (140)</li>
+<li>Arnoux, 151</li>
+<li>Axer, 138 (157)</li>
+<li>Bachmann, 124, 132, 147, 158</li>
+<li>Bauer, 134</li>
+<li>Berger, 131</li>
+<li>Bernoulli, 140</li>
+<li>Betti, 120</li>
+<li>Binet, 141 (142, 146)</li>
+<li>Blind, 142, 148</li>
+<li>Bonse, 137 (132)</li>
+<li>Borel and Drach, 120, 133</li>
+<li>Bougaief, 142 (145)</li>
+<li>Brennecke, 141 (143)</li>
+<li>Brocot, 156</li>
+<li>Busche, 130, 137, 155, 158</li>
+<li>Cahen, 140, 155, 158</li>
+<li>Cantor, 125 (122, 149)</li>
+<li>Carlini, 136, 150, 153</li>
+<li>Carmichael, 137, 155</li>
+<li>Catalan, 116, 124, 130, 143 (117, 118)</li>
+<li>Cauchy, 116, 140, 156</li>
+<li>Cayley, 121</li>
+<li>Cesàro, 127<ndash/>130, 143<ndash/>145, 148<ndash/>150 (126, 138, 140, 153, 157)</li>
+<li>Chrystal, 120</li>
+<li>Cistiakov, 151</li>
+<li>Composto, 138</li>
+<li>Concina, 131</li>
+<li>Cordone, 155</li>
+<li>Crelle, 115, 117, 140 (118, 119, 121, 132, 137, 139, 141, 143)</li>
+<li>Crone, 125</li>
+<li>Cunningham, 140</li>
+<li>Curjel, 126</li>
+<li>Da Silva, 119, 141</li>
+<li>Davis, 132</li>
+<li>Dedekind, 120, 123 (140)</li>
+<li>Del Beccaro, 146</li>
+<li>De Rocquigny, 124, 143</li>
+<li>Desmarest, 116</li>
+<li>De Vries, 134</li>
+<li>Dirichlet, 119, 122 (121, 126, 127, 130, 132<ndash/>134, 136, 150, 152, 154)</li>
+<li>D'Ocagne, 157</li>
+<li>Druckenmüller, 116</li>
+<li>Eisenstein, 156</li>
+<li>Elliott, 135</li>
+<li>Euler, 113, 114 (115<ndash/>118, 122, 138, 146)</li>
+<li>Farey, 156</li>
+<li>Fekete, 137</li>
+<li>Fleck, 139</li>
+<li>Flitcon, 155</li>
+<li>Fontebasso, 122 (120)</li>
+<li>Gauss, 114 (116<ndash/>118, 122, 133, 142, 147)</li>
+<li>Gegenbauer, 122, 129, 145, 146, 149, 151, 152 (142, 150, 155)</li>
+<li>Glaisher, 146, 148, 157 (150, 158)</li>
+<li>Goldschmidt, 132, 147</li>
+<li>Goodwyn, 156</li>
+<li>Goormaghtigh, 140</li>
+<li>Grunert, 117 (134)</li>
+<li>Guilmin, 119 (118)</li>
+<li>Halphen, 126, 156 (132)</li>
+<li>Hammond, 131, 139, 140, 149 (133)</li>
+<li>Hancock, 139</li>
+<li>Haros, 156</li>
+<li>Harris, 143</li>
+<li>Hensel, 135, 139</li>
+<li>Hermes, 158</li>
+<li>Herzer, 156</li>
+<li>Horta, 119</li>
+<li>Hrabak, 156</li>
+<li>Humbert, 158</li>
+<li>Hurwitz, 158</li>
+<li>Jablonski, 131, 151</li>
+<li>Jensen, 130</li>
+<li>Jordan, 147 (123, 132)</li>
+<li>Kaplan, 134</li>
+<li>Klein, 158</li>
+<li>Knopp, (140)</li>
+<li>Kronecker, 135 (155)</li>
+<li>Kuyver, 139</li>
+<li>Laguerre, 122 (129, 133, 152)</li>
+<li>Landau, 134, 136, 138 (132)</li>
+<li>Landry, 119</li>
+<li>Landsberg, 136</li>
+<li>Lebesgue, 118, 121</li>
+<li>Legendre, 114 (116, 118, 121, 132, 143, 145)</li>
+<li>Lehmer, 153 (157)</li>
+<li>Le Paige, 124</li>
+<li>Lerch, 136</li>
+<li>Leudesdorf, 145</li>
+<li>Liouville, 120, 142 (127, 144)</li>
+<li>Lipschitz, (140)</li>
+<li>Lucas, 125, 131, 142, 147, 157, 158 (123, 126, 137)</li>
+<li>MacMahon, 131</li>
+<li>Made, 158</li>
+<li>Maillet, 134 (132, 137, 138)</li>
+<li>Mansion, 123, 124, 128 (127)</li>
+<li>Mathews, 120</li>
+<li>Mennesson, 143</li>
+<li>Merrifield, 156</li>
+<li>Mertens, 122 (126, 127, 132, 154)</li>
+<li>Métrod, 155</li>
+<li>Miller, 137, 138, 155</li>
+<li>Minding, 116 (118)</li>
+<li>Minin, 133, 155 (140)</li>
+<li>Minine, 124, 143, 144, 157 (145)</li>
+<li>Mitchell, 125</li>
+<li>Moreau, 131, 134 (136)</li>
+<li>Moret-Blanc, 122, 144</li>
+<li>Nasimof, 145 (146)</li>
+<li>Nazimov (Nasimof)</li>
+<li>Nielsen, 146</li>
+<li>Nordlund, 137</li>
+<li>Occhipinti, 136</li>
+<li>Oltramare, 142</li>
+<li>Orlandi, 138</li>
+<li>Orlando, 137</li>
+<li>Pepin, 122 (151)</li>
+<li>Perott, 126 (127, 131)</li>
+<li>Pichler, 134 (137)</li>
+<li>Poinsot, 117 (114)</li>
+<li>Poretzky, 130</li>
+<li>Postula, 143</li>
+<li>Prouhet, 118, 140 (131, 150)</li>
+<li>Pullich, 157</li>
+<li>Radicke, 125</li>
+<li>Ranum, 137</li>
+<li>Ratat, 140</li>
+<li>Remak, 138 (132)</li>
+<li>Rogel, 126, 133, 134 (140)</li>
+<li>Sanderson, 155</li>
+<li>Sang, 157</li>
+<li>Scarpis, 139</li>
+<li>Schatunowsky, 132 (134)</li>
+<li>Schemmel, 147</li>
+<li>Sierpinski, 158</li>
+<!-- page 472 (PDF 490) -->
+<li>Smith, 122 (123, 124, 127, 128, 130, 136)</li>
+<li>Sommer, 137</li>
+<li>Steggall, 132 (118)</li>
+<li>Stern, 156 (157)</li>
+<li>Story, 148</li>
+<li>Stouvenel, 156</li>
+<li>Sturm, 120</li>
+<li>Suzuki, 137</li>
+<li>Sylvester, 121, 124, 126, 133, 157 (115, 129, 132, 154, 155)</li>
+<li>Tanner, 131</li>
+<li>Tchebychef, 119 (132)</li>
+<li>Thacker, 140 (123, 142, 144<ndash/>147)</li>
+<li>Tschistiakow, 151</li>
+<li>Vahlen, 133, 158 (157)</li>
+<li>Vályi, 150</li>
+<li>Van der Corput, 139</li>
+<li>Von Ettingshausen, 115 (121)</li>
+<li>Von Schrutka, 158</li>
+<li>Von Sterneck, 151 (153)</li>
+<li>Walla, 126</li>
+<li>Weber, 123, 133, 150</li>
+<li>Weyr, 151</li>
+<li>Wolfskehl, 134 (132, 138)</li>
+<li>Zerr, 140</li>
+<li>Zsigmondy, 132, 152 (145, 146, 155)</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. VI. (heading in small capitals, printed without a final period) -->
+<paragraphs xml:id="author-index-ch6">
+<title>Ch. VI. Periodic Decimal Fractions; Factors of <m>10^n\pm 1</m></title>
+<p>
+<ul cols="3">
+<li>Adams, 179</li>
+<li>Akerlund, 176</li>
+<li>Albanna, 159</li>
+<li>Anonymous, 163</li>
+<li>Arndt, 179</li>
+<li>Bachmann, 174, 176</li>
+<li>Barillari, (167)</li>
+<li>Beaujeux, 167 (171)</li>
+<li>Bellavitis, 170</li>
+<li>Bennett, 177</li>
+<li>Bernoulli 160 (159, 161, 166)</li>
+<li>Bertram, 165 (168)</li>
+<li>Bettini, 175</li>
+<li>Bickmore, 175 (176, 179)</li>
+<li>Biddle, 176</li>
+<li>Bork, 174 (165)</li>
+<li>Bouniakowsky, 171</li>
+<li>Bredow, 163</li>
+<li>Brocard, 165, 172, 174 (159)</li>
+<li>Broda, 169, 172</li>
+<li>Brogtrop, 170</li>
+<li>Burckhardt, 161 (168, 172, 173, 177)</li>
+<li>Carra de Vaux, 159</li>
+<li>Catalan, 164</li>
+<li>Cicioni, 177</li>
+<li>Clarke, 160</li>
+<li>Collins, 166</li>
+<li>Contejean, 173</li>
+<li>Cullen, 176 (179)</li>
+<li>Cunningham, 168, 175<ndash/>177, 179 (161, 165, 169, 172, 174)</li>
+<li>De Coninck, 168</li>
+<li>Desmarest, 165 (168, 170, 177)</li>
+<li>Dickson, 174</li>
+<li>Dienger, 179</li>
+<li>Druckenmüller, 163</li>
+<li>El-Mâridini, 159</li>
+<li>Escott, 176</li>
+<li>Euler, 160 (165)</li>
+<li>Farey, 162</li>
+<li>Felkel, 161</li>
+<li>Filippov, 177, 179</li>
+<li>Fujimaki, 176</li>
+<li>Gauss, 161 (167, 170)</li>
+<li>Genese, 173</li>
+<li>Genocchi, 165 (160)</li>
+<li>Gérardin, 177 (161, 165)</li>
+<li>Ghezzi, 178</li>
+<li>Glaisher, 162, 166, 168, 170, 171 (173, 175)</li>
+<li>Goodwyn, 161, 162 (170)</li>
+<li>Gosset, 177</li>
+<li>Hartmann, 168</li>
+<li>Hausted, 170</li>
+<li>Heal, 173</li>
+<li>Heime, 166</li>
+<li>Hertzer, 176, 177 (165)</li>
+<li>Hoppe, 179</li>
+<li>Howarth, 179</li>
+<li>Hudson, 166 (167)</li>
+<li>Ibn-el-Banna, 159</li>
+<li>Jackson, 177</li>
+<li>Jenkins, 179</li>
+<li>Johnson, 172</li>
+<li>Kessler, 172, 174 (161, 176)</li>
+<li>Kraitchik, 179</li>
+<li>Kraus, 174</li>
+<li>Kronecker, 176</li>
+<li>Lafitte, 164</li>
+<li>Lagrange, 179</li>
+<li>Laisant, 167, 171, 173</li>
+<li>Lambert, 159 (160, 168) [161]</li>
+<li>Law, 161</li>
+<li>Lawrence, 175</li>
+<li>Lebesgue, 167</li>
+<li>Lehmann, 167</li>
+<li>Leibniz, 159</li>
+<li>LeLasseur, 172</li>
+<li>Leman, 179</li>
+<li>Levänen, 179</li>
+<li>Lichtenecker, 178</li>
+<li>Lionnet, 167</li>
+<li>Loof, 165, 171, 172, 175 (168)</li>
+<li>Lucas, 159, 171, 172, 175, 177 (176)</li>
+<li>Lugli, 172</li>
+<li>Mahnke, 159</li>
+<li>Maillet, 178</li>
+<li>Mansion, 169</li>
+<li>Mayer, 173, 174</li>
+<li>Meyer, 167 (176)</li>
+<li>Midy, 163 (164, 166)</li>
+<li>Mignosi, 177</li>
+<li>Miller, 176</li>
+<li>Mörck, 179</li>
+<li>Morel, 167</li>
+<li>Moret-Blanc, 168</li>
+<li>Muir, 168, 169</li>
+<li>Murer, 175</li>
+<li>Nordlund, 176</li>
+<li>Oberreit, 161</li>
+<li>Oliver, 166</li>
+<li>Pasternak, 178</li>
+<li>Pellet, 167</li>
+<li>Perkins, 163 (176)</li>
+<li>Pokorny, 166</li>
+<li>Poselger, 162</li>
+<li>Prouhet, 164</li>
+<li>Reuschle, 165, 169 (172, 174, 176)</li>
+<li>Reyer, 165</li>
+<li>Reynolds, 175</li>
+<li>Rieke, 173</li>
+<li>Robertson, 159 (160)</li>
+<li>Sachs, 175</li>
+<li>Salmon, 168</li>
+<li>Sanio, 167</li>
+<li>Sardi, 167 (175)</li>
+<li>Schlömilch, 171 (172)</li>
+<li>Schröder, 168</li>
+<li>Schröter, 161</li>
+<li>Schuh, 177</li>
+<li>Seelhoff, 160</li>
+<li>Sensenig, 169</li>
+<li>Shanks, 168, 170 (161, 165, 169, 176)</li>
+<!-- page 473 (PDF 491) -->
+<li>Sornin, 164</li>
+<li>Stammer, 166</li>
+<li>Stasi, 178</li>
+<li>Sturm, 166</li>
+<li>Suffield, 166</li>
+<li>Tagiuri, 176</li>
+<li>Telosius, 179</li>
+<li>Thibault, 164 (168)</li>
+<li>Van den Broeck, 172</li>
+<li>Van Henekeler, 165</li>
+<li>Wallis, 159 (160)</li>
+<li>Weixer, 179</li>
+<li>Welsch, 179</li>
+<li>Wertheim, 161</li>
+<li>Westerberg, 163</li>
+<li>Wiley, 179</li>
+<li>Workman, 176 (168)</li>
+<li>Wucherer, 161</li>
+<li>Young, 165</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. VII. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch7">
+<title>Ch. VII. Primitive Roots, Binomial Congruences</title>
+<p>
+<ul cols="3">
+<li>Alagna, 217 (218)</li>
+<li>Alasia, 190 (210)</li>
+<li>Allegret, 190</li>
+<li>Amici, 197, 216, 217</li>
+<li>Anonymous, 204</li>
+<li>Arndt, 187, 188, 208, 209 (193)</li>
+<li>Arnoux, 199, 218</li>
+<li>Bachmann, 194, 199, 218</li>
+<li>Barillari, 192 (193)</li>
+<li>Barinaga, 203</li>
+<li>Bellavitis, 193</li>
+<li>Bennett, 195</li>
+<li>Berger, 214 (215)</li>
+<li>Besant, 217</li>
+<li>Bháscara, 204</li>
+<li>Bindoni, 199</li>
+<li>Bougaief, 213</li>
+<li>Bouniakowsky, 191, 192, 212 (204)</li>
+<li>Brennecke, (208)</li>
+<li>Bukaty, 212 (210)</li>
+<li>Burckhardt, (185, 201)</li>
+<li>Buttel, 190</li>
+<li>Cahen, 198</li>
+<li>Calvitti, (204)</li>
+<li>Carmichael, 200, 202</li>
+<li>Cauchy, 184, 186, 187, 209 (188, 190, 194, 195, 198, 200, 212, 213)</li>
+<li>Cayley, 191</li>
+<li>Chabanel, 202</li>
+<li>Christie, 199</li>
+<li>Cipolla, 200, 218<ndash/>221</li>
+<li>Colebrooke, [204]</li>
+<li>Concina, 222</li>
+<li>Contejean, 194</li>
+<li>Creak, 222</li>
+<li>Crelle, 185, 209 (186, 188, 190, 208)</li>
+<li>Cunningham, 198<ndash/>204, 217<ndash/>222 (185, 189, 190, 213)</li>
+<li>Daniëls, 194</li>
+<li>Da Silva, 190, 210</li>
+<li>De Jonquières, 197</li>
+<li>Demeczky, 201</li>
+<li>Desmarest, 188, 189, 210 (214)</li>
+<li>Dickstein, 210, 215</li>
+<li>Dirichlet, 185, 191, 211 (198, 214)</li>
+<li>Dittmar, 212</li>
+<li>Dupain, 192</li>
+<li>Epstein, 200</li>
+<li>Erlerus, 186, 208 (196)</li>
+<li>Euler, 181, 204, 205 (222)</li>
+<li>Foglini, 199</li>
+<li>Fontené, 201</li>
+<li>Forsyth, 193</li>
+<li>Frattini, 193</li>
+<li>Frégier, 183</li>
+<li>Friedmann, 219</li>
+<li>Frolov, 196</li>
+<li>Gauss, 182, 194, 195, 207 (183<ndash/>185, 187, 188, 193, 194, 197, 198, 209, 210, 213, 214)</li>
+<li>Gazzaniga, 213</li>
+<li>Gegenbauer, 194, 196, 215</li>
+<li>Gérardin, 222</li>
+<li>Goldberg, 192</li>
+<li>Gorgas, 211</li>
+<li>Grave, 201</li>
+<li>Grigoriev, 199</li>
+<li>Grosschmid, 221</li>
+<li>Hacken, 194</li>
+<li>Hanegraeff, 210</li>
+<li>Heime, 191</li>
+<li>Hill, 192</li>
+<li>Hofmann, 193</li>
+<li>Hoüel, 191</li>
+<li>Hurwitz, (203)</li>
+<li>Ivory, 184 (190)</li>
+<li>Jacobi, 185 (188, 190<ndash/>192, 198, 201, 203, 211)</li>
+<li>Japanese, 204</li>
+<li>Keferstein, 194</li>
+<li>Korkine, 201 (203, 221)</li>
+<li>Kraitchik, 202</li>
+<li>Krediet, 203</li>
+<li>Kronecker, 192, 198</li>
+<li>Kulik, 189</li>
+<li>Kunerth, 213</li>
+<li>Lacroix, 183 [208]</li>
+<li>Ladrasch, 212</li>
+<li>Lagrange, 181, 205 (182, 206, 207, 214, 216)</li>
+<li>Laisant, 193</li>
+<li>Lambert, 181</li>
+<li>Landau, 201</li>
+<li>Landry, 190</li>
+<li>Laplace, 208</li>
+<li>Lazzarini, (222)</li>
+<li>Lebesgue, 184, 188<ndash/>192, 208, 211 (196, 204)</li>
+<li>Legendre, 182, 205<ndash/>207 (185, 187, 188, 194, 208, 213<ndash/>215, 219, 222)</li>
+<li>Leibniz, 215</li>
+<li>Libri, 208</li>
+<li>Lucas, 194, 213 (198, 200, 202, 203, 218)</li>
+<li>Maillet, 202</li>
+<li>Mann, 215</li>
+<li>Marcolongo, 214</li>
+<li>Maser, [182, 206, 207]</li>
+<li>Massarini, 188</li>
+<li>Mathews, 195, 215</li>
+<li>Matsunaga, 204</li>
+<li>Maximoff, 222</li>
+<li>Mayer, 216</li>
+<li>Meissner, 219</li>
+<li>Mertens, 198 (192)</li>
+<li>Meyer, 211</li>
+<li>Miller, 198, 201, 203</li>
+<li>Minding, 185</li>
+<li>Moreau, 198</li>
+<li>Murphy, 186</li>
+<li>Nordlund, 200</li>
+<li>Oltramare, 189, 190 (191)</li>
+<li>Ostrogradsky, 185 (186, 188)</li>
+<li>Pepin, 197, 213</li>
+<!-- page 474 (PDF 492) -->
+<li>Perott, 194, 196, 197</li>
+<li>Picou, 218</li>
+<li>Pocklington, 222</li>
+<li>Poinsot, 183, 184, 187, 208, 209 (190, 194, 199, 207, 208)</li>
+<li>Posse, 201, 202, 203, 221</li>
+<li>Prouhet, 188 (194, 208)</li>
+<li>Rados, 222</li>
+<li>Reuschle, 190, 213 (200, 204)</li>
+<li>Richelot, 185 (194)</li>
+<li>Rochette, 188</li>
+<li>Sancery, 193, 213 (194, 195)</li>
+<li>Schapira, 188</li>
+<li>Scheffler, 190, 194</li>
+<li>Schering, (208)</li>
+<li>Schuh, 202 (221)</li>
+<li>Schumacher, 202</li>
+<li>Schwartz, 194</li>
+<li>Seelhoff, 214</li>
+<li>Serret, 194, 214</li>
+<li>Smith, 191, 210 (184, 190, 207)</li>
+<li>Speckmann, 216, 217</li>
+<li>Stankewitsch, 213</li>
+<li>Stasi, 221</li>
+<li>Stern, 184, 208 (187, 194, 199, 203)</li>
+<li>Studnička, 215</li>
+<li>Szily, 194</li>
+<li>Tamarkine, 219</li>
+<li>Tchebychef, 188 (185, 191, 195, 196, 198, 207)</li>
+<li>Thiele, 212</li>
+<li>Tonelli, 215, 216 (217, 218)</li>
+<li>Traub, 192</li>
+<li>Valroff, 222</li>
+<li>Von Schrutka, 202, 221</li>
+<li>Wertheim, 194, 196, 197, 199, 214 (201, 202)</li>
+<li>Woodall, 203 (202)</li>
+<li>Wronski, 210 (211, 212, 215, 218)</li>
+<li>Zsigmondy, 195, 197, 216</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. VIII. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch8">
+<title>Ch. VIII. Higher Congruences</title>
+<p>
+<ul cols="3">
+<li>Abel, 259</li>
+<li>Alasia, 224</li>
+<li>Arnoux, 250, 251, 254 (255)</li>
+<li>Bachmann, 250, 251</li>
+<li>Bauer, 249, 251</li>
+<li>Bellavitis, 244</li>
+<li>Biase, 260</li>
+<li>Borel and Drach, 247</li>
+<li>Bunickij, 260</li>
+<li>Bunitzky, 260</li>
+<li>Bussey, 251</li>
+<li>Cailler, 255, 256</li>
+<li>Carey, 249</li>
+<li>Cauchy, 223, 225, 238, 252, 258 (243)</li>
+<li>Châtelet, 262</li>
+<li>Christie, 262</li>
+<li>Cipolla, 232</li>
+<li>Cordone, 247, 254, 259</li>
+<li>Creak, 262</li>
+<li>Crelle, 223 (224)</li>
+<li>Cunningham, 262</li>
+<li>Damm, 247, 254</li>
+<li>Da Silva, 224</li>
+<li>Dedekind, 240, 245 (242)</li>
+<li>Demeczky, 228</li>
+<li>Dickson, 232, 248<ndash/>250, 252, 254, 256 (244, 249)</li>
+<li>Dina, 246</li>
+<li>Earnshaw, 223</li>
+<li>Eisenstein, 239</li>
+<li>Epsteen, 250 (249)</li>
+<li>Escott, 256</li>
+<li>Euler, 223 (259)</li>
+<li>Fermat, 257 (260)</li>
+<li>Frattini, 259, 261</li>
+<li>Galois, 235 (232, 239, 242, 243, 247, 252)</li>
+<li>Gauss, 223, 233 (235, 238, 240, 256)</li>
+<li>Gegenbauer, 226<ndash/>229, 231</li>
+<li>Genocchi, 258</li>
+<li>Giudice, (259)</li>
+<li>Grötzsch, 261</li>
+<li>Grunert, 224</li>
+<li>Guldberg, 248, 250</li>
+<li>Hathaway, 259</li>
+<li>Hayashi, 256</li>
+<li>Hensel, 226, 249</li>
+<li>Hermite, 225</li>
+<li>Hurwitz, 231, 259 (232, 233)</li>
+<li>Iwanow, 254</li>
+<li>Jacobi, 235</li>
+<li>Jenkins, 259</li>
+<li>Jordan, 243, 244, 261 (252)</li>
+<li>Kantor, 255, 262</li>
+<li>König, 225 (226, 229)</li>
+<li>Krediet, 261</li>
+<li>Kronecker, 226, 249, 260 (228, 229, 251)</li>
+<li>Kühne, 232</li>
+<li>Lagrange, 223</li>
+<li>Landau, 261</li>
+<li>Lebesgue, 224, 235, 258 (245)</li>
+<li>Legendre, 223, 257</li>
+<li>Lerch, (227, 228)</li>
+<li>Le Vavasseur, 248</li>
+<li>Libri, 224 (225, 258)</li>
+<li>Lipschitz, 260 (257)</li>
+<li>Maser, [223, 233, 235]</li>
+<li>Mathieu, 241 (248)</li>
+<li>Miller, 251</li>
+<li>Mirimanoff, 255</li>
+<li>Mitchell, 246</li>
+<li>Moore, 247</li>
+<li>Neikirk, 251</li>
+<li>Oltramare, 253 (254)</li>
+<li>Pellet, 243, 245, 246</li>
+<li>Pepin, 244</li>
+<li>Piccioli, 261</li>
+<li>Pierce, 262</li>
+<li>Poinsot, 224 (259)</li>
+<li>Rados, 226, 233, 261, 262 (225)</li>
+<li>Raussnitz, 226</li>
+<li>Sanderson, 252<!-- a stray speck after the comma --></li>
+<li>Šatunovskij, 231</li>
+<li>Scarpis, 252</li>
+<li>Schönemann, 225, 236, 238, 239 (251)</li>
+<li>Schütz, 243</li>
+<li>Schwacha, 233</li>
+<li>Serret, 239, 241, 244, 258 (233, 245, 246, 248, 256)</li>
+<li>Smith, 241, 259</li>
+<li>Snopek, 229</li>
+<li>Stephan, 232</li>
+<li>Stickelberger, 249 (251)</li>
+<li>Sylvester, 259 (245)</li>
+<li>Tarry, 252</li>
+<li>Tchebychef, 225</li>
+<li>Tihanyi, 262</li>
+<li>Von Sterneck, 255, 260, 261 (262)</li>
+<li>Voronoī, 251, 253 (255)<!-- the mark over the final i prints as a short flat bar (macron), perhaps a worn breve --></li>
+<li>Weber, 247</li>
+<li>Wertheim, 260</li>
+<li>Woodall, 262</li>
+<li>Woronoj, 253, 254</li>
+<li>Wronski, 257</li>
+<li>Zsigmondy, 230, 247</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- page 475 (PDF 493) -->
+<!-- Original: Ch. IX. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch9">
+<title>Ch. IX. Divisibility of Factorials, Multinomial Coefficients</title>
+<p>
+<ul cols="3">
+<li>Adams, 278</li>
+<li>André, 263, 265<ndash/>6</li>
+<li>Anonymous, 275</li>
+<li>Anton, 263, 271</li>
+<li>Arévalo, 278</li>
+<li>Arndt, 276 (277)</li>
+<li>Babbage, 270</li>
+<li>Bachmann, 266, 274</li>
+<li>Bauer, 268</li>
+<li>Beaujeux, 277</li>
+<li>Beeger, 278</li>
+<li>Bernoulli (268)</li>
+<li>Bertram, 263</li>
+<li>Birkeland, 269</li>
+<li>Bouniakowsky, 276<ndash/>7</li>
+<li>Bourguet, 266</li>
+<li>Carmichael, 264, 276, 278</li>
+<li>Catalan, 265<ndash/>7, 271<ndash/>2</li>
+<li>Cauchy, 265</li>
+<li>Cayley, 269, 270</li>
+<li>Cesàro, 266, 272</li>
+<li>Child, 278</li>
+<li>Cunningham, 265, 274</li>
+<li>De Brun, 263</li>
+<li>De Jonquières, 270</li>
+<li>De Polignac, 266, 269</li>
+<li>De Presle, 267</li>
+<li>Dickson, 273 (272)</li>
+<li>Dirichlet, 275 (276)</li>
+<li>Elliott, 270</li>
+<li>Fleck, 274<ndash/>5</li>
+<li>Fontené, 274</li>
+<li>Franel, 276</li>
+<li>Gauss, 269</li>
+<li>Gegenbauer, 267, 272</li>
+<li>Genocchi, 271</li>
+<li>Genty, 263</li>
+<li>Gerhardt, [269]</li>
+<li>Glaisher, 268, 273<ndash/>4</li>
+<li>Gmeiner, 267</li>
+<li>Greatheed, 269</li>
+<li>Grosschmid, 274</li>
+<li>Guérin, 275</li>
+<li>Hayashi, 274</li>
+<li>Heine, 267</li>
+<li>Hensel, 263</li>
+<li>Hermite, 266, 271<ndash/>2 (267, 269, 274)</li>
+<li>Jacobi, 275 (276)</li>
+<li>Jänichen, 265</li>
+<li>Jenkins, 269, 271</li>
+<li>Kapferer, 274</li>
+<li>Kempner, 263</li>
+<li>Korkine, 276</li>
+<li>Kronecker, 276</li>
+<li>Kummer, 270 (272<ndash/>3)</li>
+<li>Lagrange, 275</li>
+<li>Laisant, 277</li>
+<li>Landau, 267<ndash/>9</li>
+<li>Lebesgue, 269</li>
+<li>Legendre, 263 (264)</li>
+<li>Leibniz, 269 (270)</li>
+<li>Lerch, 276</li>
+<li>Libri, 270</li>
+<li>Liénard, 266</li>
+<li>Lionnet, 269</li>
+<li>Liouville, 276</li>
+<li>Lucas, 266, 271<ndash/>2, 275 (274, 278)</li>
+<li>MacMahon, 268</li>
+<li>Maillet, 265, 268</li>
+<li>Maitra, 269</li>
+<li>Malo, 276</li>
+<li>Marks, 278</li>
+<li>Mason, 278</li>
+<li>Mathews, 272<ndash/>3</li>
+<li>Mertens, 273</li>
+<li>Miller, 269</li>
+<li>Morley, 273</li>
+<li>Neuberg, 263, 266</li>
+<li>Nielsen, 274, 278</li>
+<li>Oltramare, 277</li>
+<li>Ouspensky, 276</li>
+<li>Pascal, 269</li>
+<li>Pessuti, 269</li>
+<li>Petersen, 272</li>
+<li>Pincherle, 267</li>
+<li>Ram, 274</li>
+<li>Rogel, 267, 272</li>
+<li>Schlömilch, 272</li>
+<li>Schönbaum, 269</li>
+<li>Schönemann, 265</li>
+<li>Segar, 269 (270)</li>
+<li>Sharp, 272</li>
+<li>Stern, 270</li>
+<li>Stickelberger, 263</li>
+<li>Stridsberg, 264, 269</li>
+<li>Studnička, 270</li>
+<li>Szegö, 265</li>
+<li>Szily, 273</li>
+<li>Tanner, 267</li>
+<li>Teixeira, 267, 277</li>
+<li>Thue, 267</li>
+<li>Van den Broeck, 272</li>
+<li>Vandiver, 276</li>
+<li>Vecchi, 277</li>
+<li>Waring, 275</li>
+<li>Weill, 266 (267<ndash/>8)</li>
+<li>Wolstenholme, 271<ndash/>2 (275)</li>
+<li>Woodall, 272</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. X. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch10">
+<title>Ch. X. Sum and Number of Divisors</title>
+<p>
+<ul cols="3">
+<li>Ahlborn, 291</li>
+<li>Andreievsky, 288</li>
+<li>Bachmann, 279, 315, 321, 323 (281, 291, 319)</li>
+<li>Bell, 323, 325</li>
+<li>Berger, 291, 312, 317 (292, 295, 299)</li>
+<li>Bougaief, 303, 315 (301, 312, 316, 325)</li>
+<li>Bouniakowsky, 283, 284, 287 (281, 286, 302)</li>
+<li>Burhenne, 283</li>
+<li>Busche, 306, 308, 314, 319 (315, 323)</li>
+<li>Cantor, 291</li>
+<li>Catalan, 289<ndash/>291, 302, 306 (292, 295)</li>
+<li>Cesàro, 290<ndash/>4, 302, 306, 308 (295, 298<ndash/>9, 312, 315, 320)</li>
+<li>Cunningham, 325</li>
+<li>De Vries, 317</li>
+<li>Dirichlet, 281<ndash/>2, 301 (284<ndash/>5, 289, 291, 298<ndash/>9, 305, 307, 314<ndash/>5, 318, 322, 325)</li>
+<li>Egorov, 312</li>
+<li>Elliott, (318)</li>
+<li>Euler, 279 (284, 290, 303, 312, 317<ndash/>8, 321, 323)</li>
+<li>Fekete, 321</li>
+<li>Fergola, (302)</li>
+<li>Franel, 317<ndash/>8</li>
+<!-- page 476 (PDF 494) -->
+<li>Gauss, 308</li>
+<li>Gegenbauer, 298<ndash/>9, 301<ndash/>5, 307<ndash/>8, 316 (288, 315, 318, 325)</li>
+<li>Giulini, 319</li>
+<li>Glaisher, 289<ndash/>292, 294<ndash/>6, 300, 303<ndash/>4, 308<ndash/>310, 312, 318, 320, 322 (280, 302, 321)</li>
+<li>Gram, 295, 308 (291)</li>
+<li>Gronwall, 322</li>
+<li>Hacks, 306<ndash/>7 (303, 322)</li>
+<li>Halphen, 289, 290 (294<ndash/>5, 309, 312)</li>
+<li>Hammond, 311 (325)</li>
+<li>Hansen, 319</li>
+<li>Hardy, 325 (319)</li>
+<li>Hemming, 284</li>
+<li>Hermite, 292, 295, 297, 306 (304<ndash/>5, 315)</li>
+<li>Jacobi, 281<ndash/>2 (283, 288, 290, 295, 300<ndash/>1, 313, 317<ndash/>8)<!-- the dash of 317-8 is printed shorter than the others --></li>
+<li>Knopp, 321, 323</li>
+<li>Kronecker, 297, 318</li>
+<li>Laisant, 308</li>
+<li>Lambert, 280 (306, 323)</li>
+<li>Landau, 294, 305, 317<ndash/>8, 321<ndash/>4</li>
+<li>Lebesgue, 284</li>
+<li>Legendre, 281</li>
+<li>Lerch, 307, 313, 316 (314<ndash/>5, 317)</li>
+<li>Lionnet, 288</li>
+<li>Liouville, 284<ndash/>8 (291<ndash/>4, 298<ndash/>9, 312<ndash/>3, 321, 323)</li>
+<li>Lipschitz, 291<ndash/>2, 298, 302 (299, 307, 313, 315)</li>
+<li>Lucas, 291, 312</li>
+<li>Meissel, 284 (299, 314, 317<ndash/>8, 322)</li>
+<li>Meissner, 320</li>
+<li>Mellin, 319</li>
+<li>Mertens, 289 (294, 315)</li>
+<li>Minetola, 322</li>
+<li>Minin, 313</li>
+<li>Möbius, 296</li>
+<li>Nachtikal, 316</li>
+<li>Pexider, 320</li>
+<li>Pfeiffer, 305 (322)</li>
+<li>Piltz, 291 (317, 322, 325)</li>
+<li>Plana, (281)</li>
+<li>Radicke, 291</li>
+<li>Ramanujan, 323<ndash/>5</li>
+<li>Roberts, 303</li>
+<li>Rogel, 316, 325</li>
+<li>Runge, 302</li>
+<li>Sardi, 288</li>
+<li>Schröder, 314, 319, 321 (315)</li>
+<li>Sierpinski, 320</li>
+<li>Smith, 289 (296)</li>
+<li>Sokolov, 312</li>
+<li>Steffensen, 323</li>
+<li>Stern, 281, 303 (321)</li>
+<li>Stieltjes, 292</li>
+<li>Strnad, 307</li>
+<li>Traub, 287</li>
+<li>Vahlen, 313</li>
+<li>Van der Corput, 323<ndash/>4</li>
+<li>Von Mangoldt, 294</li>
+<li>Von Sterneck, 317</li>
+<li>Voronoī, 318<ndash/>9 (322, 325)<!-- the mark over the final i prints as a short flat bar, as on p. 474 --></li>
+<li>Waring, 280 (303)</li>
+<li>Wigert, 320, 323, 325</li>
+<li>Zeller, 291, 295, 313 (299, 303, 312, 321)</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XI. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch11">
+<title>Ch. XI. Miscellaneous Theorems on Divisibility, Greatest Common Divisor, Least Common Multiple</title>
+<p>
+<ul cols="3">
+<li>Anonymous, 327</li>
+<li>Avery, 332</li>
+<li>Axer, 331</li>
+<li>Bachmann, 335</li>
+<li>Barinaga, 336</li>
+<li>Berger, 328</li>
+<li>Binet, (332)</li>
+<li>Birkeland, 331</li>
+<li>Borel, 334 (333)</li>
+<li>Bougaief, 327 (328, 330)</li>
+<li>Bouniakowsky, 332</li>
+<li>Brown, 336</li>
+<li>Cesàro, 328, 333 (336)</li>
+<li>Darbi, 335</li>
+<li>Dedekind, 334</li>
+<li>De Jough, 335</li>
+<li>De la Vallée Poussin, 330 (331)</li>
+<li>De Polignac, 336</li>
+<li>Dickson, 331</li>
+<li>Dienger, 327</li>
+<li>Dintzl, 335</li>
+<li>Dirichlet, 327, 335 (328<ndash/>331)</li>
+<li>Dupré, (332)</li>
+<li>Gegenbauer, 328<ndash/>330, 333, 336</li>
+<li>Gelin, 335</li>
+<li>Grolous, 328</li>
+<li>Guzel, 331</li>
+<li>Hacks, 330, 333</li>
+<li>Hammond, 333</li>
+<li>Hensel, 334 (333)</li>
+<li>Klein, 334</li>
+<li>Kluyver, 335</li>
+<li>Kronecker, 334 (336)</li>
+<li>Lamé, (332)</li>
+<li>Landau, 328, 331</li>
+<li>Lebesgue, 332 (335)</li>
+<li>Lecat, 336</li>
+<li>Lucas, 333</li>
+<li>Mertens, 334<ndash/>5</li>
+<li>Mitchell, 336</li>
+<li>Moschietti, 332</li>
+<li>Neuberg, 333</li>
+<li>Pichler, 335</li>
+<li>Rogel, 331</li>
+<li>Ross, 336</li>
+<li>Rothe, 332</li>
+<li>Saint-Loup, 330</li>
+<li>Sierpinski, 335</li>
+<li>Stern, 335</li>
+<li>Stieltjes, 333</li>
+<li>Stifel, 327</li>
+<li>Sylvester, 327, 333, 336</li>
+<li>Terquem, [327]</li>
+<li>Van der Corput, 332</li>
+<li>Vandiver, 331</li>
+<li>Verhagen, 336</li>
+<li>Verson, 332</li>
+<li>Weitbrecht, 332</li>
+<li>Wijthoff, 336</li>
+<li>Willaert, 336</li>
+<li>Yanney, 335</li>
+<li>Zeller, 328</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- page 477 (PDF 495) -->
+<!-- Original: Ch. XII. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch12">
+<title>Ch. XII. Criteria for Divisibility by a Given Number</title>
+<p>
+<ul cols="3">
+<li>Adam, 345</li>
+<li>Alkarkhi, 337</li>
+<li>Anonymous, 339, 344</li>
+<li>Anton, 345</li>
+<li>Apianus, 337</li>
+<li>Argardh, 338</li>
+<li>Avicenna, 337</li>
+<li>Ayza, 346</li>
+<li>Badoureau, 345</li>
+<li>Barlow, (346)</li>
+<li>Bělohlávek, 342</li>
+<li>Biase, 343</li>
+<li>Biddle, 345</li>
+<li>Bindoni, 343</li>
+<li>Börgen, 342</li>
+<li>Bougaief, 340 (342)</li>
+<li>Bougon, 341</li>
+<li>Bouniakowsky, 344</li>
+<li>Breton, 341</li>
+<li>Broda, 345</li>
+<li>Brooks, 345</li>
+<li>Bruzzone, 344</li>
+<li>Burgess, 345</li>
+<li>Buttel, 344</li>
+<li>Calvitti, 345</li>
+<li>Cantor, [337]</li>
+<li>Carra de Vaux, 337</li>
+<li>Castelvetri, 338</li>
+<li>Catalan, 340</li>
+<li>Cattaneo, 346</li>
+<li>Cazes, 345</li>
+<li>Cesàro, 345</li>
+<li>Chiari, 344</li>
+<li>Christie, 341, 345</li>
+<li>Chuquet, 337</li>
+<li>Church, 345</li>
+<li>Cicero, 346</li>
+<li>Collins, 345</li>
+<li>Conti, 345</li>
+<li>Crelle, 339</li>
+<li>Csada, 346</li>
+<li>Cunningham, 345</li>
+<li>D'Alembert, 338 (344)</li>
+<li>Da Ponte Horta, 345</li>
+<li>De Fontenelle, 338</li>
+<li>De Lapparent, 344</li>
+<li>Delboeuf, 340</li>
+<li>De Montferrier, 344</li>
+<li>Dickstein, 341, 345</li>
+<li>Dietrichkeit, 341</li>
+<li>Dietz, 344</li>
+<li>Dodgson, 342</li>
+<li>Dörr, 345</li>
+<li>Dorsten, 345</li>
+<li>Dostor, 340</li>
+<li>Drach, 345</li>
+<li>Dupain, 339</li>
+<li>Elefanti, 344</li>
+<li>Elliott, 339</li>
+<li>Evans, 345</li>
+<li>Fazio, 345</li>
+<li>Filippov, 346</li>
+<li>Flohr, 344</li>
+<li>Folie, 339</li>
+<li>Fontebasso, 346</li>
+<li>Fontès, 341<ndash/>2 (337)<!-- printed with a grave accent here, with an acute on p. 467 --></li>
+<li>Forcadel, 337</li>
+<li>Galé, 346</li>
+<li>Gelin, 343, 345</li>
+<li>Gérardin, 345</li>
+<li>Gergonne, 338 (345)</li>
+<li>Ghezzi, 345</li>
+<li>Gorini, 344</li>
+<li>Greenfield, 345</li>
+<li>Greenstreet, 345</li>
+<li>Grunert, 344</li>
+<li>Haas, 345</li>
+<li>Harmuth, (346)</li>
+<li>Heal, 342</li>
+<li>Heilmann, 341</li>
+<li>Herter, 338 (344)</li>
+<li>Hill, 338</li>
+<li>Hippolytos, 337</li>
+<li>Hočevar, 340</li>
+<li>Holten, 340</li>
+<li>Hommel, 340</li>
+<li>Ibn Albannâ, 337</li>
+<li>Ibn Mûsâ Alchwarizmî, 337</li>
+<li>Ibn Sînâ, 337</li>
+<li>Ingleby, 345</li>
+<li>Iodi, 346</li>
+<li>Jenkins, 345</li>
+<li>Jorcke, 345</li>
+<li>Joubin, 346</li>
+<li>Karwowski, 344</li>
+<li>Kraft, 338</li>
+<li>Krahl, 346</li>
+<li>Kroupa, 346</li>
+<li>Kylla, 346</li>
+<li>Lagrange, 338</li>
+<li>Lalbaletrier, 345</li>
+<li>La Marca, 346</li>
+<li>Lange, 345</li>
+<li>La Paglia, 346</li>
+<li>Lebesgue, 344</li>
+<li>Lebon, (346)</li>
+<li>Lenthéric, 346</li>
+<li>Lenzi, 345</li>
+<li>Leonardo Pisano, 337</li>
+<li>Levänen, 341</li>
+<li>Lichtenecker, 346</li>
+<li>Liljevalch, 338 (340)</li>
+<li>Lindman, 344</li>
+<li>Loir, 341<ndash/>2, 345</li>
+<li>Loria, 343</li>
+<li>Lubin, 345</li>
+<li>Malengreau, 343</li>
+<li>Mantel, 340</li>
+<li>Mariantoni, 345</li>
+<li>Marre, [337]</li>
+<li>Mason, 344</li>
+<li>Meissner, 343</li>
+<li>Mennesson, 345</li>
+<li>Miceli, 346</li>
+<li>Möller, 340</li>
+<li>Morale, 345<ndash/>6</li>
+<li>Nannei, 344</li>
+<li>Nassò, 345</li>
+<li>Niegemann, 339, 344</li>
+<li>Niewenglowski, 345</li>
+<li>Noël, 341</li>
+<li>Oskamp, 340</li>
+<li>Otto, 340</li>
+<li>Paciuolo, 337</li>
+<li>Paoletti, 346</li>
+<li>Pascal, 337 (338, 342, 344<ndash/>5)<!-- the comma after 342 has a speck above it and looks like a semicolon --></li>
+<li>Perisco, 346</li>
+<li>Perrin, 341</li>
+<li>Pick, 345</li>
+<li>Pietzker, 345</li>
+<li>Pinaud, 344</li>
+<li>Plakhowo, 342</li>
+<li>Polpi, 346</li>
+<li>Recorde, 337</li>
+<li>Reyer, 344</li>
+<li>Riess, 342</li>
+<li>Ripert, 343</li>
+<li>Romm, [337]</li>
+<li>Sanvitali, 338</li>
+<li>Schlegel, 340 (345)</li>
+<li>Schobbens, 341</li>
+<li>Schröder, 346</li>
+<li>Schuh, 344</li>
+<li>Sibt el-Mâridini, 337</li>
+<li>Speckmann, 345</li>
+<!-- page 478 (PDF 496) -->
+<li>Stouff, 345</li>
+<li>Stuyvaert, 344</li>
+<li>Sylvester, 342</li>
+<li>Szenic, 345</li>
+<li>Tagiuri, 343</li>
+<li>Tarry, (346)</li>
+<li>Terquem, 344</li>
+<li>Tiberi, 346</li>
+<li>Tirelli, 346</li>
+<li>Transon, 339</li>
+<li>Tucker, 341</li>
+<li>Unferdinger, 345</li>
+<li>Valerio, 342</li>
+<li>Van Langeraad, 344</li>
+<li>Vincenot, 344</li>
+<li>Volterrani, 346</li>
+<li>Walenn, 345</li>
+<li>Wertheim, 345</li>
+<li>Widmann, 337</li>
+<li>Wilbraham, 339</li>
+<li>Wronski, 344</li>
+<li>Young, 344</li>
+<li>Zbikowski, 339</li>
+<li>Zeipel, 339</li>
+<li>Zuccagni, 345</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XIII. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch13">
+<title>Ch. XIII. Factor Tables, Lists of Primes</title>
+<p>
+<ul cols="3">
+<li>Akerlund, 355</li>
+<li>Alliston, 356</li>
+<li>Anjema, 348</li>
+<li>Aratus, 347</li>
+<li>Aubry, 355</li>
+<li>Barlow, 351 (355)</li>
+<li>Beguelin, 349</li>
+<li>Bernhardy, 347</li>
+<li>Bernoulli, 349 [350]</li>
+<li>Bertelsen, 354</li>
+<li>Bertrand, 349</li>
+<li>Boethius, 347</li>
+<li>Boulogne, 356</li>
+<li>Bouniakowsky, 353</li>
+<li>Bourgerel, 354</li>
+<li>Brancker, 347 (348, 350)</li>
+<li>Burckhardt, 350 (352<ndash/>5)</li>
+<li>Camerarius, 347</li>
+<li>Cataldi, 347</li>
+<li>Cayley, 353</li>
+<li>Chernac, 350 (351)</li>
+<li>Colombier, 351</li>
+<li>Crelle, 351<ndash/>2</li>
+<li>Cunningham, 354<ndash/>5 (350<ndash/>2, 356)</li>
+<li>D'Alembert, 349</li>
+<li>Dase, 352 (353<ndash/>5)</li>
+<li>Davis, 352</li>
+<li>De Polignac, (356)</li>
+<li>Deschamps, 355</li>
+<li>Desfaviaae, 350</li>
+<li>De Traytorens, 348 (350)</li>
+<li>Di Girio, 354</li>
+<li>Dines, 355</li>
+<li>Dodson, 348</li>
+<li>Du Tour, 348</li>
+<li>Eratosthenes, 347 (348, 353<ndash/>6)</li>
+<li>Escott, 355 (356)</li>
+<li>Euler, 349 (356)</li>
+<li>Felkel, 349, 350</li>
+<li>Gauss, 350, 352 (356)</li>
+<li>Gérardin, 356</li>
+<li>Gill, 353</li>
+<li>Glaisher, 350, 353 (355)</li>
+<li>Goldberg, 352</li>
+<li>Gram, 354</li>
+<li>Groscurth, 353</li>
+<li>Grüson, 350</li>
+<li>Gudila-Godlewski, 353</li>
+<li>Guyot, 351</li>
+<li>Hansen, 356</li>
+<li>Hantschl, 351</li>
+<li>Harris, 348</li>
+<li>Hindenburg, 349</li>
+<li>Hinkley, 351 (347)</li>
+<li>Horsley, 347</li>
+<li>Hoüel, 351<ndash/>2</li>
+<li>Hülsse, [350]</li>
+<li>Hutton, 351</li>
+<li>Ibn Albannâ, 347</li>
+<li>Jäger, 348</li>
+<li>Johnson, 353</li>
+<li>Jolivald, 354</li>
+<li>Kästner, 350</li>
+<li>Kempner, (356)</li>
+<li>Klügel, 348</li>
+<li>Köhler, 351</li>
+<li>Krause, 350</li>
+<li>Kronecker, (354)</li>
+<li>Krüger, 348</li>
+<li>Kulik, 351 (355<ndash/>6)</li>
+<li>Laisant, 354<ndash/>5</li>
+<li>Lambert, 348, 350 (349)</li>
+<li>Landry, 351</li>
+<li>Lebesgue, 352</li>
+<li>Lebon, 355<ndash/>6</li>
+<li>Lehmer, 352<ndash/>3, 355<ndash/>6</li>
+<li>Leonardo Pisano, 347</li>
+<li>Libri, 347</li>
+<li>Lidonne, 350</li>
+<li>Lionnet, 355</li>
+<li>Lucas, 353</li>
+<li>Marci, 349</li>
+<li>Marre, [347]</li>
+<li>Maseres, 350</li>
+<li>Meissel, 352 (350)</li>
+<li>Merlin, (356)</li>
+<li>Möbius, 351</li>
+<li>Morehead, 355</li>
+<li>Neumann, 350</li>
+<li>Nicomachus, 347</li>
+<li>Noviomagus, (356)</li>
+<li>Oakes, 352</li>
+<li>Oberreit, 349</li>
+<li>Ozanam, 349</li>
+<li>Pell, [347]</li>
+<li>Perott, 352</li>
+<li>Petzval, 352</li>
+<li>Pigri, 348</li>
+<li>Poetius, 348</li>
+<li>Poretzky, (356)</li>
+<li>Rahn (Rhonius), 347</li>
+<li>Rallier des Ourmes, 348</li>
+<li>Rees, 351</li>
+<li>Reymond, (356)</li>
+<li>Rosenberg, 352 (355)</li>
+<li>Rosenthal, 349</li>
+<li>Saint-Loup, 353 (356)</li>
+<li>Salomon, 351</li>
+<li>Schaffgotsch, 349</li>
+<li>Schallen, 351</li>
+<li>Schapira, 354</li>
+<li>Schenmarck, 350</li>
+<li>Schwenter, 348</li>
+<li>Seelhoff, 353</li>
+<li>Simony, 353 (354)</li>
+<li>Snell, 350</li>
+<li>Speckmann, 354</li>
+<li>Stager, 356</li>
+<li>Struve, 350</li>
+<li>Suchanek, 354</li>
+<!-- page 479 (PDF 497) -->
+<li>Tarry, 355</li>
+<li>Tennant, 354</li>
+<li>Tessanek, 349</li>
+<li>Tuxen, 353</li>
+<li>Valerio, 354</li>
+<li>Van Schooten, 347</li>
+<li>Vega, 350</li>
+<li>Vollprecht, 353<ndash/>4</li>
+<li>Von Stamford, 349</li>
+<li>Von Sterneck, 354</li>
+<li>Wallis, 348 (347)</li>
+<li>Wertheim, [347]</li>
+<li>Willigs (Willich), 348</li>
+<li>Wolf, 348</li>
+<li>Woodall, 354 (356)</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XIV. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch14">
+<title>Ch. XIV. Methods of Factoring</title>
+<p>
+<ul cols="3">
+<li>Aubry, 373 (369)</li>
+<li>Ball, 368</li>
+<li>Barbette, 367, 373</li>
+<li>Bartl, 370</li>
+<li>Beguelin, 361, 366</li>
+<li>Bernoulli, 371</li>
+<li>Bickmore, 369</li>
+<li>Biddle, 359, 367, 369<ndash/>374</li>
+<li>Birch, 368</li>
+<li>Bisman, 374</li>
+<li>Bouniakowsky, 369 (370)</li>
+<li>Burgwedel, 365</li>
+<li>Busk, 358 (359)</li>
+<li>Cahen, 364</li>
+<li>Canterzani, 366</li>
+<li>Cantor, [366]</li>
+<li>Christie, 361, 367, 372</li>
+<li>Cole, 365</li>
+<li>Collins, 357</li>
+<li>Cullen, 365, 369</li>
+<li>Cunningham, 358<ndash/>9, 361, 365, 368<ndash/>9, 373<ndash/>4 (362)</li>
+<li>De Bessy (see Frenicle)</li>
+<li>De Montferrier, 358</li>
+<li>Deschamps, 367</li>
+<li>Dickson, 370 (360)</li>
+<li>Euler, 360<ndash/>2 (363<ndash/>5)</li>
+<li>Fermat, 357 (358, 367)</li>
+<li>Frenicle, 360</li>
+<li>Fuss, 362</li>
+<li>Gauss, 363, 369 (364<ndash/>5, 370)</li>
+<li>Gérardin, 365<ndash/>7, 370, 374</li>
+<li>Gmeiner, 374</li>
+<li>Gough, 371</li>
+<li>Grube, 363</li>
+<li>Hansen, (371)</li>
+<li>Harmuth, 361</li>
+<li>Henry, 358</li>
+<li>Hudson, 358</li>
+<li>Johnsen, 369</li>
+<li>Joubin, 372</li>
+<li>Kausler, 357, 362</li>
+<li>Kempner, 374</li>
+<li>Kielsen, 372</li>
+<li>Klügel, 366</li>
+<li>Kraft, 370</li>
+<li>Kraitchik, 359, 360</li>
+<li>Kulik, 361, 372</li>
+<li>Lagrange, 369</li>
+<li>Lambert, 371</li>
+<li>Landry, 358, 369, 371</li>
+<li>Laparewicz, 365</li>
+<li>Lawrence, 358<ndash/>360</li>
+<li>Lebon, 359, 373</li>
+<li>Legendre, 361<ndash/>2 (363)</li>
+<li>Lehmer, 368</li>
+<li>Levänen, 364</li>
+<li>Lucas, 363<ndash/>4 (372)</li>
+<li>Märcker, 368</li>
+<li>Mathews, 364</li>
+<li>Matsunaga, 371</li>
+<li>Meissner, 372 (358, 364, 367)</li>
+<li>Mersenne, 357, 360 (367<ndash/>8)</li>
+<li>Meyer, 365</li>
+<li>Minding, 363</li>
+<li>Möbius, (374)</li>
+<li>Neumann, 359</li>
+<li>Niegemann, 366</li>
+<li>Nordlund, 370<ndash/>1 (369)</li>
+<li>Pepin, 364</li>
+<li>Petersen, 360</li>
+<li>Pocklington, 370</li>
+<li>Rawson, 367</li>
+<li>Reymond, 374</li>
+<li>Schaffgotsch, 367</li>
+<li>Schatunovsky, 370</li>
+<li>Seelhoff, 363 (365)</li>
+<li>Seliwanoff, 364</li>
+<li>Speckmann, 367</li>
+<li>Studnička, 366</li>
+<li>Tchebychef, 363</li>
+<li>Teilhet, 359</li>
+<li>Tessanek, 366</li>
+<li>Thaarup, 358</li>
+<li>Thielmann, 368</li>
+<li>Vaes, 359, 360</li>
+<li>Valroff, 365</li>
+<li>Von Segner, 366</li>
+<li>Vuibert, 361</li>
+<li>Waring, 362</li>
+<li>Warner, 358</li>
+<li>Weber, 364</li>
+<li>Wertheim, 358, 361</li>
+<li>Winter, 372</li>
+<li>Woodall, 369</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XV. (heading in small capitals; the F of the formula is printed upright) -->
+<paragraphs xml:id="author-index-ch15">
+<title>Ch. XV. Fermat Numbers <m>F_n=2^{2^n}+1</m></title>
+<p>
+<ul cols="3">
+<li>Anonymous, 376</li>
+<li>Archibald, 380</li>
+<li>Bachmann, 379</li>
+<li>Ball, 378</li>
+<li>Baltzer, 375</li>
+<li>Beguelin, 375 (377)</li>
+<li>Bisman, 379</li>
+<li>Broda, 377</li>
+<li>Canterzani, 375</li>
+<li>Carmichael, 377, 380</li>
+<li>Catalan, 377</li>
+<li>Cipolla, 378</li>
+<li>Cullen, 378</li>
+<li>Cunningham, 378<ndash/>380</li>
+<li>Eisentein, 376</li>
+<li>Euler, 375</li>
+<li>Fermat, 375 (376)</li>
+<li>Frenicle, 375</li>
+<li>Gauss, 375</li>
+<li>Gelin, 377</li>
+<li>Genocchi, 375</li>
+<li>Gérardin, 377, 380</li>
+<li>Goldbach, 375</li>
+<li>Gosset, 379</li>
+<li>Hadamard, 378</li>
+<li>Henry, 375, 380</li>
+<li>Hermes, 378</li>
+<li>Hurwitz, 378 (380)</li>
+<!-- page 480 (PDF 498) -->
+<li>Joubin, 376</li>
+<li>Klein, 378 (379)</li>
+<li>Klügel, 375</li>
+<li>Landry, 376<ndash/>7</li>
+<li>Legendre, (378)</li>
+<li>Le Lasseur, 377</li>
+<li>Lipschitz, 378</li>
+<li>Lucas, 376<ndash/>8 (379)</li>
+<li>Malvy, 378 (376)</li>
+<li>Mansion, 375</li>
+<li>Mersenne, 375</li>
+<li>Morehead, 376, 379</li>
+<li>Nazarevsky, 378</li>
+<li>Pepin, 376 (377<ndash/>380)</li>
+<li>Pervouchine, 376<ndash/>8</li>
+<li>Pervusîn, 376<!-- the accent prints as a circumflex over the i (on p. 468 the name is Pervušin, with a caron over the s) --></li>
+<li>Proth, 377 (378)</li>
+<li>Scheffler, 378</li>
+<li>Seelhoff, 377</li>
+<li>Simerka, 377</li>
+<li>Studnička, 377</li>
+<li>Western, 378<ndash/>9</li>
+<li>Woodall, 379</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XVI. (heading in small capitals; the letters of the formula are small capitals, -->
+<!-- read as the a^n ± b^n of the chapter's own title, PDF 399) -->
+<paragraphs xml:id="author-index-ch16">
+<title>Ch. XVI. Factors of <m>a^n\pm b^n</m></title>
+<p>
+<ul cols="3">
+<li>Aurifeuille, 383 (386)</li>
+<li>Bang, 385 (386)</li>
+<li>Bauer, 385</li>
+<li>Beguelin, 381 (385)</li>
+<li>Bickmore, 386 (385)</li>
+<li>Biddle, 387 (391)</li>
+<li>Birkhoff, 388 (386)</li>
+<li>Carmichael, 389, 390 (388)</li>
+<li>Catalan, 383<ndash/>4 (386)</li>
+<li>Cunningham, 386<ndash/>391 (384)</li>
+<li>Dedekind, 384</li>
+<li>Dickson, 388<ndash/>9</li>
+<li>Dines, (391)</li>
+<li>Dirichlet, (391)</li>
+<li>Escott, 385, 387<ndash/>9</li>
+<li>Euler, 381<ndash/>2 (383, 388, 390<ndash/>1)</li>
+<li>Fauquembergue, 390</li>
+<li>Felkel, 382</li>
+<li>Fermat, 381</li>
+<li>Fontené, 390</li>
+<li>Foster, 385</li>
+<li>Gauss, 382</li>
+<li>Genese, 385</li>
+<li>Gérardin, 390</li>
+<li>Germain, 382 (383)</li>
+<li>Gianni, 385</li>
+<li>Glaisher, 386, 388</li>
+<li>Henry, 382</li>
+<li>Kannan, 389</li>
+<li>Kraitchik, (391)</li>
+<li>Kronecker, 385, 387</li>
+<li>Kummer, 383</li>
+<li>Lawrence, (391)</li>
+<li>Lebesgue, 382<ndash/>3</li>
+<li>Lefébure, 384</li>
+<li>Legendre, 382</li>
+<li>Le Lasseur, 383 (384<ndash/>5, 389)</li>
+<li>Lucas, 383<ndash/>4, 386</li>
+<li>Markoff, 386</li>
+<li>Minding, 382</li>
+<li>Miot, 389</li>
+<li>Morehead, (391)</li>
+<li>Pepin, 384<ndash/>6</li>
+<li>Plana, 383</li>
+<li>Pocklington, 390</li>
+<li>Réalis, 384</li>
+<li>Reuschle, 382<ndash/>3</li>
+<li>Sanjana, 389</li>
+<li>Scheffler, 385</li>
+<li>Schering, 382</li>
+<li>Seelhoff, (391)</li>
+<li>Soons, 383</li>
+<li>Sylvester, 384<ndash/>5</li>
+<li>Tchebychef, 382</li>
+<li>Teilhet, 388</li>
+<li>Valroff, 390</li>
+<li>Van der Corput, 390</li>
+<li>Vandiver, 387<ndash/>8</li>
+<li>Welsch, 389</li>
+<li>Wertheim, 388</li>
+<li>Woodall, 386, 388, 391</li>
+<li>Workman, 386</li>
+<li>Zsigmondy, 386 (388)</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XVII. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch17">
+<title>Ch. XVII. Recurring Series; Lucas' <m>u_n</m>, <m>v_n</m></title>
+<p>
+<ul cols="3">
+<li>Agronomof, 406</li>
+<li>Amsler, 410</li>
+<li>André, 408</li>
+<li>Archibald, 411</li>
+<li>Arista, 405</li>
+<li>Arndt, (397)</li>
+<li>Aubry, 405</li>
+<li>Bachmann, 394, 405</li>
+<li>Bastien, 406</li>
+<li>Bernoulli, 407 (408)</li>
+<li>Betti, 408</li>
+<li>Bickmore, 404</li>
+<li>Binet, 394 (403)</li>
+<li>Boutin, 406</li>
+<li>Braun, 411</li>
+<li>Brocard, 402</li>
+<li>Candido, 405</li>
+<li>Cantor, [407]</li>
+<li>Carmichael, 394, 406 (398, 400)</li>
+<li>Cassini, 407</li>
+<li>Catalan, 395, 402<ndash/>3 (404)</li>
+<li>Cesàro, 401<ndash/>2</li>
+<li>Christie, 404</li>
+<li>Cipolla, 405</li>
+<li>Cunningham, 397</li>
+<li>Damm, 405</li>
+<li>Degen, 407, 411</li>
+<li>De Longchamps, 401, 408</li>
+<li>De Moivre, 407</li>
+<li>Dickson, 405, 410</li>
+<li>Dienger, 394</li>
+<li>Dirichlet, 393 (402)</li>
+<li>D'Ocagne, 402, 409, 410</li>
+<li>Emmerich, 404</li>
+<li>Escott, 404<ndash/>5</li>
+<li>Euler, 393, 407 (397<ndash/>8, 400)</li>
+<li>Fermat, (396)</li>
+<li>Fibonacci (see Leonardo)</li>
+<li>Fontès, 403</li>
+<!-- page 481 (PDF 499) -->
+<li>Foster, 403</li>
+<li>Fourier, 408</li>
+<li>Fransen, 405</li>
+<li>Frisiani, 408</li>
+<li>Frolov, 403</li>
+<li>Galois, (403)</li>
+<li>Gauss, 393 (397)</li>
+<li>Gegenbauer, 403, 409</li>
+<li>Gelin, 401</li>
+<li>Genocchi, 394, 397, 402 (405)</li>
+<li>Gérardin, 406</li>
+<li>Girard, 393</li>
+<li>Grosschmid, 394</li>
+<li>Hayashi, 410</li>
+<li>Hill, 394</li>
+<li>Kepler, (411)</li>
+<li>Kronecker, 402 (393)</li>
+<li>Lagrange, 393, 407 (396<ndash/>7, 408)</li>
+<li>Laisant, 408, 410</li>
+<li>Lamé, 394</li>
+<li>Landau, 404<ndash/>5</li>
+<li>Laparewicz, 405</li>
+<li>Laplace, 407</li>
+<li>Lattès, 410</li>
+<li>Legendre, 393</li>
+<li>Le Lasseur, 400</li>
+<li>Leonardo Pisano, 393 (394<ndash/>411)</li>
+<li>Liebetruth, 402</li>
+<li>Lionnet, 394</li>
+<li>Lucas, 394<ndash/>403 (405<ndash/>6)</li>
+<li>Magnon, 402</li>
+<li>Maillet, 403, 410</li>
+<li>Malfatti, 407</li>
+<li>Malo, 404, 406</li>
+<li>Mantel, 403</li>
+<li>Mathieu, 405</li>
+<li>Mersenne, (397)</li>
+<li>Moret-Blanc, 397</li>
+<li>Murphy, 408</li>
+<li>Netto, 410</li>
+<li>Neuberg, 410</li>
+<li>Nicita, 411</li>
+<li>Niewiadomski, 406</li>
+<li>Paoli, 407</li>
+<li>Pellet, 406</li>
+<li>Pepin, 398, 401</li>
+<li>Perrin, 404, 410</li>
+<li>Piccioli, 407</li>
+<li>Pierce, 407</li>
+<li>Pincherle, 409</li>
+<li>Prompt, 406</li>
+<li>Proth, (398)</li>
+<li>Ranum, 410</li>
+<li>Réalis, 404</li>
+<li>Riccati, 407</li>
+<li>Ruggieri, 405</li>
+<li>Sancery, (397)</li>
+<li>Scheibner, 408</li>
+<li>Scherk, 411</li>
+<li>Schlegel, 411</li>
+<li>Schönflies, 403</li>
+<li>Seliwanov, 403</li>
+<li>Serret, 394</li>
+<li>Siebeck, 394<!-- a stray speck after the number --></li>
+<li>Simson, 393</li>
+<li>Stirling, 407</li>
+<li>Study, 409</li>
+<li>Svanberg, 411</li>
+<li>Sylvester, 401, 403, 411</li>
+<li>Tagiuri, 404</li>
+<li>Tarn, 411</li>
+<li>Traverso, 410</li>
+<li>Valroff, 405</li>
+<li>Vész, 411</li>
+<li>Vogt, 411</li>
+<li>Von Sterneck, (398)</li>
+<li>Wasteels, 405</li>
+<li>Weiss, 411</li>
+<li>White, 405</li>
+<li>Whitworth, 411</li>
+<li>Zeuthen, 405</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XVIII. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch18">
+<title>Ch. XVIII. Theory of Prime Numbers</title>
+<p>
+<ul cols="3">
+<li>Andreoli, 434</li>
+<li>Aubry, 422</li>
+<li>Auric, 414</li>
+<li>Bachmann, 416, 418, 432</li>
+<li>Bang, 418<ndash/>9</li>
+<li>Baranowski, 432</li>
+<li>Barinaga, 428, 438</li>
+<li>Bauer, 419, 420</li>
+<li>Berton, 416</li>
+<li>Bertrand, 435 (413, 425, 436)</li>
+<li>Bervi, 419</li>
+<li>Biddle, (426)</li>
+<li>Bindoni, 427</li>
+<li>Birkhoff, 418</li>
+<li>Boije af Gennäs, 414</li>
+<li>Bonolis, 436</li>
+<li>Bougaief, 422, 429 (430<ndash/>1)</li>
+<li>Bouniakowsky, 421</li>
+<li>Braun, 414, 421, 437</li>
+<li>Brocard, 425<ndash/>6, 436</li>
+<li>Brun, 438</li>
+<li>Cahen, 414, 419, 436</li>
+<li>Cantor, 422, 425</li>
+<li>Carmichael, 420, 428</li>
+<li>Catalan, 421, 429, 431, 435 (426)</li>
+<li>Cesàro, 430 (432, 435)</li>
+<li>Chabert, 420</li>
+<li>Chiari, 428</li>
+<li>Cipolla, (426)</li>
+<li>Coblyn, 438</li>
+<li>Cole, (426)</li>
+<li>Cunningham, 417, 423</li>
+<li>Curjel, 429, 431<ndash/>2</li>
+<li>Dedekind, 415</li>
+<li>De Jonquières, 429 (432)</li>
+<li>De la Vallée Poussin, 416, 418, 439<ndash/>440 (417)</li>
+<li>De Mondésir, 430</li>
+<li>De Montferrier, 426</li>
+<li>De Polignac, A., 424, 439 (425)</li>
+<li>De Polignac, C., 436<ndash/>7</li>
+<li>De Rocquigny, 425</li>
+<li>Desboves, 415, 422, 435 (436)</li>
+<li>Descartes, 421</li>
+<li>Deschamps, 439</li>
+<li>Devignot, 426</li>
+<li>Dickson, 417</li>
+<li>Dirichlet, 415, 417 (416, 418)</li>
+<li>Dormoy, 437</li>
+<li>Dupré, 415</li>
+<li>Durand, 415</li>
+<li>Eneström, [421]</li>
+<li>Eratosthenes, (424)</li>
+<li>Escott, 420, 426, 428</li>
+<li>Euclid, 413</li>
+<li>Euler, 413, 415, 420<ndash/>1, 424, 426</li>
+<li>Fontebasso, 427</li>
+<li>Frobenius, 421</li>
+<li>Gambioli, 427</li>
+<li>Gauss, 438</li>
+<li>Gegenbauer, 413, 427, 431<ndash/>3 (426, 435)</li>
+<li>Genocchi, 418</li>
+<!-- page 482 (PDF 500) -->
+<li>Genty, (426)</li>
+<li>Giovannelli, 424</li>
+<li>Goldbach, 420<ndash/>1, 424</li>
+<li>Graefe, 432</li>
+<li>Gram, 430</li>
+<li>Guibert, 425</li>
+<li>Hacks, 414, 427</li>
+<li>Hadamard, 424, 439, 440</li>
+<li>Hammond, 423, 429, 438</li>
+<li>Hardy, 438, 440</li>
+<li>Hargreave, 429</li>
+<li>Haussner, 422 (423)</li>
+<li>Hayashi, 433</li>
+<li>Heiberg, [413]</li>
+<li>Heine, 415</li>
+<li>Hensel, 416, 418<ndash/>9</li>
+<li>Hermite, 437</li>
+<li>Hoffmann, 430</li>
+<li>Hossfeld, 431</li>
+<li>Hurwitz, (426)</li>
+<li>Isenkrahe, 437</li>
+<li>Iwanow, 419, 437</li>
+<li>Jaensch, 413</li>
+<li>Johnsen, 429</li>
+<li>Jolivald, 427 (426)</li>
+<li>Klein, 438</li>
+<li>Kössler, 435</li>
+<li>Kraft, 426</li>
+<li>Kraus, 418</li>
+<li>Kronecker, 413, 416, 418, 425, 429 (414)</li>
+<li>Kummer, 413</li>
+<li>Labey, [413]</li>
+<li>Lagrange, 424<ndash/>5 (426)</li>
+<li>Lambert, (426)</li>
+<li>Landau, 417<ndash/>9, 423, 425, 435<ndash/>8, 440</li>
+<li>Landry, 418</li>
+<li>Laurent, 427 (433)</li>
+<li>Lebesgue, 418<ndash/>9 (426)</li>
+<li>Lefébure, 418</li>
+<li>Legendre, 415, 420, 429, (416, 430<ndash/>1, 434<ndash/>5)</li>
+<li>Leibniz, (426)</li>
+<li>Le Lasseur, 420</li>
+<li>Lemaire, 420, 426</li>
+<li>Lemoine, 424</li>
+<li>Le Vavasseur, 437</li>
+<li>Levi-Civita, 433</li>
+<li>Lévy, 414, 421</li>
+<li>Lionnet, 422, 426, 429 (423)</li>
+<li>Lipschitz, 429 (432)</li>
+<li>Littlewood, 440</li>
+<li>Lorenz, 430</li>
+<li>Lucas, 418<ndash/>9, 421 (426, 428)</li>
+<li>Lugli, 431</li>
+<li>Maillet, 423, 425, 436</li>
+<li>Märcker, 436</li>
+<li>Markow, 437</li>
+<li>Martin, 426</li>
+<li>Mathews, 429</li>
+<li>Mathieu, 425</li>
+<li>Meissel, 429, 431 (432)</li>
+<li>Meissner, 427, 438</li>
+<li>Merlin, 424</li>
+<li>Mertens 416<ndash/>8</li>
+<li>Métrod, 415</li>
+<li>Meyer, 418</li>
+<li>Minetola, 427, 434</li>
+<li>Minin, 433</li>
+<li>Miot, 421</li>
+<li>Moreau, 416</li>
+<li>Oltramare, 420</li>
+<li>Oppermann, 435</li>
+<li>Paci, 430</li>
+<li>Pascal, 420</li>
+<li>Perott, 413<ndash/>4</li>
+<li>Petrovitch, 434</li>
+<li>Pexider, 433</li>
+<li>Piltz, 416</li>
+<li>Pocklington, 419, 428</li>
+<li>Proth, 435</li>
+<li>Rados, 428</li>
+<li>Riemann, 439</li>
+<li>Ripert, 423, 425</li>
+<li>Rogel, 429, 431, 433<ndash/>4</li>
+<li>Sardi, (426)</li>
+<li>Schaffgotsch, (426)</li>
+<li>Scheffler, 416, 431</li>
+<li>Schepp, [420]</li>
+<li>Schering, 418</li>
+<li>Scherk, 436</li>
+<li>Schur, 419</li>
+<li>Serret, 418<ndash/>9, 435</li>
+<li>Smith, 436, 439</li>
+<li>Speckmann, 416</li>
+<li>Stäckel, 423 (422)</li>
+<li>Stasi, 428</li>
+<li>Stern, 424, 426</li>
+<li>Stieltjes, 414, 436</li>
+<li>Störmer, 437 (414)</li>
+<li>Studnička, 423</li>
+<li>Sylvester, 416, 418<ndash/>9, 422<ndash/>3, 429, 431<ndash/>2, 435, 437, 439 (433)</li>
+<li>Tchebychef, 413, 435, 437, 439 (426)</li>
+<li>Teege, 417</li>
+<li>Terquem, 421, 436</li>
+<li>Thue, 414</li>
+<li>Torelli, 440</li>
+<li>Vahlen, 419</li>
+<li>Van der Corput, 419</li>
+<li>Vandiver, 418</li>
+<li>Van Laar, 431</li>
+<li>Vecchi, 424, 428</li>
+<li>Von Koch, 427, 432 (433)</li>
+<li>Von Sterneck, 419, 427, 435</li>
+<li>Waring, 421, 425</li>
+<li>Weber, 417<ndash/>8</li>
+<li>Wendt, 418</li>
+<li>Wertheim, 429</li>
+<li>Wigert, 432 (428, 434)</li>
+<li>Zignago, 416</li>
+<li>Zondadari, 428</li>
+<li>Zsigmondy, 418, 427 (426)</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XIX. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch19">
+<title>Ch. XIX. Inversion of Functions; Möbius' Function <m>\mu(n)</m>; Numerical Integrals and Derivatives</title>
+<p>
+<ul cols="3">
+<li>Axer, 449</li>
+<li>Bachmann, 445<ndash/>6, 449</li>
+<li>Baker, 443</li>
+<li>Berger, 444, 446 (443)</li>
+<li>Bervi, 451</li>
+<li>Borel and Drach, 449</li>
+<li>Bougaief (Bugaiev), 442<ndash/>3, 449<ndash/>451 (448)</li>
+<li>Cahen, 449</li>
+<li>Cesàro, 443, 450</li>
+<li>Cistiakov, 451</li>
+<li>Dedekind, 441<ndash/>2 (444, 446)</li>
+<li>Dirichlet, (445)</li>
+<li>Elliott, 447</li>
+<li>Fatou, 448</li>
+<li>Fleck, 448</li>
+<li>Furlan, 448</li>
+<li>Gegenbauer, 447, 450 (443)</li>
+<li>Glaisher, (441)</li>
+<li>Hackel, 448</li>
+<li>Kluyver, 448</li>
+<li>Knopp, (448)</li>
+<li>Kronecker, 447 (443, 448)</li>
+<li>Kusnetzov, 448</li>
+<li>Laguerre, 442</li>
+<!-- page 483 (PDF 501) -->
+<li>Landau, 448<ndash/>9</li>
+<li>Lémeray, 447</li>
+<li>Liouville, 441<ndash/>2</li>
+<li>Lipschitz, 445</li>
+<li>Lucas, 445</li>
+<li>Meissel, 441</li>
+<li>Meissner, 448</li>
+<li>Merry, 442 (444)</li>
+<li>Mertens, 442, 446 (448)</li>
+<li>Möbius, 441 (443)</li>
+<li>Nazimov, (448)</li>
+<li>Seliwanov, 446</li>
+<li>Shelly, 451</li>
+<li>Steffensen, 449</li>
+<li>Stieltjes, 449</li>
+<li>Tschistiakow, 451</li>
+<li>Von Koch, 446</li>
+<li>Von Sterneck, 444<ndash/>6 (442, 448)</li>
+<li>Zsigmondy, 444<ndash/>5.</li>
+</ul>
+</p>
+</paragraphs>
+
+<!-- Original: Ch. XX. (heading in small capitals) -->
+<paragraphs xml:id="author-index-ch20">
+<title>Ch. XX. Properties of the Digits of Numbers</title>
+<p>
+<ul cols="3">
+<li>Agronomof, 464</li>
+<li>Aiyar, 458</li>
+<li>Andreini, 459, 461</li>
+<li>Andreoli, 464</li>
+<li>Anonymous, 454, 458</li>
+<li>Barbier, 457</li>
+<li>Barillari, 455</li>
+<li>Barisien, 462</li>
+<li>Barlow, 453</li>
+<li>Berdellé, 457</li>
+<li>Bertrand, 455</li>
+<li>Bianchi, 455</li>
+<li>Biddle, 463</li>
+<li>Booth, 455</li>
+<li>Boutin, 461</li>
+<li>Bouton, 460</li>
+<li>Brocard, 464</li>
+<li>Brownell, 453</li>
+<li>Burg, 464</li>
+<li>Calvitti, 461</li>
+<li>Cantor, 455 (458)</li>
+<li>Catalan, 456</li>
+<li>Cattaneo, 463</li>
+<li>Cesàro, 457 (461)</li>
+<li>Crelle, 454 (456)</li>
+<li>Cunningham, 458, 460, 462<ndash/>4</li>
+<li>Davey, 454</li>
+<li>De Rocquigny, 457</li>
+<li>De Sanctis, 459, 464</li>
+<li>Dickson, 460</li>
+<li>D'Ocagne, 457</li>
+<li>Drot, 455</li>
+<li>Emsmann, 455</li>
+<li>Escott, 458, 462</li>
+<li>Flood, 455</li>
+<li>Fourrey, 465</li>
+<li>Français, 454</li>
+<li>Gegenbauer, 458</li>
+<li>Gelin, 465</li>
+<li>Gérardin, 461<ndash/>2</li>
+<li>Gergonne, 454</li>
+<li>Glaisher, 456</li>
+<li>Goormaghtigh, 464</li>
+<li>Grunert, 455</li>
+<li>Halliday, 465</li>
+<li>Hauke, 459</li>
+<li>Hayashi, 459</li>
+<li>Hill, 453</li>
+<li>Hoskins, 456</li>
+<li>Ingleby, 455</li>
+<li>Jänichen, 462</li>
+<li>Johnson, 458</li>
+<li>Kessler, 457</li>
+<li>Koppe, 461</li>
+<li>Kraitchik, 458</li>
+<li>Kraus, 458</li>
+<li>Laisant, 456<ndash/>8 (454)</li>
+<li>Lemoine, 457, 464</li>
+<li>Lewis, 463</li>
+<li>Lucas, 458, 465</li>
+<li>Mackay, 457</li>
+<li>Maillet, 464</li>
+<li>Malo, 461</li>
+<li>Mansion, 456</li>
+<li>Martin, 456</li>
+<li>Metcalfe, 460</li>
+<li>Moore, 460</li>
+<li>Morel, 456</li>
+<li>Moret-Blanc, 457</li>
+<li>Moulton, 465</li>
+<li>Nannei, 462</li>
+<li>Osana, 465</li>
+<li>O'Shaughnessy, 465</li>
+<li>Palmstrom, 458<ndash/>9 (461)</li>
+<li>Perkins, 456</li>
+<li>Piccioli, 460</li>
+<li>Plateau, 456 (460, 463)</li>
+<li>Rutherford, 455</li>
+<li>Saint, 453 (456)</li>
+<li>Sampson, 455</li>
+<li>Sebban, 464</li>
+<li>Simmons, 457</li>
+<li>Stasi, 463</li>
+<li>Storr, 458</li>
+<li>Strauss, 458</li>
+<li>Suchanek, (459)</li>
+<li>Szegö, 462</li>
+<li>Tagiuri, 460</li>
+<li>Tanner, 456</li>
+<li>Tédenat, 454</li>
+<li>Teilhet, 460</li>
+<li>Thié, 463</li>
+<li>Valentin, 459</li>
+<li>Vercellin, 462</li>
+<li>Von Schrutka, 464</li>
+<li>Welsch, 464</li>
+<li>Wertheim, 459</li>
+<li>White, 465</li>
+<li>Wiggins, 460</li>
+<li>Witting, 462</li>
+<li>Zühlke, 461</li>
+</ul>
+</p>
+</paragraphs>
+
 </appendix>

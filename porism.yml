@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: dickson-history-theory-numbers-1919
+scan: {provider: internet-archive, provider_id: "historyoftheoryo01dick", sha256: 6568600faf73728c2c93b4f583b74b6cd2788290c9c6d8c4eab69adbb1af499a}

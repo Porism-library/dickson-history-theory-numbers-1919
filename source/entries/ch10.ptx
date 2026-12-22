@@ -1,8 +1,2176 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: X. Sum and number of divisors -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript (as in ch1). -->
+<!-- Displays numbered (1), (2), ... in print have number="yes" and an Original comment; -->
+<!-- references to them are xrefs with the printed label. -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sum and number of divisors</title>
-    <p>
-        Not yet transcribed (printed pages 279-325).
-    </p>
+
+<!-- page 279 (PDF 297) -->
+<p>
+The sum of the <m>k</m>th powers of the divisors of <m>n</m> will be designated <m>\sigma_k(n)</m><!-- As printed: no period. --> Often <m>\sigma(n)</m> will be used for <m>\sigma_1(n)</m>, and <m>\tau(n)</m> for the number <m>\sigma_0(n)</m> of the divisors of <m>n</m>; also,
+<md>
+<mrow>T(n)=\tau(1)+\tau(2)+\dots+\tau(n).</mrow>
+</md>
+</p>
+
+<p>
+The early papers in which occur the formulas for <m>\tau(n)</m> and <m>\sigma(n)</m> were cited in <xref ref="ch2" text="custom">Chapter II</xref>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 1 --><fn xml:id="ch10-fn-1">Letter to D. Bernoulli, Jan. 28, 1741, <pubtitle>Corresp. Math. Phys.</pubtitle> (ed. Fuss), II, 1843, 467.</fn><!-- Original: footnote 2 --><fn xml:id="ch10-fn-2">Euler, <pubtitle>Introductio in Analysin Infinitorum</pubtitle>, 1748, I, ch. 16.</fn><!-- Original: footnote 3 --><fn xml:id="ch10-fn-3"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 3, 1750<ndash/>1, 125; <pubtitle>Comm. Arith.</pubtitle>, 1, 91.</fn> applied to the theory of partitions the formula
+<!-- Original: (1) -->
+<md xml:id="ch10-eq-1" number="yes">p(x)\equiv\prod_{k=1}^{\infty}(1-x^k)=s\equiv 1-x-x^2+x^5+x^7-x^{12}-\dots.</md>
+</p>
+
+<p>
+Euler<!-- Original: footnote 4 --><fn xml:id="ch10-fn-4">Letter to Goldbach, Apr. 1, 1747, <pubtitle>Corresp. Math. Phys.</pubtitle> (ed. Fuss), I, 1843, 407.</fn> verified for <m>n\lt 300</m> that
+<!-- Original: (2) -->
+<md xml:id="ch10-eq-2" number="yes">\sigma(n)=\sigma(n-1)+\sigma(n-2)-\sigma(n-5)-\sigma(n-7)+\sigma(n-12)+\dots,</md>
+in which two successive plus signs alternate with two successive minus signs, while the differences of <m>1, 2, 5, 7, 12, \dots</m> are <m>1, 3, 2, 5, 3, 7, \dots</m>, the alternate ones being <m>1, 2, 3, 4, \dots</m> and the others being the successive odd numbers. He stated that <xref ref="ch10-eq-2" text="custom">(2)</xref> can be derived from <xref ref="ch10-eq-1" text="custom">(1)</xref>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 5 --><fn xml:id="ch10-fn-5">Posth. paper of 1747, <pubtitle>Comm. Arith.</pubtitle>, 2, 639; <pubtitle>Opera postuma</pubtitle>, I, 1862, 76<ndash/>84. <pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 5, ad annos 1754<ndash/>5, 59<ndash/>74; <pubtitle>Comm. Arith.</pubtitle>, 1, 146<ndash/>154.</fn> noted that the numbers subtracted from <m>n</m> in <xref ref="ch10-eq-2" text="custom">(2)</xref> are pentagonal numbers <m>(3x^2-x)/2</m> for positive and negative integers <m>x</m>, and that if <m>\sigma(n-n)</m> occurs it is to be replaced by <m>n</m>. He was led to the law of the series <m>s</m> by multiplying together the earlier factors of <m>p(x)</m>, but had no proof at that time that <m>p=s</m>. Comparing the derivatives of the logarithms of <m>p</m> and <m>s</m>, he found for <m>-xdp/(pdx)</m> the two expressions equated in
+<!-- Original: (3) -->
+<md xml:id="ch10-eq-3" number="yes">\sum_{n=1}^{\infty}\frac{nx^n}{1-x^n}=\frac{x+2x^2-5x^5-7x^7+12x^{12}+\dots}{s}.</md>
+He verified for a few terms that the expansion of the left member is
+<!-- Original: (4) -->
+<md xml:id="ch10-eq-4" number="yes">\sum_{n=1}^{\infty}x^n\sigma(n).</md>
+Multiplying the latter by the series <m>s</m> and equating the product to the numerator of the right member of <xref ref="ch10-eq-3" text="custom">(3)</xref>, he obtained <xref ref="ch10-eq-2" text="custom">(2)</xref> from the coefficients of <m>x^n</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 6 --><fn xml:id="ch10-fn-6">Letter to Goldbach, June 9, 1750, <pubtitle>Corresp. Math. Phys.</pubtitle> (ed. Fuss), I, 1843, 521<ndash/>4. <pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 5, 1754<ndash/>5, 75<ndash/>83; <pubtitle>Acta Ac. Petrop.</pubtitle>, 4 I, 1780, 47, 56; <pubtitle>Comm. Arith.</pubtitle>, 1, 234<ndash/>8; 2, 105. Cf. Bachmann, <pubtitle>Die Analytische Zahlentheorie</pubtitle>, 1894, 13<ndash/>29.</fn> proved <xref ref="ch10-eq-1" text="custom">(1)</xref> by induction. To prove <xref ref="ch10-eq-2" text="custom">(2)</xref>, multiply the left member of <xref ref="ch10-eq-3" text="custom">(3)</xref> by <m>-dx/x</m> and integrate. He obtained <m>\log p(x)</m> and hence <m>\log s</m>, and then <xref ref="ch10-eq-3" text="custom">(3)</xref> by differentiation.
+</p>
+
+<!-- page 280 (PDF 298) -->
+<p>
+Material on <xref ref="ch10-eq-1" text="custom">(1)</xref> will be given in the chapter on partitions in Vol. II.
+</p>
+
+<p>
+J. H. Lambert,<!-- Original: footnote 7 --><fn xml:id="ch10-fn-7"><pubtitle>Anlage zur Architectonic, oder Theorie des Ersten und des Einfachen in der phil. und math. Erkenntniss</pubtitle>, Riga, 1771, 507. Quoted by Glaisher.<xref ref="ch10-fn-75" text="custom"><m>{}^{75}</m></xref></fn> by expanding the terms by simple division, obtained
+<md>
+<mrow>\sum_{n=1}^{\infty}\frac{x^n}{1-x^n}=x+2x^2+2x^3+3x^4+\dots,</mrow>
+</md>
+in which the coefficient of <m>x^n</m> is <m>\tau(n)</m>. Similarly, he obtained <xref ref="ch10-eq-4" text="custom">(4)</xref> from the left member of <xref ref="ch10-eq-3" text="custom">(3)</xref>.
+</p>
+
+<p>
+E. Waring<!-- Original: footnote 8 --><fn xml:id="ch10-fn-8"><pubtitle>Meditationes Algebraicæ</pubtitle>, ed. 3, 1782, 345.</fn> reproduced Euler's<xref ref="ch10-fn-6" text="custom"><m>{}^{6}</m></xref> proof of <xref ref="ch10-eq-2" text="custom">(2)</xref>.
+</p>
+
+<p>
+E. Waring<!-- Original: footnote 9 --><fn xml:id="ch10-fn-9"><pubtitle>Phil. Trans. Roy. Soc. London</pubtitle>, 78, 1788, 388<ndash/>394.</fn> employed the identity
+<md>
+<mrow>\prod_{k=1}^{n}(x^k-1)\equiv x^b-x^{b-1}-x^{b-2}+x^{b-5}+x^{b-7}--\dots=A,</mrow>
+</md>
+the coefficient of <m>x^{b-v}</m>, for <m>v\leqq n</m>, being <m>(-1)^z</m> if <m>v=(3z^2\pm z)/2</m> and zero if <m>v</m> is not of that form. If <m>m\leqq n</m>, the sum of the <m>m</m>th powers of the roots of <m>A=0</m> is <m>\sigma(m)</m>. Thus <xref ref="ch10-eq-2" text="custom">(2)</xref> follows from Newton's identities between the coefficients and sums of powers of the roots. He deduced
+<!-- Original: (5) -->
+<md>
+<mrow xml:id="ch10-eq-5" number="yes">1-\frac{m(m-1)}{2}\sigma(2)+\frac{m(m-1)(m-2)}{3}\sigma(3)-\frac{m(m-1)(m-2)(m-3)}{4}\sigma(4)</mrow>
+<mrow number="no">\quad +\dots+\frac{m(m-1)(m-2)(m-3)}{2\cdot 2^2}\{\sigma(2)\}^2-\dots=c\cdot m!,</mrow>
+</md>
+where <m>c=\pm 1</m> or 0 is the coefficient of <m>x^{b-m}</m> in series <m>A</m>. Let
+<md>
+<mrow>\Pi(x^p-1)=x^{b'}-x^{b'-1}-x^{b'-2}+x^{b'-4}+x^{b'-8}-\dots=A',</mrow>
+</md>
+where <m>p</m> ranges over the primes <m>1, 2, 3, 5, \dots, n</m>. If <m>m\leqq n</m>, the sum of the <m>m</m>th powers of the roots of <m>A'=0</m> equals the sum <m>\sigma'(m)</m> of the prime divisors of <m>m</m>. Thus
+<md>
+<mrow>\sigma'(m)=\sigma'(m-1)+\sigma'(m-2)-\sigma'(m-4)-\sigma'(m-8)+\sigma'(m-10)+\sigma'(m-11)</mrow>
+<mrow>\quad -\sigma'(m-12)-\sigma'(m-16)+\dots.</mrow>
+</md>
+We obtain <xref ref="ch10-eq-5" text="custom">(5)</xref> with <m>\sigma</m> replaced by <m>\sigma'</m>, and <m>c</m> by the coefficient of <m>x^{b'-m}</m> in series <m>A'</m>. Consider
+<md>
+<mrow>\prod_{j=1}^{n}(x^{jl}-1)=x^b-x^{b-l}-x^{b-2l}+x^{b-5l}+\dots=B,</mrow>
+</md>
+with coefficients as in series <m>A</m>. The sum of the <m>(lm)</m>th powers of the roots of <m>B=0</m> equals the sum<!-- The page shows a speck under the u of "sum". --> <m>\sigma^{(l)}(m)</m> of those divisors of <m>m</m> which are multiples of <m>l</m>. Thus
+<md>
+<mrow>\sigma^{(l)}(m)=\sigma^{(l)}(m-l)+\sigma^{(l)}(m-2l)-\sigma^{(l)}(m-5l)-\dots,</mrow>
+</md>
+with the same laws as <xref ref="ch10-eq-2" text="custom">(2)</xref>. The sum of those divisors of <m>m</m> which are divisible
+<!-- page 281 (PDF 299) -->
+by the relatively prime numbers <m>a, b, c, \dots</m> is
+<md>
+<mrow>\Sigma\sigma^{(a)}(m)-\Sigma\sigma^{(ab)}(m)+\Sigma\sigma^{(abc)}(m)-\dots.</mrow>
+</md>
+Waring noted that <m>\sigma(\alpha\beta)=\alpha\sigma(\beta)+{}</m>(sum of those divisors of <m>\beta</m> which are not divisible by <m>\alpha</m>). Similarly,
+<md>
+<mrow>\sigma(\alpha\beta\gamma\dots)\amp =\alpha\sigma(\beta\gamma\dots)+(\text{sum of divisors of }\beta\gamma\dots\text{ not divisible by }\alpha)</mrow>
+<mrow>\amp =\alpha\beta\sigma(\gamma\delta\dots)+(\text{sum of divisors of }\beta\gamma\dots\text{ not divisible by }\alpha)</mrow>
+<mrow>\amp \qquad +\alpha(\text{sum of divisors of }\gamma\delta\dots\text{ not divisible by }\beta),</mrow>
+</md>
+etc. Again, <m>\sigma^{(l)}(\alpha\beta)=\alpha\sigma^{(l)}(\beta)+{}</m>(sum of divisors of <m>\beta</m> divisible by <m>l</m> but not by <m>\alpha</m>). The generalization is similar to that just given for <m>\sigma</m>.
+</p>
+
+<p>
+C. G. J. Jacobi<!-- Original: footnote 10 --><fn xml:id="ch10-fn-10"><pubtitle>Fundamenta Nova</pubtitle>, 1829, § 66, (7); <pubtitle>Werke</pubtitle>, 1, 237. <pubtitle>Jour. für Math.</pubtitle>, 21, 1840, 13; French transl., <pubtitle>Jour. de Math</pubtitle>, 7, 1842, 85; <pubtitle>Werke</pubtitle>, 6, 281. Cf. Bachmann,<xref ref="ch10-fn-6" text="custom"><m>{}^{6}</m></xref> pp. 31<ndash/>7.</fn> proved for the series <m>s</m> in <xref ref="ch10-eq-1" text="custom">(1)</xref> that
+<md>
+<mrow>s^3=1-3x+5x^3-7x^6+\dots=\sum_{n=0}^{\infty}(-1)^n(2n+1)\,x^{n(n+1)/2}.</mrow>
+</md>
+</p>
+
+<p>
+Jacobi<!-- Original: footnote 11 --><fn xml:id="ch10-fn-11"><em>Ibid.</em>, §40; <pubtitle>Werke</pubtitle>, 1, 1881, 163.</fn> considered the excess <m>E(n)</m> of the number of divisors of the form <m>4m+1</m> of <m>n</m> over the number of divisors of the form <m>4m+3</m> of <m>n</m>. If <m>n=2^puv</m>, where each prime factor of <m>u</m> is of the form <m>4m+1</m> and each prime factor of <m>v</m> is of the form <m>4m+3</m>, he stated that <m>E(n)=0</m> unless <m>v</m> is a square, and then <m>E(n)=\tau(u)</m>.
+</p>
+
+<p>
+Jacobi<!-- Original: footnote 12 --><fn xml:id="ch10-fn-12">Attributed to Jacobi by Bouniakowsky<xref ref="ch10-fn-19" text="custom"><m>{}^{19}</m></xref> without reference. See Legendre (1828) and Plana (1863) in the chapter on polygonal numbers, vol. 2.</fn> proved the identity
+<!-- Original: (6) -->
+<md xml:id="ch10-eq-6" number="yes">(1+x+x^3+\dots+x^{k(k+1)/2}+\dots)^4=1+\sigma(3)x+\dots+\sigma(2n+1)x^n+\dots.</md>
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 13 --><fn xml:id="ch10-fn-13"><pubtitle>Théorie des nombres</pubtitle>, ed. 3, 1830, vol. 2, 128.</fn> proved <xref ref="ch10-eq-1" text="custom">(1)</xref>.
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 14 --><fn xml:id="ch10-fn-14"><pubtitle>Jour. für Math.</pubtitle>, 18, 1838, 273; <pubtitle>Bericht Berlin Ak.</pubtitle>, 1838, 13<ndash/>15; <pubtitle>Werke</pubtitle>, 1, 373, 351<ndash/>6.</fn> noted that the mean (mittlerer Werth) of <m>\sigma(n)</m> is <m>\pi^2n/6-1/2</m>, that of <m>\tau(n)</m> is <m>\log n+2C</m>, where <m>C</m> is Euler's constant <m>0.57721\dots</m>. He stated the approximations to <m>T(n)</m> and <m>\psi(n)</m>, proved later<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref>, without obtaining the order of magnitude of the error.
+</p>
+
+<p>
+Dirichlet<!-- Original: footnote 15 --><fn xml:id="ch10-fn-15"><em>Ibid.</em>, 21, 1840, 4. <pubtitle>Zahlentheorie</pubtitle>, § 124.</fn> expressed <m>m</m> in all ways as a product of a square by a complementary factor <m>\epsilon</m>, denoted by <m>\nu</m> the number of distinct primes dividing <m>\epsilon</m>, and proved that <m>\Sigma 2^{\nu}=\tau(m)</m>.
+</p>
+
+<p>
+Stern<!-- Original: footnote 15a --><fn xml:id="ch10-fn-15a"><em>Ibid.</em>, 177<ndash/>192.</fn> proved <xref ref="ch10-eq-2" text="custom">(2)</xref> by expanding the logarithm of <xref ref="ch10-eq-1" text="custom">(1)</xref>. If <m>C'_n</m> is the number of all combinations with repetitions with the sum <m>n</m>,
+<md>
+<mrow>\sigma(n)=nC'_n-C'_1\sigma(n-1)-C'_2\sigma(n-2)-\dots.</mrow>
+</md>
+Let <m>S(n)</m> be the sum of the even divisors of <m>n</m>. Then, by <xref ref="ch10-eq-1" text="custom">(1)</xref>,
+<md>
+<mrow>S(2n)=S(2n-2)+S(2n-4)-S(2n-10)-S(2n-14)+\dots, \qquad S(0)=2n.</mrow>
+</md>
+<!-- page 282 (PDF 300) -->
+Let <m>S'(n)</m> be the sum of the odd divisors of <m>n</m>, and <m>C_n</m> be the number of all combinations without repetitions with the sum <m>n</m>, so that <m>C_7=5</m>. Then
+<md>
+<mrow>S'(n)=nC_n-S'(n-1)C_1-S'(n-2)C_2+\dots,</mrow>
+<mrow>D(n)=-D(n-1)-D(n-3)-D(n-6)-\dots, \quad D(n)=S'(n)-S(n).</mrow>
+</md>
+A complicated recursion formula for <m>\tau(n)</m> is derived from
+<md>
+<mrow>\log\{(1-x)(1-x^2)^{\frac{1}{2}}(1-x^3)^{\frac{1}{3}}\dots\}=-\sum_{n=1}^{\infty}\frac{1}{n}\tau(n)x^n.</mrow>
+</md><!-- The exponents 1/2, 1/3 are tiny on the page (zoomed at 600 dpi); read as the fractions the expansion requires. -->
+</p>
+
+<p>
+Complicated recursion formulas are found for the number of integers <m>\lt m</m> not factors of <m>m</m>, and for the sum of these integers. A recursion formula for the sum <m>s_r(n)</m> of the divisors <m>\leqq r</m> of <m>n</m> is obtained by expanding
+<md>
+<mrow>\log\{1-x)(1-x^2)\dots(1-x^r)\}=-\sum_{n=1}^{\infty}\frac{1}{n}s_r(n)x^n.</mrow>
+</md><!-- As printed: the opening parenthesis of (1-x) is missing. -->
+</p>
+
+<p>
+Jacobi<!-- Original: footnote 16 --><fn xml:id="ch10-fn-16"><pubtitle>Jour. für Math.</pubtitle>, 32, 1846, 164; 37, 1848, 67, 73.</fn> proved <xref ref="ch10-eq-1" text="custom">(1)</xref>.
+</p>
+
+<p>
+Dirichlet<!-- Original: footnote 17 --><fn xml:id="ch10-fn-17"><pubtitle>Abhand. Ak. Wiss. Berlin</pubtitle>, 1849, Math., 69<ndash/>83; <pubtitle>Werke</pubtitle>, 2, 49<ndash/>66. French transl., <pubtitle>Jour. de Math.</pubtitle>, (2), 1, 1856, 353<ndash/>370.</fn> obtained approximations to <m>T(n)</m>. An integer <m>s\leqq n</m> occurs in as many terms of this sum as there are multiples of <m>s</m> among <m>1, 2, \dots, n</m>. The number of these multiples is <m>[n/s]</m>, the greatest integer <m>\leqq n/s</m>. Hence
+<md>
+<mrow>T(n)=\sum_{s=1}^{n}\left[\frac{n}{s}\right].</mrow>
+</md>
+This sum is approximately the product of <m>n</m> by
+<md>
+<mrow>\sum_{s=1}^{n}\frac{1}{s}=\log n+C+\frac{1}{2n}+\dots.</mrow>
+</md>
+Hence <m>T(n)</m> is of the same order of magnitude as <m>n\log n</m>.
+</p>
+
+<p>
+Let <m>\mu</m> be the least integer <m>\geqq\sqrt{n}</m> and set <m>\nu=[n/\mu]</m>. Then if <m>g(x)</m> is any function and <m>G(x)=g(1)+g(2)+\dots+g(x)</m>,
+<md>
+<mrow>\sum_{s=1}^{n}\left[\frac{n}{s}\right]g(s)=-\nu G(\mu)+\sum_{s=1}^{\mu}\left[\frac{n}{s}\right]g(s)+\sum_{s=1}^{\nu}G\left\{\left[\frac{n}{s}\right]\right\}.</mrow>
+</md>
+In particular, if <m>g(x)=1</m>,
+<md>
+<mrow>T(n)=-\mu\nu+\sum_{s=1}^{\mu}\left[\frac{n}{s}\right]+\sum_{s=1}^{\nu}\left[\frac{n}{s}\right].</mrow>
+</md>
+Giving to <m>[n/s]</m> the approximation <m>n/s</m>, we see that
+<!-- Original: (7) -->
+<md xml:id="ch10-eq-7" number="yes">T(n)=n\log_e n+(2C-1)n+\epsilon,</md>
+where <m>\epsilon</m> is of the same order of magnitude as <m>\sqrt{n}</m>.
+</p>
+
+<p>
+Let <m>\rho(n)</m> be the number of distinct prime factors <m>\gt 1</m> of <m>n</m>. Then <m>2^{\rho(n)}</m> is the number of ways of factoring <m>n</m> into two relatively prime factors, taking
+<!-- page 283 (PDF 301) -->
+account of the order of the factors. The number of pairs of relatively prime integers <m>\xi</m>, <m>\eta</m> for which <m>\xi\eta\leqq n</m> is therefore
+<md>
+<mrow>\psi(n)=\sum_{j=1}^{n}2^{\rho(j)}.</mrow>
+</md>
+For the preceding <m>C</m> and <m>T(n)</m>, it is proved that
+<md>
+<mrow>T(n)=\sum_{s=1}^{t}\psi\left[\frac{n}{s^2}\right], \qquad t=[\sqrt{n}],</mrow>
+<mrow>\psi(n)=\frac{6n}{\pi^2}\left(\log_e n+\frac{12C'}{\pi^2}+2C-1\right)+m, \qquad C'=\sum_{s=2}^{\infty}\frac{\log s}{s^2},</mrow>
+</md><!-- A stray tick between the two formulas of the first line is not transcribed. -->
+where <m>m</m> is of the order of magnitude of <m>n^{\delta}</m>, <m>\delta\gt\gamma/2</m>, while <m>\gamma</m> is determined by <m>\Sigma s^{-\gamma}=1</m> <m>(s=2 \text{ to } \infty)</m>. Moreover, <m>T(n)</m> is the number of pairs of integers <m>x</m>, <m>y</m> for which <m>xy\leqq n</m>. He noted that
+<md>
+<mrow>\sigma(1)+\sigma(2)+\dots+\sigma(n)=\sum_{s=1}^{n}s\left[\frac{n}{s}\right]</mrow>
+</md>
+and that the difference between this sum and <m>\pi^2n^2/12</m> is of an order of magnitude not exceeding <m>n\log_e n</m>.
+</p>
+
+<p>
+G. H. Burhenne<!-- Original: footnote 18 --><fn xml:id="ch10-fn-18"><pubtitle>Archiv Math. Phys.</pubtitle>, 19, 1852, 442<ndash/>9.</fn> proved by use of infinite series that
+<md>
+<mrow>\tau(n)=\frac{1}{n!}\sum_{k=1}^{n}f^{(n)}(0), \qquad f(x)\equiv\frac{x^k}{1-x^k},</mrow>
+</md>
+and then expressed the result as a trigonometric series.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 19 --><fn xml:id="ch10-fn-19"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle> (Sc. Math. Phys.), (6), 4, 1850, 259<ndash/>295 (presented, 1848). Extract in <pubtitle>Bulletin</pubtitle>, 7, 170 and 15, 1857, 267<ndash/>9.</fn> changed <m>x</m> into <m>x^8</m> in <xref ref="ch10-eq-6" text="custom">(6)</xref>, multiplied the result by <m>x^4</m> and obtained
+<md>
+<mrow>(x^{1^2}+x^{3^2}+x^{5^2}+\dots)^4=x^4+\sigma(3)x^{12}+\dots+\sigma(2m+1)x^{8m+4}+\dots.</mrow>
+</md>
+Thus every number <m>8m+4</m> is a sum of four odd squares in <m>\sigma(2m+1)</m> ways. By comparing coefficients in the logarithmic derivative, we get
+<!-- Original: (8) -->
+<md>
+<mrow xml:id="ch10-eq-8" number="yes">(1^2-\overline{2m+1})\sigma(2m+1)+(3^2-\overline{2m-1})\sigma(2m-1)+(5^2-\overline{2m-5})\sigma(2m-5)</mrow>
+<mrow number="no">\quad +\dots=0,</mrow>
+</md>
+in which the successive differences of the arguments of <m>\sigma</m> are <m>2, 4, 6, 8, \dots</m>. For any integer <m>N</m>,
+<!-- Original: (9) -->
+<md>
+<mrow xml:id="ch10-eq-9" number="yes">(1^2-N)\sigma(N)+(3^2-\overline{N-1\cdot 2})\sigma(N-1\cdot 2)+(5^2-\overline{N-2\cdot 3})\sigma(N-2\cdot 3)</mrow>
+<mrow number="no">\quad +\dots=0,</mrow>
+</md>
+where <m>\sigma(0)</m>, if it occurs, means <m>N/6</m>. It is proved (p. 269) by use of Jacobi's<xref ref="ch10-fn-10" text="custom"><m>{}^{10}</m></xref> result for <m>s^3</m> that
+<md>
+<mrow>1+x+x^3+x^6+\dots=\frac{p(x^2)^2}{p(x)}\amp =(1+x)(1+x^2)(1+x^3)\dots</mrow>
+<mrow>\amp \qquad (1-x^2)(1-x^4)(1-x^6)\dots,</mrow>
+</md><!-- "p. 269" is a page of Bouniakowsky's memoir, not of this book. -->
+<!-- page 284 (PDF 302) -->
+where the exponents in the series are triangular numbers. Hence if we count the number of ways in which <m>n</m> can be formed as a sum of different terms from <m>1, 2, 3, \dots</m> together with different terms from <m>2, 4, 6, \dots</m>, first taking an even number of the latter and second an odd number, the difference of the counts is 1 or 0 according as <m>n</m> is a triangular number or not. It is proved that
+<!-- Original: (10) -->
+<md>
+<mrow xml:id="ch10-eq-10" number="yes">\sigma(n)+\{\sigma(2)-4\sigma(1)\}\sigma(n-2)+\sigma(3)\sigma(n-4)+\{\sigma(4)-4\sigma(2)\}\sigma(n-6)</mrow>
+<mrow number="no">\quad +\sigma(5)\sigma(n-8)+\{\sigma(6)-4\sigma(3)\}\sigma(n-10)+\dots=\frac{n+1}{8}\sigma(n+2).</mrow>
+</md><!-- A speck below the ")" of sigma(6) is not transcribed. -->
+The fact that the second member must be an integer is generalized as follows: for <m>n</m> odd, <m>\sigma(n)</m> is even or odd according as <m>n</m> is not or is a square; for <m>n</m> even, <m>\sigma(n)</m> is even if <m>n</m> is not a square or the double of a square, odd in the contrary case. Hence squares and their doubles are the only integers whose sums of divisors are odd.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 20 --><fn xml:id="ch10-fn-20"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle>, (6), 5, 1853, 303<ndash/>322.</fn> proved that <m>\sigma(N)\equiv 2 \pmod{4}</m> only when <m>N=kc^2</m> or <m>2kc^2</m>, where <m>k</m> is a prime <m>4l+1</m> [corrected by Liouville<xref ref="ch10-fn-30" text="custom"><m>{}^{30}</m></xref>].
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 21 --><fn xml:id="ch10-fn-21"><pubtitle>Nouv. Ann. Math.</pubtitle>, 12, 1853, 232<ndash/>4.</fn> denoted by <m>1+A_1x+A_2x^2+\dots</m> the expansion of the <m>m</m>th power of <m>p(x)</m>, given by <xref ref="ch10-eq-1" text="custom">(1)</xref>, and proved, by the method used by Euler for the case <m>m=1</m>, that
+<md>
+<mrow>\sigma(n)+A_1\sigma(n-1)+A_2\sigma(n-2)+\dots+A_{n-1}\sigma(1)+nA_n/m=0.</mrow>
+</md>
+This recursion formula gives
+<md>
+<mrow>A_1=-m, \quad A_2=\frac{m(m-3)}{1\cdot 2}, \quad A_3=\frac{-m(m-1)(m-8)}{1\cdot 2\cdot 3}, \quad \dots.</mrow>
+</md>
+The expression for <m>A_k</m> was not found.
+</p>
+
+<p>
+E. Meissel<!-- Original: footnote 22 --><fn xml:id="ch10-fn-22"><pubtitle>Jour. für Math.</pubtitle>, 48, 1854, 306.</fn> proved that (<em>cf.</em> Dirichlet<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref>)
+<!-- Original: (11) -->
+<md xml:id="ch10-eq-11" number="yes">T(n)=\sum_{j=1}^{n}\left[\frac{n}{j}\right]=2\sum_{j=1}^{\nu}\left[\frac{n}{j}\right]-\nu^2 \qquad (\nu=[\sqrt{n}]).</md>
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 23 --><fn xml:id="ch10-fn-23"><pubtitle>Jour. de Math.</pubtitle>, (2), 1, 1856, 349<ndash/>350 (2, 1857, 412).</fn> noted that by taking the derivative of the logarithm of each member of <xref ref="ch10-eq-6" text="custom">(6)</xref> we get the formula, equivalent to <xref ref="ch10-eq-8" text="custom">(8)</xref>:
+<md>
+<mrow>\Sigma\left\{n-\frac{5m(m+1)}{2}\right\}\sigma(2n+1-m^2-m)=0,</mrow>
+</md>
+summed for <m>m=0, 1, \dots</m>, the argument of <m>\sigma</m> remaining <m>\geqq 0</m>.
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 24 --><fn xml:id="ch10-fn-24"><em>Ibid.</em>, (2), 2, 1857, 56; <pubtitle>Nouv. Ann. Math.</pubtitle>, 16, 1857, 181; proof by J. J. Hemming, <em>ibid.</em>, (2), 4, 1865, 547.</fn> stated that it is easily shown that
+<md>
+<mrow>\Sigma d\sigma(d)=\Sigma\left(\frac{m}{d}\right)^2\sigma(d),</mrow>
+</md>
+<!-- page 285 (PDF 303) -->
+where <m>d</m> ranges over the divisors of <m>m</m>. He proved (p. 411) that
+<md>
+<mrow>\Sigma(-1)^{m/d}d=2\sigma(m/2)-\sigma(m).</mrow>
+</md><!-- "p. 411" and "p. 184" below are pages of Liouville's journal, not of this book. -->
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 25 --><fn xml:id="ch10-fn-25"><pubtitle>Jour. de Mathématiques</pubtitle>, (2), 2, 1857, 141<ndash/>4. <q>Sur quelques fonctions numériques,</q> 1st article. Here <m>\Sigma abc</m> denotes <m>\Sigma(abc)</m>.</fn> stated without proof the following formulas, in which <m>d</m> ranges over all the divisors of <m>m</m>, while <m>\delta=m/d</m>:
+<md>
+<mrow>\Sigma\sigma(d)=\Sigma\delta\tau(d), \qquad \Sigma\phi(d)\tau(\delta)=\sigma(m), \qquad \Sigma\theta(d)\tau(\delta)=\{\tau(m)\}^2,</mrow>
+<mrow>\Sigma\sigma(d)\sigma(\delta)=\Sigma d\tau(d)\tau(\delta), \qquad \Sigma\tau(d)\tau(\delta)=\Sigma'\left\{\tau\left(\frac{m}{D^2}\right)\right\}^2,</mrow>
+</md>
+where <m>\phi(d)</m> is the number of integers <m>\lt d</m> and prime to <m>d</m>, <m>\theta(d)</m> is the number of decompositions of <m>d</m> into two relatively prime factors, and the accent on <m>\Sigma</m> denotes that the summation extends only over the square divisors <m>D^2</m> of <m>m</m>. He gave (p. 184)
+<md>
+<mrow>\Sigma\theta(d)=\tau(m^2), \qquad \Sigma'\theta\left(\frac{m}{D^2}\right)=\tau(m),</mrow>
+</md>
+the latter being implied in a result due to Dirichlet.<xref ref="ch10-fn-15" text="custom"><m>{}^{15}</m></xref>
+</p>
+
+<p>
+Liouville<!-- Original: footnote 26 --><fn xml:id="ch10-fn-26"><em>Ibid.</em>, 244<ndash/>8, second article of his series.</fn> gave the formulas, numbered <m>(a), \dots, (k)</m> by him, in which <m>\lambda(m)=+1</m> or <m>-1</m>, according as the total number of equal or distinct prime factors of <m>m</m> is even or odd:
+<md>
+<mrow>\Sigma\tau(d^{2\mu})=\tau(m)\tau(m^{\mu}), \quad \Sigma\tau(d^{2\mu})\tau(\delta)=\Sigma\tau(d)\tau(d^{\mu}), \quad \Sigma\phi(\delta)\sigma(d)=m\tau(m),</mrow>
+<mrow>\Sigma\delta\sigma(d)=\Sigma d\tau(d), \qquad \Sigma\lambda(d)=1\text{ or }0, \qquad \Sigma\lambda(d)\theta(d)\tau(\delta)=1\text{ or }0,</mrow>
+</md>
+according as <m>m</m> is or is not a square;
+<md>
+<mrow>\amp \Sigma\lambda(d)\theta(d)\tau(\delta^2)=1, \amp \amp \Sigma\lambda(d)\theta(d)=\lambda(m), \quad \Sigma\lambda(d)\theta(\delta)=1,</mrow>
+<mrow>\amp \Sigma\lambda(d)\theta(d)\theta(\delta)=0, \amp \amp \Sigma\lambda(\delta)\sigma(d)=m\Sigma'\frac{1}{D^2}.</mrow>
+</md>
+The number of square divisors <m>D^2</m> of <m>m</m> is <m>\Sigma\lambda(d)\tau(\delta)</m>.
+</p>
+
+<p>
+Liouville<!-- Original: footnote 27 --><fn xml:id="ch10-fn-27"><em>Ibid.</em>, 377<ndash/>384, third article of his series.</fn> gave the formulas, numbered I<ndash/>XVIII by him:
+<md>
+<mrow>\amp \Sigma\tau(\delta^2)\phi(d)=\Sigma\delta\theta(d), \amp \amp \Sigma d\tau(\delta^2)=\Sigma\theta(\delta)\sigma(d),</mrow>
+<mrow>\amp \Sigma\tau(\delta^2)\lambda(d)=\tau(m), \amp \amp \Sigma\{\tau(\delta)\}^2\lambda(d)\theta(d)=\tau(m),</mrow>
+<mrow>\amp \Sigma\phi(d)\tau(\delta)\tau(\delta^{\mu})=\Sigma d\tau(\delta^{2\mu}), \amp \amp \Sigma\theta(\delta)\tau(d)\tau(d^{\mu})=\Sigma\tau(\delta^2)\tau(d^{2\mu}),</mrow>
+<mrow>\amp \Sigma\tau(\delta^{2\mu})\sigma(d)=\Sigma\delta\tau(d)\tau(d^{\mu}), \amp \amp \Sigma'\phi(D)\tau\left(\frac{m}{D^2}\right)=\Sigma'D\,\theta\left(\frac{m}{D^2}\right),</mrow>
+<mrow>\amp \Sigma'\theta(D)\tau\left(\frac{m}{D^2}\right)=\Sigma'\tau(D^2)\theta\left(\frac{m}{D^2}\right), \amp \amp \Sigma'\tau(D)\tau(D^{\mu})\theta\left(\frac{m}{D^2}\right)\Sigma'\tau(D^{2\mu})\tau=\left(\frac{m}{D^2}\right),</mrow>
+<mrow>\amp \Sigma\lambda(\delta)\tau(d)\tau(d^{\mu})=\Sigma'\tau\left(\frac{m^{2\mu}}{D^{4\mu}}\right), \amp \amp \Sigma\lambda(d)\sigma(d)=m\lambda(m)\Sigma'\frac{1}{D^2},</mrow>
+</md><!-- As printed (zoomed at 500 dpi): "theta(m/D^2) Sigma' tau(D^{2mu}) tau = (m/D^2)", the "=" standing after tau instead of before Sigma'. A speck under the d of lambda(d) in the last formula is not transcribed. -->
+<!-- page 286 (PDF 304) -->
+<md>
+<mrow>\amp \Sigma'\lambda(D)\tau\left(\frac{m}{D^2}\right)=\Sigma''\theta\left(\frac{m}{e^4}\right), \amp \amp \Sigma\{\theta(d)\}^{\mu}=\tau(m^{2\mu}),</mrow>
+<mrow>\amp \Sigma\phi(\delta)\tau(d^{2\mu})=\Sigma\delta\{\theta(d)\}^{\mu}, \amp \amp \Sigma\{\theta(d)\}^{\mu}\tau(\delta)=\Sigma\tau(d^{2\mu})=\tau(m)\tau(m^{2\mu-1}),</mrow>
+<mrow>\amp \Sigma\tau(d^{2\mu})\theta(\delta)=\Sigma\{\theta(d)\}^{\mu}\tau(\delta^2), \amp \amp \Sigma\tau(d^{2\mu})\lambda(\delta)=\Sigma'\left\{\theta\left(\frac{m}{D^2}\right)\right\}^{\mu},</mrow>
+</md>
+where, in <m>\Sigma''</m>, <m>e</m> ranges over the biquadrate divisors of <m>m</m>.
+</p>
+
+<p>
+Liouville<!-- Original: footnote 28 --><fn xml:id="ch10-fn-28"><pubtitle>Jour. de Mathématiques</pubtitle>, (2), 2, 1857, 393<ndash/>6; <pubtitle>Comptes Rendus Paris</pubtitle>, 44, 1857, 753.</fn> gave the formula
+<md>
+<mrow>\Sigma\{\tau(d)\}^3=\{\Sigma\tau(d)\}^2,</mrow>
+</md>
+which implies that if <m>2m</m> (<m>m</m> odd) has no factor of the form <m>4\mu+3</m> and if we find the number of decompositions of each of its even factors as a sum of two odd squares, the sum of the cubes of the numbers of decompositions found will equal the square<!-- The page prints "thesquare" with no visible word space (zoomed at 400 dpi); spacing only, kept as two words. --> of their sum. Thus, for <m>m=25</m>,
+<md>
+<mrow>50=1^2+7^2=7^2+1^2=5^2+5^2, \qquad 10=3^2+1^2=1^2+3^2, \qquad 2=1+1,</mrow>
+</md>
+whence <m>3^3+2^3+1^3=6^2</m>.
+</p>
+
+<p>
+Liouville<!-- Original: footnote 29 --><fn xml:id="ch10-fn-29"><em>Ibid.</em>, 425<ndash/>432, fourth article of his series.</fn> stated that, if <m>a, b, \dots</m> are relatively prime in pairs,
+<md>
+<mrow>\sigma_n(ab\dots)=\sigma_n(a)\sigma_n(b)\dots,</mrow>
+</md>
+while if <m>p, q, \dots</m> are distinct primes,
+<md>
+<mrow>\sigma_n(p^{\alpha}q^{\beta}\dots)=\frac{p^{n(\alpha+1)}-1}{p^n-1}\cdot\frac{q^{n(\beta+1)}-1}{q^n-1}\dots.</mrow>
+</md>
+He stated the formulas
+<md>
+<mrow>\amp \Sigma\sigma_{\mu}(d)\phi(\delta)=m\sigma_{\mu-1}(m), \amp \amp \Sigma d^{\mu}\sigma_{\nu}(\delta)=\Sigma d^{\nu}\sigma_{\mu}(\delta),</mrow>
+<mrow>\amp \Sigma\lambda(d)\tau(d^2)\sigma_{\mu}(\delta)=\Sigma d^{\mu}\tau(\delta)\lambda(\delta), \amp \amp \Sigma d^{\mu}\sigma_{\mu}(\delta)=\Sigma d^{\mu}\tau(d),</mrow>
+<mrow>\amp \Sigma d^{\mu}\sigma_{\mu}(d)=\Sigma\delta^{2\mu}\sigma_{\mu}(d), \amp \amp \Sigma d^{\mu}\sigma_{3\mu}(\delta)=\Sigma d^{\mu}\sigma_{2\mu}(d),</mrow>
+<mrow>\amp \Sigma d^{\mu}\sigma_{\nu+t}(d)\sigma_{\nu}(\delta)=\Sigma d^{\nu}\sigma_{\mu+t}(d)\sigma_{\mu}(\delta), \amp \amp \Sigma\lambda(d)\sigma_{\mu}(\delta)=\Sigma'\left(\frac{m}{D^2}\right)^{\mu},</mrow>
+<mrow>\amp \Sigma\tau(d^{2\mu})\sigma_{\nu}(\delta)=\Sigma d^{\nu}\tau(\delta)\tau(\delta^{\mu}), \amp \amp \Sigma\{\theta(d)\}^{\nu}\sigma_{\mu}(\delta)=\Sigma d^{\mu}\tau(\delta^{2\nu}),</mrow>
+</md>
+and various special cases of them. To the seventh of these Liouville<!-- Original: footnote 30 --><fn xml:id="ch10-fn-30"><em>Ibid.</em>, (2), 3, 1858, 63.</fn> later gave several forms, one being the case <m>\rho=0</m> of
+<md>
+<mrow>\Sigma d^{\mu-\nu}\sigma_{\nu+\tau}(d)\sigma_{\mu+\rho}(\delta)=\Sigma d^{\mu-\nu}\sigma_{\nu+\rho}(d)\sigma_{\mu+\tau}(\delta),</mrow>
+</md>
+and proved (p. 84) the known theorem that <m>\sigma(m)</m> is odd if and only if <m>m</m> is a square or the double of a square [<em>cf.</em> Bouniakowsky,<xref ref="ch10-fn-19" text="custom"><m>{}^{19}</m></xref> end]. He proved that <m>\sigma(N)\equiv 2 \pmod{4}</m> if and only if <m>N</m> is the product of a prime <m>4\lambda+1</m>, raised to the power <m>4l+1</m> <m>(l\geqq 0)</m>, by a square or by the double of a square not divisible
+<!-- page 287 (PDF 305) -->
+by the prime <m>4\lambda+1</m>. The condition given by Bouniakowsky<xref ref="ch10-fn-20" text="custom"><m>{}^{20}</m></xref> is necessary, but not sufficient. Also,
+<md>
+<mrow>\sigma_3(m)=\sum_{j=1}^{m}\sigma(2j-1)\sigma(2m-2j+1) \qquad (m\text{ odd}).</mrow>
+</md><!-- "p. 84" is a page of Liouville's journal, not of this book. -->
+</p>
+
+<p>
+J. Liouville's series of 18 articles, <q>Sur quelques formules<ellipsis/>utiles dans la théorie des nombres,</q> in <pubtitle>Jour. de Math.</pubtitle>, 1858<ndash/>1865, involve the function <m>\sigma_n</m>, but will be reported on in volume II of this History in connection with sums of squares. A paper of 1860 by Kronecker will be considered in connection with one by Hermite.<xref ref="ch10-fn-70" text="custom"><m>{}^{70}</m></xref>
+</p>
+
+<p>
+C. Traub<!-- Original: footnote 31 --><fn xml:id="ch10-fn-31"><pubtitle>Archiv Math. Phys.</pubtitle>, 37, 1861, 277<ndash/>345.</fn> investigated the number <m>(N; M, t)</m> of divisors <m>T</m> of <m>N</m> which are <m>\equiv t \pmod{M}</m>, where <m>M</m> is prime to <m>t</m> and <m>N</m>. Let <m>a, b, \dots, l</m> be the integers <m>\lt M</m> and prime to <m>M</m>; let them belong modulo <m>M</m> to the respective exponents <m>a', b', \dots, l'</m>; let <m>m</m> be a common multiple of the latter. Since any prime factor of <m>N</m> is of the form <m>Mx+k</m>, where <m>k=a, \dots, l</m>, any <m>T</m> is congruent to
+<md>
+<mrow>a^Ab^B\dots l^L\equiv t \pmod{M}, \qquad 0\leqq A\lt a', \dots, 0\leqq L\lt l'.</mrow>
+</md>
+Let <m>A', \dots, L'</m> be one of the <m>n</m> sets of exponents satisfying these conditions. If <m>P</m> is a primitive <m>m</m>th root of unity, the function
+<md>
+<mrow>\psi=\frac{1}{a'\dots l'}\Sigma P^e, \qquad e=(A-A')\alpha m/a'+\dots+(L-L')\lambda m/l',</mrow>
+</md>
+summed for all sets <m>0\leqq\alpha\lt a', \dots, 0\leqq\lambda\lt l'</m>, has the property that <m>\psi=1</m> if <m>A\equiv A' \pmod{a'}, \dots, L\equiv L' \pmod{l'}</m> simultaneously, while <m>\psi=0</m> in all other cases. Thus <m>(N; M, t)=\Sigma\Sigma\psi</m>, where one summation refers to the <m>n</m> sets mentioned, while the other refers to the various divisors <m>T</m> of <m>N</m>. This double sum is simplified.
+</p>
+
+<p>
+[The properties found (pp. 278<ndash/>294) for the set of residues modulo <m>M</m> of the products of powers of <m>a, \dots, l</m> may be deduced more simply from the modern theory of commutative groups.]<!-- "pp. 278-294" are pages of Traub's paper, not of this book. -->
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 32 --><fn xml:id="ch10-fn-32"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle>, (7), 4, 1862, No. 2, 35 pp.</fn> considered the series
+<md>
+<mrow>\psi(x)=\sum_{n=1}^{\infty}\frac{1}{n^x}, \qquad \{\psi(x)\}^m=\sum_{n=1}^{\infty}\frac{z_{n,m}}{n^x}.</mrow>
+</md>
+By forming the product of <m>\psi(x)^{m-1}</m> by <m>\psi(x)</m>, he proved that <m>z_{n,2}</m> is the number <m>N_0(n)=\tau(n)</m> of the divisors of <m>n</m>, and <m>z_{n,m}</m> equals
+<md>
+<mrow>N_{m-2}(n)=\Sigma N_{m-3}(d),</mrow>
+</md>
+where (and below) <m>d</m> ranges over the divisors of <m>n</m>. Also,
+<md>
+<mrow>\psi(x)\psi(x-1)=\sum_{n=1}^{\infty}\frac{\sigma(n)}{n^x}.</mrow>
+</md>
+From <m>\psi(x)^i\psi(x-1)^j</m> for <m>(i, j)=(2, 1), (2, 2), (1, 2)</m>, he derived the first and fourth formulas of Liouville's<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref> first article and the fourth of his<xref ref="ch10-fn-26" text="custom"><m>{}^{26}</m></xref> second article. He extended these three formulas to sums of powers of the divisors
+<!-- page 288 (PDF 306) -->
+and proved the second formula in Liouville's first article and the first two summation formulas of Liouville.<xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref> He proved
+<md>
+<mrow>\amp \Sigma\sigma(d)=\Sigma N_1(d)\phi\left(\frac{n}{d}\right),</mrow>
+<mrow>\amp \sum_{x=1}^{\sigma}\tau(2x-1)=2\sigma-1+\sum_{x=1}^{k}\left[\frac{\sigma-1-x}{2x+1}\right], \qquad k=\left[\frac{\sigma-2}{3}\right],</mrow>
+<mrow>\amp \tau(2\sigma-1)=2+\eta+\sum_{x=1}^{l}\left\{\left[\frac{\sigma-1-x}{2x+1}\right]-\left[\frac{\sigma-2-x}{2x+1}\right]\right\}, \qquad l=\left[\frac{\sigma}{3}\right]-1,</mrow>
+</md>
+where <m>\eta=1</m> or 0 according as <m>2\sigma-1</m> is divisible by 3 or not. The last two were later generalized by Gegenbauer.<xref ref="ch10-fn-80" text="custom"><m>{}^{80}</m></xref>
+</p>
+
+<p>
+E. Lionnet<!-- Original: footnote 33 --><fn xml:id="ch10-fn-33"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 7, 1868, 68<ndash/>72.</fn> proved the first two formulas of Liouville.<xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref>
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 34 --><fn xml:id="ch10-fn-34"><pubtitle>Jour. de math.</pubtitle>, (2), 14, 1869, 263<ndash/>4.</fn> noted that, if <m>q</m> is divisible by the prime <m>a</m>,
+<md>
+<mrow>\sigma_{\mu}(aq)+a^{\mu}\sigma_{\mu}\left(\frac{q}{a}\right)=(a^{\mu}+1)\sigma_{\mu}(q).</mrow>
+</md>
+</p>
+
+<p>
+C. Sardi<!-- Original: footnote 35 --><fn xml:id="ch10-fn-35"><pubtitle>Giornale di Mat.</pubtitle>, 7, 1869, 112<ndash/>5.</fn> denoted by <m>A_n</m> the coefficient of <m>x^n</m> in Jacobi's<xref ref="ch10-fn-10" text="custom"><m>{}^{10}</m></xref> series for <m>s^3</m>, so that <m>A_n=0</m> unless <m>n</m> is a triangular number. From that series he got
+<md>
+<mrow>\sum_{p}(-1)^p(2p+1)\sigma\{n-p(p+1)/2\}=(-1)^{(t+1)/2}tn/3\text{ or }0 \qquad (t=\sqrt{1+8n}),</mrow>
+</md>
+according as <m>n</m> is or is not a triangular number, and
+<md>
+<mrow>\frac{n}{3}A_n+A_{n-1}\sigma(1)+\dots+A_1\sigma(n-1)+A_0\sigma(n)=0.</mrow>
+</md>
+This recursion formula determines <m>A_n</m> in terms of the <m>\sigma</m>'s, or <m>\sigma(n)</m> in terms of the <m>A</m>'s. In each case the values are expressed by means of determinants of order <m>n</m>.
+</p>
+
+<p>
+M. A. Andreievsky<!-- Original: footnote 36 --><fn xml:id="ch10-fn-36"><pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 6, 1872<ndash/>3, 97<ndash/>106 (Russian).</fn> wrote <m>N_{4h\pm 1}</m> for the number of the divisors of the form <m>4h\pm 1</m> of <m>n=a^{\alpha}b^{\beta}\dots</m>, where <m>a, b, \dots</m> are distinct primes. We have
+<md>
+<mrow>N_{4h+1}-N_{4h-1}=\Sigma\left(\frac{-1}{d}\right)=\sum_{\alpha'=0}^{\alpha}\left(\frac{-1}{a}\right)^{\alpha'}\cdot\sum_{\beta'=0}^{\beta}\left(\frac{-1}{b}\right)^{\beta'}\dots,</mrow>
+</md>
+where <m>d</m> ranges over all the divisors of <m>n</m> and the symbols are Legendre's. Evidently
+<md>
+<mrow>\sum_{\alpha'=0}^{\alpha}\left(\frac{-1}{a}\right)^{\alpha'}\amp =\alpha+1\text{ if }a=4l+1,</mrow>
+<mrow>\amp =0\text{ or }1\text{ if }a=4l-1,</mrow>
+</md>
+according as <m>\alpha</m> is odd or even. Hence, if any prime factor <m>4l-1</m> of <m>n</m> occurs to an odd power, we have <m>N_{4h+1}=N_{4h-1}</m>. Next, let
+<md>
+<mrow>n=p_1^{\alpha_1}p_2^{\alpha_2}\dots q_1^{2\beta_1}q_2^{2\beta_2}\dots,</mrow>
+</md>
+where each <m>p_i</m> is a prime of the form <m>4l+1</m>, each <m>q_i</m> of the form <m>4l-1</m>. Then
+<md>
+<mrow>N_{4h+1}-N_{4h-1}=(\alpha_1+1)(\alpha_2+1)\dots=\tau\left(\frac{n}{D^2}\right), \qquad D=q_1^{\beta_1}q_2^{\beta_2}\dots.</mrow>
+</md>
+<!-- page 289 (PDF 307) -->
+The sum of the <m>N</m>'s is <m>\tau(n)=\tau(D^2)\tau(n/D^2)</m>. Hence
+<md>
+<mrow>\frac{N_{4h+1}}{N_{4h-1}}=\frac{\tau(D^2)+1}{\tau(D^2)-1},</mrow>
+</md>
+which is never an integer other than 1 or 2 when <m>n</m> is odd. If it be 2, <m>\tau(D^2)=3</m> requires that <m>D</m> be a prime. Similarly, for Legendre's symbol <m>(2/a)</m>,
+<md>
+<mrow>N_{8h\pm 1}-N_{8h\pm 3}=\sum_{\alpha'=0}^{\alpha}\left(\frac{2}{a}\right)^{\alpha'}\cdot\sum_{\beta'=0}^{\beta}\left(\frac{2}{b}\right)^{\beta'}\dots</mrow>
+</md>
+is zero if any prime factor <m>8l\pm 3</m> of <m>n</m> occurs to an odd power, but is <m>\Pi(\alpha_i+1)</m> if in <m>n</m> each <m>p_i</m> is a prime <m>8l\pm 1</m> and each <m>q_i</m> a prime <m>8l\pm 3</m>. For <m>n</m> odd, <m>N_{8h\pm 1}/N_{8h\pm 3}</m> can not be an integer other than 1 or 2; if 2, <m>D</m> is a prime.
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 37 --><fn xml:id="ch10-fn-37"><pubtitle>Jour. für Math.</pubtitle>, 77, 1874, 291<ndash/>4.</fn> proved <xref ref="ch10-eq-11" text="custom">(11)</xref>. He considered the number <m>\nu(n)</m> of divisors of <m>n</m> which are not divisible by a square <m>\gt 1</m>. Evidently <m>\nu(n)=2^{\rho}</m>, where <m>\rho</m> is the number of distinct prime factors of <m>n</m>. If <m>\mu(n)</m> is zero when <m>n</m> has a square factor <m>\gt 1</m> and is <m>+1</m> or <m>-1</m> according as <m>n</m> is a product of an even or odd number of distinct primes, <m>\nu(n)=\Sigma\mu^2(d)</m>, where <m>d</m> ranges over the divisors of <m>n</m>. Also,
+<md>
+<mrow>\sum_{k=1}^{n}\nu(k)=\sum_{k=1}^{t}\mu(k)T\left(\frac{n}{k^2}\right), \qquad t=[\sqrt{n}].</mrow>
+</md>
+He obtained Dirichlet's<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> expression <m>\psi(n)</m> for this sum, finding for <m>m</m> a limit depending on <m>C</m> and <m>n</m>, of the order of magnitude of <m>\sqrt{n}\log_e n</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 37a --><fn xml:id="ch10-fn-37a">Recherches sur quelques produits indéfinis, <pubtitle>Mém. Ac. Roy. Belgique</pubtitle>, 40, 1873, 61<ndash/>191. Extract in <pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 13, 1874, 518<ndash/>523.</fn> noted that <m>\Sigma\sigma(i)\sigma(j)=8\sigma_3(n)</m> where <m>i+j=4n</m>. Also, if <m>i</m> is odd, <m>\sigma(i)</m> equals the sum of the products two at a time of the <m>E</m>'s of the odd numbers whose sum is <m>2i</m>, where <m>E</m> denotes the excess of the number of divisors <m>4\mu+1</m> over the number of divisors <m>4\mu-1</m>.
+</p>
+
+<p>
+H. J. S. Smith<!-- Original: footnote 38 --><fn xml:id="ch10-fn-38"><pubtitle>Proc. London Math. Soc.</pubtitle>, 7, 1875<ndash/>6, 211.</fn> proved that, if <m>m=p_1^{\alpha_1}p_2^{\alpha_2}\dots</m>,
+<md>
+<mrow>\sigma_s(m)-\Sigma\sigma_s\left(\frac{m}{p_1}\right)+\Sigma\sigma_s\left(\frac{m}{p_1p_2}\right)-\dots=m^s.</mrow>
+</md>
+For, if <m>P=1+p^s+\dots+p^{\alpha s}</m>, <m>P'=1+p^s+\dots+p^{(\alpha-1)s}</m>, then
+<md>
+<mrow>\sigma_s(m)=P_1P_2\dots, \qquad \sigma_s\left(\frac{m}{p_1}\right)=P_1'P_2\dots, \qquad \sigma_s\left(\frac{m}{p_1p_2}\right)=P_1'P_2'P_3\dots,</mrow>
+</md>
+and the initial sum equals <m>(P_1-P_1')(P_2-P_2')\dots=m^s</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 39 --><fn xml:id="ch10-fn-39"><pubtitle>Messenger Math.</pubtitle>, 5, 1876, 52.</fn> stated that the excess of the sum of the reciprocals of the odd divisors of a number over that for the even divisors is equal to the sum of the reciprocals of the divisors whose complementary divisors are odd. The excess of the sum of the divisors whose complementary divisors are odd over that when they are even equals the sum of the odd divisors.
+</p>
+
+<p>
+G. Halphen<!-- Original: footnote 40 --><fn xml:id="ch10-fn-40"><pubtitle>Bull. Soc. Math. France</pubtitle>, 5, 1877, 158.</fn> obtained the recursion formula
+<md>
+<mrow>\sigma(n)=3\sigma(n-1)-5\sigma(n-3)+\dots-(-1)^x(2x+1)\sigma\left\{n-\frac{x(x+1)}{2}\right\}+\dots,</mrow>
+</md>
+<!-- page 290 (PDF 308) -->
+where, if <m>n</m> is of the form <m>x(x+1)/2</m>, <m>\sigma(0)</m> is to be taken to be <m>n/3</m> [Glaisher<xref ref="ch10-fn-63" text="custom"><m>{}^{63,}</m></xref><xref ref="ch10-fn-67" text="custom"><m>{}^{67}</m></xref>]. The proof follows from the logarithmic derivative of Jacobi's<xref ref="ch10-fn-10" text="custom"><m>{}^{10}</m></xref> expression for <m>s^3</m>, as in Euler's<xref ref="ch10-fn-5" text="custom"><m>{}^{5}</m></xref> proof of <xref ref="ch10-eq-2" text="custom">(2)</xref>.
+</p>
+
+<p>
+Halphen<!-- Original: footnote 41 --><fn xml:id="ch10-fn-41"><pubtitle>Bull. Soc. Math. France</pubtitle>, 6, 1877<ndash/>8, 119<ndash/>120, 173<ndash/>188.</fn> formed for an odd function <m>f(z)</m> the sum of
+<md>
+<mrow>(-1)^xf\left(\frac{a-x^2}{y}+x\right),</mrow>
+</md>
+<m>x</m> taking all integral values between the two square roots of <m>a</m>, and <m>y</m> ranging over all positive odd divisors of <m>a-x^2</m>. This sum is
+<md>
+<mrow>(-1)^{a+1}\sqrt{a}f(\sqrt{a})</mrow>
+</md>
+if <m>a</m> is a square, zero if <m>a</m> is not a square. Taking <m>f(z)=z</m>, we get a recursion formula for the sum of those divisors <m>d</m> of <m>x</m> for which <m>x/d</m> is odd [see the topic Sums of Squares in Vol. II of this History]. Taking <m>f(z)=\alpha^z-\alpha^{-z}</m>, we get a recursion formula for the number of odd divisors <m>\lt a/m</m> of <m>a</m>. A generalization of <xref ref="ch10-eq-2" text="custom">(2)</xref> gives a recursion formula for the sum of the divisors of the forms <m>2nk</m>, <m>n(2k+1)\pm m</m>, with fixed <m>n</m>, <m>m</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 42 --><fn xml:id="ch10-fn-42"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 6, 1877, 127<ndash/>8. Cf. Catalan.<xref ref="ch10-fn-37a" text="custom"><m>{}^{37a}</m></xref></fn> denoted the square of <xref ref="ch10-eq-1" text="custom">(1)</xref> by <m>1+L_1x+\dots+L_nx^n+\dots</m>. Thus
+<md>
+<mrow>\sigma(n)+L_1\sigma(n-1)+L_2\sigma(n-2)+\dots+L_{n-1}=-\frac{n}{2}L_n,</mrow>
+<mrow>L_n-L_{n-1}-L_{n-2}+L_{n-5}+L_{n-7}-\dots=0\text{ or }(2\lambda+1)(-1)^{\lambda},</mrow>
+</md>
+according as <m>n</m> is not or is of the form <m>\lambda(\lambda+1)/2</m>. In view of the equality of <xref ref="ch10-eq-3" text="custom">(3)</xref> and <xref ref="ch10-eq-4" text="custom">(4)</xref> and the fact that <m>1/p=\Sigma\psi(n)x^n</m>, where <m>\psi(n)</m> is the number of partitions of <m>n</m> into equal or distinct positive integers, he concluded that
+<md>
+<mrow>\sigma(n)=\psi(n-1)+2\psi(n-2)-5\psi(n-5)-7\psi(n-7)+12\psi(n-12)+\dots.</mrow>
+</md>
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 43 --><fn xml:id="ch10-fn-43"><pubtitle>Messenger Math.</pubtitle>, 7, 1877<ndash/>8, 66<ndash/>7.</fn> noted that, if <m>\theta(n)</m> is the excess of the sum of the odd divisors of <m>n</m> over the sum of the even divisors,
+<md>
+<mrow>\theta(n)+\theta(n-1)+\theta(n-3)+\theta(n-6)+\dots=0,</mrow>
+</md>
+where <m>1, 3, 6, \dots</m> are the triangular numbers, and <m>\theta(n-n)=-n</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 44 --><fn xml:id="ch10-fn-44"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 329; 5, 1879, 22; <pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 289; 4, 1885, 473.</fn> denoted by <m>s_n</m> the sum of the residues obtained by dividing <m>n</m> by each integer <m>\lt n</m>, and stated that
+<md>
+<mrow>s_n+\sigma(1)+\sigma(2)+\dots+\sigma(n)=n^2.</mrow>
+</md>
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 45 --><fn xml:id="ch10-fn-45"><em>Ibid.</em>, 5, 1879, 296<ndash/>8; stated, 4, 1879, ex. 447.</fn> proved the equivalent result that the sum of the divisors of <m>1, \dots, n</m> equals the sum of the greatest multiples, not <m>\gt n</m>, of these numbers.
+</p>
+
+<p>
+Catalan<!-- Original: footnote 46 --><fn xml:id="ch10-fn-46"><em>Ibid.</em>, 6, 1880, 192.</fn> stated that, if <m>\phi(a, n)</m> is the greatest multiple <m>\leqq n</m> of <m>a</m>,
+<md>
+<mrow>\sigma(n)=\sum_{a=1}^{n}\{\phi(a, n)-\phi(a, n-1)\}.</mrow>
+</md>
+<!-- page 291 (PDF 309) -->
+Radicke (p. 280) gave an easy proof and noted that if we take <m>n=1, \dots, m</m> and add, we get the result by E. Lucas<!-- Original: footnote 47 --><fn xml:id="ch10-fn-47"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 5, 1879, 296.</fn>
+<md>
+<mrow>\sigma(1)+\dots+\sigma(m)=\phi(1, m)+\dots+\phi(m, m).</mrow>
+</md><!-- "p. 280" is a page of the Nouv. Corresp. Math., not of this book. -->
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 48 --><fn xml:id="ch10-fn-48"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 5, 1879, 176.</fn> stated that if <m>f(n)</m> is the sum of the odd divisors of <m>n</m> and if <m>g(n)</m> is the sum of the even divisors of <m>n</m>, and <m>f(0)=0</m>, <m>g(0)=n</m>, then
+<md>
+<mrow>f(n)+f(n-1)+f(n-3)+f(n-6)+f(n-10)+\dots</mrow>
+<mrow>\qquad =g(n)+g(n-1)+g(n-3)+\dots.</mrow>
+</md>
+</p>
+
+<p>
+Chr. Zeller<!-- Original: footnote 49 --><fn xml:id="ch10-fn-49"><pubtitle>Göttingen Nachrichten</pubtitle>, 1879, 265.</fn> proved <xref ref="ch10-eq-11" text="custom">(11)</xref>.
+</p>
+
+<p>
+R. Lipschitz<!-- Original: footnote 50 --><fn xml:id="ch10-fn-50"><pubtitle>Comptes Rendus Paris</pubtitle>, 89, 1879, 948<ndash/>50. Cf. Bachmann<m>{}^{20}</m><!-- XREF: footnote 20 of Chapter XIX (ch19) --> of <xref ref="ch19" text="custom">Ch. XIX</xref>.</fn> wrote <m>G(t)</m> for <m>\sigma(1)+\dots+\sigma(t)</m>, <m>D(t)</m> for <m>(t^2+t)/2</m>, and <m>\Phi(t)</m> for <m>\phi(1)+\dots+\phi(t)</m>, using Euler's <m>\phi(t)</m>. Then if <m>2, 3, 5, 6, \dots</m> are the integers not divisible by a square <m>\gt 1</m>,
+<md>
+<mrow>T(n)-T\left[\frac{n}{2}\right]-T\left[\frac{n}{3}\right]-T\left[\frac{n}{5}\right]+\dots=n,</mrow>
+<mrow>G(n)-2G\left[\frac{n}{2}\right]-3G\left[\frac{n}{3}\right]-5G\left[\frac{n}{5}\right]+\dots=n,</mrow>
+<mrow>D(n)-D\left[\frac{n}{2}\right]-D\left[\frac{n}{3}\right]-D\left[\frac{n}{5}\right]+\dots=\Phi(n),</mrow>
+</md>
+the sign depending on the number of prime factors of the denominator. He discussed (pp. 985<ndash/>7) Dirichlet's<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> results on the mean of <m>\tau(n)</m>, <m>\sigma(n)</m>, <m>\phi(n)</m>.
+</p>
+
+<p>
+A. Berger<!-- Original: footnote 51 --><fn xml:id="ch10-fn-51"><pubtitle>Nova Acta Soc. Sc. Upsal.</pubtitle>, (3), 11, 1883, No. 1 (1880). Extract by Catalan in <pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 551<ndash/>2. Cf. Gram.<xref ref="ch10-fn-64a" text="custom"><m>{}^{64a}</m></xref></fn> proved by use of gamma functions that the mean of the sum of the divisors <m>d</m> of <m>n</m> is <m>\pi^2n/6</m>, that of <m>\Sigma d/2^d</m> is 1, that of <m>\Sigma 1/d</m> is <m>\pi^2/6</m>.
+</p>
+
+<p>
+G. Cantor<!-- Original: footnote 51a --><fn xml:id="ch10-fn-51a"><pubtitle>Göttingen Nachr.</pubtitle>, 1880, 161; <pubtitle>Math. Ann.</pubtitle>, 16, 1880, 586.</fn> gave the second formula of Liouville<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref> and his<xref ref="ch10-fn-26" text="custom"><m>{}^{26}</m></xref> third.
+</p>
+
+<p>
+A. Piltz<!-- Original: footnote 52 --><fn xml:id="ch10-fn-52">Ueber das Gesetz, nach welchem die mittlere Darstellbarkeit der natürlichen Zahlen als Produkte einer gegebenen Anzahl Faktoren mit der Grösse der Zahlen wächst. Diss., Berlin, 1881.</fn> considered the number <m>T_k(n)</m> of sets of positive integral solutions of <m>u_1\dots u_k=n</m>, where differently arranged <m>u</m>'s give different sets. Thus <m>T_1(n)=1</m>, <m>T_2(n)=\tau(n)</m>. If <m>\sigma</m> is the real part of the complex number <m>s</m>, and <m>n^s</m> denotes <m>e^{s\log n}</m> for the real value of the logarithm, he proved that
+<md>
+<mrow>t_k(x; s)=\sum_{n=1}^{x}\frac{T_k(n)}{n^s}=x^{1-s}\sum_{m=0}^{k}b_m\log^mx+b+O(x^l)+O(x^l\log^{k-2}x),</mrow>
+</md>
+where <m>l=1-\sigma-1/k</m>, and the <m>b</m>'s are constants, <m>b_k=0</m> for <m>s\neq 1</m>; while <m>O(f)</m> is<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref> of the order of magnitude of <m>f</m>. Taking <m>s=0</m>, we obtain the number <m>\Sigma T_k(n)</m> of sets of positive integral solutions of <m>u_1\dots u_k\leqq x</m>.
+</p>
+
+<p>
+H. Ahlborn<!-- Original: footnote 53 --><fn xml:id="ch10-fn-53"><pubtitle>Progr.</pubtitle>, Hamburg, 1881.</fn> treated <xref ref="ch10-eq-11" text="custom">(11)</xref>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 54 --><fn xml:id="ch10-fn-54"><pubtitle>Mathesis</pubtitle>, 1, 1881, 99<ndash/>102. <pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 1, 1882, 240; 2, 1883, 239, 240. Also Cesàro,<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref> 113<ndash/>123, 133.</fn> noted that the mean of the difference between the number of odd and number of even divisors of any integer is <m>\log 2</m>; the limit for
+<!-- page 292 (PDF 310) -->
+<m>n=\infty</m> of <m>T(n)/(n\log n)</m> is 1; cf. <xref ref="ch10-eq-7" text="custom">(7)</xref>; the mean of <m>\Sigma(d+p)^{-1}</m> is <m>(1+1/2+\dots+1/p)/p</m>. As generalizations of Berger's<xref ref="ch10-fn-51" text="custom"><m>{}^{51}</m></xref> results, the mean of <m>\Sigma d/p^d</m> is <m>1/(p-1)</m>; the mean of the sum of the <m>r</m>th powers of the divisors of <m>n</m> is <m>n^r\zeta(r+1)</m> and that of the inverses of their <m>r</m>th powers is <m>\zeta(r+1)</m>, where
+<!-- Original: (12) -->
+<md xml:id="ch10-eq-12" number="yes">\zeta(s)=\sum_{n=1}^{\infty}1/n^s.</md>
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 55 --><fn xml:id="ch10-fn-55"><pubtitle>Messenger Math.</pubtitle>, 12, 1882<ndash/>3, 169<ndash/>170.</fn> proved the last formula of Catalan<xref ref="ch10-fn-42" text="custom"><m>{}^{42}</m></xref> and
+<md>
+<mrow>\sigma(n)-\sigma(n-4)-\sigma(n-8)+\sigma(n-20)+\sigma(n-28)-\dots</mrow>
+<mrow>\qquad =Q(n-1)+3Q(n-3)-6Q(n-6)-10Q(n-10)+\dots,</mrow>
+</md>
+where <m>Q(n)</m> is the number of partitions of <m>n</m> without repetitions, and <m>4, 8, 20, \dots</m> are the quadruples of the pentagonal numbers. He gave another formula of the latter type.
+</p>
+
+<p>
+R. Lipschitz,<!-- Original: footnote 56 --><fn xml:id="ch10-fn-56"><pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 327<ndash/>9.</fn> using his notations,<xref ref="ch10-fn-50" text="custom"><m>{}^{50}</m></xref> proved that
+<md>
+<mrow>T(n)-\Sigma T\left[\frac{n}{a}\right]+\Sigma T\left[\frac{n}{ab}\right]-\dots=n+\Sigma\left[\frac{n}{P}\right],</mrow>
+<mrow>G(n)-\Sigma aG\left[\frac{n}{a}\right]+\Sigma abG\left[\frac{n}{ab}\right]-\dots=n+\Sigma P\left[\frac{n}{P}\right],</mrow>
+<mrow>D(n)-\Sigma D\left[\frac{n}{a}\right]+\Sigma D\left[\frac{n}{ab}\right]-\dots=\Phi(n)+\Sigma\Phi\left[\frac{n}{P}\right],</mrow>
+</md>
+where <m>P</m> ranges over those numbers <m>\leqq n</m> which are composed exclusively of primes other than given primes <m>a, b, \dots</m>, each <m>\leqq n</m>.
+</p>
+
+<p>
+Ch. Hermite<!-- Original: footnote 57 --><fn xml:id="ch10-fn-57"><pubtitle>Acta Math.</pubtitle>, 2, 1883, 299<ndash/>300.</fn> proved <xref ref="ch10-eq-11" text="custom">(11)</xref> very simply.
+</p>
+
+<p>
+R. Lipschitz<!-- Original: footnote 58 --><fn xml:id="ch10-fn-58"><em>Ibid.</em>, 301<ndash/>4.</fn> considered the number <m>\tau_s(t)</m> of those divisors of <m>t</m> which are exact <m>s</m>th powers of integers and proved that
+<md>
+<mrow>\sum_{t=1}^{n}\tau_s(t)\amp =\sum_{j=1}^{p}\left[\frac{n}{j^s}\right]=\sum_{j=1}^{n}\left[\frac{n^{1/s}}{j^{1/s}}\right]</mrow>
+<mrow>\amp =-\mu\nu+\sum_{x=1}^{\mu}\left[\frac{n}{x^s}\right]+\sum_{y=1}^{\nu}\left[\frac{n^{1/s}}{y^{1/s}}\right]=-\mu^2+\sum_{x=1}^{\mu}\left[\frac{n}{x^s}\right]+\sum_{y=1}^{\mu}\left[\frac{n^{1/s}}{y^{1/s}}\right],</mrow>
+</md>
+where <m>p^s</m> is the largest <m>s</m>th power <m>\leqq n</m>, and <m>\nu=[n/\mu^s]</m>. The last expression, found by taking <m>\mu=[n^{(1+s)^{-1}}]</m>, gives a generalization of <xref ref="ch10-eq-11" text="custom">(11)</xref>.
+</p>
+
+<p>
+T. J. Stieltjes<!-- Original: footnote 59 --><fn xml:id="ch10-fn-59"><pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 764<ndash/>6.</fn> proved <xref ref="ch10-eq-7" text="custom">(7)</xref> by use of definite integrals.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 60 --><fn xml:id="ch10-fn-60"><em>Ibid.</em>, 1029.</fn> proved <xref ref="ch10-eq-7" text="custom">(7)</xref> arithmetically and <xref ref="ch10-eq-11" text="custom">(11)</xref>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 61 --><fn xml:id="ch10-fn-61"><pubtitle>Mém. Soc. Sc. Liège</pubtitle>, (2), 10, 1883, Mém. 6, pp. 26<ndash/>34.</fn> proved that, if <m>d</m> ranges over the divisors of <m>n</m>, and <m>\delta</m> over those of <m>x</m>,
+<!-- Original: (13) -->
+<md xml:id="ch10-eq-13" number="yes">\Sigma G(d)f\left(\frac{n}{d}\right)=\Sigma g(d)F\left(\frac{n}{d}\right), \qquad F(x)\equiv\Sigma f(\delta), \qquad G(x)\equiv\Sigma g(\delta).</md>
+Taking <m>g(x)=1</m>, <m>f(x)=x, \phi(x), 1/x</m>, we get the first two formulas of Liouville<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref>
+<!-- page 293 (PDF 311) -->
+and the fourth of Liouville.<xref ref="ch10-fn-26" text="custom"><m>{}^{26}</m></xref> Taking <m>g=x</m>, <m>f=\phi</m>, we get the third formula of Liouville.<xref ref="ch10-fn-26" text="custom"><m>{}^{26}</m></xref> For <m>g=1/x</m>, <m>f=\phi</m>, we get
+<md>
+<mrow>\Sigma d\phi(d)\sigma\left(\frac{n}{d}\right)=\Sigma d^2.</mrow>
+</md>
+For <m>g=\phi</m> or <m>x^r</m>, <m>f=x^s</m>, we get the first two of Liouville's<xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref> summation formulas. If <m>\pi(x)</m> is the product of the negatives of the prime factors <m>\neq 1</m> of <m>x</m>,
+<md>
+<mrow>\amp \Sigma\pi(d)\phi(d)\tau\left(\frac{n}{d}\right)\frac{1}{d^2}=\frac{\sigma(n)}{n}, \amp \amp \Sigma\pi\left(\frac{n}{d}\right)\phi\left(\frac{n}{d}\right)\sigma(d)d^2=n\Sigma d^2,</mrow>
+<mrow>\amp \Sigma\pi(d)\phi(d)\sigma\left(\frac{n}{d}\right)\frac{1}{d}=\tau(n), \amp \amp \Sigma\pi(d)\phi(d)\frac{1}{d^3}=\frac{1}{n^2}\Sigma d\phi(d).</mrow>
+</md>
+Further specializations of <xref ref="ch10-eq-13" text="custom">(13)</xref> and of the generalization (p. 47)
+<md>
+<mrow>\Sigma G(d)f\left(\frac{n}{d}\right)=\Sigma F(d)g\left(\frac{n}{d}\right), \qquad F(x)\equiv\Sigma\psi(\delta)f\left(\frac{x}{\delta}\right), \qquad G(x)\equiv\Sigma\psi(\delta)g\left(\frac{x}{\delta}\right),</mrow>
+</md>
+led Cesàro (pp. 36<ndash/>59) to various formulas of Liouville<xref ref="ch10-fn-25" text="custom"><m>{}^{25-}</m></xref><xref ref="ch10-fn-27" text="custom"><m>{}^{27}</m></xref> and many similar ones. It is shown (p. 64) that
+<md>
+<mrow>\sum_{n=1}^{\infty}\frac{F(n)}{n^m}=\zeta(m)\sum_{n=1}^{\infty}\frac{f(n)}{n^m},</mrow>
+</md>
+for <m>\zeta</m> and <m>F</m> as in <xref ref="ch10-eq-12" text="custom">(12)</xref>, <xref ref="ch10-eq-13" text="custom">(13)</xref>. For <m>f(n)=\phi(n)</m>, we have the result quoted under Cesàro<m>{}^{57}</m><!-- XREF: footnote 57 of Chapter V (ch5) --> in <xref ref="ch5" text="custom">Ch. V</xref>. For <m>f(n)=1</m> and <m>n^k</m>, <m>m-k\gt 1</m>,
+<md>
+<mrow>\sum_{n=1}^{\infty}\frac{\tau(n)}{n^m}=\zeta^2(m), \qquad \sum_{n}\frac{\sigma_k(n)}{n^m}=\zeta(m)\zeta(m-k).</mrow>
+</md>
+If <m>(n, j)</m> is the g. c. d. of <m>n</m>, <m>j</m>, then (pp. 77<ndash/>86)
+<md>
+<mrow>\amp \sum_{j=1}^{n}\frac{n}{(n, j)}=2\Sigma\sigma(d)-1, \amp \amp n\tau(n)=\Sigma\sigma(n, j), \qquad \sigma(n)=\Sigma\tau(n, j),</mrow>
+<mrow>\amp \sum_{j=1}^{n}\sigma_k(n, j)=n\sigma_{k-1}(n), \amp \amp \Sigma j\sigma(n, j)=\frac{n}{2}\{n\tau(n)+\sigma(n)\}.</mrow>
+</md>
+If in the second formula of Liouville<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref> we take <m>m=1, \dots, n</m> and add, we get
+<md>
+<mrow>\sum_{j=1}^{n}\phi(j)T\left[\frac{n}{j}\right]=\sum_{j=1}^{n}\sigma(j).</mrow>
+</md>
+Similarly (pp. 97<ndash/>112) we may derive a relation in <m>[x]</m> from any given relation involving all the divisors of <m>x</m>, or any set of numbers defined by <m>x</m>, such as the numbers <m>a, b, \dots</m> for which <m>x-a^2, x-b^2, \dots</m> are all squares. Formula <xref ref="ch10-eq-7" text="custom">(7)</xref> is proved (pp. 124<ndash/>8). It is shown (pp. 135<ndash/>143) that the mean of the sum of the inverses of divisors of <m>n</m> which are multiples of <m>k</m> is <m>\pi^2/(6k^2)</m>; the excess of the number of divisors <m>4\mu+1</m> over the number of divisors <m>4\mu+3</m> is in mean <m>\pi/4</m>, and that for <m>4\mu+2</m> and <m>4\mu</m> is <m>\frac{1}{2}\log 2</m>; the mean of the sum of the inverses of the odd divisors of any integer is <m>\pi^2/8</m>; the mean is found of various functions of the divisors. The mean (p. 172) of the number of divisors of an integer which are <m>m</m>th powers is <m>\zeta(m)</m>, and hence is <m>\pi^2/6</m> if
+<!-- The page references (p. 47, pp. 36-59, p. 64, pp. 77-86, ...) in this account are to Cesàro's memoir, not to this book. -->
+<!-- page 294 (PDF 312) -->
+<m>m=2</m>. The mean (pp. 216<ndash/>9) of the number of divisors of the form <m>\alpha\mu+r</m> of <m>n</m> is, for <m>r\gt 0</m>,
+<md>
+<mrow>\frac{1}{r}+\frac{1}{\alpha}\left\{\log n/\alpha+2C-\int_0^1\frac{1-x^{r/\alpha}}{1-x}dx\right\}</mrow>
+</md>
+(cf. pp. 341<ndash/>2 and, for <m>\alpha=4, 6</m>, pp. 136<ndash/>8), while several proofs (also, p. 134) are given of the known result that the number of divisors of <m>n</m> which are multiples of <m>\alpha</m> is in mean
+<md>
+<mrow>\frac{1}{\alpha}(\log n/\alpha+2C).</mrow>
+</md>
+</p>
+
+<p>
+If (pp. 291<ndash/>2) <m>\alpha</m> ranges over the integers for which <m>[2n/d]</m> is odd, the number (sum) of the <m>\alpha</m>'s is the excess of the number (sum) of the divisors of <m>n+1, n+2, \dots, 2n</m> over that of <m>1, \dots, n</m>; the means are <m>n\log 4</m> and <m>\pi^2n^2/6</m>. If (pp. 294<ndash/>9) <m>k</m> ranges over the integers for which <m>[n/k]</m> is odd, the number of the <m>k</m>'s is the excess of the number of odd divisors of <m>1, \dots, n</m> over the number of their even divisors, and the sum of the <m>k</m>'s is the sum of the odd divisors of <m>1, \dots, n</m>; also
+<md>
+<mrow>\Sigma\phi(k)=q^2, \qquad q=\left[\frac{n+1}{2}\right].</mrow>
+</md>
+</p>
+
+<p>
+Several asymptotic evaluations by Cesàro are erroneous. For instance, for the functions <m>\lambda(n)</m> and <m>\mu(n)</m>, defined by Liouville<xref ref="ch10-fn-26" text="custom"><m>{}^{26}</m></xref> and Mertens,<xref ref="ch10-fn-37" text="custom"><m>{}^{37}</m></xref> Cesàro (p. 307, p. 157) gave as the mean values <m>6/\pi^2</m> and <m>36/\pi^4</m>, whereas each is zero.<!-- Original: footnote 62 --><fn xml:id="ch10-fn-62">H. v. Mangoldt, <pubtitle>Sitzungsber. Ak. Wiss. Berlin</pubtitle>, 1897, 849, 852; E. Landau, <pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle>, 112, IIa, 1903, 537.</fn>
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 63 --><fn xml:id="ch10-fn-63"><pubtitle>Quar. Jour. Math.</pubtitle>, 19, 1883, 216<ndash/>223.</fn> considered the sum <m>\Delta(n)</m> of the odd divisors of <m>n</m>. If <m>n=2^rm</m> (<m>m</m> odd), <m>\Delta(n)=\sigma(m)</m>. The following theorems were proved by use of series for elliptic functions:
+<md>
+<mrow>\Delta(1)\Delta(2n-1)+\Delta(3)\Delta(2n-3)+\Delta(5)\Delta(2n-5)+\dots+\Delta(2n-1)\Delta(1)</mrow>
+</md>
+equals the sum of the cubes of those divisors of <m>n</m> whose complementary divisors are odd. The sum of the cubes of all divisors of <m>2n+1</m> is
+<md>
+<mrow>\Delta(2n+1)+12\{\Delta(1)\Delta(2n)+\Delta(2)\Delta(2n-1)+\dots+\Delta(2n)\Delta(1)\}.</mrow>
+</md>
+If <m>A</m>, <m>B</m>, <m>C</m> are the sums of the cubes of those divisors of <m>2n</m> which are respectively even, odd, with odd complementary divisor,
+<md>
+<mrow>2\Delta(2n)+24\{\Delta(2)\Delta(2n-2)+\Delta(4)\Delta(2n-4)+\dots+\Delta(2n-2)\Delta(2)\}</mrow>
+<mrow>\qquad =\frac{1}{3}(2A-2B-C)=\frac{1}{7}(3\cdot 2^{3r}-10)B</mrow>
+</md>
+if <m>2n=2^rm</m> (<m>m</m> odd). Halphen's formula<xref ref="ch10-fn-40" text="custom"><m>{}^{40}</m></xref> is stated on p. 220. Next,
+<md>
+<mrow>n\sigma(2n+1)+(n-5)\sigma(2n-1)+(n-15)\sigma(2n-5)</mrow>
+<mrow>\qquad +(n-30)\sigma(2n-11)+\dots=0,</mrow>
+</md>
+<!-- page 295 (PDF 313) -->
+in which the differences between the arguments of <m>\sigma</m> in the successive terms are <m>2, 4, 6, 8, \dots</m>, and those between the coefficients are <m>5, 10, 15, \dots</m>, while <m>\sigma(0)=0</m>. Finally, there is a similar recursion formula for <m>\Delta(n)</m>.
+<!-- The page references in the accounts of Cesàro and Glaisher here (pp. 216-9, p. 220, ...) are to their papers, not to this book. -->
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 64 --><fn xml:id="ch10-fn-64"><pubtitle>Proc. London Math. Soc.</pubtitle>, 15, 1883<ndash/>4, 104<ndash/>122.</fn> proved his<xref ref="ch10-fn-43" text="custom"><m>{}^{43}</m></xref> recursion formula for <m>\theta(n)</m>, gave a more complicated one and the following for <m>\sigma(n)</m>:
+<md>
+<mrow>\sigma(n)-2\{\sigma(n-1)+\sigma(n-2)\}+3\{\sigma(n-3)+\sigma(n-4)+\sigma(n-5)\}-\dots</mrow>
+<mrow>\qquad +(-1)^{r-1}r\{\dots+\sigma(1)\}=(-1)^s(s^3-s)/6,</mrow>
+</md>
+where <m>s=r</m> unless <m>r\sigma(1)</m> is the last term of a group, in which case, <m>s=r+1</m>. He proved Jacobi's<xref ref="ch10-fn-11" text="custom"><m>{}^{11}</m></xref> statement and concluded from the same proof that <m>E(n)=\Pi E(n_i)</m> if <m>n=\Pi n_i</m>, the <m>n</m>'s being relatively prime. It is evident that <m>E(p^r)=r+1</m> if <m>p</m> is a prime <m>4m+1</m>, while <m>E(p^r)=1</m> or 0 if <m>p</m> is a prime <m>4m+3</m>, according as <m>r</m> is even or odd. Also <m>E(2^r)=1</m>. Hence we can at once evaluate <m>E(n)</m>. He gave a table of the values of <m>E(n)</m>, <m>n=1, \dots, 1000</m>. By use of elliptic functions he found the recursion formulæ
+<md>
+<mrow>E(n)-2E(n-4)+2E(n-16)-2E(n-36)+\dots=0\text{ or }(-1)^{(\sqrt{n}-1)/2}\sqrt{n},</mrow>
+</md>
+for <m>n</m> odd, according as <m>n</m> is not or is a square; for any <m>n</m>.
+<md>
+<mrow>E(n)-E(n-1)-E(n-3)+E(n-6)+E(n-10)-\dots</mrow>
+<mrow>\qquad =0\text{ or }(-1)^n\{(-1)^{(t-1)/2}t-1\}/4, \qquad t\equiv\sqrt{8n+1},</mrow>
+</md>
+according as <m>n</m> is not or is a triangular number <m>1, 3, 6, 10, \dots</m>. He gave recursion formulæ for
+<md>
+<mrow>S(2n)\amp =E(2)+E(4)+\dots+E(2n),</mrow>
+<mrow>S(2n-1)\amp =E(1)+E(3)+\dots+E(2n-1).</mrow>
+</md>
+The functions <m>E</m>, <m>S</m>, <m>\theta</m>, <m>\sigma</m> are expressed as determinants.
+</p>
+
+<p>
+J. P. Gram<!-- Original: footnote 64a --><fn xml:id="ch10-fn-64a"><pubtitle>Det K. Danske Vidensk. Selskabs Skrifter</pubtitle>, (6), 2 1881<ndash/>6 (1884), 215<ndash/>220 296.</fn><!-- As printed: no commas after "2" and "215-220" in the footnote. --> deduced results of Berger<xref ref="ch10-fn-51" text="custom"><m>{}^{51}</m></xref> and Cesàro.<xref ref="ch10-fn-54" text="custom"><m>{}^{54}</m></xref>
+</p>
+
+<p>
+Ch. Hermite<!-- Original: footnote 65 --><fn xml:id="ch10-fn-65"><pubtitle>Amer. Jour. Math.</pubtitle>, 6, 1884, 173<ndash/>4.</fn> expressed <m>\sigma(1)+\sigma(3)+\dots+\sigma(2n-1)</m>, <m>\sigma(3)+\sigma(7)+\dots+\sigma(4n-1)</m> and <m>\sigma(1)+\sigma(5)+\dots+\sigma(4n+1)</m> as sums of functions
+<md>
+<mrow>E_2(x)=\{[x]^2+[x]\}/2.</mrow>
+</md>
+</p>
+
+<p>
+Chr. Zeller<!-- Original: footnote 66 --><fn xml:id="ch10-fn-66"><pubtitle>Acta Math.</pubtitle>, 4, 1884, 415<ndash/>6.</fn> gave the final formula of Catalan.<xref ref="ch10-fn-42" text="custom"><m>{}^{42}</m></xref>
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 67 --><fn xml:id="ch10-fn-67"><pubtitle>Proc. Cambr. Phil. Soc.</pubtitle>, 5, 1884, 108<ndash/>120.</fn> noted that, if in Halphen's<xref ref="ch10-fn-40" text="custom"><m>{}^{40}</m></xref> formula, <m>n</m> is a triangular number, <m>\sigma(n-n)</m> is to be given the value <m>n/3</m>; if, however, we suppress the undefined term <m>\sigma(0)</m>, the formula is
+<md>
+<mrow>\sigma(n)-3\sigma(n-1)+5\sigma(n-3)-\dots=0\text{ or }(-1)^{r-1}(1^2+2^2+\dots+r^2),</mrow>
+</md>
+according as <m>n</m> is not a triangular number or is the triangular number <m>r(r+1)/2</m>. He reproduced two of his<xref ref="ch10-fn-63" text="custom"><m>{}^{63,}</m></xref><xref ref="ch10-fn-64" text="custom"><m>{}^{64,}</m></xref><xref ref="ch10-fn-76" text="custom"><m>{}^{76}</m></xref> own recursion formulas for <m>\sigma(n)</m> (with <m>\psi</m> for <m>\sigma</m> in two) and added
+<md>
+<mrow>\sigma(n)-\{\sigma(n-2)+\sigma(n-3)+\sigma(n-4)\}+\{\sigma(n-7)+\sigma(n-8)+\sigma(n-9)</mrow>
+<mrow>\qquad +\sigma(n-10)+\sigma(n-11)\}-\{\sigma(n-15)+\dots\}+\dots=A-B,</mrow>
+</md>
+<!-- page 296 (PDF 314) -->
+where <m>A</m> and <m>B</m> denote the number of positive and negative terms respectively, not counting <m>\sigma(0)=n</m> as a term;
+<md>
+<mrow>\amp n\sigma(n)+2\{(n-2)\sigma(n-2)+(n-4)\sigma(n-4)\}</mrow>
+<mrow>\amp \quad +3\{(n-6)\sigma(n-6)+(n-8)\sigma(n-8)+(n-10)\sigma(n-10)\}+\dots</mrow>
+<mrow>\amp =\sigma(n)+(1^2+3^2)\{\sigma(n-2)+\sigma(n-4)\}</mrow>
+<mrow>\amp \quad +(1^2+3^2+5^2)\{\sigma(n-6)+\sigma(n-8)+\sigma(n-10)\}+\dots \qquad (n\text{ odd}).</mrow>
+</md>
+He reproduced his<xref ref="ch10-fn-64" text="custom"><m>{}^{64}</m></xref> formulas for <m>\theta(n)</m> and <m>E(n)</m>. He announced (<em>ibid.</em>, p. 86) the completion of tables of the values of <m>\phi(n)</m>, <m>\tau(n)</m>, <m>\sigma(n)</m> up to <m>n=3000</m>, and inverse tables.
+</p>
+
+<p>
+Möbius<!-- Original: footnote 68 --><fn xml:id="ch10-fn-68"><pubtitle>Jour. für Math.</pubtitle>, 9, 1832, 105<ndash/>123; <pubtitle>Werke</pubtitle>, 4, 591.</fn> obtained certain results on the reversion of series which were combined by J. W. L. Glaisher<!-- Original: footnote 69 --><fn xml:id="ch10-fn-69"><pubtitle>London, Ed. Dublin Phil. Mag.</pubtitle>, (5), 18, 1884, 518<ndash/>540.</fn> into the general theorem: Let <m>a, b, \dots</m> be distinct primes; in terms of the undefined quantities <m>e_a, e_b, \dots</m>, let <m>e_n=e_a^{\alpha}e_b^{\beta}\dots</m> if <m>n=a^{\alpha}b^{\beta}\dots</m>, and let <m>e_1=1</m>. Then, if
+<md>
+<mrow>F(x)=\Sigma e_nf(x^n),</mrow>
+</md>
+where <m>n</m> ranges over all products of powers of <m>a, b, \dots</m>, we have
+<md>
+<mrow>f(x)=\Sigma(-1)^re_{\nu}F(x^{\nu}),</mrow>
+</md>
+where <m>\nu</m> ranges over the numbers without square factors and divisible by no prime other than <m>a, b, \dots</m>, while <m>r</m> is the number of the prime factors of <m>\nu</m>. Taking
+<md>
+<mrow>e_n=n^r, \qquad f(x)=\frac{x}{1-x},</mrow>
+</md>
+Glaisher obtained the formula of H. J. S. Smith<xref ref="ch10-fn-38" text="custom"><m>{}^{38}</m></xref> and
+<md>
+<mrow>\sigma_r(n)-\Sigma a^r\sigma_r\left(\frac{n}{a}\right)+\Sigma a^rb^r\sigma_r\left(\frac{n}{ab}\right)-\dots=1.</mrow>
+</md>
+Using the same <m>f</m>, but taking <m>e_2=0</m>, <m>e_p=p^r</m>, when <m>p</m> is an odd prime, he proved that, if <m>\Delta_r(n)</m> is the sum of the <m>r</m>th powers of the odd divisors of <m>n</m>,
+<md>
+<mrow>\Delta_r(n)-\Sigma\Delta_r\left(\frac{n}{a}\right)+\Sigma\Delta_r\left(\frac{n}{ab}\right)-\dots=0\text{ or }n^r,</mrow>
+</md>
+according as <m>n</m> is even or odd. In the latter case, it reduces to Smith's.
+</p>
+
+<p>
+If <m>\Delta'_r(n)</m> is the sum of the <m>r</m>th powers of those divisors of <m>n</m> whose complementary divisors are odd, while <m>E_r(n)</m> [or <m>E'_r(n)</m>] is the excess of the sum of the <m>r</m>th powers of those divisors of <m>n</m> which [whose complementary divisors] are of the form <m>4m+1</m> over the sum of the <m>r</m>th powers of those divisors which [whose complementary divisors] are of the form <m>4m+3</m>,
+<md>
+<mrow>\Delta'_r(n)-\Sigma a^r\Delta'_r\left(\frac{n}{a}\right)+\Sigma a^rb^r\Delta'_r\left(\frac{n}{ab}\right)-\dots=\nu=\tfrac{1}{2}\{1-(-1)^n\},</mrow>
+<mrow>\Delta'_r(n)-\Sigma\Delta'_r\left(\frac{n}{A}\right)+\Sigma\Delta'_r\left(\frac{n}{AB}\right)-\dots=n^r,</mrow>
+<!-- page 297 (PDF 315) -->
+<mrow>E_r(n)-\Sigma(-1)^{(A-1)/2}A^rE_r\left(\frac{n}{A}\right)+\Sigma(-1)^{(AB-1)/2}A^rB^rE_r\left(\frac{n}{AB}\right)-\dots=1,</mrow>
+<mrow>E_r(n)-\Sigma E_r\left(\frac{n}{a}\right)+\Sigma E_r\left(\frac{n}{ab}\right)-\dots=(-1)^{(n-1)/2}n^r\nu,</mrow>
+<mrow>E'_r(n)-\Sigma a^rE'_r\left(\frac{n}{a}\right)+\Sigma a^rb^rE'_r\left(\frac{n}{ab}\right)-\dots=(-1)^{(n-1)/2}\nu,</mrow>
+<mrow>E'_r(n)-\Sigma(-1)^{(A-1)/2}E'_r\left(\frac{n}{A}\right)+\Sigma(-1)^{(AB-1)/2}E'_r\left(\frac{n}{AB}\right)-\dots=n^r,</mrow>
+</md>
+where <m>A, B, \dots</m> are the odd prime factors of <m>n</m>. Note that <m>\nu=0</m> or 1 according as <m>n</m> is even or odd. By means of these equations, each of the five functions <m>\sigma_r(n), \dots, E'_r(n)</m> is expressed in two or more ways as a determinant of order <m>n</m>.
+</p>
+
+<p>
+Ch. Hermite<!-- Original: footnote 70 --><fn xml:id="ch10-fn-70"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 29, 1884, 340<ndash/>3; <pubtitle>Acta Math.</pubtitle>, 5, 1884<ndash/>5, 315<ndash/>9.</fn> quoted five formulas obtained by L. Kronecker<!-- Original: footnote 71 --><fn xml:id="ch10-fn-71"><pubtitle>Jour. für Math.</pubtitle>, 57, 1860, bottom p. 252 and top p. 253.</fn> from the expansions of elliptic functions and involving as coefficients the functions <m>\Phi(n)=\sigma(n)</m>, the sum <m>X(n)</m> of the odd divisors of <m>n</m>, the excess <m>\Psi(n)</m> of the sum of the divisors <m>\gt\sqrt{n}</m> of <m>n</m> over the sum of those <m>\lt\sqrt{n}</m>, the excess <m>\Phi'(n)</m> of the sum of the divisors of the form <m>8k\pm 1</m> of <m>n</m> over the sum of the divisors of the form <m>8k\pm 3</m>, and the excess <m>\Psi'(n)</m> of the sum of the divisors <m>8k\pm 1</m> exceeding <m>\sqrt{n}</m> and the divisors<!-- The word space after "the" is very thin on the page. --> <m>8k\pm 3</m> less than <m>\sqrt{n}</m> over the sum of the divisors <m>8k\pm 1</m> less than <m>\sqrt{n}</m> and the divisors <m>8k\pm 3</m> exceeding <m>\sqrt{n}</m>. Hermite found the expansions into series of the right-hand members of the five formulas, employing the notations
+<md>
+<mrow>\amp E_1(x)=[x+\tfrac{1}{2}]-[x], \amp \amp E_2(x)=[x][x+1]/2,</mrow>
+<mrow>\amp a=1, 3, 5, \dots; \amp \amp b=2, 4, 6, \dots; \qquad c=1, 2, 3, \dots,</mrow>
+</md>
+and <m>A</m> for a number of type <m>a</m>, etc. He obtained
+<md>
+<mrow>X(1)+X(3)+\dots+X(A)=\Sigma E_2\left(\frac{A+a}{2a}\right),</mrow>
+<mrow>\sigma(1)+\sigma(2)+\dots+\sigma(C)=\Sigma E_2(C/c),</mrow>
+<mrow>\Psi(1)+\Psi(2)+\dots+\Psi(C)=\Sigma E_2\left(\frac{C-c^2}{c}\right),</mrow>
+<mrow>X(2)+X(4)+\dots+X(B)=\tfrac{1}{3}\Sigma\left\{a\left[\frac{B}{2a}\right]+bE_1\left[\frac{B}{2b}\right]\right\},</mrow>
+<mrow>\Phi'(1)+\Phi'(3)+\dots+\Phi'(A)=\Sigma(-1)^{(a^2-1)/8}a\left[\frac{A+a}{2a}\right],</mrow>
+<mrow>\Psi'(1)+\Psi'(3)+\dots+\Psi'(A)=\Sigma(-1)^{(a^2+7)/8}a\left\{\left[\frac{A+2a-a^2}{2a}\right]\right.</mrow>
+<mrow>\qquad \left.+\left[\frac{A-a^2}{2a}\right]-\left[\frac{A+a}{2a}\right]\right\}.</mrow>
+</md>
+<!-- page 298 (PDF 316) -->
+The first three had been found and proved purely arithmetically by Lipschitz and communicated to Hermite.
+</p>
+
+<p>
+Hermite proved <xref ref="ch10-eq-11" text="custom">(11)</xref> by use of series. Also,
+<md>
+<mrow>\sum_{a=1}^{n}F(a)=\sum_{a=1}^{n}\left[\frac{n}{a}\right]f(a), \qquad F(n)\equiv\Sigma f(d),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m>. When <m>f(d)=1</m>, <m>F(n)</m> becomes <m>\tau(n)</m> and the formula becomes the first one by Dirichlet.<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref>
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 72 --><fn xml:id="ch10-fn-72"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 89, II, 1884, 47<ndash/>73, 76<ndash/>79.</fn> considered the sum <m>\rho_{k,t}(n)</m> of the <m>k</m>th powers of those divisors <m>d_t</m> of <m>n</m> whose complementary divisors are exact <m>t</m>th powers, as well as Jordan's function <m>J_k(n)</m> [see <xref ref="ch5" text="custom">Ch. V</xref>]. By means of the <m>\zeta</m>-function, <xref ref="ch10-eq-12" text="custom">(12)</xref>, he proved that
+<md>
+<mrow>\sum_{m,n}\sigma_k(m)\rho_{0,2}(n)=\sum_{d}\rho_{0,2t}(d)\rho_{k,t}\left(\frac{r}{d}\right),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>r</m>, and <m>m</m>, <m>n</m> over all pairs of integers for which <m>mn^t=r</m>;
+<md>
+<mrow>\Sigma J_{tk}(n)\rho_{\nu,t}(m)=r^k\rho_{\nu-k,t}(r), \qquad \Sigma\sigma_{\nu-k}(m)\tau(n)m^k=\Sigma\rho_{k,t}(d)\rho_{\nu,t}\left(\frac{r}{d}\right),</mrow>
+</md>
+the latter for <m>t=1</m> being Liouville's<xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref> seventh formula for <m>\nu=0</m>;
+<md>
+<mrow>\Sigma d^{\nu}\rho_{k,t}\left(\frac{r}{d}\right)=\Sigma d^k\rho_{\nu,t}\left(\frac{r}{d}\right), \qquad \Sigma J_{\nu}(d)d^k\rho_{k,t}\left(\frac{r}{d}\right)=\rho_{k+\nu,t}(r),</mrow>
+</md>
+the latter for <m>t=\nu=1</m>, <m>k=0</m>, being the second formula of Liouville<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref>, while for <m>t=1</m> it is the final formula by Cesàro<m>{}^{210}</m><!-- XREF: footnote 210 of Chapter V (ch5) --> of <xref ref="ch5" text="custom">Ch. V</xref>;
+<md>
+<mrow>\Sigma\lambda(d)d^k\rho_{k,2t}\left(\frac{r}{d}\right)=\Sigma\lambda(d)\rho_{k,t}(d)\rho_{k,t}\left(\frac{r}{d}\right)=0\text{ or }\rho_{2k,t}(\sqrt{r}),</mrow>
+</md>
+according as <m>r</m> is not or is a square;
+<md>
+<mrow>\amp \Sigma\lambda(n)\rho_{k,t}(m)=\rho_{k,2t}(r), \amp \amp \Sigma\lambda(d)\tau(d^2)=\lambda(r)\tau(r),</mrow>
+<mrow>\amp \Sigma\tau^2(d)J_k\left(\frac{r}{d}\right)=r^k\Sigma\frac{\tau(d^2)}{d^k}, \amp \amp \Sigma d^k\tau(d^2)\sigma_k\left(\frac{r}{d}\right)=\Sigma d^k\tau^2(d),</mrow>
+<mrow>\amp \sum_{x=1}^{n}\left[\frac{n}{x}\right]\tau(x^2)=\sum_{r=1}^{n}\tau^2(r), \amp \amp \sum_{x=1}^{n}\left[\frac{n}{x}\right]\lambda(x)\sigma_k(x)=\sum_{r=1}^{n}\rho_{k,2}(r).</mrow>
+</md>
+By changing the sign of the first subscript of <m>\rho</m>, we obtain formulas for the sum <m>P_{k,t}(n)=n^k\rho_{-k,t}(n)</m> of the <m>k</m>th powers of those divisors of <m>n</m> which are <m>t</m>th powers. By taking the second subscript of <m>\rho</m> to be unity, we get formulas for <m>\sigma_k(n)</m>. There are given many formulas involving also the number <m>f_a(n)</m> of solutions of <m>n_1n_2\dots n_a=n</m>, and the number <m>\omega(n)</m> of ways <m>n</m> can be expressed as a product of two relatively prime factors. Two special cases [(107),(128)] of these are the first formula of Liouville<xref ref="ch10-fn-26" text="custom"><m>{}^{26}</m></xref> and the ninth summation formula of Liouville,<xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref> a fact not observed by Gegenbauer. He proved that, if <m>p\leqq n</m>,
+<md>
+<mrow>\sum_{x=p+1}^{n}B(x)=-\sum_{x=A+1}^{B}C(x)+Bn-Ap,</mrow>
+</md>
+<!-- page 299 (PDF 317) -->
+where
+<md>
+<mrow>B(x)=\left[\sqrt[\tau]{\frac{bx^{\sigma}+\beta}{\alpha}}-\rho\right], \qquad C(x)=\left[\sqrt[\sigma]{\frac{\alpha(x^{\tau}+\rho)-\beta}{b}}\right],</mrow>
+</md>
+and <m>B=B(n)</m>, <m>A=B(p+1)</m>; also that
+<md>
+<mrow>\sum_{x=p+1}^{n}D(x)=\sum_{x=D+1}^{E}F(x)+Dn-Ep,</mrow>
+</md>
+where
+<md>
+<mrow>D(x)=\left[\sqrt[\tau]{\frac{\alpha}{bx^{\sigma}+\beta}}-\rho\right], \qquad F(x)=\left[\sqrt[\sigma]{\frac{\alpha}{b(x^{\tau}+\rho)}-\frac{\beta}{b}}\right],</mrow>
+</md>
+and <m>D=D(n)</m>, <m>E=D(p+1)</m>. It is stated that special cases of these two formulas (here reported with greater compactness) were given by Dirichlet, Zeller, Berger and Cesàro. In the second, take <m>\tau=1</m>, <m>\rho=0</m>, and choose the integers <m>\alpha</m>, <m>\beta</m>, <m>b</m>, <m>n</m> so that
+<md>
+<mrow>bn^{\sigma}+\beta\gt\alpha\gt b(n-1)^{\sigma}+\beta,</mrow>
+</md>
+whence <m>D=0</m>. If <m>\chi_r</m> is the number of divisors of <m>r</m> which are of the form <m>bx^{\sigma}+\beta</m>, we get
+<md>
+<mrow>\sum_{r=1}^{\alpha}\chi_r=\sum_{x=1}^{p}\left[\frac{\alpha}{bx^{\sigma}+\beta}\right]+\sum_{x=1}^{E}\left[\sqrt[\sigma]{\frac{\alpha}{bx}-\frac{\beta}{b}}\right]-Ep, \qquad E=\left[\frac{\alpha}{b(p+1)^{\sigma}+\beta}\right].</mrow>
+</md><!-- The letter written alpha in these formulas of Gegenbauer has the shape of the alpha of "integers alpha, beta, b, n" (zoomed at 500 dpi), unlike the Latin b beside it. -->
+Change <m>n</m> to <m>n+1</m> and set <m>\beta=0</m>, <m>b=\sigma=1</m>, whence <m>\alpha=n</m> [also set <m>p=[\sqrt{n}]</m>]; we get Meissel's<xref ref="ch10-fn-22" text="custom"><m>{}^{22}</m></xref> formula <xref ref="ch10-eq-11" text="custom">(11)</xref>. Other specializations give the last one of the formulas by Lipschitz,<xref ref="ch10-fn-58" text="custom"><m>{}^{58}</m></xref> and
+<md>
+<mrow>\sum_{r=1}^{n}k(r)=\sum_{x=1}^{\nu}\left[\frac{2n}{2x+1}\right]+\sum_{x=1}^{\nu}\left[\frac{n}{x}-\frac{1}{2}\right]-\nu^2+t,</mrow>
+</md>
+where <m>\nu=[\sqrt{n}]</m>, <m>k(r)</m> is the number of odd divisors of <m>r</m>, while <m>t=0</m> or 1 according as <m>[n/\nu-\frac{1}{2}]\gt\nu-1</m> or <m>=\nu-1</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 73 --><fn xml:id="ch10-fn-73"><pubtitle>Sitzungsber. Ak. Wien</pubtitle> (Math.), 90, II, 1884, 395<ndash/>459. The functions used are not defined in the paper. For his <m>\psi_h</m>, <m>\psi</m>, <m>\omega</m>, we write <m>\sigma_h</m>, <m>\tau</m>, <m>\theta</m>, where <m>\theta</m> is the notation of Liouville.<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref></fn> proved by use of <m>\zeta</m>-functions many formulas involving his<xref ref="ch10-fn-72" text="custom"><m>{}^{72}</m></xref> functions <m>\rho</m>, <m>f</m> and divisors <m>d_t</m>. Among the simplest formulas, special cases of the more general ones, are
+<md>
+<mrow>\Sigma\sigma_k(d)d^{\lambda}=\Sigma\sigma_{k+\lambda}\left(\frac{r}{d}\right)d^{\lambda}=\Sigma\sigma^{\lambda}\left(\frac{r}{d}\right)d^{k+\lambda}, \qquad \Sigma\mu^2(d_4)=\Sigma\lambda(h),</mrow>
+<mrow>\Sigma\theta(h)\mu^2(d_2)=\Sigma\mu^2(h), \qquad \Sigma\tau(h^2)\mu^2(d_2)=\Sigma\theta(h), \qquad \Sigma\mu^2(d)\tau\left(\frac{r}{d}\right)=\tau(r^2),</mrow>
+<mrow>\Sigma\tau(d_2)\mu(h)=\theta(r), \qquad \Sigma\mu^2(d)J_k\left(\frac{r}{d}\right)=\Sigma d_2^{\,k}\mu(h),</mrow>
+</md>
+summed for <m>d</m>, <m>d_2</m>, <m>d_4</m>, where <m>h=\sqrt{r/d_2}</m>. Other special cases are the fourth and sixth formulas of Liouville,<xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref> the first, third and last of Liouville.<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref> Beginning with p. 414, the formulas involve also
+<md>
+<mrow>\omega_k(n)=n^k\prod_{i=1}^{r}(1+1/p_i^{\,k}), \qquad n=\prod_{i=1}^{r}p_i^{\,\nu_i}.</mrow>
+</md><!-- "p. 414" is a page of Gegenbauer's paper, not of this book. -->
+<!-- page 300 (PDF 318) -->
+Beginning with p. 425 and p. 430 there enter the two functions
+<md>
+<mrow>n^{\mu}\prod_{i=1}^{r}\left(\frac{\Delta}{p_i}\right)^{\nu_i-1}\left\{\left(\frac{\Delta}{p_i}\right)\mp p_i^{\,k-\mu}\right\},</mrow>
+</md>
+in which <m>(\Delta/p)</m> is Legendre's symbol, with the value 1 or <m>-1</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 74 --><fn xml:id="ch10-fn-74"><pubtitle>Messenger Math.</pubtitle>, 14, 1884<ndash/>5, 102<ndash/>8.</fn> investigated the excess <m>\zeta_r(n)</m> of the sum of the <m>r</m>th powers of the odd divisors of <m>n</m> over the sum of the <m>r</m>th powers of the even divisors, the sum <m>\Delta'_r(n)</m> of the <m>r</m>th powers of those divisors of <m>n</m> whose complementary divisors are odd, wrote <m>\zeta</m> for <m>\zeta_1</m>, and <m>\Delta'</m> for <m>\Delta'_1</m>, and proved
+<md>
+<mrow>\amp \Delta'_3(n)=n\Delta'(n)+4\Delta'(1)\Delta'(n-1)+4\Delta'(2)\Delta'(n-2)+\dots+4\Delta'(n-1)\Delta'(1),</mrow>
+<mrow>\amp \zeta_3(n)=(2n-1)\zeta(n)-4\zeta(1)\zeta(n-1)-4\zeta(2)\zeta(n-2)-\dots-4\zeta(n-1)\zeta(1),</mrow>
+<mrow>\amp n\Delta'(n)=\Delta'(1)\Delta'(2n-1)-\Delta'(2)\Delta'(2n-2)+\dots+\Delta'(2n-1)\Delta'(1),</mrow>
+<mrow>\amp (-1)^{n-1}n\zeta(n)=\Delta'(n)+8\zeta(1)\Delta'(n-2)+8\zeta(2)\Delta'(n-4)+\dots,</mrow>
+<mrow>\amp \Delta'_3(n)=n\Delta'(n)+\Delta'(2)\Delta'(2n-2)+\Delta'(4)\Delta'(2n-4)+\dots+\Delta'(2n-2)\Delta'(2),</mrow>
+<mrow>\amp -\zeta_3(n)=3\Delta(n)+4\{\Delta(1)\Delta(n-1)+9\Delta(2)\Delta(n-2)+\Delta(3)\Delta(n-3)</mrow>
+<mrow>\amp \qquad +9\Delta(4)\Delta(n-4)+\dots+\Delta(n-1)\Delta(1)\} \qquad (n\text{ even}),</mrow>
+<mrow>\amp \frac{2^{2r-1}\Delta'_{2r+1}(n)}{(2r)!}=\frac{[1, 2r-1]}{1!(2r-1)!}+\frac{[3, 2r-3]}{3!(2r-3)!}+\dots+\frac{[2r-1, 1]}{(2r-1)!1!},</mrow>
+</md>
+where
+<md>
+<mrow>[p, q]=\sigma_p(1)\sigma_q(2n-1)+\sigma_p(3)\sigma_q(2n-3)+\dots+\sigma_p(2n-1)\sigma_q(1).</mrow>
+</md>
+For <m>n</m> odd, <m>\zeta(n)=\Delta'(n)=\sigma(n)</m> and the fourth formula gives
+<md>
+<mrow>(n-1)\sigma(n)=8\{\sigma(1)\sigma(n-2)+\zeta(2)\sigma(n-4)+\sigma(3)\sigma(n-6)+\zeta(4)\sigma(n-8)+\dots\}.</mrow>
+</md>
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 75 --><fn xml:id="ch10-fn-75"><em>Ibid.</em>, 156<ndash/>163.</fn> proved that
+<md>
+<mrow>\amp 5\sigma_3(n)-6n\sigma(n)+\sigma(n)</mrow>
+<mrow>\amp \qquad =12\{\sigma(1)\sigma(n-1)+\sigma(2)\sigma(n-2)+\dots+\sigma(n-1)\sigma(1)\},</mrow>
+<mrow>\amp \sigma(1)\sigma(2n-1)+\sigma(3)\sigma(2n-3)+\dots+\sigma(2n-1)\sigma(1)</mrow>
+<mrow>\amp \qquad =\Delta'_3(n)=\tfrac{1}{8}\{\sigma_3(2n)-\sigma_3(n)\}.</mrow>
+</md>
+The latter includes the first theorem in his<xref ref="ch10-fn-63" text="custom"><m>{}^{63}</m></xref> earlier paper.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 76 --><fn xml:id="ch10-fn-76"><pubtitle>Quar. Jour. Math.</pubtitle>, 20, 1885, 109, 116, 121, 118.</fn> proved for Jacobi's<xref ref="ch10-fn-11" text="custom"><m>{}^{11}</m></xref> <m>E(n)</m> that
+<md>
+<mrow>\amp \sigma(2m+1)=E(1)E(4m+1)+E(5)E(4m-3)+E(9)E(4m-7)+\dots</mrow>
+<mrow>\amp \qquad +E(4m+1)E(1),</mrow>
+<mrow>\amp E(t)-2E(t-4)+2E(t-16)-2E(t-36)+\dots=0 \qquad (t=8n+5),</mrow>
+<mrow>\amp \sigma(v)-2\sigma(v-4)+2\sigma(v-16)-2\sigma(v-36)+\dots=0 \qquad (v=8n+7),</mrow>
+<mrow>\amp \sigma(u)+\sigma(u-8)+\sigma(u-24)+\sigma(u-48)+\dots=4\{\sigma(m)+2\sigma(m-4)</mrow>
+<mrow>\amp \qquad +2\sigma(m-16)+2\sigma(m-36)+\dots\} \qquad (m=2n+1, \quad u=8n+3),</mrow>
+</md>
+and three formulas analogous to the last (pp. 125, 129). He repeated (p. 158) his<xref ref="ch10-fn-74" text="custom"><m>{}^{74}</m></xref> expressions for <m>\Delta'_3(n)</m>.
+<!-- The page references here (p. 425, p. 430, pp. 125, 129, p. 158) are to the papers reported, not to this book. -->
+</p>
+
+<!-- page 301 (PDF 319) -->
+<p>
+L. Gegenbauer<!-- Original: footnote 77 --><fn xml:id="ch10-fn-77"><pubtitle>Denkschr. Akad. Wien</pubtitle> (Math.), 49, I, 1885, 24.</fn> considered the number <m>\tau_1(k)</m> of the divisors <m>\leqq[\sqrt{n}]</m> of <m>k</m> and the number <m>\tau_2(k)</m> of the remaining divisors and proved that
+<md>
+<mrow>\sum_{k=1}^{n}\tau_1(k)\amp =\frac{n}{2}(\log_e n+2C)+O(\sqrt{n}),</mrow>
+<mrow>\Sigma\tau_2(k)\amp =\frac{n}{2}(\log_e n+2C-2)+O(\sqrt{n}),</mrow>
+</md>
+<m>O(s)</m> being<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref> of the order of magnitude of <m>s</m>. He proved (p. 55) that the mean of the sum of the reciprocals of the square divisors of any integer is <m>\pi^4/90</m>; that (p. 64) of the reciprocals of the odd divisors is <m>\pi^2/8</m>; the mean (p. 65) of the cubes of the reciprocals of the odd divisors of any integer is <m>\pi^4/96</m>, that of their fifth powers is <m>\pi^6/960</m>. The mean (p. 68) of Jacobi's<xref ref="ch10-fn-11" text="custom"><m>{}^{11}</m></xref> <m>E(n)</m> is <m>\pi/4</m>.
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 78 --><fn xml:id="ch10-fn-78"><pubtitle>Göttingen Nachrichten</pubtitle>, 1885, 379; <pubtitle>Werke</pubtitle>, 2, 407; letter to Kronecker, July 23, 1858.</fn> noted that in <xref ref="ch10-eq-7" text="custom">(7)</xref>, <xref ref="ch10-eq-7" text="custom">p. 282</xref> above, we may take <m>\epsilon</m> to be of lower [unstated] order of magnitude than his former <m>\sqrt{n}</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 79 --><fn xml:id="ch10-fn-79"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle> (Math.), 91, II, 1885, 600<ndash/>621.</fn> considered the sum <m>\tau_{r,k,s}(n)</m> of the <m>k</m>th powers of those divisors of <m>n</m> which are <m>r</m>th powers and are<!-- A stray mark like an apostrophe stands before "are" on the page. --> divisible by no <m>(sr)</m>th power except 1; also the number <m>Q_a(b)</m> of integers <m>\leqq b</m> which are divisible by no <m>a</m>th power except 1. It follows at once that, if <m>\mu_s(m)=0</m> if <m>m</m> is divisible by an <m>s</m>th power <m>\gt 1</m>, but <m>=1</m> otherwise,
+<md>
+<mrow>\tau_{r,k,s}(n)=\Sigma\mu_s\left(\sqrt[r]{\frac{n}{d_r}}\right)\frac{n^k}{d_r^{\,k}},</mrow>
+</md>
+where the summation extends over all the divisors <m>d_r</m> of <m>n</m> whose complementary divisors are <m>r</m>th powers, and that
+<!-- Original: (14) -->
+<md xml:id="ch10-eq-14" number="yes">\sum_{x=1}^{n}\tau_{r,k,s}(x)=\sum_{x=1}^{\nu}\left[\frac{n}{x^r}\right]x^{rk}\mu_s(x), \qquad \nu=[\sqrt[r]{n}].</md>
+From the known formula <m>Q_r(n)=\Sigma[n/x^r]\mu(x)</m>, <m>x=1, \dots, \nu</m>, is deduced
+<md>
+<mrow>\sum_{y=1}^{\nu}Q_r\left(\left[\frac{n}{y^r}\right]\right)y^k=\sum_{x=1}^{\nu}\left[\frac{n}{x^r}\right]\left\{\sum_{d}\mu\left(\frac{x}{d}\right)d^k\right\},</mrow>
+</md>
+the right member reducing to <m>n</m> for <m>k=0</m> and thus giving a result due to Bougaief. From this special result and <xref ref="ch10-eq-14" text="custom">(14)</xref> is derived
+<md>
+<mrow>\sum_{x=1}^{n}\tau_{r,0,s}(x)=\sum_{x=1}^{\nu}Q_{sr}\left(\left[\frac{n}{x^r}\right]\right).</mrow>
+</md>
+From these results he derived various expressions for the mean value of <m>\tau_{r,-k,s}(x)</m> and of the sum <m>\tau_{r,k,s}(n)</m> of the <m>k</m>th powers of those divisors of <m>n</m> which are <m>r</m>th powers and are divisible by at least one <m>(sr)</m>th power other than 1. He obtained theorems of the type: The mean value of the number of square divisors not divisible by a biquadrate is <m>15/\pi^2</m>; the mean value of the excess of the number of divisors of one of the forms <m>4r\mu+j</m> <m>(j=1, 3, \dots, 2r-1)</m> over the number of the remaining odd divisors is
+<md>
+<mrow>\frac{\pi}{4r}\sum_{l=1}^{r}\cot\frac{(2l-1)\pi}{4r}.</mrow>
+</md>
+<!-- The page references (p. 55, p. 64, ...) in the account of Gegenbauer are to his paper; "p. 282 above" is this book's page of formula (7). -->
+</p>
+
+<!-- page 302 (PDF 320) -->
+<p>
+L. Gegenbauer<!-- Original: footnote 80 --><fn xml:id="ch10-fn-80"><pubtitle>Sitzungsberichte Ak. Wien.</pubtitle> (Math.), 91, II, 1885, 1194<ndash/>1201.</fn> considered the number <m>A_0(\alpha)</m> of those divisors of <m>\alpha</m> which are congruent modulo <m>k</m> and have a complementary divisor <m>\equiv 1 \pmod{k}</m>. He proved that, if <m>\rho\lt k</m>,
+<md>
+<mrow>\sum_{x=1}^{\sigma}A_0(kx-\rho)\amp =\sum_{x=1}^{\sigma}\left[\frac{(k-1)x+\sigma-\rho}{kx-\rho}\right]=\sigma+\sum_{x=1}^{a}\left[\frac{\rho x+\sigma}{kx+1}\right]</mrow>
+<mrow>\amp =\sigma+a+\sum_{x=1}^{b}\left[\frac{\sigma-1-(k-\rho)x}{kx+1}\right], \quad a\equiv\left[\frac{\sigma-1}{k-\rho}\right], \quad b\equiv\left[\frac{\sigma-2}{2k-\rho}\right].</mrow>
+</md>
+If we replace <m>\sigma</m> by <m>\sigma-1</m> and subtract, we obtain expressions for <m>A_0(k\sigma-\rho)</m>. The above formulas give, for <m>k=2</m>, <m>\rho=1</m>,
+<md>
+<mrow>\sum_{x=1}^{\sigma}\tau(2x-1)=\sigma+\sum_{x=1}^{\sigma-1}\left[\frac{x+\sigma}{2x+1}\right], \qquad \tau(2\sigma-1)=2+\sum_{x=1}^{\sigma-2}\left\{\left[\frac{x+\sigma}{2x+1}\right]-\left[\frac{x+\sigma-1}{2x+1}\right]\right\},</mrow>
+</md>
+and formulas of Bouniakowsky.<xref ref="ch10-fn-32" text="custom"><m>{}^{32}</m></xref> The same developments show that an odd number <m>\alpha</m> is a prime if
+<md>
+<mrow>\left[\frac{\alpha}{2(2x+1)}+\frac{1}{2}\right]=\left[\frac{\alpha-2}{2(2x+1)}+\frac{1}{2}\right]</mrow>
+</md>
+for <m>x\leqq[(\alpha-3)/2]</m>; likewise for <m>\alpha=6k\pm 1</m> if the same equality holds when <m>x\leqq[(\alpha-5)/6]</m>, with similar tests for <m>\alpha=3n-1</m>, or <m>4n-1</m>.
+</p>
+
+<p>
+C. Runge<!-- Original: footnote 81 --><fn xml:id="ch10-fn-81"><pubtitle>Acta Math.</pubtitle>, 7, 1885, 181<ndash/>3.</fn> proved that <m>\tau(n)/n^{\epsilon}</m> has the limit zero as <m>n</m> increases indefinitely, for every <m>\epsilon\gt 0</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 82 --><fn xml:id="ch10-fn-82"><pubtitle>Mém. soc. roy. sc. Liège</pubtitle>, (2), 12, 1885, 18<ndash/>20; <pubtitle>Mélanges Math.</pubtitle>, 1868, 18.</fn> noted that, if <m>x_{np}</m> is the number of ways of decomposing a product of <m>n</m> distinct primes into <m>p</m> factors <m>\gt 1</m>, order being immaterial,
+<md>
+<mrow>x_{np}=px_{n-1\,p}+x_{n-1\,p-1}\amp =\left\{p^{n-1}-\binom{p-1}{1}(p-1)^{n-1}+\binom{p-1}{2}(p-2)^{n-1}-\dots\pm 1\right\}</mrow>
+<mrow>\amp \qquad \div\{(p-1!\}.</mrow>
+</md><!-- Misprint kept as printed: the page has "(p-1!" without the closing parenthesis; (p-1)! is meant. -->
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 83 --><fn xml:id="ch10-fn-83"><pubtitle>Annali di Mat.</pubtitle>, (2), 13, 1885, 251<ndash/>268. Reprint <q>Excursions arith. à l'infini,</q> 17<ndash/>34.</fn> considered the number <m>F_m(x)</m> of integers <m>\leqq x</m> which are not divisible by <m>m</m>th powers, and the number <m>T_m(x)</m> of those divisors of <m>x</m> which are <m>m</m>th powers, evaluated sums involving these and other functions, and determined mean values and probabilities relating to the greatest square divisor of an arbitrary integer.
+</p>
+
+<p>
+R. Lipschitz<!-- Original: footnote 84 --><fn xml:id="ch10-fn-84"><pubtitle>Comptes Rendus Paris</pubtitle>, 100, 1885, 845. Cf. Glaisher<xref ref="ch10-fn-116" text="custom"><m>{}^{116}</m></xref>, also Fergola<m>{}^{21}</m><!-- XREF: footnote 21 of Chapter XI of Vol. II, outside this book --> of Ch. XI, Vol. II.</fn> considered the sum <m>k(m)</m> of the odd divisors of <m>m</m> increased by half the sum of the even divisors, and the function <m>l(m)</m> obtained by interchanging the words <q>even,</q> <q>odd.</q> He proved that
+<md>
+<mrow>k(m)-2k(m-1)+2k(m-9)-\dots=(-1)^{m-1}m\text{ or }0,</mrow>
+</md>
+according as <m>m</m> is a square or is not;
+<md>
+<mrow>l(m)+l(m-1)+l(m-3)+l(m-6)+\dots=-m\text{ or }0,</mrow>
+</md>
+according as <m>m</m> is a triangular number or is not;
+<md>
+<mrow>K(m)=k(1)+k(2)+\dots+k(m)=[m]+\left[\frac{m}{2}\right]+3\left[\frac{m}{3}\right]+2\left[\frac{m}{4}\right]+\dots+\mu\left[\frac{m}{m}\right],</mrow>
+<mrow>L(m)=l(1)+l(2)+\dots+l(m)=-[m]+2\left[\frac{m}{2}\right]-3\left[\frac{m}{3}\right]+4\left[\frac{m}{4}\right]-\dots,</mrow>
+</md>
+<!-- page 303 (PDF 321) -->
+where <m>\mu=m</m> or <m>m/2</m> according as <m>m</m> is odd or even. Cf. Hacks.<xref ref="ch10-fn-96" text="custom"><m>{}^{96}</m></xref>
+</p>
+
+<p>
+M. A. Stern<!-- Original: footnote 85 --><fn xml:id="ch10-fn-85"><pubtitle>Acta Mathematica</pubtitle>, 6, 1885, 327<ndash/>8.</fn> noted that Zeller's<xref ref="ch10-fn-66" text="custom"><m>{}^{66}</m></xref> formula follows from <m>B=\rho A</m>, where
+<md>
+<mrow>\frac{1}{p(x)}=A=\sum_{n=0}^{\infty}\psi(n)x^n, \qquad \frac{\rho}{p(x)}=B=\sum_{n=1}^{\infty}\sigma(n)x^{n-1}, \qquad \rho=1+2x-5x^4-7x^6+\dots,</mrow>
+</md>
+where <m>p(x)</m> is defined by <xref ref="ch10-eq-1" text="custom">(1)</xref>, <m>\psi(n)</m> is the number of partitions of <m>n</m>, and the second equation follows from the equality of <xref ref="ch10-eq-3" text="custom">(3)</xref> and <xref ref="ch10-eq-4" text="custom">(4)</xref> after removing the factor <m>x</m>. Next, if <m>N(n)</m> denotes the number of combinations of <m>1, 2, \dots, n</m> without repetitions producing the sum <m>n</m>,
+<md>
+<mrow>\sum_{n=1}^{\infty}N(n)x^n=(1+x)(1+x^2)\dots=\frac{(1-x^2)(1-x^4)\dots}{(1-x)(1-x^2)\dots},</mrow>
+</md>
+then by the second equation above,
+<md>
+<mrow>\amp B(1-x^2-x^4+x^{10}+x^{14}-\dots)=\rho\Sigma N(n)x^n,</mrow>
+<mrow>\amp \sigma(n)-\sigma(n-2)-\sigma(n-4)+\sigma(n-10)+\sigma(n-14)-\dots</mrow>
+<mrow>\amp =N(n-1)+2N(n-2)-5N(n-5)-7N(n-7)+\dots,</mrow>
+</md>
+where <m>\sigma(n-n)=0</m>, <m>N(n-n)=1</m>.
+</p>
+
+<p>
+S. Roberts<!-- Original: footnote 86 --><fn xml:id="ch10-fn-86"><pubtitle>Quar. Jour. Math.</pubtitle>, 20, 1885, 370<ndash/>8.</fn> noted that Euler's<xref ref="ch10-fn-4" text="custom"><m>{}^{4}</m></xref> formula <xref ref="ch10-eq-2" text="custom">(2)</xref> is identical with Newton's relation <m>S_{-n}=S_{-n+1}+S_{-n+2}-\dots</m> for obtaining the sum <m>S_{-n}</m> of the <m>(-n)</m>th powers of the roots of <m>s=0</m>, where <m>s</m> and <m>p</m> are defined by <xref ref="ch10-eq-2" text="custom">(2)</xref>.<!-- As printed: "(2)"; s and p are defined in (1). --> In <m>p</m>, the sum of the <m>(-n)</m>th powers of the roots of <m>1-x^k=0</m> is <m>k</m> or 0 according as <m>k</m> is or is not a divisor of <m>n</m>. Hence the like sum for <m>p</m> is <m>\sigma(n)</m>. [Cf. Waring<xref ref="ch10-fn-9" text="custom"><m>{}^{9}</m></xref>.] The process can be applied to products of factors <m>1-f(k)x^k</m>. His further results may be given the following simpler form. Let <m>\phi_n</m> be the sum of the even divisors of <m>n</m>, and <m>\psi_n</m> the sum of the odd divisors, and set <m>s_n=\phi_n+2\psi_n</m> if <m>n</m> is even, <m>s_n=-2\psi_n</m> if <m>n</m> is odd. By elliptic function expansions,
+<md>
+<mrow>s_{2n}+8\{s_{2n-1}\psi_1+3s_{2n-2}\psi_2+s_{2n-3}\psi_3+3s_{2n-4}\psi_4+\dots+s_1\psi_{2n-1}\}+12n\psi_{2n}=0,</mrow>
+<mrow>s_{2n+1}+8\{s_{2n}\psi_1+3s_{2n-1}\psi_2+\dots+3s_1\psi_{2n}\}+(4n+2)\psi_{2n+1}=0,</mrow>
+</md>
+the coefficients being 1 and 3 alternately. He indicated a process for finding a recursion formula involving the sums of the cubes of the even divisors and the sums of the cubes of the odd divisors, but did not give the formula.
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 86a --><fn xml:id="ch10-fn-86a"><pubtitle>Comptes Rendus Paris</pubtitle>, 100, 1885, 1125, 1160.</fn> obtained, as special cases of a summation formula,
+<md>
+<mrow>\sum_{u}\{8x+5-5(2u-1)^2\}\sigma(2x+1-u^2+u)=0, \quad \Sigma\{n-3\sigma(u)\}P\{n-\sigma(u)\}=0,</mrow>
+</md>
+where <m>P(n)</m> is the number of solutions <m>u</m>, <m>v</m> of <m>\sigma(u)+\sigma(v)=n</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 86b --><fn xml:id="ch10-fn-86b"><pubtitle>Denkschr. Akad. Wiss Wien</pubtitle> (Math.), 49, II, 1885, 111.</fn> proved that the number of odd divisors of <m>1, 2, \dots, n</m> equals the sum of the greatest integers in <m>(n+1)/2, (n+2)/4, (n+3)/6, \dots, (2n)/(2n)</m>. The number of divisors of the form <m>Bx-\gamma</m> of <m>1, \dots, n</m> is expressed as a sum of greatest integers; etc.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 87 --><fn xml:id="ch10-fn-87"><pubtitle>Messenger Math.</pubtitle>, 15, 1885<ndash/>6, 1<ndash/>20.</fn> considered the sum <m>\Delta_s(n)</m> of the <m>s</m>th powers of the odd divisors of <m>n</m>, the like sum <m>D_s(n)</m> for the even divisors, the sum <m>D'_s(n)</m> of the
+<!-- page 304 (PDF 322) -->
+<m>s</m>th powers of the divisors of <m>n</m> whose complementary divisors are even, the excess <m>\zeta'_s(n)</m> of the sum of the <m>s</m>th powers of the divisors whose complementary divisors are odd over that when they are even, and the similar functions<xref ref="ch10-fn-74" text="custom"><m>{}^{74}</m></xref> <m>\Delta'_s</m>, <m>\zeta_s</m>, <m>\sigma_s</m>. The seven functions can be expressed in terms of any two:
+<md>
+<mrow>\Delta_s=\sigma_s-2^sD'_s, \qquad D_s=2^sD'_s, \qquad \Delta'_s=\sigma_s-D'_s,</mrow>
+<mrow>\zeta_s=\sigma_s-2^{s+1}D'_s, \qquad \zeta'_s=\sigma_s-2D'_s,</mrow>
+</md>
+where the arguments are all <m>n</m>. Since <m>D'_s(2k)=\sigma_s(k)</m>, we may express all the functions in terms of <m>\sigma_s(n)</m> and <m>\sigma_s(n/2)</m>, provided the latter be defined to be zero when <m>n</m> is odd. Employ the abbreviation <m>\Sigma fF=\Sigma Ff</m> for
+<md>
+<mrow>f(1)F(n-1)+f(2)F(n-2)+f(3)F(n-3)+\dots+f(n-1)F(1).</mrow>
+</md>
+This sum is evaluated when <m>f</m> and <m>F</m> are any two of the above seven functions with <m>s=1</m> (the subscript 1 is dropped). If
+<md>
+<mrow>f(n)=\alpha\sigma(n)+\beta D'(n), \qquad F(n)=\alpha'\sigma(n)+\beta'D'(n),</mrow>
+</md>
+then
+<md>
+<mrow>\Sigma fF=\alpha\alpha'\Sigma\sigma\sigma+(\alpha\beta'+\alpha'\beta)\Sigma\sigma D'+\beta\beta'\Sigma D'D'.</mrow>
+</md>
+By using the first formula in each of two earlier papers,<xref ref="ch10-fn-74" text="custom"><m>{}^{74,}</m></xref><xref ref="ch10-fn-75" text="custom"><m>{}^{75}</m></xref> we get
+<md>
+<mrow>12\Sigma\sigma\sigma\amp =5\sigma_3(n)-6n\sigma(n)+\sigma(n),</mrow>
+<mrow>12\Sigma D'D'\amp =5D_3'(n)-3nD'(n)+D'(n),</mrow>
+<mrow>24\Sigma\sigma D'\amp =2\sigma_3(n)+(1-3n)\sigma(n)+(1-6n)D'(n)+8D_3'(n).</mrow>
+</md>
+Hence all 21 functions can now be expressed at once linearly in terms of <m>\sigma_3</m>, <m>D_3'</m>, <m>\sigma</m> and <m>D'</m>. The resulting expressions are tabulated; they give the coefficients in the products of any two of the series <m>\Sigma_1^{\infty}f(n)x^n</m>, where <m>f</m> is any one of our seven functions without subscript.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 88 --><fn xml:id="ch10-fn-88"><pubtitle>Messenger Math.</pubtitle>, 15, 1885<ndash/>6, p. 36.</fn> gave the values of <m>\Sigma\sigma_3\sigma_i</m> for <m>i=3, 5, 9</m> and <m>\Sigma\sigma_5\sigma_7</m>, where the notation is that of the preceding paper. Also, if <m>\rho=n-r</m>,
+<md>
+<mrow>12\sum_{r=1}^{n}r\rho\sigma(r)\sigma(\rho)=n^2\sigma_3(n)-n^3\sigma(n), \qquad \sum_{r=1}^{n}rf(r)F(\rho)=\frac{n}{2}\Sigma fF.</mrow>
+</md>
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 89 --><fn xml:id="ch10-fn-89"><pubtitle>Sitzungsberichte Ak. Wien</pubtitle> (Math.), 92, II, 1886, 1055<ndash/>78.</fn> gave purely arithmetical proofs of generalizations of theorems obtained by Hermite<xref ref="ch10-fn-70" text="custom"><m>{}^{70}</m></xref> by use of elliptic function expansions. Let
+<md>
+<mrow>S_k(r)=\sum_{j=1}^{r}j^k, \qquad \sigma=\sum_{x=1}^{\nu}S_k\left(\left[\frac{n}{x}\right]\right)-\nu S_k(\nu), \qquad \nu\equiv[\sqrt{n}].</mrow>
+</md>
+Then (p. 1059),
+<md>
+<mrow>\sum_{x=1}^{n}\left[\frac{n}{x}\right]x^k=\sum_{x=1}^{\nu}\left[\frac{n}{x}\right]x^k+\sigma.</mrow>
+</md>
+The left member is known to equal the sum of the <m>k</m>th powers of all the divisors of <m>1, 2, \dots, n</m>. The first sum on the right is the sum of the <m>k</m>th powers of the divisors <m>\leqq\sqrt{n}</m> of <m>1, \dots, n</m>. Hence if <m>\Lambda_k(x)</m> is the excess of the
+<!-- page 305 (PDF 323) -->
+sum <m>\psi_k'(x)</m> of the <m>k</m>th powers of the divisors <m>\gt\sqrt{x}</m> of <m>x</m> over the sum of the <m>k</m>th powers of the remaining divisors, it follows at once that
+<md>
+<mrow>\sum_{x=1}^{n}\Lambda_k(x)=-\sum_{x=1}^{\nu}\left[\frac{n}{x}\right]x^k+\sigma.</mrow>
+</md>
+Also
+<md>
+<mrow>\sum_{x=1}^{n}\psi_k'(x)=\sum_{x=1}^{\nu}S_k\left(\left[\frac{n}{x}\right]\right)+S_{k+1}(\nu)-(\nu+1)S_k(\nu),</mrow>
+</md>
+with a similar formula for <m>\Sigma\Psi_k(x)</m>, where <m>\Psi_k(x)</m> is the excess of <m>\psi_k'(x)</m> over the sum of the <m>k</m>th powers of the divisors <m>\lt\sqrt{x}</m> of <m>x</m>. For <m>k=1</m>, the last formula reduces to the third one of Hermite's.
+</p>
+
+<p>
+Let <m>\chi_k(x)</m> be the sum of the <m>k</m>th powers of the odd divisors of <m>x</m>; <m>\chi_k''(x)</m> that for the odd divisors <m>\gt\sqrt{x}</m>; <m>X_k''(x)</m> the excess of the latter sum over the sum of the <m>k</m>th powers of the odd divisors <m>\lt\sqrt{x}</m> of <m>x</m>; <m>\chi_k'''(x)</m> the excess of the sum of the <m>k</m>th powers of the divisors <m>8s\pm 1\gt\sqrt{x}</m> of <m>x</m> over the sum of the <m>k</m>th powers of the divisors <m>8s\pm 3\lt\sqrt{x}</m> of <m>x</m>. For <m>y=2x</m> and <m>y=2x-1</m>, the sum from <m>x=1</m> to <m>x=n</m> of <m>\chi_k(y)</m>, <m>\chi_k''(y)</m>, <m>X_k''(y)</m> and <m>\chi_k'''(y)</m> are expressed as complicated sums involving the functions <m>S_k</m> and <m>[x]</m>.
+<!-- "p. 1059" is a page of Gegenbauer's paper, not of this book. -->
+</p>
+
+<p>
+E. Pfeiffer<!-- Original: footnote 90 --><fn xml:id="ch10-fn-90">Ueber die Periodicität in der Teilbarkeit<ellipsis/>, <pubtitle>Jahresbericht der Pfeiffer'schen Lehr- und Erziehungs-Anstalt zu Jena</pubtitle>, 1885<ndash/>6, 1<ndash/>21.</fn> attempted to prove a formula like <xref ref="ch10-eq-7" text="custom">(7)</xref> of Dirichlet,<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> where now <m>\epsilon</m> is <m>O(n^{1/3+k})</m> for every <m>k\gt 0</m>. Here <m>Og(T)</m> means a function whose quotient by <m>g(T)</m> remains numerically less than a fixed finite value for all sufficiently large values of <m>T</m>. E. Landau<!-- Original: footnote 91 --><fn xml:id="ch10-fn-91"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 121, IIa, 1912, 2195<ndash/>2332; 124, IIa, 1915, 469<ndash/>550. Landau.<xref ref="ch10-fn-161" text="custom"><m>{}^{161}</m></xref></fn> noted that the final step in the proof fails from lack of uniform convergence and reconstructed the proof to secure this convergence.
+</p>
+
+<p>
+L. Gegenbauer,<!-- Original: footnote 92 --><fn xml:id="ch10-fn-92"><em>Ibid.</em>, 93, II, 1886, 447<ndash/>454.</fn> in continuation of his<xref ref="ch10-fn-80" text="custom"><m>{}^{80}</m></xref> paper, gave similar but longer expressions for
+<md>
+<mrow>\sum_{x=0}^{\sigma}\tau(y), \qquad \sum_{x=0}^{\sigma}\sigma_k(y) \qquad (y=4x+1, 6x+1, 8x+3, 8x+5, 8x+7)</mrow>
+</md>
+and deduced similar tests for the primality of <m>y</m>.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 92a --><fn xml:id="ch10-fn-92a"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 93, 1886, II, 90<ndash/>105.</fn> found the mean of the number of divisors <m>\lambda x+\alpha</m> of a number of <m>s</m> digits with a complementary divisor <m>\mu y+\beta</m>; also for divisors <m>ax^2+by^2</m>.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 92b --><fn xml:id="ch10-fn-92b"><em>Ibid.</em>, 94, 1886, II, 35<ndash/>40.</fn> evaluated <m>A(1)+\dots+A(n)</m> where <m>A(x)</m> is the sum of the <m>\rho</m>th powers of the <m>\sigma</m>th roots of those divisors <m>d</m> of <m>x</m> which are exact <m>\sigma</m>th powers and whose complementary divisors exceed <m>kd^{\tau/\sigma}</m>. A special case gives <xref ref="ch10-eq-11" text="custom">(11)</xref>, <xref ref="ch10-eq-11" text="custom">p. 284</xref> above.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 92c --><fn xml:id="ch10-fn-92c"><em>Ibid.</em>, 757<ndash/>762.</fn> gave a formula involving the sum of the <m>k</m>th powers of those divisors of <m>1, \dots, m</m> whose complementary divisors are divisible by no <m>r</m>th power <m>\gt 1</m>.
+</p>
+
+<!-- page 306 (PDF 324) -->
+<p>
+Ch. Hermite<!-- Original: footnote 93 --><fn xml:id="ch10-fn-93"><pubtitle>Jour. für Math.</pubtitle>, 99, 1886, 324<ndash/>8.</fn> proved that if <m>F(N)</m> is the number of odd divisors of <m>N</m>,
+<md>
+<mrow>\sum_{n=1}^{\infty}q^{(n^2+n)/2}/(1-q^n)=\Sigma F(N)q^N,</mrow>
+</md>
+and then that
+<md>
+<mrow>F(1)+F(2)+\dots+F(N)\amp =\frac{1}{2}N\log N+\left(C-\frac{1}{4}\right)N,</mrow>
+<mrow>\Phi(1)+\Phi(2)+\dots+\Phi(N)\amp =\frac{1}{2}N\log N/k+\left(C-\frac{1}{2}\right)N,</mrow>
+</md>
+asymptotically, where <m>\Phi(N)</m> is the number of decompositions of <m>N</m> into two factors <m>d</m>, <m>d'</m>, such that <m>d'\gt kd</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 93a --><fn xml:id="ch10-fn-93a"><pubtitle>Mém. Soc. R. Sc. Liège</pubtitle>, (2), 13, 1886, 318 (<pubtitle>Mélanges Math.</pubtitle>, II).</fn> noted that, if <m>n=i+i'=2i''d</m>,
+<md>
+<mrow>\Sigma\sigma(i)\sigma(i')=\Sigma d^3, \qquad \Sigma\{\sigma(i)\sigma(2n-i)\}=8\Sigma\{\sigma(i)\sigma(n-i)\}.</mrow>
+</md>
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 94 --><fn xml:id="ch10-fn-94"><pubtitle>Jornal de sciencias math. e astr.</pubtitle>, 7, 1886, 3<ndash/>6.</fn> proved Lambert's<xref ref="ch10-fn-7" text="custom"><m>{}^{7}</m></xref> result that <m>\tau(n)</m> is the coefficient of <m>x^n</m> in <m>\Sigma x^k/(1-x^k)</m>. Let <m>T_{\nu}(n)</m> be the number of sets of positive integral solutions of
+<md>
+<mrow>\xi_1+2\xi_2+\dots+\nu\xi_{\nu}=n</mrow>
+</md>
+and <m>s_{\nu}(n)</m> the sum of the values taken by <m>\xi_{\nu}</m>. Then
+<md>
+<mrow>s_{\nu}(n)\amp =T_{\nu}(n)+T_{\nu}(n-\nu)+T_{\nu}(n-2\nu)+\dots,</mrow>
+<mrow>\tau(n)\amp =s_1(n)-s_2(n)+s_3(n)-\dots.</mrow>
+</md>
+Let
+<md>
+<mrow>t_n(x)=\Sigma(-1)^{d+1}T_d(x-n),</mrow>
+</md>
+summed for the divisors <m>d</m> of <m>n</m>. Then
+<md>
+<mrow>\tau(n)=t_1(n)+t_2(n)+\dots+T_1(n)-T_2(n)+T_3(n)-\dots.</mrow>
+</md>
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 95 --><fn xml:id="ch10-fn-95"><pubtitle>Jour. für Math.</pubtitle>, 100, 1887, 459<ndash/>464. Cf. Busche.<xref ref="ch10-fn-103" text="custom"><m>{}^{103}</m></xref></fn><!-- The last digit of the mark after "Cf. Busche." is blurred (103 or 108); 103 is Busche's footnote in this chapter. --> employed two complementary divisors <m>\delta_m</m> and <m>\delta_m'</m> of <m>m</m>, an arbitrary function <m>f</m>, and a function <m>y=\Phi(x)</m> increasing with <m>x</m> whose inverse function is <m>x=y\psi(y)</m><!-- Misprint kept as printed: the page has "x=yψ(y)"; x=ψ(y) is meant. -->. Then
+<md>
+<mrow>\sum_{x=1}^{a}\{f([\psi(x)], x)-f(0, x)\}=\Sigma\{f(\delta'_m, \delta_m)-f(\delta'_m-1, \delta_m)\},</mrow>
+</md>
+where in the second member the summation extends over all divisors of all positive integers, and <m>\Phi(m)\leqq\delta_m\leqq a</m>. In particular,
+<md>
+<mrow>\sum_{x=1}^{a}f(x)[\psi(x)]=\Sigma f(\delta_m), \qquad \sum_{x=1}^{a}[\psi(x)]=\text{number of }\delta_m,</mrow>
+</md>
+subject to the same inequalities. In the last equation take <m>\psi(x)=x</m>, <m>a=[\sqrt{n}]</m>; we get <xref ref="ch10-eq-11" text="custom">(11)</xref>.
+</p>
+
+<p>
+J. Hacks<!-- Original: footnote 96 --><fn xml:id="ch10-fn-96"><pubtitle>Acta Math.</pubtitle>, 9, 1887, 177<ndash/>181. Corrections, Hacks,<xref ref="ch10-fn-97" text="custom"><m>{}^{97}</m></xref> p. 6, footnote.</fn> proved that, if <m>m</m> is odd,
+<md>
+<mrow>\mathfrak{F}(m)\equiv\tau(1)+\tau(3)+\tau(5)+\dots+\tau(m)=\Sigma\left[\frac{m+t}{2t}\right],</mrow>
+<!-- page 307 (PDF 325) -->
+<mrow>\mathfrak{G}(m)\equiv\sigma(1)+\sigma(3)+\sigma(5)+\dots+\sigma(m)=\Sigma t\left[\frac{m+t}{2t}\right],</mrow>
+</md>
+where <m>t</m> ranges over the odd integers <m>\leqq m</m>. For the <m>K</m> and <m>L</m> of Lipschitz<xref ref="ch10-fn-84" text="custom"><m>{}^{84}</m></xref> and <m>G(m)=\sigma(1)+\sigma(2)+\dots+\sigma(m)</m>, it is shown that
+<md>
+<mrow>\amp \mathfrak{F}(m)\equiv\mathfrak{G}(m)\equiv\left[\frac{\sqrt{m}+1}{2}\right]\equiv K(m) \pmod{2},</mrow>
+<mrow>\amp L(m)\equiv G(m)\equiv[\sqrt{m}]+\left[\sqrt{\frac{m}{2}}\right], \qquad T(m)\equiv[\sqrt{m}] \pmod{2}.</mrow>
+</md>
+</p>
+
+<p>
+J. Hacks<!-- Original: footnote 97 --><fn xml:id="ch10-fn-97"><pubtitle>Acta Math.</pubtitle>, 10, 1887, 9<ndash/>11.</fn> gave a geometrical proof of <xref ref="ch10-eq-11" text="custom">(11)</xref> and of Dirichlet's<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> expression for <m>T(n)</m>, just preceding <xref ref="ch10-eq-7" text="custom">(7)</xref>. He proved that the sum of all the divisors, which are exact <m>\alpha</m>th powers, of <m>1, 2, \dots, m</m> is
+<md>
+<mrow>\sum_{j=1}^{m}\{1^{\alpha}+2^{\alpha}+\dots+[\sqrt[\alpha]{m/j}]^{\alpha}\}.</mrow>
+</md>
+He gave (pp. 13<ndash/>15) several expressions for his<xref ref="ch10-fn-96" text="custom"><m>{}^{96}</m></xref> <m>\mathfrak{F}(m)</m>, <m>\mathfrak{G}(m)</m>, <m>K(m)</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 97a --><fn xml:id="ch10-fn-97a"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 95, 1887, II, 297<ndash/>8.</fn> gave simple proofs of the congruences of Hacks.<xref ref="ch10-fn-96" text="custom"><m>{}^{96}</m></xref>
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 98 --><fn xml:id="ch10-fn-98"><pubtitle>Prag Sitzungsberichte</pubtitle> (Math.), 1887, 683<ndash/>8.</fn> considered the number <m>\psi(a, b)</m> of divisors <m>\gt b</m> of <m>a</m> and proved that
+<!-- Original: (15) -->
+<md xml:id="ch10-eq-15" number="yes">\sum_{\rho=0}^{[n/2]}\psi(n-\rho, \rho)=n, \qquad \sum_{\rho=0}^{n}\psi(n+\rho, \rho)=2n.</md>
+</p>
+
+<p>
+A. Strnad<!-- Original: footnote 99 --><fn xml:id="ch10-fn-99"><pubtitle>Casopis mat. fys.</pubtitle>, 18, 1888, 204.</fn> considered the same formulas <xref ref="ch10-eq-15" text="custom">(15)</xref>.
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 100 --><fn xml:id="ch10-fn-100"><pubtitle>Compt. Rend. Paris</pubtitle>, 106, 1888, 186. <pubtitle>Bull. des sc. math. et astr.</pubtitle>, (2), 12, I, 1888, 100<ndash/>108, 121<ndash/>6.</fn> considered the number <m>\chi(a, b)</m> of the divisors <m>\leqq b</m> of <m>a</m> and proved that
+<md>
+<mrow>\sum_{\sigma=0}^{[(m-1)/a]}\{\psi(m-\sigma a, k+\sigma)-\chi(m-\sigma a, a)\}</mrow>
+<mrow>\qquad +\sum_{\lambda=1}^{k}\{\psi(m+\lambda a, \lambda-1)-\chi(m+\lambda a, a)\}=0.</mrow>
+</md>
+This reduces to his <xref ref="ch10-eq-15" text="custom">(15)</xref> for <m>a=1</m>, <m>k=1</m> or <m>m+1</m>. Let <m>(k, n; m)</m> denote the g. c. d. <m>(k, n)</m> of <m>k</m>, <m>n</m> or zero, according as <m>(k, n)</m> is or is not a divisor of <m>m</m>. Then
+<!-- Original: (16) -->
+<md xml:id="ch10-eq-16" number="yes">\sum_{\alpha=0}^{a-1}\{\psi(m+\alpha n, \alpha)-\psi(m+\alpha n, a)\}=\sum_{k=1}^{a}(k, n; m).</md><!-- As printed (zoomed at 600 dpi): psi in both terms. -->
+In case <m>m</m> and <m>n</m> are relatively prime, the right member equals the number <m>\phi(a, n)</m> of integers <m>\leqq a</m> which are prime to <m>n</m>. Finally, it is stated that
+<!-- Original: (17) -->
+<md xml:id="ch10-eq-17" number="yes">\sum_{\alpha=0}^{c}\psi(m-\alpha n, \alpha)=\sum_{\alpha=0}^{c}\chi(m-\alpha n, n), \qquad c=\left[\frac{m-1}{n}\right].</md>
+Gegenbauer,<m>{}^{29}</m><!-- XREF: footnote 29 of Chapter VIII (ch8) --> <xref ref="ch8" text="custom">Ch. VIII</xref>, proved <xref ref="ch10-eq-16" text="custom">(16)</xref> and the formula preceding it.
+</p>
+
+<!-- page 308 (PDF 326) -->
+<p>
+C. A. Laisant<!-- Original: footnote 101 --><fn xml:id="ch10-fn-101"><pubtitle>Bull. Soc. Math. France</pubtitle>, 16, 1888, 150.</fn> considered the number <m>n_k(N)</m> of ways <m>N</m> can be expressed as a product of <m>k</m> factors (including factors unity), counting <m>PQ\dots</m> and <m>QP\dots</m> as distinct decompositions. Then
+<md>
+<mrow>n_k(N)=n_{k-1}(N)\Pi\left(1+\frac{e_i}{k-1}\right), \qquad N=\Pi p_i^{\,e_i}.</mrow>
+</md>
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 102 --><fn xml:id="ch10-fn-102"><pubtitle>Atti R. Accad. Lincei, Rendiconti</pubtitle>, 4, 1888, I, 452<ndash/>7.</fn> proved Gauss' result that the number of divisors, not squares, of <m>n</m> is asymptotic to <m>6\pi^{-2}\log n</m>. Hence <m>\tau(n^2)</m> is asymptotic to <m>3\pi^{-2}\log^2n</m>. The number of decompositions of <m>n</m> into two factors whose g. c. d. has a certain property is asymptotic to the product of <m>\log n</m> by the probability that the g. c. d. of two numbers taken at random has the same property.
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 103 --><fn xml:id="ch10-fn-103"><pubtitle>Jour. für Math.</pubtitle>, 104, 1889, 32<ndash/>37.</fn> gave a geometric proof of his<xref ref="ch10-fn-95" text="custom"><m>{}^{95}</m></xref> formula. But if we take <m>\Phi(x)</m> to be a continuous function decreasing as <m>x</m> increases, with <m>\Phi(0)\gt 0</m>, then the number of positive divisors of <m>y</m> which are <m>\leqq\psi(y)</m> is <m>\Sigma[\Phi(x)/x]</m>, summed for <m>x=1, 2, \dots</m>, with <m>\Phi(x)\geqq 0</m>. This result is extended to give the number of non-associated divisors of <m>y+zi</m> whose absolute value is <m>\leqq\phi(y, z)</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 104 --><fn xml:id="ch10-fn-104"><pubtitle>Proc. London Math. Soc.</pubtitle>, 21, 1889<ndash/>90, 198<ndash/>201, 209.</fn> considered the excess <m>H(n)</m> of the number of divisors <m>\equiv 1 \pmod{3}</m> of <m>n</m> over the number of divisors <m>\equiv 2 \pmod{3}</m>, proved that <m>H(pq)=H(p)H(q)</m> if <m>p</m>, <m>q</m> are relatively prime, and discussed the relation of <m>H(n)</m> to Jacobi's<xref ref="ch10-fn-11" text="custom"><m>{}^{11}</m></xref> <m>E(n)</m>.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 105 --><fn xml:id="ch10-fn-105"><em>Ibid.</em>, 395<ndash/>402. See Glaisher.<xref ref="ch10-fn-141" text="custom"><m>{}^{141}</m></xref></fn> gave recursion formulae for <m>H(n)</m> and a table of its values for <m>n=1, \dots, 100</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 106 --><fn xml:id="ch10-fn-106"><pubtitle>Denkschriften Ak. Wiss. Wien</pubtitle> (Math.), 57, 1890, 497<ndash/>530.</fn> found the mean value of the number of divisors of an integer which are relatively prime to given primes <m>p_1, \dots, p_{\sigma}</m>, and are also <m>(\rho\tau)</m>th powers and have a complementary divisor which is divisible by no <m>\tau</m>th powers. Also the mean of the sum of the reciprocals of the <m>k</m>th powers of those divisors of an integer which are prime to <m>p_1, \dots, p_{\sigma}</m> and are <m>r</m>th powers. Also many similar theorems.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 106a --><fn xml:id="ch10-fn-106a"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 99, 1890, IIa, 390<ndash/>9.</fn> expressed <m>\Sigma_{x=0}^{x=n}F(4x+1)</m> and <m>\Sigma F(4x+3)</m> in terms of Jacobi's symbols <m>(\Delta/y)</m> and greatest integers <m>[y]</m> when <m>F(x)</m> is the sum of the <m>k</m>th powers of those divisors <m>\leqq\sqrt{x}</m> of <m>x</m> which are prime to <m>D</m>, or are divisible by no <m>r</m>th power <m>\gt 1</m>, etc.; and gave asymptotic evaluations of these sums.
+</p>
+
+<p>
+J. P. Gram<!-- Original: footnote 107 --><fn xml:id="ch10-fn-107"><pubtitle>Det K. Danske Videnskab. Selskabs Skrifter</pubtitle> (natur. og math.), (6), 7, 1890, 1<ndash/>28, with résumé in French, 29<ndash/>34.</fn> considered the number <m>D_n(m)</m> of divisors <m>\leqq m</m> of <m>n</m>, the number <m>N_{2,3\dots}(n)</m> of integers <m>\leqq n</m> which are products of powers of the primes <m>2, 3, \dots</m>, and the sum <m>L_{2,3\dots}(n)</m> of the values of <m>\lambda(k)</m> whose arguments <m>k</m> are the preceding <m>N</m> numbers, where <m>\lambda(2^{\alpha}3^{\beta}\dots)=(-1)^{\alpha+\beta+\dots}</m>.
+</p>
+
+<p>
+If <m>p=p_1^{\alpha_1}p_2^{\alpha_2}\dots</m>, where the <m>p_i</m> are distinct primes,
+<md>
+<mrow>D_p(n)=N(n)-\Sigma N(n/p_1^{\alpha_1+1})+\Sigma N(n/p_1^{\alpha_1+1}p_2^{\alpha_2+1})-\dots.</mrow>
+</md>
+<!-- page 309 (PDF 327) -->
+In particular, if the <m>p_i</m> include all the primes in order, we may replace <m>N(x)</m> by <m>[x]</m>, the greatest integer <m>\leqq x</m>. Since there are as many divisors <m>\gt a</m> of <m>n</m> as there are divisors <m>\lt n/a</m>,
+<md>
+<mrow>D_p(n)+D_p\left(\frac{p}{n}\right)=\epsilon+\Pi(\alpha_i+1),</mrow>
+</md>
+where <m>\epsilon=1</m> or 0 according as <m>n</m> is or is not a divisor of <m>p</m>. These two formulas serve as recursion formulas for the computation of <m>N(n)</m>. For the case of two primes <m>p_1=2</m>, <m>p_2=3</m>,
+<md>
+<mrow>N(2^x)=x+1+\sum_{j=1}^{x}\left[\frac{j\log 2}{\log 3}\right], \qquad N(3^y)=y+1+\sum_{j=1}^{y}\left[\frac{j\log 3}{\log 2}\right].</mrow>
+</md>
+The functions <m>L</m> satisfy similar formulas and are computed similarly.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 108 --><fn xml:id="ch10-fn-108"><pubtitle>Messenger Math.</pubtitle>, 20, 1890<ndash/>1, 129<ndash/>135.</fn> stated a theorem, which reduces for <m>m=1</m> to Halphen's,<xref ref="ch10-fn-40" text="custom"><m>{}^{40}</m></xref>
+<md>
+<mrow>\amp S\equiv\sigma_m(n)-3\sigma_m(n-1)+5\sigma_m(n-3)-7\sigma_m(n-6)+9\sigma_m(n-10)-\dots</mrow>
+<mrow>\amp =2\sum_{k}\binom{m}{k}\{\sigma_{m-k}(n-1)-(1^k+2^k)\sigma_{m-k}(n-3)+(1^k+2^k+3^k)\sigma_{m-k}(n-6)-\dots\}</mrow>
+<mrow>\amp \quad +\delta(-1)^{g-1}(1+2^{m+1}+3^{m+1}+\dots+g^{m+1}),</mrow>
+</md>
+provided <m>m</m> is odd, where <m>k</m> ranges over the even numbers <m>2, 4, \dots, m-1</m>, while <m>\delta=0</m> or <m>\delta=1</m> according as <m>n</m> is not or is of the form <m>g(g+1)/2</m>. As in Glaisher<xref ref="ch10-fn-67" text="custom"><m>{}^{67}</m></xref> for <m>m=1</m>, the series are stopped before any term <m>\sigma_i(n-n)</m> is reached; but, if we retain such terms, we must set <m>\delta=0</m> for every <m>n</m> and define <m>\sigma_i(0)</m> by
+<md>
+<mrow>\amp \sigma(0)=\frac{n}{m+2}, \qquad \binom{m}{3}\sigma_3(0)=\left\{\frac{m}{m+2}-(m+1)B_1\right\}n,</mrow>
+<mrow>\amp \binom{m}{5}\sigma_5(0)=\left\{\frac{m}{m+2}-(m+1)B_1+\binom{m+1}{3}\frac{B_2}{2}\right\}n,</mrow>
+<mrow>\amp \binom{m}{7}\sigma_7(0)=\left\{\frac{m}{m+2}-(m+1)B_1+\binom{m+1}{3}\frac{B_2}{2}-\binom{m+1}{5}\frac{B_3}{3}\right\}n, \dots,</mrow>
+</md><!-- A speck above sigma_5 is not transcribed. -->
+where <m>B_1, B_2, \dots</m> are the Bernoullian numbers.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 109 --><fn xml:id="ch10-fn-109"><em>Ibid.</em>, 177<ndash/>181.</fn> stated the simpler generalization of Halphen<xref ref="ch10-fn-40" text="custom"><m>{}^{40}</m></xref>:
+<md>
+<mrow>\amp S+\sum_{k}\frac{1}{2^k(k+1)}\binom{m}{k}\{\sigma_{m-k}(n)-3^{k+1}\sigma_{m-k}(n-1)+5^{k+1}\sigma_{m-k}(n-3)-\dots\}</mrow>
+<mrow>\amp =\delta(-1)^{g-1}\frac{1}{2^{m+1}(m+1)}\{g(2g+1)^{m+1}-1-3^{m+1}-5^{m+1}-\dots-(2g-1)^{m+1}\},</mrow>
+</md>
+where the summation index <m>k</m> ranges over the even numbers <m>2, 4, \dots, m-1</m>, and <m>m</m> is odd. If we include the terms <m>\sigma_{2r-1}(0)=(-1)^rB_r/(4r)</m> in the left member, the right member is to be replaced by
+<md>
+<mrow>\delta(-1)^{g-1}\frac{(2g+1)^{m+2}}{2^{m+2}(m+2)}.</mrow>
+</md>
+</p>
+
+<!-- page 310 (PDF 328) -->
+<p>
+Glaisher<!-- Original: footnote 110 --><fn xml:id="ch10-fn-110"><pubtitle>Proc. London Math. Soc.</pubtitle>, 22, 1890<ndash/>1, 359<ndash/>410. Results stated in <pubtitle>London, Edinb., Dublin Phil. Mag.</pubtitle>, (5), 33, 1892, 54<ndash/>61.</fn> considered the set <m>G_n\{\psi(d), \chi(d), \dots\}</m> of the values of <m>\psi(d)</m>, <m>\chi(d), \dots</m> when <m>d</m> ranges over all the divisors of <m>n</m>, and wrote <m>-G(\psi, \chi, \dots)</m> for <m>G(-\psi, -\chi, \dots)</m>. By use of the <m>\zeta</m>-function <xref ref="ch10-eq-12" text="custom">(12)</xref>, he proved (p. 377)<!-- journal page, not a page of this book --> that the numbers given by
+<md>
+<mrow>G_n(d)-G_{n-1}(d, d\pm 1)+G_{n-3}(d, d\pm 1, d\pm 2)-G_{n-6}(d, d\pm 1, d\pm 2, d\pm 3)+\dots</mrow>
+</md>
+all cancel if <m>n</m> is not a triangular number, but reduce to one 1, two 2's, three 3's,<ellipsis/>, <m>g</m> <m>g</m>'s, each taken with the sign <m>(-)^{g-1}</m>, if <m>n</m> is the <m>g</m>th triangular number <m>g(g+1)/2</m>. For example, if <m>n=6</m>, whence <m>g=3</m>,
+<md>
+<mrow>\amp \{1, 2, 3, 6\}-\{1, 5;\ 2, 6;\ 0, 4\}+\{1, 3;\ 2, 4;\ 0, 2;\ 3, 5;\ -1, 1\}</mrow>
+<mrow>\amp \qquad =\{1, 2, 2, 3, 3, 3\}.</mrow>
+</md>
+</p>
+
+<p>
+Let <m>\psi(d)</m> be an odd function, so that <m>\psi(-d)\equiv -\psi(d)</m>, and let <m>\Sigma_rf(d)</m> denote the sum of the values of <m>f(d)</m> when <m>d</m> ranges over the divisors of <m>r</m>. Then the above theorem implies that
+<md>
+<mrow>\amp \Sigma_n\psi(d)-\Sigma_{n-1}\{\psi(d)+\psi(d\pm 1)\}+\Sigma_{n-1-2}\{\psi(d)+\psi(d\pm 1)+\psi(d\pm 2)\}</mrow>
+<mrow>\amp \qquad -\Sigma_{n-1-2-3}\{\psi(d)+\psi(d\pm 1)+\psi(d\pm 2)+\psi(d\pm 3)\}+\dots</mrow>
+<mrow>\amp =\delta(-1)^{g-1}\{\psi(1)+2\psi(2)+3\psi(3)+\dots+g\psi(g)\},</mrow>
+</md>
+where <m>\delta=0</m> or 1 according as <m>n</m> is not or is of the form <m>g(g+1)/2</m>, and where <m>\psi(d\pm i)</m> is to be replaced by <m>\psi(d+i)+\psi(d-i)</m>. Taking <m>\psi(d)=d^m</m>, where <m>m</m> is odd, we obtain Glaisher's<xref ref="ch10-fn-108" text="custom"><m>{}^{108}</m></xref> recursion formula for <m>\sigma_m(n)</m>, other forms of which are derived. For the function<xref ref="ch10-fn-74" text="custom"><m>{}^{74}</m></xref> <m>\zeta_3</m>, we derive
+<md>
+<mrow>\amp \zeta_3(n)+\zeta_3(n-1)+\zeta_3(n-3)+\dots+6\{\zeta(n-1)-(1^2-2^2)\zeta(n-3)</mrow>
+<mrow>\amp \qquad +(1^2-2^2+3^2)\zeta(n-6)-\dots\}</mrow>
+<mrow>\amp =(-1)^{g-1}(1^4-2^4+3^4-\dots+(-1)^{g-1}g^4) \text{ or } 0,</mrow>
+</md>
+according as <m>n</m> is of the form <m>g(g+1)/2</m> or not.
+</p>
+
+<p>
+Next he proved a companion theorem to the first:
+<md>
+<mrow>G_n\left(\begin{matrix}2d+1\\-[2d-1]\end{matrix}\right)-G_{n-1}\left(\begin{matrix}2d+3\\-[2d-3]\end{matrix}\right)+G_{n-3}\left(\begin{matrix}2d+5\\-[2d-5]\end{matrix}\right)-G_{n-6}\left(\begin{matrix}2d+7\\-[2d-7]\end{matrix}\right)+\dots</mrow>
+</md>
+all cancel if <m>n</m> is not a triangular number, but reduce to <m>1, 3, 5, \dots, 2g-1</m>, each taken with the sign <m>(-)^g</m>, together with <m>(-1)^{g+1}(2g+1)</m> taken <m>g</m> times, if <m>n</m> is the <m>g</m>th triangular number <m>g(g+1)/2</m>. For example, if <m>n=6</m>,
+<md>
+<mrow>\left\{\begin{matrix}3, \amp 5, \amp 7, \amp 13\\-1, \amp -3, \amp -5, \amp -11\end{matrix}\right\}-\left\{\begin{matrix}5, \amp 13\\-1, \amp -7\end{matrix}\right\}+\left\{\begin{matrix}7, \amp 11\\-3, \amp -1\end{matrix}\right\}=\{-1, -3, -5, 7, 7, 7\}.</mrow>
+</md>
+Hence if <m>\chi(d)</m> be any even function, so that <m>\chi(-d)=\chi(d)</m>,
+<md>
+<mrow>\amp \Sigma_n\{\chi(2d+1)-\chi(2d-1)\}-\Sigma_{n-1}\{\chi(2d+3)-\chi(2d-3)\}+\Sigma_{n-3}-\dots.</mrow>
+<mrow>\amp \qquad =\delta(-1)^{g-1}\{g\chi(2g+1)-\chi(1)-\chi(3)-\dots-\chi(2g-1)\}.</mrow>
+</md>
+Taking <m>\chi(k)=k^{m+1}</m>, where <m>k</m> and <m>m</m> are odd, we get Glaisher's<xref ref="ch10-fn-109" text="custom"><m>{}^{109}</m></xref> formula.
+</p>
+
+<!-- page 311 (PDF 329) -->
+<p>
+He proved two theorems relating to the divisors of <m>1, 2, \dots, n</m>:
+<md>
+<mrow>\amp G_n\left(\begin{matrix}d+1\\-[d-1]\end{matrix}\right)-(G_{n-1}+G_{n-2})\left(\begin{matrix}-d+2\\-[d-2]\end{matrix}\right)</mrow>
+<mrow>\amp \qquad +(G_{n-3}+G_{n-4}+G_{n-5})\left(\begin{matrix}d+3\\-[d-3]\end{matrix}\right)-\dots</mrow>
+</md><!-- The upper entry of the second argument is printed "-d+2" (checked at 433 dpi), against d+1, d+3 in the others; kept as printed. -->
+all cancel with the exception of <m>-2, -4, \dots, -(p-2)</m>, each taken twice, <m>p</m> taken <m>p-1</m> times and <m>-0</m>, if <m>p</m> be even; but with the exception of <m>1, 3, \dots, p-2</m>, each taken twice, and <m>-p</m> taken <m>p-1</m> times, if <m>p</m> be odd, where <m>p(p+1)/2</m> is the triangular number next <m>\gt n</m>;
+<md>
+<mrow>\amp G_n(d)-(G_{n-1}+G_{n-2})(d\pm 1)+(G_{n-3}+G_{n-4}+G_{n-5})(d, d\pm 2)</mrow>
+<mrow>\amp -(G_{n-6}+\dots+G_{n-9})(d\pm 1, d\pm 3)+(G_{n-10}+\dots+G_{n-14})(d, d\pm 2, d\pm 4)-\dots</mrow>
+</md>
+all cancel with the exception of <m>k</m> taken <m>k</m> times, for <m>k=1, 3, 5, \dots, p-1</m>, if <m>p</m> be even; and of <m>-k</m> taken <m>k</m> times, for <m>k=2, 4, 6, \dots, p-1</m>, if <m>p</m> be odd; here zeros are ignored.
+</p>
+
+<p>
+The last two theorems yield (as before) corresponding relations for any even function <m>\chi</m> and any odd function <m>\psi</m>. Applying them to <m>\chi(d+1)=(d+1)^m</m> and <m>\psi(d)=d^m</m>, where <m>m</m> is odd, and in the first case dividing by <m>2(m+1)</m>, and modifying the right members, we get for
+<md>
+<mrow>\amp T\equiv\sigma_m(n)-2\{\sigma_m(n-1)+\sigma_m(n-2)\}+3\{\sigma_m(n-3)</mrow>
+<mrow>\amp \qquad +\sigma_m(n-4)+\sigma_m(n-5)\}-\dots</mrow>
+</md>
+the respective relations
+<md>
+<mrow>\amp T+\sum_k\frac{1}{k+1}\binom{m}{k}\{\sigma_{m-k}(n)-2^{k+1}\bigl(\sigma_{m-k}(n-1)+\sigma_{m-k}(n-2)\bigr)</mrow>
+<mrow>\amp \qquad +3^{k+1}\text{ (next three)}-\dots\}</mrow>
+<mrow>\amp =(-1)^p\left\{\frac{p^{m+2}}{2(m+2)}-B_1p^m+\frac{2^2}{3}\binom{m}{2}\frac{B_2}{2}p^{m-2}-\frac{2^4}{5}\binom{m}{4}\frac{B_3}{3}p^{m-4}+\dots\pm 2^{m-1}\frac{B_s}{s}p\right\},</mrow>
+</md>
+where <m>s=(m+1)/2</m> and <m>\sigma_i(0)</m> terms are suppressed;
+<md>
+<mrow>\amp T=\sum_k 2\binom{m}{k}\{\sigma_{m-k}(n-1)+\sigma_{m-k}(n-2)-2^k\text{ (next three)}+(1^k+3^k)\text{(next four)}</mrow>
+<mrow>\amp -(2^k+4^k)\text{(next five)}+(1^k+3^k+5^k)\text{(next six)}-(2^k+4^k+6^k)\text{(next seven)}+\dots\}</mrow>
+<mrow>\amp \qquad +\left\{\begin{array}{ll}1^{m+1}+3^{m+1}+5^{m+1}+\dots+(p-1)^{m+1}, \amp \qquad\text{if } p \text{ be even,}\\-2^{m+1}-4^{m+1}-6^{m+1}-\dots-(p-1)^{m+1}, \amp \qquad\text{if } p \text{ be odd,}\end{array}\right.</mrow>
+</md>
+where, in each, <m>k</m> takes the values <m>2, 4, \dots, m-1</m>. These sums of like powers of odd or even numbers are expressed by the same function of Bernoullian numbers. For <m>m=1</m>, the first formula becomes that by Glaisher,<xref ref="ch10-fn-64" text="custom"><m>{}^{64}</m></xref> republished.<xref ref="ch10-fn-67" text="custom"><m>{}^{67}</m></xref> Three further <m>G_n</m> formulas are given, but not applied to <m>\sigma_n</m>.
+</p>
+
+<p>
+J. Hammond<!-- Original: footnote 111 --><fn xml:id="ch10-fn-111"><pubtitle>Messenger Math.</pubtitle>, 20, 1890<ndash/>1, 158<ndash/>163.</fn> wrote <m>(n;\, m)=1</m> or 0 according as <m>n/m</m> is integral or fractional, also <m>\tau(x)=\sigma(x)=0</m> if <m>x</m> is fractional, and stated that
+<md>
+<mrow>\tau(n/m)=\sum_{j=1}^{\infty}(n;\, jm), \qquad \sigma(n/m)=\sum_{j=1}^{\infty}j(n;\, jm).</mrow>
+</md>
+<!-- page 312 (PDF 330) -->
+From the sum of Euler's <m>\phi(d)</m> for the divisors <m>d</m> of <m>n</m>, he obtained
+<md>
+<mrow>\sigma(n)=\sum_{j=1}^{n}\tau\left(\frac{n}{j}\right)\phi(j), \qquad n\tau(n)=\sum_{j=1}^{n}\sigma\left(\frac{n}{j}\right)\phi(j).</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 112 --><fn xml:id="ch10-fn-112"><pubtitle>Théorie des nombres</pubtitle>, 1891, 403<ndash/>6, 374, 388.</fn> proved the last formulas, the result of Cesàro,<xref ref="ch10-fn-44" text="custom"><m>{}^{44}</m></xref> and the related one <m>\sigma(n)+s_n=s_{n-1}+2n-1</m>.
+</p>
+
+<p>
+A. Berger<!-- Original: footnote 113 --><fn xml:id="ch10-fn-113"><pubtitle>Nova Acta Soc. Upsal.</pubtitle>, (3), 14, 1891 (1886), No. 2, p. 63.</fn> considered the mean of the number of decompositions of <m>1, 2, \dots, x</m> into three or more factors, and gave long expressions for <m>\psi(1)+\dots+\psi(n)</m>, where <m>\psi(k)=\Sigma d^sd_1^{s_1}</m>, summed for the solutions of <m>dd_1=k</m>. He gave (pp. 116<ndash/>125)<!-- pages of the memoir, not of this book --> complicated results on the mean value of <m>\sigma_k(n)</m>.
+</p>
+
+<p>
+D. N. Sokolov and D. T. Egorov<!-- Original: footnote 113a --><fn xml:id="ch10-fn-113a"><pubtitle>Math. Soc. Moscow</pubtitle>, 16, 1891, 89<ndash/>112, 236<ndash/>255.</fn> proved, by use of Bougaief's formulas for sums extending over all the divisors of a number, the formulas in Liouville's<xref ref="ch10-fn-25" text="custom"><m>{}^{25-}</m></xref><xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref> series of four articles.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 114 --><fn xml:id="ch10-fn-114"><pubtitle>Messenger Math.</pubtitle>, 21, 1891<ndash/>92, 47<ndash/>8.</fn> gave Zeller's<xref ref="ch10-fn-66" text="custom"><m>{}^{66}</m></xref> formula and
+<md>
+<mrow>\amp P(n-1)+2^2P(n-2)-5^2P(n-5)-7^2P(n-7)+\dots</mrow>
+<mrow>\amp \qquad =\frac{-1}{12}\{5\sigma_3(n)-(18n-1)\sigma(n)\},</mrow>
+</md>
+where <m>1, 2, 5, \dots</m> are pentagonal numbers <m>(3r^2\pm r)/2</m> and <m>P(0)=1</m>.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 115 --><fn xml:id="ch10-fn-115"><em>Ibid.</em>, 49<ndash/>69.</fn> proved formulæ which are greatly shortened by setting
+<md>
+<mrow>a_{ij}(n)=n^i\sigma_j(n)-3(n-1)^i\sigma_j(n-1)+5(n-3)^i\sigma_j(n-3)-7(n-6)^i\sigma_j(n-6)+\dots.</mrow>
+</md>
+Write <m>a_{ij}</m> for <m>a_{ij}(n)</m>. Besides the formula [of Halphen<xref ref="ch10-fn-40" text="custom"><m>{}^{40}</m></xref>] <m>a_{01}=0</m>, he gave
+<md>
+<mrow>a_{03}-2a_{11}=0, \qquad a_{05}-10a_{13}+\frac{40}{3}a_{21}=0,</mrow>
+<mrow>a_{07}-\frac{126}{5}a_{15}+\frac{756}{5}a_{23}-168a_{31}=0,</mrow>
+<mrow>a_{09}-50a_{17}+720a_{25}-3360a_{33}+3360a_{41}=0,</mrow>
+</md>
+with the agreement that <m>\sigma(0)=n/3</m> and
+<md>
+<mrow>\sigma_3(0)=\frac{-t^2+1}{240}, \qquad \sigma_5(0)=\frac{t^3-1}{504}, \qquad \sigma_7(0)=\frac{-t^4+1}{480}, \qquad \sigma_9(0)=\frac{t^5-1}{264},</mrow>
+</md>
+where <m>t=8n+1</m>, but did not find the general formula of this type. Next, he gave five formulas of another set, the first one being that of his earlier paper,<xref ref="ch10-fn-64" text="custom"><m>{}^{64}</m></xref> the second involving the same function of <m>\sigma_3</m> with added terms in <m>r\sigma(r)</m>. Finally, denoting Euler's formula <xref ref="ch10-eq-2" text="custom">(2)</xref> by <m>E\sigma(n)=0</m>, it is shown that
+<md>
+<mrow>5E\sigma_3(n)-18E\{n\sigma(n)\}=0.</mrow>
+</md>
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 116 --><fn xml:id="ch10-fn-116"><em>Ibid.</em>, 122, 126. The further results are quoted in the chapter on sums of three squares.<!-- That chapter is in Vol. II, outside this book. --></fn> showed that his<xref ref="ch10-fn-76" text="custom"><m>{}^{76}</m></xref> third formula holds for all odd numbers <m>v</m> not expressible as a sum of three squares and hence in particular for the
+<!-- page 313 (PDF 331) -->
+former case <m>v\equiv 7 \pmod{8}</m>. Also the left member of the third formula equals
+<md>
+<mrow>4\{E(v-1)-3E(v-9)+5E(v-25)-\dots\}</mrow>
+</md>
+when <m>v</m> is odd, provided <m>E(0)=1/4</m>. If <m>\Delta'(n)</m> denotes the sum of those divisors of <m>n</m> whose complementary divisors are odd,
+<md>
+<mrow>\Delta'(n)-2\Delta'(n-1)+2\Delta'(n-4)-2\Delta'(n-9)+\dots=0 \text{ or } (-1)^{n-1}n,</mrow>
+</md>
+according as <m>n</m> is not or is a square. [Cf. Lipschitz.<xref ref="ch10-fn-84" text="custom"><m>{}^{84}</m></xref>] Since <m>\Delta'(n)=\sigma(n)</m> for <m>n</m> odd, we deduce a formula involving <m>\sigma</m>'s and <m>\Delta'</m>'s.
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 117 --><fn xml:id="ch10-fn-117"><pubtitle>Casopis, Prag</pubtitle>, 21, 1892, 90<ndash/>95, 185<ndash/>190 (in Bohemian). Cf. <pubtitle>Jahrbuch Fortschritte Math.</pubtitle>, 24, 1892, 186<ndash/>7.</fn> proved <xref ref="ch10-eq-11" text="custom">(11)</xref> and
+<md>
+<mrow>\sum_{k=1}^{n}\sigma_s(k)=\Sigma k^s\left[\frac{n}{k}\right], \qquad \Sigma F(k)=\Sigma f(k)\left[\frac{n}{k}\right],</mrow>
+</md>
+if <m>F(n)=\Sigma f(d)</m>, <m>d</m> ranging over the divisors of <m>n</m>.
+</p>
+
+<p>
+K. Th. Vahlen<!-- Original: footnote 118 --><fn xml:id="ch10-fn-118"><pubtitle>Jour. für Math.</pubtitle>, 112, 1893, 29.</fn> proved Liouville's<xref ref="ch10-fn-23" text="custom"><m>{}^{23}</m></xref> formula and Jacobi's<xref ref="ch10-fn-10" text="custom"><m>{}^{10}</m></xref> result.
+</p>
+
+<p>
+A. P. Minin<!-- Original: footnote 119 --><fn xml:id="ch10-fn-119"><pubtitle>Math. Soc. Moscow</pubtitle>, 17, 1893, 240<ndash/>253.</fn> proved that 2, 8, 9, 12, 18, <m>8q</m> and <m>12p</m> (where <m>q</m> is a prime <m>\gt 2</m>, <m>p</m> a prime <m>\gt 3</m>) are the only numbers such that each is divisible by the number of its divisors and the quotient is a prime. Minin<!-- Original: footnote 120 --><fn xml:id="ch10-fn-120"><em>Ibid.</em>, 17, 1894, 537<ndash/>544.</fn> found that 1, 3, 8, 10, 18, 24 and 30 are the only numbers <m>N</m> for which the number of divisors equals the number of integers <m>\lt N</m> and prime to <m>N</m>.
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 121 --><fn xml:id="ch10-fn-121"><pubtitle>Prag Sitzungsberichte</pubtitle> (Math.), 1894, No. 11.</fn> considered the number <m>\chi(a, b)</m> and sum <m>X(a, b)</m> of the divisors <m>\leqq b</m> of <m>a</m>, proved his<xref ref="ch10-fn-100" text="custom"><m>{}^{100}</m></xref> final formula <xref ref="ch10-eq-17" text="custom">(17)</xref> and
+<md>
+<mrow>\amp \sum_{\alpha=1}^{c}X(m-\alpha n, \alpha)=\sum_{\alpha=1}^{c}\alpha\{\chi(m-\alpha n, n)-\psi(m-\alpha n, \alpha)\},</mrow>
+<!-- Original: (18) -->
+<mrow xml:id="ch10-eq-18" number="yes">\amp \sum_{\alpha=0}^{c}\psi\left(m-\alpha n, \frac{\alpha}{r}\right)=\sum_{\alpha=0}^{c}\chi(m-\alpha n, rn), \qquad c\equiv\left[\frac{m-1}{n}\right].</mrow>
+</md><!-- alpha (not a) throughout these two lines and in the next three formulas, by glyph shape at 278 dpi; the a in (a-alpha m, n) and (delta, m; a) is Latin. -->
+If <m>\delta</m> ranges over the divisors of <m>n</m>,
+<md>
+<mrow>\frac{1}{n}\sum_{\alpha=0}^{n-1}\tau\{(a-\alpha m, n)\}=\Sigma\frac{(\delta, m;\, a)}{\delta}, \qquad \frac{1}{n}\sum_{\alpha=0}^{n-1}\sigma\{(a-\alpha m, n)\}=\Sigma(\delta, m;\, a),</mrow>
+<mrow>\sum_{\alpha=1}^{n}(\alpha m, n)=n\Sigma\frac{\phi(\delta)}{\delta}\cdot(\delta, (m, n)).</mrow>
+</md>
+He quoted (p. 8)<!-- page of the memoir, not of this book --> from a letter to him from Chr. Zeller that <m>\sum_{\alpha=1}^{m-1}\alpha\psi(m-\alpha, \alpha)</m> equals the sum of the remainders obtained on dividing <m>m</m> by the integers <m>\lt m</m>.
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 122 --><fn xml:id="ch10-fn-122"><em>Ibid.</em>, No. 32.</fn> proved that
+<md>
+<mrow>\amp \Sigma\psi(m+\rho-\sigma n, \sigma)=\Sigma\chi(m+\rho-\sigma n, n)-\Sigma\left[\frac{m+\rho}{n}-\rho\right],</mrow>
+<mrow>\amp \Sigma\psi(m-\rho-\rho n, \sigma)=\Sigma\chi(m-\rho-\sigma n, n)-\frac{1}{2}\left[\frac{m-1}{n+1}\right]\cdot\left[\frac{m+n}{n+1}\right],</mrow>
+</md><!-- The left member of the second line prints "m-rho-rho n" (checked at 325 dpi), against "m-rho-sigma n" on the right; kept as printed. -->
+<!-- page 314 (PDF 332) -->
+summed for <m>\rho, \sigma=0, 1, \dots</m>, with <m>\rho\leqq\sigma</m>. Also,
+<md>
+<mrow>\amp \sum_{\alpha=0}^{m-1}(-1)^{\alpha}\psi(m-\alpha, \alpha)=2\sum_{\alpha=0}^{m-1}(-1)^{\alpha}\Theta'(m-\alpha)+(-1)^mm,</mrow>
+<mrow>\amp \sum_{\alpha=0}^{m-1}\psi'(m-\alpha, \alpha)=\sum_{k=1}^{m}(-1)^{k-1}\left[\frac{m}{k}\right],</mrow>
+<mrow>\amp \sum_{\alpha=0}^{m-1}\psi_0(m-\alpha, 2\alpha)=m+\frac{(-1)^{[\sqrt{m}]}-1}{2}+2\sum_{\nu=1}(-1)^{\nu}\left[\frac{m-\nu^2}{2\nu}\right],</mrow>
+</md><!-- alpha (not a) by glyph shape at 348 dpi, here and in psi'(n, alpha) below. A speck between the first two lines is not transcribed. -->
+where <m>\Theta'(k)</m> is the number of odd divisors of <m>k</m>; <m>\psi'(n, \alpha)</m> is the number of divisors <m>\gt\alpha</m> of <m>n</m> whose complementary divisors are odd; while <m>\psi_0(k, \mu)</m> is the number of even divisors <m>\gt\mu</m> of <m>k</m>.
+</p>
+
+<p>
+In No. 33, he expressed in terms of greatest integer functions
+<md>
+<mrow>\amp \sum_{\rho, \sigma}\{\psi(m-\rho-\sigma n, k+\sigma)-\chi(m-\rho-\sigma n, n)\},</mrow>
+<mrow>\amp \sum_{\alpha}\{\psi(m-\alpha, k+\alpha)-(k+\alpha)\psi(m-\alpha, k+\alpha)\}.</mrow>
+</md><!-- The second line prints psi in both terms (checked at 390 dpi); kept as printed. -->
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 123 --><fn xml:id="ch10-fn-123"><pubtitle>Mittheilungen Math. Gesell. Hamburg</pubtitle>, 3, 1894, 167<ndash/>172.</fn> gave a geometrical proof of Meissel's<xref ref="ch10-fn-22" text="custom"><m>{}^{22}</m></xref> <xref ref="ch10-eq-11" text="custom">(11)</xref>.
+</p>
+
+<p>
+J. Schröder<!-- Original: footnote 124 --><fn xml:id="ch10-fn-124"><em>Ibid.</em>, 177<ndash/>188.</fn> obtained <xref ref="ch10-eq-11" text="custom">(11)</xref> and the first relation <xref ref="ch10-eq-15" text="custom">(15)</xref> of Lerch<xref ref="ch10-fn-98" text="custom"><m>{}^{98}</m></xref> as special cases of the theorem that
+<md>
+<mrow>\sum_{\rho_1, \dots, \rho_m=}^{0, 1, 2, \dots}\psi_{r\nu+s}\Bigl(n-r\sum_{i=1}^{m}i\rho_i,\ \sum_{i=1}^{m}\rho_i\Bigr)</mrow>
+</md>
+equals the coefficient of <m>x^n</m> in the expansion of
+<md>
+<mrow>\frac{1-\prod_{i=0}^{m-1}(1-x^{ri+s})}{(1-x^{rm})\prod_{i=0}^{m-1}(1-x^{ri+s})},</mrow>
+</md>
+where <m>\psi_{r\nu+s}(\alpha, \beta)</m> is the number of divisors of <m>\alpha</m> which are <m>\gt\beta</m> and have a complementary divisor of the form <m>r\nu+s</m> <m>(\nu=0, 1, \dots)</m>. He obtained
+<md>
+<mrow>\sum_{\rho=}^{0, 1, \dots}\psi_{r\nu+1}(n-r\rho, \rho)=\left[\frac{n+r-1}{r}\right].</mrow>
+</md>
+</p>
+
+<p>
+Schröder<!-- Original: footnote 125 --><fn xml:id="ch10-fn-125"><em>Ibid.</em>, 3, 1897, 302<ndash/>8.</fn> determined the mentioned coefficient of <m>x^n</m>.
+</p>
+
+<p>
+Schröder<!-- Original: footnote 126 --><fn xml:id="ch10-fn-126"><em>Ibid.</em>, 3, 1895, 219<ndash/>223.</fn> proved the generalization of <xref ref="ch10-eq-11" text="custom">(11)</xref>:
+<md>
+<mrow>\sum_{\rho=1}^{n}\left[\frac{n}{\rho}\right]^r=\sum_{\rho=1}^{\nu}\left[\frac{n}{\rho}\right]^r+\sum_{\rho=2}^{\nu}\{\rho^r-(\rho-1)^r\}\left[\frac{n}{\rho}\right]+n-\nu^{r+1}, \qquad \nu=[\sqrt{n}].</mrow>
+</md>
+For <m>\sigma(1)+\dots+\sigma(n)</m>, Dirichlet,<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> end, he gave the value
+<md>
+<mrow>\sum_{s=1}^{n}s\left[\frac{n}{s}\right]=\tfrac{1}{2}\sum_{\rho=1}^{\nu}\left\{\left[\frac{n}{\rho}\right]^2+(2\rho+1)\left[\frac{n}{\rho}\right]\right\}-\tfrac{1}{2}\nu(\nu+1).</mrow>
+</md>
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 127 --><fn xml:id="ch10-fn-127"><em>Ibid.</em>, 3, 1896, 239<ndash/>40.</fn> proved that if <m>X=\phi(m)</m> is an increasing (or decreasing) function whose inverse function is <m>m=\Phi(X)</m>, the divisors of the natural
+<!-- page 315 (PDF 333) -->
+numbers between <m>\phi(m)</m> and <m>a</m>, including the limits, are the numbers <m>x</m> from 1 to <m>a</m> (or those <m>\geqq a</m>) each taken <m>\xi=[\Phi(x)/x]</m> times, and the numbers within the limits which are multiples of <m>x</m> are <m>x, 2x, \dots, \xi x</m>. For example, if <m>a=3</m>, <m>\phi(m)=900/m^2</m>, then <m>\Phi(x)=30/\sqrt{x}</m> and it is a question of the divisors of <m>3\dots, 17</m>; for <m>x=3</m>, <m>\xi=5</m> and 3 is a divisor of 3, 6, 9, 12, 15. For <m>\Phi(x)=n</m>, <m>a=1</m>, the theorem states that among the divisors of <m>1, \dots, n</m> any one <m>x</m> occurs <m>[n/x]</m> times and that these divisors are <m>1, \dots, n</m>; <m>1, \dots, [n/2]</m>; <m>1, \dots, [n/3]</m>; etc. Hence the sum of the divisors of <m>1, \dots, n</m> is
+<md>
+<mrow>\sum_{x=1}^{n}x\left[\frac{n}{x}\right]=\tfrac{1}{2}\sum_{x=1}^{n}\left\{\left[\frac{n}{x}\right]^2+\left[\frac{n}{x}\right]\right\}</mrow>
+</md>
+and their product is
+<md>
+<mrow>\prod_{x=1}^{n}x^{[n/x]}=\prod_{x=1}^{n}[n/x]!.</mrow>
+</md>
+He proved (pp. 244<ndash/>6)<!-- pages of the journal, not of this book --> that the number of divisors <m>\equiv r \pmod{s}</m> of <m>1, 2, \dots, n</m> equals <m>A+B</m>, where <m>A</m> is the number of integers <m>[n/x]</m> for <m>x=1, \dots, n</m> which have one of the residues <m>r, r+1, \dots, s-1 \pmod{s}</m>, and <m>B</m> is the number of all divisors of <m>1, 2, \dots, [n/s]</m>. The number of the divisors <m>\delta</m> of <m>m</m>, such that
+<md>
+<mrow>\sqrt[\nu]{\frac{m}{n}}\leqq\delta\leqq n</mrow>
+</md>
+and such that <m>\delta^{\nu}</m> divides <m>m/\delta</m>, equals the number of divisors of <m>1, 2, \dots, n</m>. The number of primes among <m>n, [n/2], \dots, [n/n]</m> equals the number of those divisors of <m>1, \dots, n</m> which are primes decreased by the number of divisors which exceed by unity a prime.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 128 --><fn xml:id="ch10-fn-128"><pubtitle>Die Analytische Zahlentheorie</pubtitle>, 1894, 401<ndash/>422, 431<ndash/>6, 490<ndash/>3.</fn> gave an exposition of the work of Dirichlet,<xref ref="ch10-fn-14" text="custom"><m>{}^{14,}</m></xref><xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> Mertens,<xref ref="ch10-fn-37" text="custom"><m>{}^{37}</m></xref> Hermite,<xref ref="ch10-fn-57" text="custom"><m>{}^{57}</m></xref> Lipschitz,<xref ref="ch10-fn-58" text="custom"><m>{}^{58}</m></xref> Cesàro,<xref ref="ch10-fn-60" text="custom"><m>{}^{60}</m></xref> Gegenbauer,<xref ref="ch10-fn-77" text="custom"><m>{}^{77}</m></xref> Busche,<xref ref="ch10-fn-123" text="custom"><m>{}^{123,}</m></xref><xref ref="ch10-fn-127" text="custom"><m>{}^{127}</m></xref> Schröder.<xref ref="ch10-fn-124" text="custom"><m>{}^{124,}</m></xref><xref ref="ch10-fn-126" text="custom"><m>{}^{126}</m></xref>
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 129 --><fn xml:id="ch10-fn-129"><pubtitle>Comptes Rendus Paris</pubtitle>, 120, 1895, 432<ndash/>4. He used <m>\xi(a, b)</m>, <m>\xi_1(a, b)</m> with the same meaning as <m>\chi(b, a)</m>, <m>X(b, a)</m> of Lerch,<xref ref="ch10-fn-121" text="custom"><m>{}^{121}</m></xref> and <m>\xi_1(n)</m> for <m>\sigma(n)</m>.</fn> stated that
+<md>
+<mrow>n+\Sigma d\left[\frac{n}{d-1}\right]=\sum_{j=1}^{n}X\left(n, 1+\left[\frac{n}{j}\right]\right), \qquad \nu+\Sigma\left[\sqrt{\frac{n}{d-1}}\right]=\sum_{j=1}^{\nu}\chi\left(n, 1+\left[\frac{n}{j^2}\right]\right),</mrow>
+</md>
+where <m>d</m> ranges over the divisors <m>\gt 1</m> of <m>n</m>, and <m>\nu=[\sqrt{n}]</m>;
+<md>
+<mrow>\Sigma d\left[\frac{n}{d^2}\right]=\sum_{j=1}^{n}X\left(n, \left[\sqrt{\frac{n}{j}}\right]\right),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m> for which <m>d^2\lt n</m>. If <m>\theta</m> is any function,
+<md>
+<mrow>n\Sigma\frac{n}{d}\theta(d)=\sum_{j=1}^{n}\sum_{d}\theta(d),</mrow>
+</md>
+where, on the left, <m>d</m> ranges over all the divisors of <m>n</m>; on the right, only over those <m>\leqq[n^2/j]</m>. For <m>\theta(d)\equiv 1</m>, this gives
+<md>
+<mrow>n\sigma(n)=\sum_{j=1}^{n}\chi\left(n, \left[\frac{n^2}{j}\right]\right).</mrow>
+</md>
+</p>
+
+<!-- page 316 (PDF 334) -->
+<p>
+M. Lerch<!-- Original: footnote 130 --><fn xml:id="ch10-fn-130"><pubtitle>Casopis, Prag</pubtitle>, 24, 1895, 25<ndash/>34, 118<ndash/>124; 25, 1896, 228<ndash/>30.</fn> proved relations of the type
+<md>
+<mrow>\sum_{k=1}^{m}\chi(k, a)=a\left[\frac{m}{a}\right]+\sum_{k=1}^{m}\psi\left(k, \frac{m}{a}\right).</mrow>
+</md><!-- Latin a here, by glyph shape at 433 dpi. -->
+The number of solutions of <m>[n/x]=[n/(x+1)]</m>, <m>x\lt n</m>, is
+<md>
+<mrow>\sum_{r\geqq k}\psi(n-r, r)+\sum_{\rho\lt k}\chi(n-\rho, \rho) \qquad (k\equiv -\tfrac{1}{2}+\sqrt{n+1/4}\ ).</mrow>
+</md>
+</p>
+
+<p>
+F. Nachtikal<!-- Original: footnote 131 --><fn xml:id="ch10-fn-131"><em>Ibid.</em>, 25, 1896, 344<ndash/>6.</fn> gave an elementary proof of <xref ref="ch10-eq-15" text="custom">(15)</xref>.
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 132 --><fn xml:id="ch10-fn-132"><pubtitle>Jornal de Sciencias Math. e Astr.</pubtitle> (Teixeira), 12, 1896, 129<ndash/>136.</fn> proved that
+<md>
+<mrow>\sum_{\sigma\gt rsa}\left\{\psi\left(m-\sigma a, \frac{\sigma}{r}\right)+\psi(m-\sigma a, ra)\right\}</mrow>
+</md><!-- Latin a here, by glyph shape at 433 dpi; in the next formula the a is alpha (390 dpi). -->
+remains unaltered if we interchange <m>r</m> and <m>s</m>. He proved <xref ref="ch10-eq-18" text="custom">(18)</xref> and showed that it also follows from the special case <xref ref="ch10-eq-17" text="custom">(17)</xref>. From <xref ref="ch10-eq-17" text="custom">(17)</xref> for <m>n=2</m> he derived
+<md>
+<mrow>\sum_{\alpha=0}^{c}\psi(m-2\alpha, \alpha)=\frac{3m+1}{4}+(-1)^m\frac{m-1}{4}, \qquad c\equiv\left[\frac{m-1}{2}\right].</mrow>
+</md>
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 132a --><fn xml:id="ch10-fn-132a"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 26.</fn> proved a formula which includes as special cases four of the five general formulas by Bougaief.<xref ref="ch10-fn-129" text="custom"><m>{}^{129}</m></xref> When <m>x</m> ranges over a given set <m>S</m> of <m>n</m> positive integers, the sum <m>\Sigma f(x)[\chi(x)]</m> is expressed as sums of expressions <m>\Phi(\rho)</m> and <m>\Phi_1(\rho)</m>, where <m>\rho</m> takes values depending upon <m>\chi</m>, while <m>\Phi(z)</m> is the sum of the values of <m>f(x)</m> for <m>x</m> in <m>S</m> and <m>x\geqq z</m>, and <m>\Phi_1(z)</m> is the analogous sum with <m>x\leqq z</m>.
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 133 --><fn xml:id="ch10-fn-133"><pubtitle>Sitzungsber. Gesell. Wiss.</pubtitle> (Math.), Prag, 1897, No. 7, 9 pp.</fn> differentiated repeatedly the relation
+<md>
+<mrow>\prod_{\omega=1}^{\infty}(1-x^{\omega})^{\omega^{n-1}}=e^{-T}, \qquad T\equiv\sum_{\omega=1}^{n}\sigma_n(\omega)\frac{x^{\omega}}{\omega}, \qquad |x|\lt 1,</mrow>
+</md><!-- The upper limit of the sum for T is printed n (checked at 500 dpi); kept as printed. -->
+then set <m>x=0</m> and found that
+<md>
+<mrow>\Sigma\sum_{i=1}^{r}\frac{(-1)^i}{\alpha_1!\dots\alpha_r!}\left\{\frac{\sigma_n(2)}{2}\right\}^{\alpha_2}\dots\left\{\frac{\sigma_n(r)}{r}\right\}^{\alpha_r}=\Sigma\sum_{i=1}^{r}(-1)^i\binom{1}{\alpha_1}\binom{2^{n-1}}{\alpha_2}\dots\binom{r^{n-1}}{\alpha_r},</mrow>
+</md>
+the summations extending over all sets of <m>\alpha</m>'s for which
+<md>
+<mrow>\alpha_1+\alpha_2+\dots+\alpha_r=i, \qquad \alpha_1+2\alpha_2+\dots+r\alpha_r=r.</mrow>
+</md><!-- alpha (not a) by glyph shape at 325 dpi. -->
+Starting with the reciprocals of the members of the initial relation, he obtained similarly a second formula; subtracting it from the former result, he obtained
+<md>
+<mrow>\amp \sigma_n(r)=r^n+\tfrac{1}{2}\Sigma\sum_{i=3}^{r}\left\{\prod_{j=2}^{r-3}\binom{\alpha_j+j^{n-1}-1}{\alpha_j}-(-1)^i\prod_{j=1}^{r-3}\binom{j^{n-1}}{\alpha_j}\right\}</mrow>
+<mrow>\amp \qquad -\Sigma\Sigma'\frac{1}{\alpha_1!\dots\alpha_{r-3}!}\prod_{j=2}^{r-3}\left\{\frac{\sigma_n(j)}{j}\right\}^{\alpha_j},</mrow>
+</md>
+<!-- page 317 (PDF 335) -->
+where <m>i=3, 5, 7, \dots</m> in <m>\Sigma'</m>, while the <m>\alpha</m>'s range over the solutions of
+<md>
+<mrow>\alpha_1+\dots+\alpha_{r-3}=i, \qquad \alpha_1+2\alpha_2+\dots+(r-3)\alpha_{r-3}=r.</mrow>
+</md>
+The case <m>n=0</m> leads to relations for <m>\tau(r)</m>.
+</p>
+
+<p>
+J. de Vries<!-- Original: footnote 133a --><fn xml:id="ch10-fn-133a"><pubtitle>K. Akad. Wetenschappen te Amsterdam, Verslagen</pubtitle>, 5, 1897, 223.</fn> proved the first formula of Lerch's.<xref ref="ch10-fn-117" text="custom"><m>{}^{117}</m></xref>
+</p>
+
+<p>
+A. Berger<!-- Original: footnote 134 --><fn xml:id="ch10-fn-134"><pubtitle>Nova Acta Soc. Sc. Upsaliensis</pubtitle>, (3), 17, 1898, No. 3, p. 26.</fn> considered the excess <m>\psi(k)</m> of the sum of the odd divisors of <m>k</m> over the sum of the even divisors and proved that
+<md>
+<mrow>\psi(n)+\psi(n-1)+\psi(n-3)+\psi(n-6)+\psi(n-10)+\dots=0 \text{ or } n,</mrow>
+</md>
+according as <m>n</m> is not or is a triangular number; also Euler's <xref ref="ch10-eq-2" text="custom">(2)</xref>.
+</p>
+
+<p>
+J. Franel<!-- Original: footnote 135 --><fn xml:id="ch10-fn-135"><pubtitle>Math. Annalen</pubtitle>, 51, 1899, 369<ndash/>387.</fn> employed two arbitrary functions <m>f</m>, <m>g</m> and set
+<md>
+<mrow>\theta(n)=\Sigma f(d)g\left(\frac{n}{d}\right), \qquad F(n)=\sum_{j=1}^{n}f(j), \qquad G(n)=\sum_{j=1}^{n}g(j),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m>. Then
+<md>
+<mrow>\sum_{j=1}^{n}\theta(j)=\sum_{r=1}^{\nu}f(r)G\left[\frac{n}{r}\right]+\sum_{r=1}^{\nu}g(r)F\left[\frac{n}{r}\right]-F(\nu)G(\nu),</mrow>
+</md>
+where <m>\nu=[\sqrt{n}]</m>. The case <m>f(x)=g(x)=1</m> gives Meissel's<xref ref="ch10-fn-22" text="custom"><m>{}^{22}</m></xref> <xref ref="ch10-eq-11" text="custom">(11)</xref>. Next, he evaluated <m>\Sigma\vartheta(j)</m>, where <m>\vartheta(n)=\Sigma f(x)g(y)h(z)</m>, summed for the sets of positive integral solutions of <m>xyz=n</m>. In particular, <m>\vartheta(n)</m> is the number of such sets if <m>f=g=h=1</m>. Using Dirichlet's series, it is shown (p. 386)<!-- page of the journal, not of this book --> that
+<md>
+<mrow>\sum_{j=1}^{n}\vartheta(j)=\frac{n}{2}\{(\log n+3C-1)^2-3C^2+6C_1+1\}+\epsilon,</mrow>
+</md>
+where <m>\epsilon</m> is of the order of magnitude of <m>n^{2/3}\log n</m>, <m>C</m> is Euler's constant and <m>C_1=0.0728\dots</m> [Piltz,<xref ref="ch10-fn-52" text="custom"><m>{}^{52}</m></xref> Landau<!-- Original: footnote 137 --><fn xml:id="ch10-fn-137"><em>Ibid.</em>, 54, 1901, 592<ndash/>601.</fn>].
+</p>
+
+<p>
+Franel<!-- Original: footnote 136 --><fn xml:id="ch10-fn-136"><em>Ibid.</em>, 52, 1899, 536<ndash/>8.</fn> proved that
+<md>
+<mrow>\sum_{r=1}^{p}\frac{\tau(r)}{r}=\tfrac{1}{2}\log^2 p+2C\log p+\epsilon+A_0,</mrow>
+</md>
+where <m>A_0</m> is a coefficient in a certain expansion, and <m>\epsilon p^{1/2}</m> remains in absolute value inferior to a fixed number for every <m>p</m>.
+</p>
+
+<p>
+E. Landau<xref ref="ch10-fn-137" text="custom"><m>{}^{137}</m></xref> gave an immediate proof of <xref ref="ch10-eq-11" text="custom">(11)</xref> and of
+<md>
+<mrow>\sum_{\nu=1}^{x}T_3(\nu)=\sum_{\nu=1}^{x}\tau(\nu)\left[\frac{x}{\nu}\right],</mrow>
+</md><!-- A speck to the left of the first sum is not transcribed. -->
+where <m>T_3(\nu)</m> is the number of decompositions of <m>\nu</m> into three factors. He obtained by elementary methods a formula yielding the final result of Franel<xref ref="ch10-fn-135" text="custom"><m>{}^{135}</m></xref> on <m>\Sigma T_3(\nu)</m>.
+</p>
+
+<p>
+R. D. von Sterneck<!-- Original: footnote 137a --><fn xml:id="ch10-fn-137a"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 109, IIa, 1900, 31<ndash/>33.</fn> proved Jacobi's<xref ref="ch10-fn-10" text="custom"><m>{}^{10}</m></xref> formula for <m>s^3</m>.
+</p>
+
+<!-- page 318 (PDF 336) -->
+<p>
+J. Franel<!-- Original: footnote 138 --><fn xml:id="ch10-fn-138"><pubtitle>L'intermédiaire des math.</pubtitle>, 6, 1899, 53; 18, 1911, 52<ndash/>3.</fn> stated that, if <m>f(n)</m> is the number of positive integral solutions of <m>x^ay^b=n</m>, where <m>a</m>, <m>b</m> are distinct positive integers,
+<md>
+<mrow>\sum_{r=1}^{n}f(r)=\zeta\left(\frac{b}{a}\right)n^{\frac{1}{a}}+\zeta\left(\frac{a}{b}\right)n^{\frac{1}{b}}+O\left(n^{\frac{1}{a+b}}\right),</mrow>
+</md>
+where<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref> <m>O(s)</m> is of the order of magnitude of <m>s</m>. Taking <m>a=1</m>, <m>b=2</m>, we see that <m>f(n)</m> is the number of divisors of <m>q</m>, where <m>q^2</m> is the greatest square dividing <m>n</m>, and that the mean of <m>f(n)</m> is <m>\pi^2/6</m>.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 139 --><fn xml:id="ch10-fn-139"><em>Ibid.</em>, 20, 1913, 155.</fn> proved the preceding formula of Franel's.
+</p>
+
+<p>
+Elliott<m>{}^{96}</m><!-- XREF: footnote 96 of Chapter V (ch5) --> of <xref ref="ch5" text="custom">Ch. V</xref> gave formulas involving <m>\sigma(n)</m> and <m>\tau(n)</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 140 --><fn xml:id="ch10-fn-140"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 54<ndash/>55.</fn> proved that the sum of the odd divisors of a number equals the algebraic sum of all its divisors taken positive or negative according as the complementary divisor is odd or even (attributed to Euler<xref ref="ch10-fn-2" text="custom"><m>{}^{2}</m></xref>); proved (pp. 267<ndash/>8) the result of Dirichlet<xref ref="ch10-fn-15" text="custom"><m>{}^{15}</m></xref> and (p. 345) proved <xref ref="ch10-eq-7" text="custom">(7)</xref> and found the median value (Mittelwert) of <m>\tau(n)</m> to be <m>\log_e n+2C</m> with an error of the order of magnitude of <m>n^{-1/4}</m> when the number of values employed is of the order of <m>n^{3/4}</m>. Calling a divisor of <m>n</m> a smaller or greater divisor according as it is less than or greater than <m>\sqrt{n}</m>, he found (pp. 343<ndash/>369) the mean and median value of the sum of all smaller (or greater) divisors of <m>1, 2, \dots, N</m> [cf. Gegenbauer<xref ref="ch10-fn-77" text="custom"><m>{}^{77}</m></xref>], the sum of their reciprocals, and the sum of their logarithms. The mean of Jacobi's<xref ref="ch10-fn-11" text="custom"><m>{}^{11}</m></xref> <m>E(n)</m> is <m>\pi/4</m> (p. 374).<!-- The pages cited in this paragraph are pages of Kronecker's Vorlesungen, not of this book. -->
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 141 --><fn xml:id="ch10-fn-141"><pubtitle>Messenger Math.</pubtitle>, 31, 1901<ndash/>2, 64<ndash/>72, 82<ndash/>91.</fn> tabulated for <m>n=1, \dots, 1000</m> the values of the function<xref ref="ch10-fn-104" text="custom"><m>{}^{104}</m></xref> <m>H(n)</m> and of the excess <m>J(n)</m> of the number of divisors of <m>n</m> which are of the form <m>8k+1</m> or <m>8k+3</m> over the number of divisors of the form <m>8k+5</m> or <m>8k+7</m>. When <m>n</m> is odd, <m>2J(n)</m> is the number of representations of <m>n</m> by <m>x^2+2y^2</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 142 --><fn xml:id="ch10-fn-142"><pubtitle>Quar. Jour. Math.</pubtitle>, 33, 1902, 1<ndash/>75, 180<ndash/>229.</fn> derived from Dirichlet's<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> formula, and also independently, the simpler formula
+<md>
+<mrow>\sum_{s=1}^{n}\left[\frac{n}{s}\right]g(s)=-\rho G(\rho)+\sum_{s=1}^{\rho}\left[\frac{n}{s}\right]g(s)+\sum_{s=1}^{\rho}G\left\{\left[\frac{n}{s}\right]\right\},</mrow>
+</md>
+where <m>\rho=[\sqrt{n}]</m>. The case <m>g(s)=1</m> gives Meissel's<xref ref="ch10-fn-22" text="custom"><m>{}^{22}</m></xref> formula <xref ref="ch10-eq-11" text="custom">(11)</xref>, which is applied to find asymptotic formulæ involving <m>n/s-[n/s]</m>. The error of the approximation <xref ref="ch10-eq-7" text="custom">(7)</xref> is discussed at length (pp. 38<ndash/>75, 180<ndash/>2). The first formula above is applied (pp. 183<ndash/>229) to find exact and asymptotic formulas for <m>\Sigma f(s)</m>, when <m>f(n)</m> is Jacobi's<xref ref="ch10-fn-11" text="custom"><m>{}^{11}</m></xref> <m>E(n)</m>, Glaisher's<xref ref="ch10-fn-141" text="custom"><m>{}^{141}</m></xref> <m>H(n)</m> or <m>J(n)</m>, or the excess <m>D(n)</m> of the number of odd divisors of <m>n</m> over the number of even divisors, or more general functions (p. 215, p. 223) involving the number of divisors with specified residues modulo <m>r</m>.<!-- The pages cited in this paragraph are pages of the journal, not of this book. -->
+</p>
+
+<p>
+G. Voronoï<!-- Original: footnote 143 --><fn xml:id="ch10-fn-143"><pubtitle>Jour. für Math.</pubtitle>, 126, 1903, 241<ndash/>282.</fn> proved a formula like Dirichlet's<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> <xref ref="ch10-eq-7" text="custom">(7)</xref>, but with <m>\epsilon</m> now of the same order of magnitude as <m>\sqrt[3]{n}\log_e n</m>.
+</p>
+
+<!-- page 319 (PDF 337) -->
+<p>
+H. Mellin<!-- Original: footnote 144 --><fn xml:id="ch10-fn-144"><pubtitle>Acta Math.</pubtitle>, 28, 1904, 49.</fn> obtained asymptotic expressions for <m>\Sigma\tau(n)</m>, <m>\Sigma\sigma(n)</m>.
+</p>
+
+<p>
+I. Giulini<!-- Original: footnote 145 --><fn xml:id="ch10-fn-145"><pubtitle>Giornale di mat.</pubtitle>, 42, 1904, 103<ndash/>8.</fn> noted that, if <m>m</m> and <m>h</m> are given integers, and <m>\beta(r)</m> is the sum of the divisors <m>d=mk+h</m> of <m>r</m>, then
+<md>
+<mrow>\beta(1)+\dots+\beta(n)=\sum_{k}d[n/d], \qquad k=0, 1, \dots, [(n-h)/m].</mrow>
+</md>
+The number and sum of the divisors <m>d=mk+h</m> of <m>1, \dots, n</m> are
+<md>
+<mrow>\sum_{k=0}^{[(n-h)/m]}\left[\frac{n}{d}\right], \qquad m\sum_{r=1}^{[n/(m+h)]}E_2\left(\frac{n-hr}{mr}\right)+h\sum_{s=1}^{[n/h]}\left[\frac{n-sh}{ms}+1\right],</mrow>
+</md>
+respectively, where <m>E_2(x)=[x][x+1]/2</m>.
+</p>
+
+<p>
+G. Voronoï<!-- Original: footnote 145a --><fn xml:id="ch10-fn-145a"><pubtitle>Annales sc. l'école norm. sup.</pubtitle>, (3), 21, 1904, 213<ndash/>6, 245<ndash/>9, 258<ndash/>267, 472<ndash/>480. Cf. Hardy.<xref ref="ch10-fn-180" text="custom"><m>{}^{180}</m></xref></fn> gave for <m>T(x)</m> the precise analytic expression
+<md>
+<mrow>x(\log x+2C-1)+\tfrac{1}{4}+\tfrac{1}{2}\tau(x)-2\int_x^{\infty}g(t)\,dt+\int_0^{\infty}\{g(-x+ti)-g(-x-ti)\}i\,dt,</mrow>
+</md>
+and (p. 515) approximations to these integrals, where
+<md>
+<mrow>g(x)=-\tfrac{1}{4}\log x-\tfrac{1}{2}C-\frac{\log 4\pi^2x}{4\pi^2x}+\frac{1}{2\pi^2}\sum_{n=1}^{\infty}\tau(n)\log\frac{x}{n}\left(\frac{1}{x-n}+\frac{1}{x+n}\right).</mrow>
+</md>
+He discussed at length the function <m>g(x)</m> and (pp. 467, 480-514)<!-- printed with a hyphen, not an en dash (checked at 390 dpi); journal pages, not pages of this book --> the asymptotic value of <m>\Sigma\tau(n)(x-n)^k/k!</m>.
+</p>
+
+<p>
+J. Schröder<!-- Original: footnote 146 --><fn xml:id="ch10-fn-146"><pubtitle>Mitt. Math. Gesell. Hamburg</pubtitle>, 4, 1906, 256<ndash/>8.</fn> proved that the sum of the <m>\nu</m>th powers of <m>1, \dots, n</m> is
+<md>
+<mrow>\sum_{\rho=1}^{n}\rho^{\nu}\left[\frac{n}{\rho}\right]=n\sigma_{\nu-1}(n)+\sum_{\rho=t+1}^{n-1}\rho^{\nu}+\mathop{{\sum}'}_{\rho=1}^{t}\rho^{\nu}\left[\frac{n}{\rho}\right],</mrow>
+</md>
+where <m>t=[n/2]</m>, and the accent on the last <m>\Sigma</m> denotes that the summation extends only over the values <m>\leqq t</m> of <m>\rho</m> which are not divisors of <m>n</m>.
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 147 --><fn xml:id="ch10-fn-147"><em>Ibid.</em>, 4, 1906, 229.</fn> proved that, if we multiply each divisor of <m>m</m> by each divisor of <m>n</m>, the number of times we obtain a given divisor <m>a</m> of <m>mn</m> is <m>\tau(\mu\nu/a)</m>, where <m>\mu</m> is the g. c. d. of <m>m, a</m>, and <m>\nu</m> is that of <m>n, a</m>. A like theorem is proved for the divisors of <m>mnp\dots</m>. He stated (p. 233;<!-- journal page, not a page of this book --> cf. Bachmann<xref ref="ch10-fn-168" text="custom"><m>{}^{168}</m></xref>) that
+<md>
+<mrow>\sigma_h(m)\sigma_h(n)=\Sigma d^h\sigma_h\left(\frac{mn}{d^2}\right),</mrow>
+</md>
+where <m>d</m> ranges over the common divisors of <m>m</m>, <m>n</m>.
+</p><!-- "thė divisors": a speck above the e is not transcribed. -->
+
+<p>
+C. Hansen<!-- Original: footnote 148 --><fn xml:id="ch10-fn-148"><pubtitle>Oversigt K. Danske Videnskabernes Selskabs Forhandlinger</pubtitle>, 1906, 19<ndash/>30 (in French).</fn> denoted by <m>T_1(n)</m> and <m>T_3(n)</m> the number of divisors of <m>n</m> of the respective forms <m>4k-1</m> and <m>4k-3</m>, and set
+<md>
+<mrow>A_n=T_3(4n-3)-T_1(4n-3).</mrow>
+</md>
+By use of Jacobi's <m>\theta_3(\nu, s)</m> for <m>\nu=1/4</m>, he proved that
+<md>
+<mrow>\sum_{n=1}^{\infty}A_ns^{4n-3}=\sum_{n=1}^{\infty}(-1)^{n+1}\frac{s^{2n-1}}{1-s^{4n-2}}=\frac{s-3s^9+5s^{25}-\dots}{1-2s^4+2s^{16}+\dots},</mrow>
+</md>
+<!-- page 320 (PDF 338) -->
+and hence deduced the law of a recursion formula for <m>A_n</m>. The law of a recursion formula for <m>B_n=4\{T_3(n)-T_1(n)\}</m> is obtained from
+<md>
+<mrow>\sum_{n=0}^{\infty}B_ns^{8n}\sum_{n=0}^{\infty}s^{(2n+1)^2}\cos(2n+1)\frac{\pi}{4}=\sum_{n=0}^{\infty}(2n+1)s^{(2n+1)^2}\sin(2n+1)\frac{\pi}{4},</mrow>
+</md>
+with <m>B_0=1</m>, which was found by use of Jacobi's <m>\theta(\tfrac{1}{4}, s)</m>. Next,
+<md>
+<mrow>\Phi(s)\equiv\sum_{n=1}^{\infty}\frac{s^n}{1+s^{2n}}=\frac{1}{4}\sum_{n=1}^{\infty}B_ns^n</mrow>
+</md>
+is shown to satisfy the functional equation
+<md>
+<mrow>\Phi(is)=\frac{i}{2}\{\Phi(s)-\Phi(-s)\}-\Phi(s^2)+2\Phi(s^4).</mrow>
+</md>
+If a convergent series <m>\Sigma c_ns^n</m> is a solution <m>\Phi(s)</m> of the latter, the coefficients are uniquely determined by the <m>c_{4k-3}</m> <m>(k=1, 2, \dots)</m>, which are arbitrary. Hence the function <m>B_n</m> is determined for all values of <m>n</m> by its values for <m>n=4k-3</m> <m>(k=1, 2, \dots)</m>.
+</p>
+
+<p>
+S. Wigert<!-- Original: footnote 149 --><fn xml:id="ch10-fn-149"><pubtitle>Arkiv för mat., ast., fys.</pubtitle>, 3, 1906<ndash/>7, No. 18, 9 pp.</fn> proved that, for sufficiently large values of <m>n</m>, <m>\tau(n)\lt 2^t</m>, where <m>t=(1+\epsilon)\log n\div\log\log n</m>, for every <m>\epsilon\gt 0</m>; while there exist certain values of <m>n</m> above any limit for which <m>\tau(n)\gt 2^s</m>, <m>s=(1-\epsilon)\log n\div\log\log n</m>.
+</p>
+
+<p>
+J. V. Pexider<!-- Original: footnote 150 --><fn xml:id="ch10-fn-150"><pubtitle>Rendiconti Circolo Mat. Palermo</pubtitle>, 24, 1907, 58<ndash/>63.</fn> proved that, if <m>a</m>, <m>n</m> are positive, <m>a</m> an integer,
+<md>
+<mrow>\sum_{k=1}^{[n]}\left[\frac{n}{k}\right]=\sum_{k=1}^{a}\left[\frac{n}{k}\right]+\sum_{k=1}^{[n/a]}\left[\frac{n}{k}\right]-a\left[\frac{n}{a}\right],</mrow>
+</md>
+by the method used, for the case in which <m>n</m> is an integral multiple of <m>a</m>, by E. Cesàro.<xref ref="ch10-fn-60" text="custom"><m>{}^{60}</m></xref> Taking <m>a=[\sqrt{n}]</m>, we have the second equation <xref ref="ch10-eq-11" text="custom">(11)</xref>. Proof is given of the first equation <xref ref="ch10-eq-11" text="custom">(11)</xref> and
+<md>
+<mrow>\Sigma k\left[\frac{n}{k}\right]=\Sigma\sigma(k), \qquad \Sigma\left[\frac{n}{d}\right]\left[\frac{n-1}{d}\right]=\Sigma d^2-\sigma[n],</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>[n]</m>.
+</p>
+
+<p>
+O. Meissner<!-- Original: footnote 151 --><fn xml:id="ch10-fn-151"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 12, 1907, 199.</fn> noted that, if <m>m=p_1^{e_1}\dots p_n^{e_n}</m>, where <m>p_1</m> is the least of the distinct primes <m>p_1, \dots, p_n</m>, then
+<md>
+<mrow>\prod_{i=1}^{n}\frac{p_i}{p_i-1}\gt\frac{\sigma(m)}{m}\gt\prod_{i=2}^{n}\frac{p_i}{p_i-1}, \qquad 1\lt\frac{\sigma(m)}{m\log m}\lt G,</mrow>
+</md>
+where <m>G</m> is finite and independent of <m>m</m>. If <m>k\gt 1</m>, <m>\sigma_k(m)/m^k</m> is bounded.
+</p>
+
+<p>
+W. Sierpinski<!-- Original: footnote 152 --><fn xml:id="ch10-fn-152"><pubtitle>Sprawozdania Tow. Nank.</pubtitle> (<pubtitle>Proc. Sc. Soc. Warsaw</pubtitle>), 1, 1908, 215<ndash/>226 (Polish).<!-- "Nank." as printed (checked at 433 dpi). --></fn> proved that the mean of the number of integers whose squares divide <m>n</m>, of their sum, and of the greatest of them, are
+<md>
+<mrow>\frac{\pi^2}{6}, \qquad \frac{1}{2}\log n+\frac{3}{2}C, \qquad \frac{3}{\pi^2}\log n+\frac{9C}{\pi^2}+\frac{36}{\pi^4}\sum_{s=1}^{\infty}\frac{\log s}{s^2},</mrow>
+</md>
+respectively, where <m>C</m> is Euler's constant.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 153 --><fn xml:id="ch10-fn-153"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 6, 1908, 424<ndash/>467.</fn> derived formulas differing from his<xref ref="ch10-fn-110" text="custom"><m>{}^{110}</m></xref> earlier ones only in the replacement of <m>d</m> by <m>(-1)^{d-1}d</m>, i. e., by changing the sign of each
+<!-- page 321 (PDF 339) -->
+even divisor <m>d</m>. In the case of the theorems on the cancellation of actual divisors, the results follow at once from the earlier ones. But the recursion formulæ for <m>\sigma_n</m> and <m>\zeta_n</m> are new and too numerous to quote. Cancellation formulas (pp. 449<ndash/>467)<!-- journal pages, not pages of this book --> are proved for the divisors whose complementary divisors are odd, and applied to obtain recursion formulæ for the related function <m>\Delta_r'(n)</m> of Glaisher.<xref ref="ch10-fn-74" text="custom"><m>{}^{74,}</m></xref><xref ref="ch10-fn-87" text="custom"><m>{}^{87}</m></xref>
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 155 --><fn xml:id="ch10-fn-155"><pubtitle>Handbuch<ellipsis/>Verteilung der Primzahlen</pubtitle>, I, 1909, 219<ndash/>222.</fn><!-- No footnote 154 is printed: the marks run 153 (PDF 338) to 155 (PDF 339). --> proved that <m>\log 2</m> is the superior limit for <m>x=\infty</m> of <m>\log\tau(x)\cdot\log\log x\div\log x</m>.
+</p>
+
+<p>
+M. Fekete<!-- Original: footnote 156 --><fn xml:id="ch10-fn-156"><pubtitle>Math. és Phys. Lapok</pubtitle> (Math. phys. soc.), Budapest, 18, 1909, 349<ndash/>370. German transl., <pubtitle>Math. Naturwiss. Berichte aus Ungarn</pubtitle>, 26, 1913 (1908), 196<ndash/>211.</fn> employed the determinant <m>R_{k, n}^{(t)}</m> obtained by deleting the last <m>t</m> rows and last <m>t</m> columns of Sylvester's eliminant of <m>x^k-1=0</m> and <m>x^n-1=0</m>. Set, for <m>k\leqq n</m>,
+<md>
+<mrow>b_n(k)=1-|R_{k, n}^{(k-1)}|, \quad c_n(i, k)=|R_{i, k}^{(1)}|(1-|R_{k, n}^{(k-1)}|)(1-|R_{i, n}^{(i-1)}|)(1-|R_{ik, n}^{(ik-1)}|).</mrow>
+</md>
+Then <m>b_n(k)=1</m> or 0 according as <m>k</m> is or is not a divisor of <m>n</m>; while <m>c_n(i, k)=1</m> if <m>ik=n</m> and <m>i</m> is relatively prime to <m>k</m>, but <m>=0</m> in the contrary cases. Thus
+<md>
+<mrow>\tau(n)=\sum_{k=1}^{n}b_n(k), \qquad \sigma(n)=\sum_{k=1}^{n}kb_n(k),</mrow>
+</md>
+while the number and sum of those divisors <m>d</m> of <m>n</m>, which are relatively prime to the complementary divisors <m>n/d</m>, equal, respectively,
+<md>
+<mrow>\sum_{i, k=1}^{n}c_n(i, k), \qquad \frac{1}{2}\sum_{i, k=1}^{n}(i+k)\,c_n(i, k).</mrow>
+</md>
+</p>
+
+<p>
+J. Schröder<!-- Original: footnote 157 --><fn xml:id="ch10-fn-157"><pubtitle>Mitt. Math. Gesell. Hamburg</pubtitle>, 4, 1910, 467<ndash/>470.</fn> deduced from his<xref ref="ch10-fn-124" text="custom"><m>{}^{124}</m></xref> final equation the results
+<md>
+<mrow>\sum_{\rho=}^{0, 1, \dots}\psi_{r\nu+s}\left(n-\rho, \left[\frac{\rho}{r}\right]\right)=\left[\frac{n}{s}\right], \qquad \Sigma\psi\left(n-\rho, \left[\frac{\rho}{r}\right]\right)=\sum_{s=1}^{r}\left[\frac{n}{s}\right].</mrow>
+</md>
+The final sum equals <m>\Sigma_{s=1}^{s=n}\psi(s, [s/(r+1)])</m>.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 158 --><fn xml:id="ch10-fn-158"><pubtitle>Niedere Zahlentheorie</pubtitle>, II, 1910, 268<ndash/>273, 284<ndash/>304, 375.</fn> gave an exposition of the work of Euler,<xref ref="ch10-fn-5" text="custom"><m>{}^{5,}</m></xref><xref ref="ch10-fn-6" text="custom"><m>{}^{6}</m></xref> Glaisher,<xref ref="ch10-fn-63" text="custom"><m>{}^{63,}</m></xref><xref ref="ch10-fn-64" text="custom"><m>{}^{64}</m></xref> Zeller,<xref ref="ch10-fn-66" text="custom"><m>{}^{66}</m></xref> Stern,<xref ref="ch10-fn-85" text="custom"><m>{}^{85}</m></xref> Glaisher,<xref ref="ch10-fn-110" text="custom"><m>{}^{110}</m></xref> Liouville.<xref ref="ch10-fn-30" text="custom"><m>{}^{30}</m></xref>
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 159 --><fn xml:id="ch10-fn-159"><pubtitle>Annaes Sc. Acad. Polyt. do Porto</pubtitle>, Coimbra, 6, 1911, 129<ndash/>137.</fn> proved that the number of positive integers <m>\leqq x</m> which have exactly <m>n</m> positive integral divisors is asymptotic to
+<md>
+<mrow>Ax^{1/(p-1)}(\log\log x)^{w-1}/\log x,</mrow>
+</md>
+where <m>p</m> is the least prime factor of <m>n</m>, and <m>p</m> occurs exactly <m>w</m> times in <m>n</m>, while <m>A</m> depends only on <m>n</m>.
+</p>
+
+<p>
+K. Knopp<!-- Original: footnote 160 --><fn xml:id="ch10-fn-160"><pubtitle>Sitzungsber. Berlin Math. Gesell.</pubtitle>, 11, 1912, 32<ndash/>9; with <pubtitle>Archiv Math. Phys.</pubtitle><!-- The footnote ends here in print, with no volume or pages and no period. --></fn> obtained, by enumerations of lattice points,
+<md>
+<mrow>\sum_{k=1}^{n}f_1(q, k)=\sum_{k=1}^{n}f_2(k, q)=\sum_{k=1}^{w}f_1(q, k)+\sum_{k=1}^{w}f_2(k, q)-F(w, w),</mrow>
+</md>
+where <m>q=[n/k]</m> and
+<md>
+<mrow>f_1(r, k)=\sum_{j=1}^{r}f(j, k), \qquad f_2(k, s)=\sum_{j=1}^{s}f(k, j), \qquad F(r, s)=\sum_{j=1}^{s}f_1(r, j).</mrow>
+</md>
+<!-- page 322 (PDF 340) -->
+Taking <m>f(h, k)\equiv 1</m>, we obtain Meissel's<xref ref="ch10-fn-22" text="custom"><m>{}^{22}</m></xref> <xref ref="ch10-eq-11" text="custom">(11)</xref>, a direct proof of which is also given. Taking <m>f(h, k)=f(h)g(hk)</m>, we get
+<md>
+<mrow>\sum_{k=1}^{n}\sum_{j=1}^{q}f(j)g(jk)=\sum_{k=1}^{n}f(k)\sum_{j=1}^{q}g(jk), \qquad q=\left[\frac{n}{k}\right],</mrow>
+</md>
+special cases of which yield many known formulas involving Möbius's function <m>\mu(n)</m> or Euler's function <m>\phi(n)</m>.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 161 --><fn xml:id="ch10-fn-161"><pubtitle>Göttingen Nachrichten</pubtitle>, 1912, 687<ndash/>690, 716<ndash/>731.</fn> proved the result due to Pfeiffer<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref>, and a theorem more effective than that by Piltz<xref ref="ch10-fn-52" text="custom"><m>{}^{52}</m></xref>, having the <m>O</m> terms replaced by <m>O(x^{\alpha})</m>, where, for every <m>\epsilon\gt 0</m>,
+<md>
+<mrow>\alpha=\frac{k-1}{k+1}-\sigma+\epsilon.</mrow>
+</md><!-- alpha (not a) by glyph shape at 278 dpi. -->
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 162 --><fn xml:id="ch10-fn-162"><pubtitle>Trans. Amer. Math. Soc.</pubtitle>, 13, 1912, 1<ndash/>21.</fn> extended the theorem of Piltz<xref ref="ch10-fn-52" text="custom"><m>{}^{52}</m></xref> to an arbitrary algebraic domain, defining <m>T_k(n)</m> to be the number of representations of <m>n</m> as the norm of a product of <m>k</m> ideals of the domain.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 163 --><fn xml:id="ch10-fn-163"><pubtitle>Quar. Jour. Math.</pubtitle>, 43, 1912, 123<ndash/>132.</fn>, generalizing his<xref ref="ch10-fn-142" text="custom"><m>{}^{142}</m></xref> formula, proved that
+<md>
+<mrow>\sum_{s=1}^{n}F\left[\frac{n}{s}\right]g(s)=\sum_{s=1}^{\rho}F\left[\frac{n}{s}\right]g(s)+\sum_{s=1}^{\rho}G\left[\frac{n}{s}\right]f(s)-F(\rho)G(\rho),</mrow>
+</md>
+where <m>F(s)=f(1)+\dots+f(s)</m>, <m>G(s)=g(1)+\dots+g(s)</m>, <m>\rho=[\sqrt{n}]</m>. A similar generalization of another formula by Dirichlet<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> is proved, also analogous theorems involving only odd arguments.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 164 --><fn xml:id="ch10-fn-164"><em>Ibid.</em>, 315<ndash/>377. Summary in Glaisher.<xref ref="ch10-fn-165" text="custom"><m>{}^{165}</m></xref></fn> applied the formulas just mentioned to obtain theorems on the number and sum of powers of divisors, which include all or only the even or only the odd divisors. Among the results are <xref ref="ch10-eq-11" text="custom">(11)</xref> and those of Hacks.<xref ref="ch10-fn-96" text="custom"><m>{}^{96,}</m></xref><xref ref="ch10-fn-97" text="custom"><m>{}^{97}</m></xref> The larger part of the paper relates to asymptotic formulas for the functions mentioned, and the theorems are too numerous to be cited here.
+</p>
+
+<p>
+E. Landau<xref ref="ch10-fn-91" text="custom"><m>{}^{91}</m></xref> gave another proof of the result by Voronoï<xref ref="ch10-fn-143" text="custom"><m>{}^{143}</m></xref>. He proved (p. 2223)<!-- page of the memoir, not of this book --> that <m>\tau(n)\lt 4n^{1/3}</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 165 --><fn xml:id="ch10-fn-165"><pubtitle>Messenger Math.</pubtitle>, 42, 1912<ndash/>13, 1<ndash/>12.</fn> stated again many of his<xref ref="ch10-fn-164" text="custom"><m>{}^{164}</m></xref> results, but without determining the limits of the errors of the asymptotic formulas.
+</p>
+
+<p>
+S. Minetola<!-- Original: footnote 166 --><fn xml:id="ch10-fn-166"><pubtitle>Il Boll. di Matematica Gior. Sc.-Didat.</pubtitle>, Roma, 11, 1912, 43<ndash/>46; cf. <pubtitle>Giornale di Mat.</pubtitle>, 45, 1907, 344<ndash/>5; 47, 1909, 173, §1, No. 7.</fn> proved that the number of ways a product of <m>m</m> distinct primes can be expressed as a product of <m>n</m> factors is
+<md>
+<mrow>\frac{1}{n!}\left\{n^m-\binom{n}{1}(n-1)^m+\binom{n}{2}(n-2)^m-\dots\pm\binom{n}{n-1}1^m\right\}.</mrow>
+</md>
+</p>
+
+<p>
+T. H. Gronwall<!-- Original: footnote 167 --><fn xml:id="ch10-fn-167"><pubtitle>Trans. Amer. Math. Soc.</pubtitle>, 14, 1913, 113<ndash/>122.</fn> noted that the superior limits for <m>x=\infty</m> of
+<md>
+<mrow>\sigma_{\alpha}(x)/x^{\alpha} \quad (\alpha\gt 1), \qquad \sigma(x)/(x\log\log x)</mrow>
+</md>
+are the zeta function <m>\zeta(\alpha)</m> and <m>e^C</m>, respectively, <m>C</m> being Euler's constant.
+</p>
+
+<!-- page 323 (PDF 341) -->
+<p>
+P. Bachmann<!-- Original: footnote 168 --><fn xml:id="ch10-fn-168"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 21, 1913, 91.</fn> proved the final formula of Busche.<xref ref="ch10-fn-147" text="custom"><m>{}^{147}</m></xref>
+</p>
+
+<p>
+K. Knopp<!-- Original: footnote 169 --><fn xml:id="ch10-fn-169"><pubtitle>Jour. für Math.</pubtitle>, 142, 1913, 283<ndash/>315; minor errata, 143, 1913, 50.</fn> studied the convergence of <m>\Sigma b_nx^n/(1-x^n)</m>, including the series of Lambert<xref ref="ch10-fn-7" text="custom"><m>{}^{7}</m></xref>, and proved that the function defined in the unit circle by Euler's<xref ref="ch10-fn-1" text="custom"><m>{}^{1}</m></xref> product <xref ref="ch10-eq-1" text="custom">(1)</xref> can not be continued beyond that circle.
+</p>
+
+<p>
+E. T. Bell<!-- Original: footnote 170 --><fn xml:id="ch10-fn-170"><pubtitle>Amer. Math. Monthly</pubtitle>, 21, 1914, 130<ndash/>1.</fn> proved that, if <m>P</m> is the product of all the distinct prime factors of <m>m</m>, and <m>\lambda</m> is their number, and <m>d</m> ranges over all divisors of <m>m</m>,
+<md>
+<mrow>6^{\lambda}\Sigma\tau(d)\tau\left(\frac{m}{d}\right)=\tau(m)\tau(Pm)\tau(P^2m).</mrow>
+</md>
+</p>
+
+<p>
+J. F. Steffensen<!-- Original: footnote 171 --><fn xml:id="ch10-fn-171"><pubtitle>Acta Math.</pubtitle>, 37, 1914, 107. Extract from his Danish Diss., <q>Analytiske Studier med Anvendelser paa Taltheorien,</q> Kopenhagen, 1912.</fn> proved that,<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref> if <m>lx</m> denotes <m>\log x</m>,
+<md>
+<mrow>\sum_{1}^{\nu}\frac{\tau(n)}{n}=\tfrac{1}{2}l^2\nu+O(l\nu), \qquad \sum_{1}^{\nu}\frac{\sigma(n)}{n^2}=\frac{\pi^2}{6}l\nu+O(1).</mrow>
+</md>
+</p>
+
+<p>
+S. Wigert<!-- Original: footnote 172 --><fn xml:id="ch10-fn-172"><em>Ibid.</em>, 113<ndash/>140.</fn> proved, for the sum <m>n\cdot s(n)</m> of the divisors of <m>n</m>,
+<md>
+<mrow>(1-\epsilon)e^C\log\log n\lt s(n)\lt(1+\epsilon)e^C\log\log n,</mrow>
+<mrow>\sum_{n\leqq x}s(n)=\frac{\pi^2}{6}x-\psi(x), \qquad \psi(x)=x\sum_{n\gt x}\frac{1}{n^2}+\sum_{n\leqq x}\frac{1}{n}\rho\left(\frac{x}{n}\right),</mrow>
+</md><!-- A speck before the first line is not transcribed. The relation under the second sum in psi(x) is printed with an extra bar (checked at 487 dpi); read as the less-than-or-equal sign used under the first sum. -->
+for <m>\epsilon\gt 0</m> and <m>\rho(x)=x-[x]</m>. For <m>x</m> sufficiently large,
+<md>
+<mrow>(\tfrac{1}{4}-\epsilon)\log x\lt\psi(x)\lt(\tfrac{3}{4}+\epsilon)\log x.</mrow>
+</md>
+Besides results on <m>\Sigma s(x)(x-n)^k</m>, <m>\Sigma s(n)\log x/n</m>, he proved that
+<md>
+<mrow>\sum_{n\leqq x}ns(n)=\frac{\pi^2x^2}{12}+x\{\tfrac{1}{2}\log x-\psi(x)\}+O(x).</mrow>
+</md>
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 173 --><fn xml:id="ch10-fn-173"><pubtitle>Göttingsche gelehrte Anzeigen</pubtitle>, 177, 1915, 377<ndash/>414.</fn> gave corrections and simplifications in the proofs by Wigert.<xref ref="ch10-fn-172" text="custom"><m>{}^{172}</m></xref>
+</p>
+
+<p>
+E. T. Bell<!-- Original: footnote 174 --><fn xml:id="ch10-fn-174"><pubtitle>Univ. of Washington Publications Math. Phys.</pubtitle>, 1, 1915, 6<ndash/>8, 38<ndash/>44.</fn> introduced a function including as special cases the functions treated by Liouville,<xref ref="ch10-fn-25" text="custom"><m>{}^{25-}</m></xref><xref ref="ch10-fn-29" text="custom"><m>{}^{29}</m></xref> restated his theorems and gave others.
+</p>
+
+<p>
+J. G. van der Corput<!-- Original: footnote 175 --><fn xml:id="ch10-fn-175"><pubtitle>Wiskundige Opgaven</pubtitle>, 12, 1915, 182<ndash/>4.</fn> proved, for <m>\mu(d)</m> as in <xref ref="ch19" text="custom">Chapter XIX</xref>,
+<md>
+<mrow>\sum_{d=1}^{x}d^n\mu(d)\sum_{k=1}^{x/d}\sigma_n(k)=x.</mrow>
+</md>
+</p>
+
+<p>
+S. Ramanujan<!-- Original: footnote 176 --><fn xml:id="ch10-fn-176"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 14, 1915, 347-409.<!-- printed with a short hyphen (checked at 390 dpi) --></fn> proved that <m>\tau(N)</m> is always less than <m>2^k</m> and <m>2^t</m>, where<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref>
+<md>
+<mrow>k=\frac{\log N}{\log\log N}+O\left\{\frac{\log N}{(\log\log N)^2}\right\}, \qquad t=Li(\log N)+O\{\log Ne^{-a(\log\log N)^{1/2}}\},</mrow>
+</md>
+for <m>Li(x)</m> as in <xref ref="ch18" text="custom">Ch. XVIII</xref>, and for <m>a</m> a constant. Also, <m>\tau(N)</m> exceeds <m>2^k</m> and <m>2^t</m> for an infinitude of values of <m>N</m>. A highly composite number <m>N</m> is one for which <m>\tau(N)\gt\tau(n)</m> when <m>N\gt n</m>; if <m>N=2^{a_2}3^{a_3}\dots p^{a_p}</m>, then <m>a_2\geqq a_3\geqq a_5\geqq</m>
+<!-- page 324 (PDF 342) -->
+<m>\dots\geqq a_p</m>, while <m>a_p=1</m> except when <m>N=4</m> or 36. The value of <m>\lambda</m> for which <m>a_2\gt a_3\gt\dots\gt a_{\lambda}</m> is investigated at length. The ratio of two consecutive highly composite numbers <m>N</m> tends to unity. There is a table of <m>N</m>'s up to <m>\tau(N)=10080</m>. An <m>N</m> is called a superior highly composite number if there exists a positive number <m>\epsilon</m> such that
+<md>
+<mrow>\frac{\tau(N_2)}{N_2^{\epsilon}}\lt\frac{\tau(N)}{N^{\epsilon}}\geqq\frac{\tau(N_1)}{N_1^{\epsilon}}</mrow>
+</md><!-- The relations are printed < and the double-barred greater-or-equal sign (checked at 500 dpi); kept as printed. -->
+for all values of <m>N_1</m> and <m>N_2</m> such that <m>N_2\gt N\gt N_1</m>. Properties of <m>\tau(N)</m> are found for (superior) highly composite numbers.
+</p>
+
+<p>
+Ramanujan<!-- Original: footnote 177 --><fn xml:id="ch10-fn-177"><pubtitle>Messenger Math.</pubtitle>, 45, 1915<ndash/>6, 81<ndash/>84.</fn> gave for the zeta function <xref ref="ch10-eq-12" text="custom">(12)</xref> the formula
+<md>
+<mrow>\frac{\zeta(s)\zeta(s-a)\zeta(s-b)\zeta(s-a-b)}{\zeta(2s-a-b)}=\sum_{j=1}^{\infty}j^{-s}\sigma_a(j)\sigma_b(j),</mrow>
+</md>
+and found asymptotic formulæ for
+<md>
+<mrow>\sum_{=1}^{n}\tau^s(j), \qquad \sum_{j=1}^{n}\tau(jv+c), \qquad \prod_{j=1}^{n}\sigma_s(j), \qquad \sum_{j=1}^{n}\sigma_a(j)\sigma_1(j), \qquad D_v(n),</mrow>
+</md><!-- The lower limit of the first sum is printed "=1" with no j (checked at 600 dpi); kept as printed. -->
+for <m>a=0</m> or 1, where
+<md>
+<mrow>D_r(n)=\sum_{j=1}^{n}\tau(jv)=\Sigma\mu(d)\tau\left(\frac{v}{d}\right)D_1\left(\frac{n}{d}\right),</mrow>
+</md><!-- Misprint kept as printed: the subscript of D here is a Latin r (D_r(n)), where the list above prints D_v(n); D_v is meant. -->
+summed for the divisors <m>d</m> of <m>v</m>. If <m>\delta</m> is a common divisor of <m>u</m>, <m>v</m>,
+<md>
+<mrow>\tau(uv)=\sum_{1}^{\infty}\mu(n)\tau\left(\frac{u}{n}\right)\tau\left(\frac{v}{n}\right)=\Sigma\mu(\delta)\tau\left(\frac{u}{\delta}\right)\tau\left(\frac{v}{\delta}\right).</mrow>
+</md>
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 177a --><fn xml:id="ch10-fn-177a"><pubtitle>Sitzungsber. Ak. Wiss. München</pubtitle>, 1915, 317<ndash/>28.</fn> gave another asymptotic formula for the number of decompositions of the numbers <m>\leqq x</m> into <m>k</m> factors, <m>k\geqq 2</m>.
+</p>
+
+<p>
+Ramanujan<!-- Original: footnote 178 --><fn xml:id="ch10-fn-178"><pubtitle>Trans. Cambr. Phil. Soc.</pubtitle>, 22, 1916, 159<ndash/>173.</fn> wrote <m>\sigma_s(0)=\frac{1}{2}\zeta(-s)</m> and proved that
+<md>
+<mrow>\amp \sum_{j=0}\sigma_r(j)\sigma_s(n-j)=\frac{\Gamma(r+1)\Gamma(s+1)}{\Gamma(r+s+2)}\cdot\frac{\zeta(r+1)\zeta(s+1)}{\zeta(r+s+2)}\sigma_{r+s+1}(n)</mrow>
+<mrow>\amp \qquad +\frac{\zeta(1-r)+\zeta(1-s)}{r+s}n\sigma_{r+s-1}(n)+O(n^{2(r+s+1)/3}),</mrow>
+</md>
+for positive odd integers <m>r</m>, <m>s</m>. Also that there is no error term in the right member if <m>r=1</m>, <m>s=1, 3, 5, 7, 11</m>; <m>r=3</m>, <m>s=3, 5, 9</m>; <m>r=5</m>, <m>s=7</m>.
+</p>
+
+<p>
+J. G. van der Corput<!-- Original: footnote 179 --><fn xml:id="ch10-fn-179"><pubtitle>Wiskundige Opgaven</pubtitle>, 12, 1916, 116<ndash/>7.</fn> wrote <m>s</m> for the g. c. d. of the exponents <m>\alpha_1, \alpha_2, \dots</m> in <m>m=\Pi p_i^{\alpha_i}</m> and expressed in terms of zeta function <m>\zeta(i)</m>, <m>i=2, \dots, k+1</m>,
+<md>
+<mrow>\sum_{m=2}^{\infty}\{\sigma_k(s)-1\}/m</mrow>
+</md>
+if <m>k\gt 1</m>; the sum being <m>1-C</m> if <m>k=-1</m>, where <m>C</m> is Euler's constant.
+</p>
+
+<!-- page 325 (PDF 343) -->
+<p>
+G. H. Hardy<!-- Original: footnote 180 --><fn xml:id="ch10-fn-180"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 15, 1916, 1<ndash/>25.</fn> proved that for Dirichlet's<xref ref="ch10-fn-17" text="custom"><m>{}^{17}</m></xref> formula <xref ref="ch10-eq-7" text="custom">(7)</xref> there exists a constant <m>K</m> such that <m>\epsilon\gt Kn^{1/4}</m>, <m>\epsilon\lt -Kn^{1/4}</m>, for an infinitude of values of <m>n</m> surpassing all limit. In Piltz's<xref ref="ch10-fn-52" text="custom"><m>{}^{52}</m></xref> formula
+<md>
+<mrow>\sum_{n=1}^{x}T_k(n)=x\{a_{k1}(\log x)^{k-1}+\dots+a_{kk}\}+\epsilon_k,</mrow>
+</md>
+<m>\epsilon_k\gt Kx^t</m>, <m>\epsilon_k\lt -Kx^t</m>, where <m>t=(k-1)/(2k)</m>. He gave two proofs of an equivalent to Voronoï's<xref ref="ch10-fn-145a" text="custom"><m>{}^{145a}</m></xref> explicit expression for <m>T(x)</m>.
+</p>
+
+<p>
+Hardy<!-- Original: footnote 181 --><fn xml:id="ch10-fn-181"><em>Ibid.</em>, 192<ndash/>213.</fn> wrote <m>\Delta(n)</m> for Dirichlet's <m>\epsilon</m> in <xref ref="ch10-eq-7" text="custom">(7)</xref> and proved that,<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref> for every positive <m>e</m>, <m>\Delta(n)=O(n^{e+1/4})</m> on the average, i. e.,
+<md>
+<mrow>\frac{1}{n}\int_1^n|\Delta(t)|\,dt=O(n^{e+1/4}).</mrow>
+</md><!-- Latin e (not epsilon) in this paragraph, by glyph shape. -->
+</p>
+
+<p>
+G. H. Hardy and S. Ramanujan<!-- Original: footnote 182 --><fn xml:id="ch10-fn-182"><pubtitle>Quar. Jour. Math.</pubtitle>, 48, 1917, 76-92.<!-- printed with a short hyphen --></fn> employed the phrase <q>almost all numbers have a specified property</q> to mean that the number of the numbers <m>\leqq x</m> having this property is asymptotic to <m>x</m> as <m>x</m> increases indefinitely, and proved that if <m>f</m> is a function of <m>n</m> which tends steadily to infinity with <m>n</m>, then almost all numbers have between <m>a-b</m> and <m>a+b</m> different prime factors, where <m>a=\log\log n</m>, <m>b=f\sqrt{a}</m>. The same result holds also for the total number of prime factors, not necessarily distinct. Also <m>a</m> is the normal order of the number of distinct prime factors of <m>n</m> or of the total number of its prime factors, where the normal order of <m>g(n)</m> is defined to mean <m>f(n)</m> if, for every positive <m>\epsilon</m>, <m>(1-\epsilon)f(n)\lt g(n)\lt(1+\epsilon)f(n)</m> for almost all values of <m>n</m>.
+</p>
+
+<p>
+S. Wigert<!-- Original: footnote 183 --><fn xml:id="ch10-fn-183"><pubtitle>Acta Math.</pubtitle>, 41, 1917, 197<ndash/>218.</fn> gave an asymptotic representation for <m>\Sigma_{n\leqq x}\tau(n)(x-n)^k</m>.
+</p>
+
+<p>
+E. T. Bell<!-- Original: footnote 184 --><fn xml:id="ch10-fn-184"><pubtitle>Annals of Math.</pubtitle>, 19, 1918, 210<ndash/>6.</fn> gave results bearing on this chapter.
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 185 --><fn xml:id="ch10-fn-185"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 72, 1900, 125<ndash/>6.</fn> expressed the sum of the <m>r</m>th powers of the divisors <m>\leqq q</m> of <m>m</m> as an infinite series involving Bernoullian functions.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 186 --><fn xml:id="ch10-fn-186"><pubtitle>Math. Quest. and Solutions</pubtitle>, 3, 1917, 65.</fn> found the primes <m>p\lt 10^4</m> (or <m>10^5</m>) for which the number of divisors of <m>p-1</m> is a maximum 64 (or 120).
+</p>
+
+<p>
+Hammond<m>{}^{43}</m><!-- XREF: footnote 43 of Chapter XI (ch11) --> of <xref ref="ch11" text="custom">Ch. XI</xref> and Rogel<m>{}^{243}</m><!-- XREF: footnote 243 of Chapter XVIII (ch18) --> of <xref ref="ch18" text="custom">Ch. XVIII</xref> gave formulas involving <m>\sigma</m> and <m>\tau</m>. Bougaief<m>{}^{59, 62}</m><!-- XREF: footnotes 59 and 62 of Chapter XIX (ch19) --> of <xref ref="ch19" text="custom">Ch. XIX</xref> treated the number of divisors <m>\leqq m</m> of <m>n</m>. Gegenbauer<m>{}^{60}</m><!-- XREF: footnote 60 of Chapter XIX (ch19) --> of <xref ref="ch19" text="custom">Ch. XIX</xref> treated the sum of the <m>\rho</m>th powers of the divisors <m>\geqq m</m> of <m>n</m>.
+</p>
+
+
 </chapter>

@@ -1,8 +1,1460 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XVIII. Theory of prime numbers -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  Any other mention of the same reference number (earlier or -->
+<!-- later) is an xref to that fn showing the printed number as a superscript (as in ch10, ch12, ch13, ch15). -->
+<!-- Sections are the chapter's unnumbered small-capital headings. -->
 <chapter xml:id="ch18" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Theory of prime numbers</title>
-    <p>
-        Not yet transcribed (printed pages 413-440).
-    </p>
+
+<!-- page 413 (PDF 431) -->
+<!-- Original: unnumbered section "Existence of an Infinitude of Primes." -->
+<section xml:id="ch18-section-infinitude-primes">
+<title>Existence of an infinitude of primes</title>
+
+<p>
+Euclid<!-- Original: footnote 1 --><fn xml:id="ch18-fn-1"><pubtitle>Elementa</pubtitle>, IX, 20; <pubtitle>Opera</pubtitle> (ed., Heiberg), 2, 1884, 388<ndash/>91.</fn> noted that, if <m>p</m> were the greatest prime, and <m>M=2\cdot 3\cdot 5\dots p</m> is the product of all the primes <m>\leqq p</m>, then <m>M+1</m> is not divisible by one of those primes and hence has a prime factor <m>\gt p</m>, thus involving a contradiction.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 2 --><fn xml:id="ch18-fn-2"><pubtitle>Introductio in analysin infinitorum</pubtitle>, 1, Ch. 15, Lausanne, 1748, p. 235; French transl. by J. B. Labey, 1, 218.</fn> deduced the theorem from the [invalid] equation
+<md>
+    <mrow>\sum_{n=1}^{\infty}\frac{1}{n}=\prod\left(1-\frac{1}{p}\right)^{-1},</mrow>
+</md>
+the left member being infinite and the right finite if there be only a finite number of primes. Euler<!-- Original: footnote 3 --><fn xml:id="ch18-fn-3"><pubtitle>Comm. Acad. Petrop.</pubtitle>, 9, 1737, 172<ndash/>4.</fn> concluded from the same equation that <q>the number of primes exceeds the number of squares.</q>
+</p>
+
+<p>
+Euler<!-- Original: footnote 4 --><fn xml:id="ch18-fn-4">Posthumous paper, <pubtitle>Comm. Arith. Coll.</pubtitle>, 2, 518, Nos. 134<ndash/>6; <pubtitle>Opera Postuma</pubtitle>, I, 1862, 18.</fn> modified Euclid's<xref ref="ch18-fn-1" text="custom"><m>{}^{1}</m></xref> argument slightly. The number of integers <m>\lt M</m> and prime to <m>M</m> is <m>\phi(M)=2\cdot 4\dots(p-1)</m>, so that they include integers which are either primes <m>\gt p</m> or have prime factors <m>\gt p</m>.
+</p>
+
+<p>
+The theorem follows from Tchebychef's<xref ref="ch18-fn-261" text="custom"><m>{}^{261}</m></xref> proof of Bertrand's postulate.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 5 --><fn xml:id="ch18-fn-5"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 269<ndash/>273, Lectures of 1875<ndash/>6.</fn> noted that we may rectify Euler's<xref ref="ch18-fn-2" text="custom"><m>{}^{2}</m></xref> proof by using
+<md>
+    <mrow>\sum_{n=1}^{\infty}\frac{1}{n^s}=\prod\left(1-\frac{1}{p^s}\right)^{-1}\qquad (s\gt 1),</mrow>
+</md>
+where <m>p</m> ranges over all primes <m>\gt 1</m>. If there were only a finite number of <m>p</m>'s, the product would remain finite when <m>s</m> approaches unity, while the sum increases indefinitely. He also gave the proof a form leading to an interval from <m>m</m> to <m>n</m> within which there exists a new prime however great <m>m</m> is taken.
+</p>
+
+<p>
+R. Jaensch<!-- Original: footnote 6 --><fn xml:id="ch18-fn-6"><pubtitle>Die Schwierigeren Probl. Zahlentheorie</pubtitle>, Progr. Rastenburg, 1876, 2.</fn> repeated Euler's<xref ref="ch18-fn-2" text="custom"><m>{}^{2}</m></xref> argument, also ignoring convergency.
+</p>
+
+<p>
+E. Kummer<!-- Original: footnote 7 --><fn xml:id="ch18-fn-7"><pubtitle>Monatsber. Ak. Wiss. Berlin</pubtitle> für 1878, 1879, 777<ndash/>8.</fn> gave essentially Euler's<xref ref="ch18-fn-4" text="custom"><m>{}^{4}</m></xref> argument.
+</p>
+
+<p>
+J. Perott<!-- Original: footnote 8 --><fn xml:id="ch18-fn-8"><pubtitle>Bull. sc. math. et astr.</pubtitle>, (2), 5, 1881, I, 183<ndash/>4.</fn> noted that, if <m>p_1,\dots,p_n</m> are the primes <m>\leqq N</m>, there are <m>2^n</m> integers <m>\leqq N</m> which are not divisible by a square, and
+<md>
+    <mrow>2^n\gt N-\sum_{k=1}^{n}\left[\frac{N}{{p_k}^2}\right]\gt N\left(1-\Sigma\frac{1}{{p_k}^2}\right)\gt N\left(2-\frac{\pi^2}{6}\right)\gt \frac{N}{3}.</mrow>
+</md>
+Hence there exist infinitely many primes.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 8a --><fn xml:id="ch18-fn-8a"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 95, II, 1887, 94<ndash/>6; 97, IIa, 1888, 374<ndash/>7.</fn> proved the theorem by means of <m>\Sigma_{n=1}^{n=\infty}n^{-s}</m>.
+</p>
+
+<!-- page 414 (PDF 432) -->
+<p>
+J. Perott<!-- Original: footnote 9 --><fn xml:id="ch18-fn-9"><pubtitle>Amer. Jour. Math.</pubtitle>, 11, 1888, 99<ndash/>138; 13, 1891, 235<ndash/>308, especially 303<ndash/>5.</fn> applied the theory of commutative groups to show that, if <m>q_1,\dots,q_n</m> are primes, there exist at least <m>n-1</m> primes between <m>q_n</m> and <m>M=q_1\cdots q_n</m>.
+</p>
+
+<p>
+T. J. Stieltjes<!-- Original: footnote 10 --><fn xml:id="ch18-fn-10"><pubtitle>Annales fac. sc. de Toulouse</pubtitle>, 4, 1890, 14, final paper.</fn> expressed the product <m>P</m> of the primes <m>2, 3,\dots, p</m> as a product <m>AB</m> of two factors in any way. Since <m>A+B</m> is not divisible by <m>2,\dots, p</m>, there exists a prime <m>\gt p</m>.
+</p>
+
+<p>
+J. Hacks<!-- Original: footnote 11 --><fn xml:id="ch18-fn-11"><pubtitle>Acta Math.</pubtitle>, 14, 1890<ndash/>1, 335.</fn> proved the existence of an infinitude of primes by use of his formula (<xref ref="ch11" text="custom">Ch. XI</xref>, Hacks<m>{}^{14}</m><!-- XREF: ch11, footnote 14 -->) for the number of integers <m>\leqq m</m> not divisible by a square.
+</p>
+
+<p>
+C. O. Boije af Gennäs<!-- Original: footnote 12 --><fn xml:id="ch18-fn-12"><pubtitle>Öfversigt K. Sv. Vetenskaps-Akad. Förhand.</pubtitle>, Stockholm, 50, 1893, 469<ndash/>471.</fn> showed how to find a prime exceeding the <m>n</m>th prime <m>p_n\gt 2</m>. Take <m>P=2^{\nu_1}3^{\nu_2}\dots {p_n}^{\nu_n}</m>, each <m>\nu_i\geqq 1</m>. Express <m>P</m> as a product of relatively prime factors <m>\delta</m>, <m>P/\delta</m>, where <m>Q=P/\delta-\delta\gt 1</m>. Since <m>Q</m> is divisible by no prime <m>\leqq p_n</m>, it is a product of powers of primes <m>q_i\geqq p_n+2</m>. Take <m>\delta</m> so that <m>Q\lt (p_n+2)^2</m>. Then <m>Q</m> is a prime.
+</p>
+
+<p>
+Axel Thue<!-- Original: footnote 13 --><fn xml:id="ch18-fn-13"><pubtitle>Archiv for Math. og Natur.</pubtitle>, Kristiania, 19, 1897, No. 4, 1<ndash/>5.</fn> proved that, if <m>(1+n)^k\lt 2^n</m>, there exist at least <m>k+1</m> primes <m>\lt 2^n</m>.
+</p>
+
+<p>
+J. Braun<!-- Original: footnote 13a --><fn xml:id="ch18-fn-13a"><pubtitle>Das Fortschreitungsgesetz der Primzahlen durch eine transcendente Gleichung exakt dargestellt</pubtitle>, Wiss. Beilage Jahresbericht, Gymn., Trier, 1899, 96 pp.</fn> noted that the sum of the inverses of the primes <m>\leqq p</m> is, for <m>p\geqq 5</m>, an irreducible fraction <m>\gt 1</m>; hence the numerator contains at least one prime <m>\gt p</m>. He attributed to Hacks a proof by means of <m>\Pi(1-1/p^2)^{-1}=\Sigma s^{-2}=\pi^2/6</m>; the product would be rational if there were only a finite number of primes, whereas <m>\pi</m> is irrational.
+</p>
+
+<p>
+E. Cahen<!-- Original: footnote 14 --><fn xml:id="ch18-fn-14"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 319<ndash/>322.</fn> proved the <q>identity of Euler</q> used by Kronecker.<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref>
+</p>
+
+<p>
+Störmer<xref ref="ch18-fn-288" text="custom"><m>{}^{288}</m></xref> gave a proof.
+</p>
+
+<p>
+A. Lévy<!-- Original: footnote 15 --><fn xml:id="ch18-fn-15"><pubtitle>Bull. de Math. Élémentaires</pubtitle>, 15, 1909<ndash/>10, 33<ndash/>34, 80<ndash/>82.</fn> took a product <m>P</m> of <m>k</m> of the first <m>n</m> primes <m>p_1,\dots,p_n</m> and the product <m>Q</m> of the remaining <m>n-k</m>. Then <m>P+Q</m> is either prime or has a prime factor <m>\gt p_n</m>; likewise for <m>P-Q</m>. If <m>p_n</m> is a prime such that <m>p_n+2</m> is composite, there exist at least <m>n</m> primes <m>\gt p_n</m>, but <m>\leqq 1+p_1p_2\dots p_n</m>. When
+<md>
+    <mrow>\pm\frac{1}{p_1}\pm\dots\pm\frac{1}{p_n}</mrow>
+</md>
+is reduced to a simple fraction, the numerator has no factor in common with <m>p_1\dots p_n</m>; hence there is a prime <m>\gt p_n</m>. He considered (pp. 242<ndash/>4)<!-- pages of Lévy's paper, not of this book --> the primes defined by <m>x(x-1)-1</m> for consecutive integers <m>x</m>.
+</p>
+
+<p>
+A. Auric<!-- Original: footnote 16 --><fn xml:id="ch18-fn-16"><pubtitle>L'intermédiaire des math.</pubtitle>, 22, 1915, 252.</fn> assumed that <m>p_1,\dots,p_k</m> give all the primes. Then the number of integers <m>\lt n=\Pi {p_i}^{\alpha_i}</m> is
+<md>
+    <mrow>\lt \Pi(\alpha_i+1)\lt \left(\frac{\log np_k}{\log p_1}\right)^k,</mrow>
+</md>
+which is small in comparison with <m>n</m>, whence <m>k</m> increases indefinitely with <m>n</m>.
+</p>
+
+<!-- page 415 (PDF 433) -->
+<p>
+G. Métrod<!-- Original: footnote 17 --><fn xml:id="ch18-fn-17"><pubtitle>L'intermédiaire des math.</pubtitle>, 24, 1917, 39<ndash/>40.</fn> noted that the sum of the products <m>n-1</m> at a time of the first <m>n</m> primes <m>\gt 1</m> is either a prime or is divisible by a prime greater than the <m>n</m>th. He also repeated Euler's<xref ref="ch18-fn-4" text="custom"><m>{}^{4}</m></xref> proof.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Infinitude of Primes in a General Arithmetical Progression." -->
+<!-- The chapter prints no footnotes 18 and 19: the numbers pass from 17 to 20 here. -->
+<section xml:id="ch18-section-general-progression">
+<title>Infinitude of primes in a general arithmetical progression</title>
+
+<p>
+L. Euler<!-- Original: footnote 20 --><fn xml:id="ch18-fn-20"><pubtitle>Opusc. analytica</pubtitle>, 2, 1785 (1775), 241; <pubtitle>Comm. Arith.</pubtitle>, 2, 116<ndash/>126.</fn> stated that an arithmetical progression with the first term unity contains an infinitude of primes.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 21 --><fn xml:id="ch18-fn-21"><pubtitle>Mém. ac. sc. Paris</pubtitle>, année 1785, 1788, 552.</fn> claimed a proof that there is an infinitude of primes <m>2mx+\mu</m> if <m>2m</m> and <m>\mu</m> are relatively prime.
+</p>
+
+<p>
+Legendre<!-- Original: footnote 22 --><fn xml:id="ch18-fn-22"><pubtitle>Théorie des nombres</pubtitle>, ed. 2, 1808, p. 404; ed. 3, 1830, II, p. 76; Maser, 2, p. 77.</fn> noted that the theorem would follow from the following lemma: Given any two relatively prime integers <m>A</m>, <m>C</m>, and any set of <m>k</m> odd primes <m>\theta, \lambda,\dots, \omega</m> [not divisors of <m>A</m>], and denoting the <m>z</m>th odd prime by <m>\pi^{(z)}</m>, then among <m>\pi^{(k-1)}</m> consecutive terms of the progression <m>A-C</m>, <m>2A-C</m>, <m>3A-C,\dots</m> there occurs at least one divisible by no one of the primes <m>\theta,\dots, \omega</m>. Although Legendre supposed he had proved this lemma, it is false [Dupré<xref ref="ch18-fn-28" text="custom"><m>{}^{28}</m></xref>].
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 23 --><fn xml:id="ch18-fn-23"><pubtitle>Bericht Ak. Wiss. Berlin</pubtitle>, 1837, 108<ndash/>110; <pubtitle>Abhand. Ak. Wiss. Berlin</pubtitle>, Jahrgang 1837, 1839, Math., 45<ndash/>71; <pubtitle>Werke</pubtitle>, 1, 1889, 307<ndash/>12, 313<ndash/>42. French transl., <pubtitle>Jour. de Math.</pubtitle>, 4, 1839, 393<ndash/>422. <pubtitle>Jour. für Math.</pubtitle>, 19, 1839, 368<ndash/>9; <pubtitle>Werke</pubtitle>, 1, 460<ndash/>1. <pubtitle>Zahlentheorie</pubtitle>, §132, 1863; ed. 2, 1871; 3, 1879; 4, 1894 (p. 625, for a simplification by Dedekind).</fn> gave the first proof that <m>mz+n</m> represents infinitely many primes if <m>m</m> and <m>n</m> are relatively prime. The difficult point in the proof is the fact that
+<md>
+    <mrow>\sum_{n=1}^{\infty}\frac{\chi(n)}{n}\neq 0,</mrow>
+</md>
+where <m>\chi(n)=0</m> if <m>n</m>, <m>k</m> have a common factor <m>\gt 1</m>, while, in the contrary case, <m>\chi(n)</m> is a real character different from the chief character of the group of the classes of residues prime to <m>k</m> modulo <m>k</m>. This point Dirichlet proved by use of the classes of binary quadratic forms.
+</p>
+
+<p>
+Dirichlet<!-- Original: footnote 24 --><fn xml:id="ch18-fn-24"><pubtitle>Abhand. Ak. Wiss. Berlin</pubtitle>, Jahrgang 1841, 1843, Math., 141<ndash/>161; <pubtitle>Werke</pubtitle>, 1, 509<ndash/>532. French transl., <pubtitle>Jour. de Math.</pubtitle>, 9, 1844, 245<ndash/>269.</fn> extended the theorem to complex integers.
+</p>
+
+<p>
+E. Heine<!-- Original: footnote 25 --><fn xml:id="ch18-fn-25"><pubtitle>Jour. für Math.</pubtitle>, 31, 1846, 133<ndash/>5.</fn> proved <q>without higher calculus</q> Dirichlet's result
+<md>
+    <mrow>\lim_{\rho=0}\rho\left\{\frac{1}{(b+a)^{1+\rho}}+\frac{1}{(b+2a)^{1+\rho}}+\dots\right\}=\frac{1}{a}.</mrow>
+</md>
+</p>
+
+<p>
+A. Desboves<!-- Original: footnote 26 --><fn xml:id="ch18-fn-26"><pubtitle>Nouv. Ann. Math.</pubtitle>, 14, 1855, 281.</fn> discussed the error in Legendre's<xref ref="ch18-fn-22" text="custom"><m>{}^{22}</m></xref> proof.
+</p>
+
+<p>
+L. Durand<!-- Original: footnote 27 --><fn xml:id="ch18-fn-27"><em>Ibid.</em>, 1856, 296.</fn> gave a false proof.
+</p>
+
+<p>
+A. Dupré<!-- Original: footnote 28 --><fn xml:id="ch18-fn-28"><pubtitle>Examen d'une proposition de Legendre</pubtitle>, Paris, 1859. <pubtitle>Comptes Rendus Paris</pubtitle>, 48, 1859, 487.</fn> showed that the lemma of Legendre<xref ref="ch18-fn-22" text="custom"><m>{}^{22}</m></xref> is false and gave (p. 61)<!-- page of Dupré's book, not of this book --> the following theorem to replace it: The mean number of terms,
+<!-- page 416 (PDF 434) -->
+prime to <m>\theta, \lambda,\dots, \omega</m>, contained in <m>\pi^{(k-1)}</m> consecutive terms of the progression is <m>\geqq P^{-1}Q\pi^{(k-1)}-2</m>, where <m>P=3\cdot 5\cdot 7\cdot 11\dots</m>, <m>Q=(3-1)(5-1)\dots</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 29 --><fn xml:id="ch18-fn-29"><pubtitle>Proc. London Math. Soc.</pubtitle>, 4, 1871, 7; <pubtitle>Messenger Math.</pubtitle>, (2), 1, 1872, 143<ndash/>4; <pubtitle>Coll. Math. Papers</pubtitle>, 2, 1908, 712<ndash/>3.</fn> gave a proof.
+</p>
+
+<p>
+V. I. Berton<!-- Original: footnote 29a --><fn xml:id="ch18-fn-29a"><pubtitle>Comptes Rendus Paris</pubtitle>, 74, 1872, 1390.</fn> found <m>h</m> such that between <m>x</m> and <m>xh</m> occur at least <m>2g</m> primes each of one of the <m>2g</m> linear forms <m>2py+r_i</m>, where <m>r_1,\dots, r_{2g}</m> are the integers <m>\lt 2p</m> and prime to <m>2p</m>.
+</p>
+
+<p>
+C. Moreau<!-- Original: footnote 30 --><fn xml:id="ch18-fn-30"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 12, 1873, 323<ndash/>4. Also, A. Piltz, Diss., Jena, 1884.</fn> noted the error in Legendre's<xref ref="ch18-fn-22" text="custom"><m>{}^{22}</m></xref> proof.
+</p>
+
+<p>
+L. Kronecker<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref> (pp. 442<ndash/>92)<!-- pages of Kronecker's Vorlesungen, not of this book --> gave in lectures, 1886<ndash/>7, the following extension<!-- Original: footnote * --><fn xml:id="ch18-fn-star-416">Improvements in the exposition were made by the editor, Hensel (cf. p. 508).<!-- page of Kronecker's Vorlesungen, not of this book --></fn> of Dirichlet's theorem (in lectures, 1875<ndash/>6, for the case <m>m</m> a prime): If <m>\mu</m> is any given integer, we can find a greater integer <m>\nu</m> such that, if <m>m</m>, <m>r</m> are any two relatively prime integers, there exists at least one prime of the form <m>hm+r</m> in the interval from <m>\mu</m> to <m>\nu</m> (p. 11, pp. 465<ndash/>6). Moreover (pp. 478<ndash/>9), there is the same mean density of primes in each of the <m>\phi(m)</m> progressions <m>mh+r_i</m>, where the <m>r_i</m> are the integers <m>\lt m</m> and prime to <m>m</m>.
+</p>
+
+<p>
+I. Zignago<!-- Original: footnote 31 --><fn xml:id="ch18-fn-31"><pubtitle>Annali di Mat.</pubtitle>, (2), 21, 1893, 47<ndash/>55.</fn> gave an elementary proof.
+</p>
+
+<p>
+H. Scheffler<!-- Original: footnote 32 --><fn xml:id="ch18-fn-32"><pubtitle>Beleuchtung u. Beweis eines Satzes aus Legendre's Zahlentheorie</pubtitle> [II, 1830, 76], Leipzig, 1893.</fn> devoted 31 pages to a revision of Legendre's insufficient proof and gave a process to determine all primes under a given limit.
+</p>
+
+<p>
+G. Speckmann<!-- Original: footnote 33 --><fn xml:id="ch18-fn-33"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 12, 1894, 439<ndash/>441. Cf. (2), 15, 1897, 326<ndash/>8.</fn> failed in an attempt to prove the theorem.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 34 --><fn xml:id="ch18-fn-34"><pubtitle>Die analytische Zahlentheorie</pubtitle>, 1894, 51, 74<ndash/>88.</fn> gave an exposition of Dirichlet's<xref ref="ch18-fn-23" text="custom"><m>{}^{23}</m></xref> proof.
+</p>
+
+<p>
+Ch. de la Vallée-Poussin<!-- Original: footnote 35 --><fn xml:id="ch18-fn-35"><pubtitle>Mém. couronnés<ellipsis/>acad. roy. sc. Belgique</pubtitle>, 53, 1895<ndash/>6, No. 6, 24<ndash/>9.</fn> obtained without computations, by use of the theory of functions of a complex variable, a proof of the difficult point in Dirichlet's<xref ref="ch18-fn-23" text="custom"><m>{}^{23}</m></xref> proof. He<!-- Original: footnote 36 --><fn xml:id="ch18-fn-36"><pubtitle>Annales de la soc. sc. de Bruxelles</pubtitle>, 20, 1896, II, 281<ndash/>361. Cf. 183<ndash/>256, 361<ndash/>397; 21, 1897, I, 1<ndash/>13, 60<ndash/>72; II, 251<ndash/>368.</fn> proved that the sum of the logarithms of the primes <m>hk+l\leqq x</m> equals <m>x/\phi(k)</m> asymptotically and concluded readily that the number of primes <m>hk+l\leqq x</m> equals, asymptotically,
+<md>
+    <mrow>\frac{1}{\phi(x)}\cdot\frac{x}{\log x}.</mrow>
+</md>
+<!-- As printed: phi(x) in the denominator; phi(k) is probably meant (cf. x/phi(k) just above). -->
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 37 --><fn xml:id="ch18-fn-37"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 106, 1897, IIa, 254<ndash/>286. Parts published earlier, <em>ibid.</em>, 104, 1895, IIa, 1093<ndash/>1121, 1158<ndash/>1166; <pubtitle>Jour. für Math.</pubtitle>, 78, 1874, 46<ndash/>62; 117, 1897, 169<ndash/>184.</fn> proved the existence of an infinitude of primes in an arithmetical progression by elementary methods not using the quadratic reciprocity theorem or the number of classes of primitive binary quadratic forms. He supplemented the theorem by showing how to find a constant <m>c</m> such that between <m>x</m> and <m>cx</m> there lies at least one prime of the progression for every <m>x\geqq 1</m> [cf. Kronecker,<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref> pp. 480<ndash/>96].
+</p>
+
+<!-- page 417 (PDF 435) -->
+<p>
+F. Mertens<!-- Original: footnote 38 --><fn xml:id="ch18-fn-38"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 108, 1899, IIa, 32<ndash/>37.</fn> gave a proof, still simpler than his<xref ref="ch18-fn-37" text="custom"><m>{}^{37}</m></xref> earlier one, of the difficult point in Dirichlet's<xref ref="ch18-fn-23" text="custom"><m>{}^{23}</m></xref> proof. The proof is very elementary, involving computations of finite sums.
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 39 --><fn xml:id="ch18-fn-39"><em>Ibid.</em>, 517<ndash/>556. Polish transl. in <pubtitle>Prace mat. fiz.</pubtitle>, 11, 1900, 194<ndash/>222.</fn> gave a simplification of Dirichlet's<xref ref="ch18-fn-24" text="custom"><m>{}^{24}</m></xref> proof of his generalization to complex primes.
+</p>
+
+<p>
+H. Teege<!-- Original: footnote 40 --><fn xml:id="ch18-fn-40"><pubtitle>Mitt. Math. Gesell. Hamburg</pubtitle>, 4, 1901, 1<ndash/>11.</fn> proved the difficult point in Dirichlet's<xref ref="ch18-fn-23" text="custom"><m>{}^{23}</m></xref> proof.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 41 --><fn xml:id="ch18-fn-41"><pubtitle>Math. Annalen</pubtitle>, 56, 1903, 665<ndash/>670.</fn> proved that the number of prime ideals of norm <m>\leqq x</m> of an algebraic field equals the integral-logarithm <m>Li(x)</m> asymptotically. By specialization to the fields defined by <m>\sqrt{-1}</m> or <m>\sqrt{-3}</m>, we derive theorems<!-- Original: footnote 42 --><fn xml:id="ch18-fn-42"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 112, 1903, IIa, 502<ndash/>6.</fn> on the number of primes <m>4k\pm 1</m> or <m>6k\pm 1\leqq x</m>.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 43 --><fn xml:id="ch18-fn-43"><pubtitle>Messenger Math.</pubtitle>, 33, 1904, 155.</fn> asked if <m>a_in+b_i</m> <m>(i=1,\dots, m)</m> represent an infinitude of sets of <m>m</m> primes, noting necessary conditions.
+</p>
+
+<p>
+H. Weber<!-- Original: footnote 44 --><fn xml:id="ch18-fn-44"><pubtitle>Jour. für Math.</pubtitle>, 129, 1905, 35<ndash/>62. Cf. p. 48.</fn> proved Dirichlet's<xref ref="ch18-fn-24" text="custom"><m>{}^{24}</m></xref> theorem on complex primes.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 45 --><fn xml:id="ch18-fn-45"><pubtitle>Sitzungsber. Akad. Berlin</pubtitle>, 1906, 314<ndash/>320.</fn> simplified the proofs by de la Vallée-Poussin<xref ref="ch18-fn-35" text="custom"><m>{}^{35}</m></xref> and Mertens.<xref ref="ch18-fn-38" text="custom"><m>{}^{38}</m></xref>
+</p>
+
+<p>
+E. Landau<!-- Original: footnotes 46, 47 (printed as one mark "46, 47") --><fn xml:id="ch18-fn-46"><pubtitle>Rend. Circ. Mat. Palermo</pubtitle>, 26, 1908, 297.</fn><fn xml:id="ch18-fn-47"><pubtitle>Handbuch<ellipsis/>Verteilung der Primzahlen</pubtitle>, I, 1909, 422<ndash/>35.</fn> simplified Dirichlet's<xref ref="ch18-fn-23" text="custom"><m>{}^{23}</m></xref> proof. Landau<!-- Original: footnote 48 --><fn xml:id="ch18-fn-48"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 117, 1908, IIa, 1095<ndash/>1107.</fn> proved that, if <m>k</m>, <m>l</m> are relatively prime, the number of primes <m>ky+l\leqq x</m> is
+<md>
+    <mrow>\frac{1}{\phi(k)}\int_2^x\frac{du}{\log u}+O(xe^t),\qquad t\equiv -\sqrt[\gamma]{\log x},</mrow>
+</md>
+where <m>\gamma</m> is a constant depending on <m>k</m>. For <m>O</m> see Pfeiffer<m>{}^{90}</m><!-- XREF: ch10, footnote 90 --> of <xref ref="ch10" text="custom">Ch. X</xref>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 49 --><fn xml:id="ch18-fn-49"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 10, 1911, 249<ndash/>253.</fn> noted that, of the <m>N</m> primes <m>\leqq R</m>, approximately <m>N/\phi(n)</m> occur in the progressions <m>nx+\alpha</m>, <m>\alpha\lt n</m> and prime to <m>n</m>, and gave a table showing the degree of approximation when <m>R=10^5</m> or <m>5\cdot 10^5</m>, with <m>n</m> even and <m>\lt 1928</m>. Within these limits there are fewer primes <m>nx+1</m> than primes <m>nx+\alpha</m>, <m>\alpha\gt 1</m>.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Infinitude of Primes Represented by a Quadratic Form." -->
+<!-- The chapter prints no footnotes 50 to 54: the numbers pass from 49 to 55 here. -->
+<section xml:id="ch18-section-quadratic-form">
+<title>Infinitude of primes represented by a quadratic form</title>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 55 --><fn xml:id="ch18-fn-55"><pubtitle>Bericht Ak. Wiss. Berlin</pubtitle>, 1840, 49<ndash/>52; <pubtitle>Werke</pubtitle>, 1, 497<ndash/>502. Extract in <pubtitle>Jour. für Math.</pubtitle>, 21, 1840, 98<ndash/>100.</fn> gave in sketch a proof that every properly primitive quadratic form <m>(a,b,c)</m>, <m>a, 2b, c</m> with no common factor, represents an infinitude of primes.
+</p>
+
+<p>
+Dirichlet<!-- Original: footnote 56 --><fn xml:id="ch18-fn-56"><pubtitle>Comptes Rendus Paris</pubtitle>, 10, 1840, 285<ndash/>8; <pubtitle>Jour. de Math.</pubtitle>, 5, 1840, 72<ndash/>4; <pubtitle>Werke</pubtitle>, 1, 619<ndash/>623.</fn> announced the extension that among the primes represented by <m>(a, b, c)</m>, an infinitude are representable by any given linear form <m>Mx+N</m>, with <m>M</m>, <m>N</m> relatively prime, provided <m>a</m>, <m>b</m>, <m>c</m>, <m>M</m>, <m>N</m> are such that the linear and quadratic forms can represent the same number.
+</p>
+
+<!-- page 418 (PDF 436) -->
+<p>
+H. Weber<!-- Original: footnote 57 --><fn xml:id="ch18-fn-57"><pubtitle>Math. Annalen</pubtitle>, 20, 1882, 301<ndash/>329. <pubtitle>Elliptische Functionen</pubtitle> (<m>=</m><pubtitle>Algebra</pubtitle>, III), ed. 2, 1908, 613<ndash/>6.</fn> and E. Schering<!-- Original: footnote 58 --><fn xml:id="ch18-fn-58"><pubtitle>Werke</pubtitle>, 2, 1909, 357<ndash/>365, 431<ndash/>2.</fn> completed Dirichlet's<xref ref="ch18-fn-55" text="custom"><m>{}^{55}</m></xref> proof of his first theorem. A. Meyer<!-- Original: footnote 59 --><fn xml:id="ch18-fn-59"><pubtitle>Jour. für Math.</pubtitle>, 103, 1888, 98<ndash/>117. Exposition by Bachmann,<xref ref="ch18-fn-34" text="custom"><m>{}^{34}</m></xref> pp. 272<ndash/>307.</fn> completed Dirichlet's<xref ref="ch18-fn-56" text="custom"><m>{}^{56}</m></xref> proof of his extended theorem.
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 60 --><fn xml:id="ch18-fn-60"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 104, 1895, IIa, 1093<ndash/>1153, 1158. Simplification, <em>ibid.</em>, 109, 1900, IIa, 415<ndash/>480.</fn> gave an elementary proof of Dirichlet's<xref ref="ch18-fn-56" text="custom"><m>{}^{56}</m></xref> extended theorem.
+</p>
+
+<p>
+Ch. de la Vallée-Poussin<xref ref="ch18-fn-36" text="custom"><m>{}^{36}</m></xref> proved that the number of primes <m>\leqq x</m> representable by a properly primitive definite positive or indefinite<!-- Original: footnote 61 --><fn xml:id="ch18-fn-61">Cf. E. Landau, <pubtitle>Jahresber. D. Math. Verein.</pubtitle>, 24, 1915, 250<ndash/>278.</fn> irreducible binary quadratic form is asymptotic to <m>gx/\log x</m>, where <m>g</m> is a constant; and the same for primes belonging also to a linear form compatible with the character of the quadratic form.
+</p>
+
+<p>
+L. Kronecker<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref> (pp. 494<ndash/>5) stated a theorem on factorable forms in several variables which represent an infinitude of primes.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Elementary Proofs of the Existence of an Infinitude of Primes mz+1, for Any Given m." -->
+<!-- The chapter prints no footnotes 62 to 64: the numbers pass from 61 to 65 here. -->
+<section xml:id="ch18-section-elementary-proofs-mz1">
+<title>Elementary proofs of the existence of an infinitude of primes <m>mz+1</m>, for any given <m>m</m></title>
+<shorttitle>Elementary proofs for primes mz+1</shorttitle>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 65 --><fn xml:id="ch18-fn-65"><pubtitle>Jour. de Math.</pubtitle>, 8, 1843, 51, note. <pubtitle>Exercices d'analyse numérique</pubtitle>, 1859, 91.</fn> gave a proof for the case <m>m</m> a prime, using the fact that <m>x^{m-1}-x^{m-2}y+\dots+y^{m-1}</m> has besides the possible factor <m>m</m> only prime factors <m>2km+1</m>. A like method applies<!-- Original: footnote 65a --><fn xml:id="ch18-fn-65a"><pubtitle>Jour. de Math.</pubtitle>, (2), 7, 1862, 417.</fn> to <m>2mz-1</m>.
+</p>
+
+<p>
+J. A. Serret<!-- Original: footnote 66 --><fn xml:id="ch18-fn-66"><pubtitle>Jour. de Math.</pubtitle>, 17, 1852, 186<ndash/>9.</fn> gave an incomplete proof for any <m>m</m>.
+</p>
+
+<p>
+F. Landry<!-- Original: footnote 67 --><fn xml:id="ch18-fn-67"><pubtitle>Deuxième mémoire sur la théorie des nombres</pubtitle>, Paris, 1853, 3.</fn> gave a proof like Lebesgue's.<xref ref="ch18-fn-65" text="custom"><m>{}^{65}</m></xref> If <m>\theta</m> is the largest prime <m>2km+1</m> and if <m>x</m> is the product of all of them, <m>x^m+1</m> is divisible by no one of them. Since <m>(x^m+1)/(x+1)</m> has no prime divisor not of the form <m>2km+1</m>, there exists at least one <m>\gt \theta</m>.
+</p>
+
+<p>
+A. Genocchi<!-- Original: footnote 68 --><fn xml:id="ch18-fn-68"><pubtitle>Annali di mat.</pubtitle>, (2), 2, 1868<ndash/>9, 256<ndash/>7. Cf. Genocchi<m>{}^{22, 51}</m><!-- The page shows a second, smaller dot after "Cf." (a speck or a doubled period); read as "Cf.". The superscript is blurred at 1200 dpi: read as 22, 51. --><!-- XREF: ch17, footnotes 22, 51 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>.</fn> proved the existence of an infinitude of primes <m>mz\pm 1</m> and <m>n^iz\pm 1</m> for <m>n</m> a prime by use of the rational and irrational parts of <m>(a+\sqrt{b})^k</m>.
+</p>
+
+<p>
+L. Kronecker<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref> (pp. 440<ndash/>2) gave in lectures, 1875<ndash/>6, a proof for the case <m>m</m> a prime; the simple extension in the text to any <m>m</m> was added by Hensel.
+</p>
+
+<p>
+E. Lucas gave a proof by use of his <m>u_n</m> (Lucas,<m>{}^{39}</m><!-- XREF: ch17, footnote 39 --> p. 291, of <xref ref="ch17" text="custom">Ch. XVII</xref>).
+</p>
+
+<p>
+A. Lefébure<m>{}^{30}</m><!-- XREF: ch16, footnote 30 --> of <xref ref="ch16" text="custom">Ch. XVI</xref> stated that the theorem follows from his results.
+</p>
+
+<p>
+L. Kraus<!-- Original: footnote 69 --><fn xml:id="ch18-fn-69"><pubtitle>Casopis Math. a Fys.</pubtitle>, 15, 1886, 61<ndash/>2. Cf. <pubtitle>Fortschritte</pubtitle>, 1886, 134<ndash/>5.</fn> gave a proof.
+</p>
+
+<p>
+A. S. Bang<!-- Original: footnote 70 --><fn xml:id="ch18-fn-70"><pubtitle>Tidsskrift for Math.</pubtitle>, (5), 4, 1886, 70<ndash/>80, 130<ndash/>7. See Bang<m>{}^{33, 34}</m><!-- XREF: ch16, footnotes 33, 34 -->, <xref ref="ch16" text="custom">Ch. XVI</xref>.</fn> and Sylvester<xref ref="ch18-fn-83" text="custom"><m>{}^{83}</m></xref> proved it by use of cyclotomic functions.
+</p>
+
+<p>
+K. Zsigmondy<m>{}^{78}</m><!-- XREF: ch7, footnote 78 --> of <xref ref="ch7" text="custom">Ch. VII</xref> gave a proof. Also, E. Wendt,<!-- Original: footnote 71 --><fn xml:id="ch18-fn-71"><pubtitle>Jour. für Math.</pubtitle>, 115, 1895, 85.</fn> and Birkhoff and Vandiver<m>{}^{62}</m><!-- XREF: ch16, footnote 62 --> of <xref ref="ch16" text="custom">Ch. XVI</xref>.
+</p>
+
+<!-- page 419 (PDF 437) -->
+<p>
+N. V. Bervi<!-- Original: footnote 72 --><fn xml:id="ch18-fn-72"><pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 18, 1896, 519.</fn> proved that the ratio of the number of integers <m>cm+1</m> not <m>\gt n</m> and not a product of two integers of that form to the number of all primes not <m>\gt n</m> has the limit unity for <m>n=\infty</m>.
+</p>
+
+<p>
+H. C. Pocklington<!-- Original: footnote 73 --><fn xml:id="ch18-fn-73"><pubtitle>Proc. Cambr. Phil. Soc.</pubtitle>, 16, 1911, 9<ndash/>10.</fn> proved that, if <m>n</m> is any integer, there is an infinitude of primes <m>mn+1</m>, an infinitude not of this form if <m>n\gt 2</m>, and an infinitude not of the forms <m>mn\pm 1</m> if <m>n=5</m> or <m>n\gt 6</m>.
+</p>
+
+<p>
+E. Cahen<!-- Original: footnote 74 --><fn xml:id="ch18-fn-74"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 11, 1911, 70<ndash/>2.</fn> proved the theorem for <m>m</m> an odd prime.
+</p>
+
+<p>
+J. G. van der Corput<!-- Original: footnote 75 --><fn xml:id="ch18-fn-75"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, (2), 10, 1913, 357<ndash/>361 (Dutch).</fn> proved the theorem.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Elementary Proofs of the Existence of an Infinitude of Primes in Special Arithmetical Progressions." -->
+<!-- The chapter prints no footnotes 76 to 79: the numbers pass from 75 to 80 here. -->
+<section xml:id="ch18-section-elementary-proofs-special">
+<title>Elementary proofs of the existence of an infinitude of primes in special arithmetical progressions</title>
+<shorttitle>Elementary proofs for special progressions</shorttitle>
+
+<p>
+J. A. Serret<xref ref="ch18-fn-66" text="custom"><m>{}^{66}</m></xref> for the common difference 8 or 12, and for <m>10x+9</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 80 --><fn xml:id="ch18-fn-80"><pubtitle>Nouv. Ann. Math.</pubtitle>, 15, 1856, 130, 236.</fn> for <m>4n\pm 1</m>, <m>8n+k</m> <m>(k=1, 3, 5, 7)</m>. Lebesgue<!-- Original: footnote 81 --><fn xml:id="ch18-fn-81"><pubtitle>Exercices d'analyse numérique</pubtitle>, 1859, 91<ndash/>5, 103<ndash/>4, 145<ndash/>6.</fn> for the same and <m>2^mn+1</m>, <m>6n-1</m>. Also, by use of infinite series, for the common difference 8 or 12.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 82 --><fn xml:id="ch18-fn-82"><pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 309.</fn> for <m>5n+2</m>, <m>8n+7</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 83 --><fn xml:id="ch18-fn-83"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 1278<ndash/>81, 1385<ndash/>6.</fn> for the difference 8 or 12 and<!-- Original: footnote 84 --><fn xml:id="ch18-fn-84"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 17, 1888, II, 118<ndash/>120.</fn> for <m>p^kx-1</m>, <m>p</m> a prime.
+</p>
+
+<p>
+A. S. Bang<!-- Original: footnote 85 --><fn xml:id="ch18-fn-85"><pubtitle>Nyt Tidsskrift for Math.</pubtitle>, Kjobenhavn, 1891, 2B, 73<ndash/>82.</fn> for the differences 4, 6, 8, 10, 12, 14, 18, 20, 24, 30, 42, 60.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 86 --><fn xml:id="ch18-fn-86"><pubtitle>Théorie des nombres</pubtitle>, 1891, 353<ndash/>4.</fn> for <m>4n\pm 1</m>, <m>6n-1</m>, <m>8n+5</m>.
+</p>
+
+<p>
+R. D. von Sterneck<!-- Original: footnote 87 --><fn xml:id="ch18-fn-87"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 46.</fn> for <m>an-1</m>.
+</p>
+
+<p>
+K. Th. Vahlen<!-- Original: footnote 88 --><fn xml:id="ch18-fn-88"><pubtitle>Schriften phys.-ökon. Gesell. Königsberg</pubtitle>, 38, 1897, 47.</fn> for <m>mz+1</m> by use of Gauss' periods of roots of unity. Also, if <m>m</m> is any integer and <m>p</m> a prime such that <m>p-1</m> is divisible by a higher power of 2 than <m>\phi(m)</m> is, while <m>k</m> is a root of <m>km+1\equiv -1 \pmod{p}</m>, the linear form <m>mpx+km+1</m> represents an infinitude of primes; known special cases are <m>mx+1</m> and <m>2px-1</m>.
+</p>
+
+<p>
+J. J. Iwanow<!-- Original: footnote 89 --><fn xml:id="ch18-fn-89"><pubtitle>Math. Soc. St. Petersburg</pubtitle>, 1899, 53<ndash/>8 (Russian).</fn> for the difference 8 or 12.
+</p>
+
+<p>
+E. Cahen<xref ref="ch18-fn-14" text="custom"><m>{}^{14}</m></xref> (pp. 318<ndash/>9) for <m>4x\pm 1</m>, <m>6x\pm 1</m>, <m>8x+5</m>. K. Hensel<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref> (pp. 438<ndash/>9, 508) for the same forms. M. Bauer<!-- Original: footnote 90 --><fn xml:id="ch18-fn-90"><pubtitle>Jour. für Math.</pubtitle>, 131, 1906, 265<ndash/>7; transl. of <pubtitle>Math. és Phys. Lapok</pubtitle>, 14, 1905, 313.</fn> for <m>an-1</m>.
+</p>
+
+<p>
+E. Landau<xref ref="ch18-fn-47" text="custom"><m>{}^{47}</m></xref> (pp. 436<ndash/>46) for <m>kn\pm 1</m>.
+</p>
+
+<p>
+I. Schur<!-- Original: footnote 91 --><fn xml:id="ch18-fn-91"><pubtitle>Sitzungsber. Berlin Math. Gesell.</pubtitle>, 11, 1912, 40<ndash/>50, with <pubtitle>Archiv M. P.</pubtitle></fn> proved that if <m>l^2\equiv 1 \pmod{k}</m> and if one knows a prime <m>\gt \phi(k)/2</m> of the form <m>kz+l</m>, there exists an infinitude of primes <m>kz+l</m>; for example,
+<md>
+    <mrow>2^nz+2^{n-1}\pm 1,\quad 8mz+2m+1,\quad 8mz+4m+1,\quad 8mz+6m+1,</mrow>
+</md>
+where <m>m</m> is any odd number not divisible by a square.
+</p>
+
+<p>
+K. Hensel<!-- Original: footnote 92 --><fn xml:id="ch18-fn-92"><pubtitle>Zahlentheorie</pubtitle>, 1913, 304<ndash/>5.</fn> for <m>4n\pm 1</m>, <m>6n\pm 1</m>, <m>8n-1</m>, <m>8n\pm 3</m>, <m>12n-1</m>, <m>10n-1</m>.
+</p>
+
+<!-- page 420 (PDF 438) -->
+<p>
+R. D. Carmichael<!-- Original: footnote 93 --><fn xml:id="ch18-fn-93"><pubtitle>Annals of Math.</pubtitle>, (2), 15, 1913, 63<ndash/>5.</fn> for <m>p^kn-1</m> (<m>p</m> an odd prime) and <m>2^k\cdot 3n-1</m>.
+</p>
+
+<p>
+M. Bauer's<!-- Original: footnote 94 --><fn xml:id="ch18-fn-94"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 25, 1916, 131<ndash/>4.</fn> paper was not available for report.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Polynomials Representing Numerous Primes." -->
+<!-- The chapter prints no footnotes 95 to 99: the numbers pass from 94 to 100 here. -->
+<section xml:id="ch18-section-polynomials">
+<title>Polynomials representing numerous primes</title>
+
+<p>
+Chr. Goldbach<!-- Original: footnote 100 --><fn xml:id="ch18-fn-100"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed., Fuss), I, 1843, 595, letter to Euler, Nov. 18, 1752.</fn> noted that a polynomial <m>f(x)</m> cannot represent primes exclusively, since the constant term would be unity, whereas it is <m>f(p)</m> in <m>f(x+p)</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 101 --><fn xml:id="ch18-fn-101"><pubtitle>Novi Comm. Acad. Petrop.</pubtitle>, 9, 1762<ndash/>3, 99; <pubtitle>Comm. Arith.</pubtitle>, 1, 357.</fn> proved this by noting that, if <m>f(a)=A</m>, <m>f(nA+a)</m> is divisible by <m>A</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 102 --><fn xml:id="ch18-fn-102"><pubtitle>Mém. de Berlin</pubtitle>, année 1772, 36; <pubtitle>Comm. Arith.</pubtitle>, 1, 584.</fn> noted that <m>x^2-x+41</m> is a prime for <m>x=1,\dots, 40</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 103 --><fn xml:id="ch18-fn-103"><pubtitle>Opera postuma</pubtitle>, I, 1862, 185. In Pascal's <pubtitle>Repertorium Höheren Math.</pubtitle>, German transl. by Schepp, 1900, I, 518, it is stated incorrectly to be a prime for the first 17 values of <m>x</m>; likewise by Legendre, <pubtitle>Théorie des nombres</pubtitle>, 1798, 10; 1808, 11.</fn> noted that <m>x^2+x+17</m> is a prime for <m>x=0, 1,\dots, 15</m> and [error] 16; <m>x^2+x+41</m> is a prime for <m>x=0, 1, \dots, 15</m>.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 104 --><fn xml:id="ch18-fn-104"><pubtitle>Théorie des nombres</pubtitle>, 1798, 10, 304<ndash/>312; ed. 2, 1808, 11, 279<ndash/>285; ed. 3, 1830, I, 248<ndash/>255; German transl. by Maser, I, 322<ndash/>9.</fn> noted that <m>x^2+x+41</m> is a prime for <m>x=0, 1,\dots, 39</m>, that <m>2x^2+29</m> is a prime for <m>x=0, 1,\dots, 28</m>, and gave a method of finding such functions. [Replacing <m>x</m> by <m>x+1</m> in Euler's<xref ref="ch18-fn-102" text="custom"><m>{}^{102}</m></xref> function, we get <m>x^2+x+41</m>.] If <m>\beta^2+2(\alpha+\beta)x-13x^2</m> is a square only when <m>x=0</m>, and <m>\alpha</m> and <m>\beta</m> are relatively prime, then <m>\alpha^2+2\alpha\beta+14\beta^2</m> is a prime or double a prime. He gave many such results.
+</p>
+
+<p>
+Chabert<!-- Original: footnote 104a --><fn xml:id="ch18-fn-104a"><pubtitle>Nouv. Ann. Math.</pubtitle>, 3, 1844, 250.</fn> stated that <m>3n^2+3n+1</m> represents many primes for <m>n</m> small.
+</p>
+
+<p>
+G. Oltramare<!-- Original: footnote 105 --><fn xml:id="ch18-fn-105"><pubtitle>Mém. l'Inst. Nat. Genevois</pubtitle>, 5, 1857, No. 2, 7 pp.</fn> noted that <m>x^2+ax+b</m> has no prime divisor <m>\leqq\mu</m> and hence is a prime when <m>\lt \mu^2</m>, if <m>a^2-4b</m> is a quadratic non-residue of each of the primes <m>2, 3,\dots, \mu</m>. The function <m>x^2+ax+(a^2+163)/4</m> is suitable to represent a series of primes. Taking <m>x=0</m>, <m>a=u/v</m>, he stated that <m>u^2+163v^2</m> or its quotient by 4 gives more than 100 primes between 40 and 1763.
+</p>
+
+<p>
+H. LeLasseur<!-- Original: footnote 106 --><fn xml:id="ch18-fn-106"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 5, 1879, 371; quoted in <pubtitle>l'intermédiaire des math.</pubtitle>, 5, 1898, 114<ndash/>5.</fn> verified that, for a prime <m>A</m> between 41 and 54000, <m>x^2+x+A</m> does not represent primes exclusively for <m>x=0, 1,\dots, A-2</m>.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 107 --><fn xml:id="ch18-fn-107"><pubtitle>L'intermédiaire des math.</pubtitle>, 6, 1899, 10<ndash/>11.</fn> noted that <m>x^2+x+41</m> gives primes not only for <m>x=0, 1, \dots, 39</m>, but also<!-- Original: footnote 108 --><fn xml:id="ch18-fn-108">The same 40 primes as for <m>x=0,\dots, 39</m>, as noted by G. Lemaire, <em>ibid.</em>, 16, 1909, p. 197.</fn> for <m>x=-1, -2,\dots, -40</m>. Hence, replacing <m>x</m> by <m>x-40</m>, we get <m>x^2-79x+1601</m>, a prime for <m>x=0, 1,\dots, 79</m>. Several such functions are given.
+</p>
+
+<p>
+Escott<!-- Original: footnote 109 --><fn xml:id="ch18-fn-109"><em>Ibid.</em>, 17, 1910, 271.</fn> examined values of <m>A</m> much exceeding 54000 in <m>x^2+x+A</m> without finding a suitable <m>A\gt 41</m>. Legendre's<xref ref="ch18-fn-104" text="custom"><m>{}^{104}</m></xref> first seven formulas for primes give composite numbers for <m>\alpha=2</m>, the eighth for <m>\alpha=3</m>, etc. Escott found that <m>x^3+x^2+17</m> is a prime for <m>x=-14, -13,\dots, +10</m>. In <m>x^3-x^2-17</m> replace <m>x</m> by <m>x-10</m>; we get a cubic which is a prime for <m>x=0, 1,\dots, 24</m>.
+</p>
+
+<!-- page 421 (PDF 439) -->
+<p>
+E. Miot<!-- Original: footnote 110 --><fn xml:id="ch18-fn-110"><pubtitle>L'intermédiaire des math.</pubtitle>, 19, 1912, 36. [From <m>X^2+X+41</m> by setting <m>X=x-1500</m>.]</fn> stated that <m>x^2-2999x+2248541</m> is a prime for <m>1460\leqq x\leqq 1539</m>.
+</p>
+
+<p>
+G. Frobenius<!-- Original: footnote 111 --><fn xml:id="ch18-fn-111"><pubtitle>Sitz. Ak. Wiss. Berlin</pubtitle>, 1912, 966<ndash/>980.</fn> proved that the value of <m>x^2+xy+py^2</m> is a prime if <m>\lt p^2</m>, that of <m>2x^2+py^2</m> (<m>y</m> odd) if <m>\lt p(2p+1)</m>, that of <m>x^2+2py^2</m> (<m>x</m> odd) if <m>\lt p(p+2)</m>, and noted cases in which an indefinite form <m>x^2+xy-qy^2</m> is a prime.
+</p>
+
+<p>
+Lévy<xref ref="ch18-fn-15" text="custom"><m>{}^{15}</m></xref> examined <m>x^2-x-1</m>. He<!-- Original: footnote 112 --><fn xml:id="ch18-fn-112"><pubtitle>Bull. Soc. Math. France</pubtitle>, 1911, Comptes Rendus des Séances. Extract in <pubtitle>Sphinx-Oedipe</pubtitle>, 9, 1914, 6<ndash/>7.</fn> considered <m>f(x)=ax^2+abx+c</m>, where <m>a</m>, <m>b</m>, <m>c</m> are integers, <m>0\leqq a\lt 4</m>. Giving to <m>x</m> the values <m>0, 1, 2, \dots</m>, we get a set of integers such that, for every <m>n</m> exceeding a certain value, <m>f(n)</m> is either prime or admits a prime factor which divides a number <m>f(p)</m>, where <m>p\lt n</m>. For example, if for <m>f(x)=x^2-x+41</m> we grant that <m>f(0)</m>, <m>f(1)</m>, <m>f(2)</m>, <m>f(3)</m> and <m>f(4)</m> are primes, we can conclude that <m>f(x)</m> is prime for <m>x\leqq 40</m>. Likewise when 41 is replaced by 11 or 17. Again, <m>2x^2-2x+19</m> and <m>3x^2-3x+23</m> give successions of 18 and 22 primes respectively. Bouniakowsky<m>{}^{35}</m><!-- XREF: ch11, footnote 35 --> of <xref ref="ch11" text="custom">Ch. XI</xref> considered polynomials which represent an infinitude of primes.
+</p>
+
+<p>
+Braun<xref ref="ch18-fn-13a" text="custom"><m>{}^{13a}</m></xref> proved that there exists no quotient of two polynomials such that the greatest integer contained in its numerical value is a prime for all integral values <m>\gt k</m> of the variable.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Goldbach's Empirical Theorem: Every Even Integer is a Sum of Two Primes." -->
+<!-- The chapter prints no footnotes 113 to 119: the numbers pass from 112 to 120 here. -->
+<section xml:id="ch18-section-goldbach">
+<title>Goldbach's empirical theorem: Every even integer is a sum of two primes</title>
+<shorttitle>Goldbach's empirical theorem</shorttitle>
+
+<p>
+Chr. Goldbach<!-- Original: footnote 120 --><fn xml:id="ch18-fn-120"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed., P. H. Fuss), 1, 1843, p. 127 and footnote; letter to Euler, June 7, 1742.</fn> conjectured that every number <m>N</m> which is a sum of two primes is a sum of as many primes including unity as one wishes (up to <m>N</m>), and that every number <m>\gt 2</m> is a sum of three primes.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 121 --><fn xml:id="ch18-fn-121"><em>Ibid.</em>, p. 135; letter to Goldbach, June 30, 1742. Cited by G. Eneström, <pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 18, 1885, 468.</fn> remarked that the first conjecture can be confirmed from an observation previously communicated to him by Goldbach that every even number is a sum of two primes. Euler expressed his belief in the last statement, though he could not prove it. From it would follow that, if <m>n</m> is even, <m>n</m>, <m>n-2</m>, <m>n-4,\dots</m> are the sums of two primes and hence <m>n</m> a sum of <m>3, 4, 5,\dots</m> primes.
+</p>
+
+<p>
+R. Descartes<!-- Original: footnote 122 --><fn xml:id="ch18-fn-122">Posthumous manuscript, <pubtitle>Oeuvres</pubtitle>, 10, 298.</fn> stated that every even number is a sum of 1, 2 or 3 primes.
+</p>
+
+<p>
+E. Waring<!-- Original: footnote 123 --><fn xml:id="ch18-fn-123"><pubtitle>Meditationes Algebraicae</pubtitle>, 1770, 217; ed. 3, 1782, 379. The theorem was ascribed to Waring by O. Terquem, <pubtitle>Nouv. Ann. Math.</pubtitle>, 18, 1859, Bull. Bibl. Hist., p. 2; by E. Catalan, <pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 18, 1885, 467; and by Lucas, <pubtitle>Théorie des Nombres</pubtitle>, 1891, 353.</fn> stated Goldbach's theorem and added that every odd number is either a prime or is a sum of three primes.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 124 --><fn xml:id="ch18-fn-124"><pubtitle>Acta Acad. Petrop.</pubtitle>, 4, II, 1780 (1775), 38; <pubtitle>Comm. Arith. Coll.</pubtitle>, 2, 1849, 135.</fn> stated without proof that every number of the form <m>4n+2</m> is a sum of two primes each of the form <m>4k+1</m>, and verified this for <m>4n+2\leqq 110</m>.
+</p>
+
+<!-- page 422 (PDF 440) -->
+<p>
+A. Desboves<!-- Original: footnote 125 --><fn xml:id="ch18-fn-125"><pubtitle>Nouv. Ann. Math.</pubtitle>, 14, 1855, 293.</fn> verified that every even number between 2 and 10000 is a sum of two primes in at least two ways; while, if the even number is the double of an odd number, it is simultaneously a sum of two primes of the form <m>4n+1</m> and also a sum of two primes of the form <m>4n-1</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 126 --><fn xml:id="ch18-fn-126"><pubtitle>Proc. London Math. Soc.</pubtitle>, 4, 1871<ndash/>3, 4<ndash/>6; <pubtitle>Coll. M. Papers</pubtitle>, 2, 709<ndash/>711.</fn> stated that the number of ways of expressing a very large even number <m>n</m> as a sum of two primes is approximately the ratio of the square of the number of primes <m>\lt n</m> to <m>n</m>, and hence bears a finite ratio to the quotient of <m>n</m> by the square of the natural logarithm of <m>n</m>. [Cf. Stäckel<xref ref="ch18-fn-132" text="custom"><m>{}^{132}</m></xref>].
+</p>
+
+<p>
+F. J. E. Lionnet<!-- Original: footnote 127 --><fn xml:id="ch18-fn-127"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 18, 1879, 356. Cf. <pubtitle>Assoc. franç. av. sc.</pubtitle>, 1894, I, p. 96.</fn> designated by <m>x</m> the number of ways <m>2a</m> can be expressed as a sum of two odd primes, by <m>y</m> the number of ways <m>2a</m> can be expressed as a sum of two distinct odd composite numbers, by <m>z</m> the number of odd primes <m>\lt 2a</m>, and by <m>q</m> the largest integer <m>\leqq a/2</m>. He proved that <m>q+x=y+z</m> and argued that it is very probable that there are values of <m>n</m> for which <m>q=y+z</m>, whence <m>x=0</m>.
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 127a --><fn xml:id="ch18-fn-127a"><pubtitle>Comptes Rendus Paris</pubtitle>, 100, 1885, 1124.</fn> noted that, if <m>M(n)</m> denotes the number of ways <m>n</m> can be expressed as a sum of two primes, and if <m>\theta_i</m> denotes the <m>i</m>th prime <m>\gt 1</m>,
+<md>
+    <mrow>\sum_i(n-3\theta_i)M(n-\theta_i)=0.</mrow>
+</md>
+</p>
+
+<p>
+G. Cantor<!-- Original: footnote 128 --><fn xml:id="ch18-fn-128"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 1894, 117<ndash/>134; <pubtitle>l'intermédiaire des math.</pubtitle>, 2, 1895, 179.</fn> verified Goldbach's theorem up to 1000. His table gives the number of decompositions of each even number <m>\lt 1000</m> as a sum of two primes and lists the smaller prime.
+</p>
+
+<p>
+V. Aubry<!-- Original: footnote 129 --><fn xml:id="ch18-fn-129"><pubtitle>L'intermédiaire des math.</pubtitle>, 3, 1896, 75; 4, 1897, 60; 10, 1903, 61 (errata, p. 166, p. 283).</fn> verified the theorem from 1002 to 2000.
+</p>
+
+<p>
+R. Haussner<!-- Original: footnote 130 --><fn xml:id="ch18-fn-130"><pubtitle>Jahresbericht Deutschen Math.-Verein.</pubtitle>, 5, 1896, 62<ndash/>66. <pubtitle>Verhandlungen Gesell. Deutscher Naturforscher u. Aerzte</pubtitle>, 1896, II, 8.</fn> verified the law up to 10000 and announced results observed by a study of his<!-- Original: footnote 131 --><fn xml:id="ch18-fn-131"><pubtitle>Nova Acta Acad. Caes. Leop.-Carolinae</pubtitle>, 72, 1899, 1<ndash/>214.</fn> tables up to 5000. His table I (pp. 25<ndash/>178) gives the number <m>\nu</m> of decompositions of every even <m>n</m> up to 3000 as a sum <m>x+y</m> of two primes and the values of <m>x</m> <m>(x\leqq y)</m>, as in the table by Cantor. His table II (pp. 181<ndash/>191) gives <m>\nu</m> for <m>2\lt n\lt 5000</m>; this table and further computations enable him to state that Goldbach's theorem is true for <m>n\lt 10000</m>. Let <m>P(2\rho+1)</m> be the number of all odd primes <m>1, 3, 5,\dots</m> which are <m>\leqq 2\rho+1</m>, and set
+<md>
+    <mrow>\xi(2\rho+1)=P(2\rho+1)-2P(2\rho-1)+P(2\rho-3),\qquad P(-1)=P(-3)=0.</mrow>
+</md>
+Then the number of decompositions of <m>2n</m> into a sum of two primes <m>x</m>, <m>y</m> <m>(x\leqq y)</m> is
+<md>
+    <mrow>\sum_{\rho=0}^{n-1}P(2n-2\rho-1)\xi(2\rho+1).</mrow>
+</md>
+If <m>\epsilon=1</m> or <m>-1</m> according as <m>n</m> is a prime or not,
+<md>
+    <mrow>\nu=\tfrac{1}{2}\sum_{\rho=1}^{n-1}P(2n-2\rho-1)\xi(2\rho+1)+\frac{\epsilon}{2}.</mrow>
+</md>
+<!-- page 423 (PDF 441) -->
+Table III gives the values of <m>P</m> and <m>\xi</m> for each odd number <m>2\rho+1\lt 5000</m>.
+</p>
+
+<p>
+P. Stäckel<!-- Original: footnote 132 --><fn xml:id="ch18-fn-132"><pubtitle>Göttingen Nachrichten</pubtitle>, 1896, 292<ndash/>9.</fn> noted that Lionnet's<xref ref="ch18-fn-127" text="custom"><m>{}^{127}</m></xref> argument is not conclusive, and designated by <m>G_{2n}</m> the number of all decompositions of <m>2n</m> as a sum of two primes (counting <m>p+q</m> and <m>q+p</m> as two different decompositions). If <m>P_k</m> is the number of all odd primes from 1 to <m>k</m>,
+<md>
+    <mrow>\sum_{n=1}^{\infty}G_{2n}x^{2n}=(\Sigma x^p)^2=(1-x^2)^2\left(\sum_{\nu=0}^{\infty}P_{2\nu+1}x^{2\nu+1}\right)^2,</mrow>
+</md>
+where <m>p</m> ranges over all the odd primes. Approximations to <m>G_{2n}</m> for <m>n</m> large in terms of Euler's <m>\phi</m>-function are
+<md>
+    <mrow>\frac{{P^2}_{2n}}{\phi(2n)},\qquad \frac{[P(2n-\sqrt{2n})-P(\sqrt{2n})]^2}{n-\sqrt{2n}}\cdot\frac{n}{\phi(2n)},</mrow>
+</md>
+where <m>P(k)</m> is written for <m>P_k</m> for convenience in printing. Lack of agreement with Sylvester<xref ref="ch18-fn-126" text="custom"><m>{}^{126}</m></xref> is noted; cf. Landau.<xref ref="ch18-fn-135" text="custom"><m>{}^{135}</m></xref> It is stated that the truth of Goldbach's theorem is made very probable [but not proved<!-- Original: footnote 133 --><fn xml:id="ch18-fn-133"><pubtitle>Encyclopédie des sc. math.</pubtitle>, I, 17, p. 339, top.</fn>].
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 133a --><fn xml:id="ch18-fn-133a"><pubtitle>Nature</pubtitle>, 55, 1896<ndash/>7, 196, 269.</fn> stated that any even integer <m>2n</m> is a sum of two primes, one <m>\gt n/2</m> and the other <m>\lt 3n/2</m>, whence it is possible to find two primes whose difference is less than any given number and whose sum is twice that number.
+</p>
+
+<p>
+F. J. Studnicka<!-- Original: footnote 134 --><fn xml:id="ch18-fn-134"><pubtitle>Casopis</pubtitle>, Prag, 26, 1897, 207<ndash/>8.</fn> discussed Sylvester's statement.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 134a --><fn xml:id="ch18-fn-134a"><pubtitle>Educ. Times</pubtitle>, Jan. 1897. Proof by J. Hammond, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 26, 1914, 100.</fn> stated that, if <m>N</m> is even and <m>\lambda,\dots,\omega</m> are the <m>\theta</m> primes <m>\gt \frac{1}{4}N</m> and <m>\lt \frac{3}{4}N</m> (excluding <m>\frac{1}{2}N</m> if it be prime), the number of ways of composing <m>N</m> [by addition] with two of these primes is the coefficient of <m>x^N</m> in
+<md>
+    <mrow>\left(\frac{1}{1-x^\lambda}+\dots+\frac{1}{1-x^\omega}\right)^r\Big/r(r-1)\theta^{r-2}\qquad (r\geqq 2).</mrow>
+</md>
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 135 --><fn xml:id="ch18-fn-135"><pubtitle>Göttingen Nachrichten</pubtitle>, 1900, 177<ndash/>186.</fn> noted that Stäckel's approximation to <m>G_n</m> is
+<md>
+    <mrow>\mathfrak{G}_n=\frac{n^2}{\log^2 n\phi(n)},</mrow>
+</md>
+and showed that <m>\Sigma_{n=1}^{x}G_n</m> has the true approximation <m>\frac{1}{2}x^2/\log^2 x</m>. By a longer analysis, he proved that if we use Stäckel's <m>\mathfrak{G}_n</m> to form the sum, we do not obtain a result of the correct order of magnitude.
+</p>
+
+<p>
+L. Ripert<!-- Original: footnote 136 --><fn xml:id="ch18-fn-136"><pubtitle>L'intermédiaire des math.</pubtitle>, 10, 1903, 67, 74, 166 (errors, p. 168).</fn> examined certain large even numbers.
+</p>
+
+<p>
+E. Maillet<!-- The a of "Maillet" is broken in the print (it looks like an inverted e); read as a. --><!-- Original: footnote 137 --><fn xml:id="ch18-fn-137"><em>Ibid.</em>, 12, 1905, 107<ndash/>9.</fn> proved that every even number <m>\leqq 350000</m> (or <m>10^6</m> or <m>9\cdot 10^6</m>) is, in default by at most 6 (or 8 or 14), the sum of two primes.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 138 --><fn xml:id="ch18-fn-138"><pubtitle>Messenger Math.</pubtitle>, 36, 1906, 17<ndash/>30.</fn> verified Goldbach's theorem for all numbers up to 200 million which are of the forms
+<md>
+    <mrow>(4\cdot 3)^n,\quad (4\cdot 5)^n,\quad 2\cdot 10^n,\quad 2^n(2^n\mp 1),\quad a\cdot 2^n,\quad 2a^n,\quad (2a)^n,\quad 2(2^n\mp a),</mrow>
+</md>
+for <m>a=1, 3, 5, 7, 9, 11</m>. He reduced the formula of Haussner for <m>\nu</m> to a form more convenient for computation.
+</p>
+
+<!-- page 424 (PDF 442) -->
+<p>
+J. Merlin<!-- Original: footnote 139 --><fn xml:id="ch18-fn-139"><pubtitle>Comptes Rendus Paris</pubtitle>, 153, 1911, 516<ndash/>8. <pubtitle>Bull. des. sc. math.</pubtitle>, (2), 39, I, 1915, 121<ndash/>136. In a prefatory note, J. Hadamard noted that, while the proof has a lacuna, it is suggestive.</fn> considered the operation <m>A(b, a)</m> of effacing from the natural series of integers all the numbers <m>ax+b</m>. The effect of carrying out one of the two sets of operations <m>A(r_1, p_1)</m>, <m>A(r_i, p_i)</m>, <m>A({r'}_i, p_i)</m>, <m>i=2,\dots, n</m>, where <m>p_n</m> is the <m>n</m>th prime <m>\gt 1</m>, is equivalent to constructing a crib of Eratosthenes up to <m>p_n</m>. It is stated that in every interval of length <m>\nu p_n\log p_n</m> there is at least one number not effaced, if <m>\nu</m> is independent of <m>n</m>. It is said to follow that, for <m>a</m> sufficiently large, there exist two primes having the sum <m>2a</m>. Under specified assumptions, there exist an infinitude of <m>n</m>'s for which <m>p_{n+1}-p_n=2</m>.
+</p>
+
+<p>
+M. Vecchi<!-- Original: footnote 140 --><fn xml:id="ch18-fn-140"><pubtitle>Atti Reale Accad. Lincei, Rendiconti</pubtitle>, (5), 22, II, 1913, 654<ndash/>9.</fn> wrote <m>p_n</m> for the <m>n</m>th odd prime and called <m>p_h</m> and <m>p_{h+a}</m> of the same order if <m>{p^2}_h\gt p_{h+a}</m>. Then <m>2n\gt 132</m> is a sum of two primes of the same order in <m>[\frac{1}{2}(\phi+1)]</m> ways if and only if there exist <m>\phi</m> numbers not <m>\gt n-p_{m+1}+1</m> and not representable in any of the forms
+<md>
+    <mrow>a_i+3x,\qquad b_i+5x,\dots,\qquad l_i+p_mx\qquad (i=1,\ 2),</mrow>
+</md>
+where <m>p_{m+1}</m> is the least prime <m>p</m> for which <m>p^2+p\gt 2n</m>, and the known terms <m>a_i,\dots</m> are the residues with respect to the odd prime occurring as coefficient of <m>x</m>.
+</p>
+
+<p>
+*G. Giovannelli, <pubtitle>Sul teorema di Goldbach</pubtitle>, Atri, 1913.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Theorems Analogous to Goldbach's." -->
+<!-- The chapter prints no footnotes 141 to 144: the numbers pass from 140 to 145 here. -->
+<section xml:id="ch18-section-analogous-goldbach">
+<title>Theorems analogous to Goldbach's</title>
+
+<p>
+Chr. Goldbach<!-- Original: footnote 145 --><fn xml:id="ch18-fn-145"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed., Fuss), 1, 1843, 595; letter to Euler, Nov. 18, 1752.</fn> stated empirically that every odd number is of the form <m>p+2a^2</m>, where <m>p</m> is a prime and <m>a</m> is an integer <m>\geqq 0</m>. L. Euler<!-- Original: footnote 146 --><fn xml:id="ch18-fn-146"><em>Ibid.</em>, p. 596, 606; Dec. 16, 1752.</fn> verified this up to 2500. Euler<xref ref="ch18-fn-124" text="custom"><m>{}^{124}</m></xref> verified for <m>m=8N+3\leqq 187</m> that <m>m</m> is the sum of an odd square and the double of a prime <m>4n+1</m>.
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 147 --><fn xml:id="ch18-fn-147"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1775, 1777, 356; <pubtitle>Oeuvres</pubtitle>, 3, 795.</fn> announced the empirical theorem that every prime <m>4n-1</m> is a sum of a prime <m>4m+1</m> and the double of a prime <m>4h+1</m>.
+</p>
+
+<p>
+A. de Polignac<!-- Original: footnote 148 --><fn xml:id="ch18-fn-148"><pubtitle>Nouv. Ann. Math.</pubtitle>, 8, 1849, 428 (14, 1855, 118).</fn> conjectured that every even number is the difference of two consecutive primes in an infinitude of ways. His verification up to 3 million that every odd number is the sum of a prime and a power of 2 was later<!-- Original: footnote 148a --><fn xml:id="ch18-fn-148a"><pubtitle>Comptes Rendus Paris</pubtitle>, 29, 1849, 400, 738<ndash/>9.</fn> admitted to be in error for 959.
+</p>
+
+<p>
+M. A. Stern<!-- Original: footnote 149 --><fn xml:id="ch18-fn-149"><pubtitle>Nouv. Ann. Math.</pubtitle>, 15, 1856, 23.</fn> and his students found that <m>53\cdot 109=5777</m> and <m>13\cdot 641=5993</m> are neither of the form <m>p+2a^2</m> and verified that up to 9000 there are no further exceptions to Goldbach's<xref ref="ch18-fn-145" text="custom"><m>{}^{145}</m></xref> assertion. Also, 17, 137, 227, 977, 1187 and 1493 are the only primes <m>\lt 9000</m> not of the form <m>p+2b^2</m>, <m>b\gt 0</m>. Thus all odd numbers <m>\lt 9000</m>, which are not of the form <m>6n+5</m>, are of the form <m>p+2b^2</m>.
+</p>
+
+<p>
+E. Lemoine<!-- Original: footnote 150 --><fn xml:id="ch18-fn-150"><pubtitle>L'intermédiaire des math.</pubtitle>, 1, 1894, 179; 3, 1896, 151</fn> stated empirically that every odd number <m>\gt 3</m> is a sum of a prime <m>p</m> and the double of a prime <m>\pi</m>, and is also of the forms <m>p-2\pi</m> and <m>2\pi'-p'</m>.
+</p>
+
+<!-- page 425 (PDF 443) -->
+<p>
+H. Brocard<!-- Original: footnote 151 --><fn xml:id="ch18-fn-151"><pubtitle>L'intermediaire des math.</pubtitle>, 4, 1897, 159. Criticism by E. Landau, 20, 1913, 153.</fn> gave an incorrect argument by use of Bertrand's postulate that there exists a prime between any two consecutive triangular numbers.
+</p>
+
+<p>
+G. de Rocquigny<!-- Original: footnote 152 --><fn xml:id="ch18-fn-152"><em>Ibid.</em>, 5, 1898, 268.</fn> remarked that it seems true that every multiple of 6 is the difference of two primes of the form <m>6n+1</m>.
+</p>
+
+<p>
+Brocard<!-- Original: footnote 153 --><fn xml:id="ch18-fn-153"><pubtitle>L'intermédiaire des math.</pubtitle>, 6, 1899, 144.</fn> verified this property for a wide range of values.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 154 --><fn xml:id="ch18-fn-154"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 1, 1901, 68.</fn> remarked that an unnamed writer<xref ref="ch18-fn-148" text="custom"><m>{}^{148}</m></xref> had stated empirically that every even number can be expressed in an infinitude of ways as the difference of two primes. Taking 2 as the number, we conclude that there exist an infinitude of pairs of primes differing by 2.
+</p>
+
+<p>
+L. Ripert<!-- Original: footnote 155 --><fn xml:id="ch18-fn-155"><pubtitle>L'intermédiaire des math.</pubtitle>, 10, 1903, 217<ndash/>8.</fn> verified that every even number <m>\lt 10000</m> is a sum of a prime and a power, every odd one except 1549 is such a sum.
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 156 --><fn xml:id="ch18-fn-156"><em>Ibid.</em>, 12, 1905, 108.</fn> commented on de Polignac's conjecture that every even number is the difference of two primes.
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 157 --><fn xml:id="ch18-fn-157"><em>Ibid.</em>, 13, 1906, 9.</fn> proved that every odd number <m>\lt 60000</m> (or <m>9\cdot 10^6</m>) is, in default by at most 8 (or 14), the sum of a prime and the double of a prime.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Primes in Arithmetical Progression." -->
+<!-- The chapter prints no footnotes 158 to 164: the numbers pass from 157 to 165 here. -->
+<section xml:id="ch18-section-primes-progression">
+<title>Primes in arithmetical progression</title>
+
+<p>
+E. Waring<!-- Original: footnote 165 --><fn xml:id="ch18-fn-165"><pubtitle>Meditationes Algebraicae</pubtitle>, 1770; ed. 3, 1782, 379.</fn> stated that if three primes (the first of which is not 3) are in arithmetical progression, the common difference <m>d</m> is divisible by 6, except for the series 1, 2, 3 and 1, 3, 5. For 5 primes, the first of which is not 5, <m>d</m> is divisible by 30; for 7 primes, the first not 7, <m>d</m> is divisible by <m>2\cdot 3\cdot 5\cdot 7</m>; for 11 primes, the first not 11, <m>d</m> is divisible by <m>2\cdot 3\cdot 5\cdot 7\cdot 11</m>; and similarly for any prime number of primes in arithmetical progression, a property easily proved. Hence by continually adding <m>d</m> to a prime, we reach a number divisible by <m>3, 5,\dots</m>, unless <m>d</m> is divisible by <m>3, 5,\dots</m>.
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 166 --><fn xml:id="ch18-fn-166"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1771, 1773, 134<ndash/>7.</fn> proved that if 3 primes, no one being 3, are in arithmetical progression, the difference <m>d</m> is divisible by 6; for 5 primes, no one being 5, <m>d</m> is divisible by 30. He stated that for 7 primes, <m>d</m> is divisible by <m>2\cdot 3\cdot 5\cdot 7</m>, unless the first one is 7, and then there are not more than 7 consecutive prime terms in a progression whose difference is not divisible by <m>2\cdot 3\cdot 5\cdot 7</m>.
+</p>
+
+<p>
+E. Mathieu<!-- Original: footnote 167 --><fn xml:id="ch18-fn-167"><pubtitle>Nouv. Ann. Math.</pubtitle>, 19, 1860, 384<ndash/>5.</fn> proved Waring's statement.
+</p>
+
+<p>
+M. Cantor<!-- Original: footnote 168 --><fn xml:id="ch18-fn-168"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 6, 1861, 340<ndash/>3.</fn> proved that if <m>P=2\cdot 3\dots p</m> is the product of all the primes up to the prime <m>p</m>, there is no arithmetical progression of <m>p</m> primes, no one of which is <m>p</m>, unless the common difference is divisible by <m>P</m>. He conjectured that three successive primes are not in arithmetical progression unless one of them is 3.
+</p>
+
+<p>
+A. Guibert<!-- Original: footnote 169 --><fn xml:id="ch18-fn-169"><pubtitle>Jour. de Math.</pubtitle>, (2), 7, 1862, 414<ndash/>6.</fn> gave a short proof of the theorem stated thus: Let <m>p_1,\dots, p_n</m> be primes <m>\geqq 1</m> in arithmetical progression, where <m>n</m> is odd and <m>\gt 3</m>. Then no prime <m>\gt 1</m> and <m>\leqq n</m> is a <m>p_i</m>. If <m>n</m> is a prime and is a <m>p_i</m>, then <m>i=1</m>.
+<!-- page 426 (PDF 444) -->
+The common difference is divisible by each prime <m>\leqq n</m>, and by <m>n</m> itself if <m>n</m> is a prime not in the series.
+</p>
+
+<p>
+H. Brocard<!-- Original: footnote 169a --><fn xml:id="ch18-fn-169a"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 15, 1896, 389<ndash/>90.</fn> gave several sets of five consecutive odd integers, four of which are primes. Lionnet<!-- Original: footnote 169b --><fn xml:id="ch18-fn-169b"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 1, 1882, 336.</fn> had asked if the number of such sets is unlimited.
+</p>
+
+<p>
+G. Lemaire<!-- Original: footnote 170 --><fn xml:id="ch18-fn-170"><pubtitle>L'intermédiaire des math.</pubtitle>, 16, 1909, 194<ndash/>5.</fn> noted that <m>7+30n</m> and <m>107+30n</m> <m>(n=0, 1,\dots, 5)</m> are all primes; also <m>7+150n</m> and <m>47+210n</m> <m>(n=0,\dots, 6)</m>.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 171 --><fn xml:id="ch18-fn-171"><em>Ibid.</em>, 17, 1910, 285<ndash/>6.</fn> found conditions that <m>a+210n</m> <m>(n=0, 1,\dots, 9)</m> be all primes and noted that the conditions are satisfied if <m>a=199</m>.
+</p>
+
+<p>
+Devignot<!-- Original: footnote 172 --><fn xml:id="ch18-fn-172"><em>Ibid.</em>, 45<ndash/>6.</fn> noted the primes <m>47+210n</m>, <m>71+2310n</m> <m>(n=0, 1,\dots, 6)</m>.
+</p>
+
+<p>
+A. Martin<!-- Original: footnote 173 --><fn xml:id="ch18-fn-173"><pubtitle>School Science and Mathematics</pubtitle>, 13, 1913, 793<ndash/>7,</fn> gave numerous sets of primes in arithmetical progression.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Tests for Primality." -->
+<!-- The chapter prints no footnotes 174 and 175: the numbers pass from 173 to 176 here. -->
+<section xml:id="ch18-section-primality-tests">
+<title>Tests for primality</title>
+
+<p>
+The fact that <m>n</m> is a prime if and only if it divides <m>1+(n-1)!</m> was noted by Leibniz,<m>{}^{7}</m><!-- XREF: ch3, footnote 7 --> Lagrange,<m>{}^{18}</m><!-- XREF: ch3, footnote 18 --> Genty,<m>{}^{24}</m><!-- XREF: ch3, footnote 24 --> Lebesgue,<m>{}^{85}</m><!-- XREF: ch3, footnote 85 --> and Catalan,<m>{}^{106}</m><!-- XREF: ch3, footnote 106 --> cited in <xref ref="ch3" text="custom">Chapter III</xref>, where was discussed the converse of Fermat's theorem in furnishing a primality test. Tests by Lucas, etc., were noted in <xref ref="ch17" text="custom">Ch. XVII</xref>. Further tests have been noted under Cipolla<m>{}^{172}</m><!-- XREF: ch1, footnote 172 --> and<!-- Original: footnote 176 --><fn xml:id="ch18-fn-176">Doubt as to the sufficiency of Cole's test has been expressed, <pubtitle>Proc. London Math. Soc.</pubtitle>, (2). 16, 1917<ndash/>8.</fn> Cole<m>{}^{173}</m><!-- XREF: ch1, footnote 173 --> of <xref ref="ch1" text="custom">Ch. I</xref>, Sardi<m>{}^{273}</m><!-- XREF: ch3, footnote 273 --> of <xref ref="ch3" text="custom">Ch. III</xref>, Lambert<m>{}^{6}</m><!-- XREF: ch6, footnote 6 --> of <xref ref="ch6" text="custom">Ch. VI</xref>, Zsigmondy<m>{}^{79}</m><!-- XREF: ch7, footnote 79 --> of <xref ref="ch7" text="custom">Ch. VII</xref>, Gegenbauer<m>{}^{80, 92}</m><!-- XREF: ch10, footnotes 80, 92 --> of <xref ref="ch10" text="custom">Ch. X</xref>, Jolivald<m>{}^{84}</m><!-- XREF: ch13, footnote 84 --> of <xref ref="ch13" text="custom">Ch. XIII</xref>, Euler,<m>{}^{26-43}</m><!-- XREF: ch14, footnotes 26-43 --> Tchebychef,<m>{}^{52}</m><!-- XREF: ch14, footnote 52 --> Schaffgotsch<m>{}^{100}</m><!-- XREF: ch14, footnote 100 --> and Biddle<m>{}^{141}</m><!-- XREF: ch14, footnote 141 --> of <xref ref="ch14" text="custom">Ch. XIV</xref>, Hurwitz<m>{}^{41}</m><!-- XREF: ch15, footnote 41 --> and Cipolla<m>{}^{45}</m><!-- XREF: ch15, footnote 45 --> of <xref ref="ch15" text="custom">Ch. XV</xref>. See also the papers by von Koch,<xref ref="ch18-fn-235" text="custom"><m>{}^{235}</m></xref> Hayashi,<xref ref="ch18-fn-239" text="custom"><m>{}^{239,}</m></xref><xref ref="ch18-fn-240" text="custom"><m>{}^{240}</m></xref> Andreoli,<xref ref="ch18-fn-244" text="custom"><m>{}^{244}</m></xref> and Petrovitch<xref ref="ch18-fn-245" text="custom"><m>{}^{245}</m></xref> of the next section.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 177 --><fn xml:id="ch18-fn-177"><pubtitle>Opera postuma</pubtitle>, I, 188<ndash/>9 (about 1778).</fn> gave a test for the primality of a number <m>N=4m+1</m> which ends with 3 or 7. Let <m>R</m> be the remainder on subtracting from <m>2N</m> the next smaller square <m>(5n)^2</m> which ends with 5. To <m>R</m> add <m>100(n-1)</m>, <m>100(n-3)</m>, <m>100(n-5)</m>, <m>\dots</m>. If among <m>R</m> and these sums there occurs a single square, <m>N</m> is a prime or is divisible by this square. But if no square occurs or if two or more squares occur, <m>N</m> is composite. For example, if <m>N=637</m>, <m>(5n)^2=1225</m>, <m>R=49</m>; among 49, 649, 1049, 1249 occurs only the square 49; hence <m>N</m> is a prime or is divisible by 49 [<m>N=49\cdot 13</m>].
+</p>
+
+<p>
+W. L. Kraft<!-- Original: footnote 178 --><fn xml:id="ch18-fn-178"><pubtitle>Nova Acta Acad. Petrop.</pubtitle>, 12, 1801, hist., p. 76, mem., p. 217.</fn> noted that <m>6m+1</m> is a prime if <m>m</m> is of neither of the forms <m>6xy\pm(x+y)</m>; <m>6m-1</m> is a prime if <m>m\neq 6xy+x-y</m>.
+</p>
+
+<p>
+A. S. de Montferrier<!-- Original: footnote 179 --><fn xml:id="ch18-fn-179"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed., Quetelet), 5, 1829, 94<ndash/>6.</fn> noted that an odd number <m>A</m> is a prime if and only if <m>A+k^2</m> is not a square for <m>k=1, 2, \dots, (A-3)/2</m>.
+</p>
+
+<p>
+M. A. Stern<!-- Original: footnote 180 --><fn xml:id="ch18-fn-180"><pubtitle>Jour. für Math.</pubtitle>, 55, 1858, 202.</fn> noted that <m>n</m> is a prime if and only if it occurs <m>n-1</m> times in the <m>(n-1)</m>th set, where the first set is 1, 2, 1; the second set, formed by inserting between any two terms of the first set their sum, is 1, 3, 2, 3, 1; etc.
+</p>
+
+<!-- page 427 (PDF 445) -->
+<p>
+L. Gegenbauer<!-- Original: footnote 181 --><fn xml:id="ch18-fn-181"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 99, IIa, 1890, 389.</fn> noted that <m>4n+1</m> is a prime if
+<md>
+    <mrow>\left[\frac{4n+1-y^2}{4y}\right]=\left[\frac{4n-3-y^2}{4y}\right]</mrow>
+</md>
+for every odd <m>y</m>, <m>1\lt y\leqq\sqrt{4n+1}</m>, and gave two similar tests for <m>4n+3</m>.
+</p>
+
+<p>
+D. Gambioli<!-- Original: footnote 182 --><fn xml:id="ch18-fn-182"><pubtitle>Periodico di Mat.</pubtitle>, 13, 1898, 208<ndash/>212.</fn> and O. Meissner<!-- Original: footnote 183 --><fn xml:id="ch18-fn-183"><pubtitle>Math. Naturw. Blätter</pubtitle>, 3, 1906, 100</fn> discussed the impracticability of the test by the converse of Wilson's theorem.
+</p>
+
+<p>
+J. Hacks<!-- Original: footnote 184 --><fn xml:id="ch18-fn-184"><pubtitle>Acta Mathematica</pubtitle>, 17, 1893, 205.</fn> gave the characteristic relations for primes <m>p</m>:
+<md>
+    <mrow>\sum_{y=1}^{p-1}\sum_{s=1}^{p-1}\left[\frac{ys}{p}\right]=\left(\frac{p-1}{2}\right)^2(p-2),\qquad \sum_{y=1}^{p-1}\left\{\sum_{s=1}^{(p-1)/2}\left[\frac{ys}{p}\right]+\sum_{s=1}^{[y/2]}\left[\frac{ps}{y}\right]\right\}=\left(\frac{p-1}{2}\right)^3.</mrow>
+</md>
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 185 --><fn xml:id="ch18-fn-185"><pubtitle>Monatsh. Math. Phys.</pubtitle>, 5, 1894, 123<ndash/>8.</fn> noted that a number is a prime if and only if not expressible in the form <m>\alpha_1\alpha_2+\beta_1\beta_2</m>, where the <m>\alpha</m>'s and <m>\beta</m>'s are positive integers such that <m>\alpha_1+\alpha_2=\beta_1-\beta_2</m><!-- A speck under the right end of the equals sign (900 dpi); read as =. -->. An odd number <m>C</m> is a prime if and only if <m>C+k^2</m> is not a square for <m>k=0, 1,\dots, [(C-9)/6]</m>.
+</p>
+
+<p>
+R. D. von Sterneck<!-- Original: footnote 185a --><fn xml:id="ch18-fn-185a"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 105, IIa, 1896, 877<ndash/>882.</fn> gave several criteria for the <m>(s+1)</m>th prime by use of partitions into elements formed from the first <m>s</m> primes.
+</p>
+
+<p>
+H. Laurent<!-- Original: footnote 185b --><fn xml:id="ch18-fn-185b"><pubtitle>Comptes Rendus Paris</pubtitle>, 126, 1898, 809<ndash/>810.</fn> noted that
+<md>
+    <mrow>(e^{2\pi i\Gamma(z)/z}-1)/(e^{-2\pi i/z}-1)</mrow>
+</md>
+equals 0 or 1 according as <m>z</m> is composite or prime.
+</p>
+
+<p>
+Fontebasso<!-- Original: footnote 186 --><fn xml:id="ch18-fn-186"><pubtitle>Suppl. Periodico di Mat.</pubtitle>, 1899, 53.</fn> noted that <m>N</m> is a prime if not divisible by one of the primes <m>2, 3,\dots, p</m>, where <m>N/p\lt p+4</m>.
+</p>
+
+<p>
+H. Laurent<!-- Original: footnote 187 --><fn xml:id="ch18-fn-187"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 18, 1899, 234<ndash/>241.</fn> proved that if we divide
+<md>
+    <mrow>F_n(x)=\prod_{j=1}^{n-1}(1-x^j)(1-x^{2j})\dots(1-x^{(n-1)j})</mrow>
+</md>
+by <m>(x^n-1)/(x-1)</m>, the remainder is 0 or <m>n^{n-1}</m> according as <m>n</m> is composite or prime. If we take <m>x</m> to be an imaginary root of <m>x^n=1</m>, <m>F_n(x)</m> becomes 0 or <m>n^{n-1}</m> in the respective cases.
+</p>
+
+<p>
+Helge von Koch<!-- Original: footnote 188 --><fn xml:id="ch18-fn-188"><pubtitle>Öfversigt Veten.-Akad. Förhand.</pubtitle>, 57, 1900, 789<ndash/>794 (French).</fn> used infinite series to test whether or not a number is a power of a prime.
+</p>
+
+<p>
+Ph. Jolivald<!-- Original: footnote 189 --><fn xml:id="ch18-fn-189"><pubtitle>L'intermédiaire des math.</pubtitle>, 9, 1902, 96; 10, 1903, 20.</fn> noted that, since every odd composite number is the difference of two triangular numbers, an odd number <m>N</m> is a prime if and only if there is no odd square, with a root <m>\leqq(2N-9)/3</m>, which increased by <m>8N</m> gives a square.
+</p>
+
+<p>
+S. Minetola<!-- Original: footnote 190 --><fn xml:id="ch18-fn-190"><pubtitle>Il Boll. Matematica Giorn. Sc.-Didat.</pubtitle>, Bologna, 6, 1907, 100<ndash/>4.</fn> noted that, if <m>k-n</m> is divisible by <m>2n+1</m>, then <m>2k+1</m> is composite. We may terminate the examination when we reach a prime <m>2n+1</m> for which <m>(k-n)/(2n+1)\leqq n</m>.
+</p>
+
+<p>
+A. Bindoni<!-- Original: footnote 191 --><fn xml:id="ch18-fn-191"><em>Ibid.</em>, 165<ndash/>6.</fn> added that we may stop with a prime giving <m>(k-n)</m>
+<!-- page 428 (PDF 446) -->
+<m>\div(2n+1)\leqq n+2\alpha-1</m>, where <m>\alpha</m> is the difference between <m>2n+1</m> and the next greater prime.
+</p>
+
+<p>
+F. Stasi<!-- Original: footnote 192 --><fn xml:id="ch18-fn-192"><pubtitle>Il Boll. Matimatica Giorn. Sc.-Didat.</pubtitle>, Bologna, 6, 1907. 120<ndash/>1.</fn> noted that <m>N</m> is a prime if not divisible by one of the primes <m>2, 3,\dots, p</m>, where <m>N/p\lt p+2\alpha</m> and <m>\alpha</m> is the difference between <m>p</m> and the prime just <m>\gt p</m>.
+</p>
+
+<p>
+E. Zondadari<!-- Original: footnote 193 --><fn xml:id="ch18-fn-193"><pubtitle>Rend. Accad. Lincei</pubtitle>, (5), 19, 1910, I, 319<ndash/>324.</fn> noted that
+<md>
+    <mrow>\frac{\sin^2\pi x}{(\pi x)^2(1-x^2)^2}\prod_{n=2}^{\infty}\frac{\pi x}{n\sin\pi x/n}</mrow>
+</md>
+is zero when <m>x=\pm p</m> (<m>p</m> a prime) and not otherwise.
+</p>
+
+<p>
+A. Chiari<!-- Original: footnote 194 --><fn xml:id="ch18-fn-194"><pubtitle>Il Pitagora</pubtitle>, Palermo, 17, 1910<ndash/>11, 31<ndash/>33.</fn> cited known tests for primes, as the converse of Wilson's theorem.
+</p>
+
+<p>
+H. C. Pocklington<!-- Original: footnote 195 --><fn xml:id="ch18-fn-195"><pubtitle>Proc. Cambr. Phil. Soc.</pubtitle>, 16, 1911, 12.</fn> employed single valued functions <m>\phi(x)</m>, <m>\psi(x)</m>, vanishing for all positive integers <m>x</m> (as <m>\phi=\psi=\sin\pi x</m>), and real, finite and not zero for all other positive values of <m>x</m>. Then, for the gamma function <m>\Gamma</m>,
+<md>
+    <mrow>\phi^2(x)+\psi^2\left(\frac{1+\Gamma(x)}{x}\right)</mrow>
+</md>
+is zero if and only if <m>x</m> is a prime [Wigert<xref ref="ch18-fn-236a" text="custom"><m>{}^{236a}</m></xref>].
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 196 --><fn xml:id="ch18-fn-196"><pubtitle>L'intermédiaire des math.</pubtitle>, 19, 1912, 241<ndash/>2.</fn> stated that if we choose <m>a_1,\dots, a_n, b</m> so that the coefficients of <m>x^{2n}</m>, <m>x^{2n-2},\dots, x^2</m> in the expansion of
+<md>
+    <mrow>(x^n+a_1x^{n-1}+\dots+a_n)^2(x+b)</mrow>
+</md>
+are all zero, then all the remaining coefficients, other than the first and last, are divisible by <m>2n+1</m> if and only if <m>2n+1</m> is a prime.
+</p>
+
+<p>
+J. de Barinaga<!-- Original: footnote 197 --><fn xml:id="ch18-fn-197"><pubtitle>Revista de la Sociedad Mat. Española</pubtitle>, 2, 1912, 17<ndash/>21.</fn> concluded from Wilson's theorem that if <m>(P-1)!</m> is divided by <m>1+2+\dots+(P-1)=P(P-1)/2</m>, the remainder is <m>P-1</m> when <m>P</m> is a prime, but is zero when <m>P</m> is composite (not excluding <m>P=4</m> as in the converse of Wilson's theorem). Hence on increasing by unity the least positive residues <m>\neq 0</m> obtained on dividing <m>1\cdot 2\dots x</m> by <m>1+2+\dots+x</m>, for <m>x=1, 2, 3,\dots</m>, we obtain the successive odd primes <m>3, 5,\dots</m>.
+</p>
+
+<p>
+M. Vecchi<xref ref="ch18-fn-140" text="custom"><m>{}^{140}</m></xref> noted that, if <m>x\geqq 1</m>, <m>N\gt 2</m> is a prime if and only if it be of the form <m>2^x\pi'-\pi</m>, where <m>\pi</m> is the product of all odd primes <m>\leqq p</m>, <m>p</m> being the largest odd prime <m>\leqq[\sqrt{N}]</m>, and where <m>\pi'</m> is a product of powers of primes <m>\gt p</m> with exponents <m>\geqq 0</m>. Again, <m>N\gt 121</m> is a prime if and only if of the form <m>\pi-2^y\pi'</m> where <m>y\geqq 1</m>.
+</p>
+
+<p>
+Vecchi<!-- Original: footnote 198 --><fn xml:id="ch18-fn-198"><pubtitle>Periodico di Mat.</pubtitle>, 29, 1913, 126<ndash/>8.</fn> gave the simpler test: <m>N\gt 5</m> is a prime if and only if <m>\alpha-\beta=N</m>, <m>\alpha+\beta=\pi</m>, for <m>\alpha</m>, <m>\beta</m> relatively prime, where <m>\pi</m> is the product of all the odd primes <m>\leqq[\sqrt{N}]</m>.
+</p>
+
+<p>
+G. Rados<!-- Original: footnote 199 --><fn xml:id="ch18-fn-199"><pubtitle>Math. és Termés Értesitö</pubtitle>, 34, 1916, 62<ndash/>70.<!-- The closing point is printed raised, like a centred dot. --></fn> noted that <m>p</m> is a prime if and only if <m>\{2!3!\dots(p-2)!(p-1)!\}^4\equiv 1 \pmod{p}</m>.
+</p>
+
+<p>
+Carmichael<xref ref="ch18-fn-93" text="custom"><m>{}^{93}</m></xref> gave several tests analogous to those by Lucas.
+</p>
+
+</section>
+
+<!-- page 429 (PDF 447) -->
+<!-- Original: unnumbered section "Number of Primes Between Assigned Limits." -->
+<!-- The chapter prints no footnotes 200 to 204: the numbers pass from 199 to 205 here. -->
+<section xml:id="ch18-section-number-primes">
+<title>Number of primes between assigned limits</title>
+
+<p>
+Formula (5)<!-- XREF: ch5, formula (5) of Legendre --> of Legendre in <xref ref="ch5" text="custom">Ch. V</xref> implies that if <m>\theta, \lambda,\dots</m> are the primes <m>\leqq\sqrt{n}</m>, the number of primes <m>\leqq n</m> and <m>\gt \sqrt{n}</m> is one less (if unity be counted a prime) than
+<md>
+    <mrow>n-\Sigma\left[\frac{n}{\theta}\right]+\Sigma\left[\frac{n}{\theta\lambda}\right]-\dots.</mrow>
+</md>
+</p>
+
+<p>
+Statements or proofs of this result have been given by C. J. Hargreave,<!-- Original: footnote 205 --><fn xml:id="ch18-fn-205"><pubtitle>Lond. Ed. Dub. Phil. Mag.</pubtitle>, (4), 8, 1854, 118<ndash/>122.</fn> E. de Jonquières,<!-- Original: footnote 206 --><fn xml:id="ch18-fn-206"><pubtitle>Comptes Rendus Paris</pubtitle>, 95, 1882, 1144, 1343; 96, 1883, 231.</fn> R. Lipschitz,<!-- Original: footnote 207 --><fn xml:id="ch18-fn-207"><em>Ibid.</em>, 95, 1882, 1344<ndash/>6; 96, 1883, 58<ndash/>61, 114<ndash/>5, 327<ndash/>9.</fn> J. J. Sylvester,<!-- Original: footnote 208 --><fn xml:id="ch18-fn-208"><em>Ibid.</em>, 96, 1883, 463<ndash/>5; <pubtitle>Coll. Math. Papers</pubtitle>, 4, p. 88.</fn> E. Catalan,<!-- Original: footnote 209 --><fn xml:id="ch18-fn-209"><pubtitle>Mém. Soc. Roy. Sc. de Liège</pubtitle>, (2), 12, 1885, 119; <pubtitle>Mélanges Math.</pubtitle>, 1868, 133<ndash/>5.</fn> F. Rogel,<!-- Original: footnote 210 --><fn xml:id="ch18-fn-210"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 7, 1889, 381<ndash/>8.</fn> J. Hammond<!-- Original: footnote 211 --><fn xml:id="ch18-fn-211"><pubtitle>Messenger Math.</pubtitle>, 20, 1890<ndash/>1, 182.</fn> with a modification, H. W. Curjel,<!-- Original: footnote 211a --><fn xml:id="ch18-fn-211a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 67, 1897, 27.</fn> S. Johnsen,<!-- Original: footnote 212 --><fn xml:id="ch18-fn-212"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, Kjobenhavn, 15 A, 1904, 41<ndash/>4.</fn> and L. Kronecker.<!-- Original: footnote 213 --><fn xml:id="ch18-fn-213"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 301<ndash/>4.</fn>
+</p>
+
+<p>
+E. Meissel<!-- Original: footnote 214 --><fn xml:id="ch18-fn-214"><pubtitle>Jour. für Math.</pubtitle>, 48, 1854, 310<ndash/>4.</fn> proved that if <m>\theta(m)</m> is the number of primes (including unity) <m>\leqq m</m> and if
+<md>
+    <mrow>\Phi({p_1}^{n_1}\dots {p_m}^{n_m})=(-1)^{n_1+\dots+n_m}\frac{(n_1+n_2+\dots+n_m)!}{n_1!\dots n_m!},</mrow>
+    <mrow>1=\Phi(1)\theta\left[\frac{m}{1}\right]+\Phi(2)\theta\left[\frac{m}{2}\right]+\dots+\Phi(m)\theta\left[\frac{m}{m}\right].</mrow>
+</md>
+</p>
+
+<p>
+E. Meissel<!-- Original: footnote 215 --><fn xml:id="ch18-fn-215"><pubtitle>Math. Ann.</pubtitle>, 2, 1870, 636<ndash/>642. Outline in Mathews' <pubtitle>Theory of Numbers</pubtitle>, 273<ndash/>8, and in G. Wertheim's <pubtitle>Elemente der Zahlentheorie</pubtitle>, 1887, 20<ndash/>25.</fn> wrote <m>\Phi(m, n)</m> for Legendre's formula for the number of integers <m>\leqq m</m> which are divisible by no one of the first <m>n</m> primes <m>p_1=2,\dots, p_n</m>. Then
+<md>
+    <mrow>\Phi(m, n)=\Phi(m, n-1)-\Phi\left(\left[\frac{m}{p_n}\right], n-1\right).</mrow>
+</md>
+Let <m>\theta(m)</m> be the number of primes <m>\leqq m</m>. Set <m>n+\mu=\theta(\sqrt{m})</m>, <m>n=\theta(\sqrt[3]{m})</m>. Then
+<md>
+    <mrow>\theta(m)=\Phi(m, n)+n(\mu+1)+\frac{\mu(\mu-1)}{2}-1-\sum_{s=1}^{\mu}\theta\left(\frac{m}{p_{n+s}}\right),</mrow>
+</md>
+which is used to compute <m>\theta(m)</m> for <m>m=k\cdot 10^6</m>, <m>k=1/2, 1, 10</m>.
+</p>
+
+<p>
+Meissel<!-- Original: footnote 216 --><fn xml:id="ch18-fn-216"><em>Ibid.</em>, 3, 1871, 523<ndash/>5. Corrections, 21, 1883, 304.</fn> applied his last formula to find <m>\theta(10^8)</m>.
+</p>
+
+<p>
+Lionnet<!-- Original: footnote 216a --><fn xml:id="ch18-fn-216a"><pubtitle>Nouv. Ann. Math.</pubtitle>, 1872, 190. Cf. Landau, (4), 1, 1901, 281<ndash/>2.</fn> stated that the number of primes between <m>A</m> and <m>2A</m> is <m>\lt \theta(A)</m>.
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 217 --><fn xml:id="ch18-fn-217"><pubtitle>Bull. sc. math. astr.</pubtitle>, 10, I, 1876, 16. <pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 6, 1872<ndash/>3, I, 180.</fn> obtained from <m>\theta(n)+\theta(n/2)+\theta(n/3)+\dots=\Sigma[n/p]</m>, by inversion (<xref ref="ch19" text="custom">Ch. XIX</xref>),
+<md>
+    <mrow>\theta(x)=\Sigma\left[\frac{n}{a}\right]-2\Sigma\left[\frac{n}{ab}\right]+3\Sigma\left[\frac{n}{abc}\right]-\dots-\Sigma\left[\frac{n}{a^2}\right]+\Sigma\left[\frac{n}{a^2b}\right]-\Sigma\left[\frac{n}{a^2bc}\right]+\dots,</mrow>
+</md>
+where <m>a, b,\dots</m> range over all primes.
+</p>
+
+<!-- page 430 (PDF 448) -->
+<p>
+P. de Mondésir<!-- Original: footnote 218 --><fn xml:id="ch18-fn-218"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 6, 1877, 77<ndash/>92. <pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 256.</fn> wrote <m>N_p</m> for the number of multiples of the prime <m>p</m> which are <m>\lt 2N</m> and divisible by no prime <m>\lt p</m>. Then the number of primes <m>\lt 2N</m> is <m>N-\Sigma N_p+n+1</m>, where <m>n</m> is the number of primes <m>\lt \sqrt{2N}</m>. Also,
+<md>
+    <mrow>N_p=\left[\frac{N}{p}\right]-\Sigma\left[\frac{N}{ap}\right]+\Sigma\left[\frac{N}{abp}\right]-\dots,</mrow>
+</md>
+where <m>a, b,\dots</m> are the primes <m>\lt p</m>. By this modification of Legendre's formula, he computed the number 78490 of primes under one million.
+</p>
+
+<p>
+*L. Lorenz<!-- Original: footnote 219 --><fn xml:id="ch18-fn-219"><pubtitle>Tidsskr. for Math.</pubtitle>, Kjobenhavn, (4), 2, 1878, 1<ndash/>3.</fn> discussed the number of primes under a given limit.
+</p>
+
+<p>
+Paolo Paci<!-- Original: footnote 220 --><fn xml:id="ch18-fn-220"><pubtitle>Sul numero de numeri primi inferiori ad un dato numero</pubtitle>, Parma, 1879, 10 pp.</fn> proved that the number of integers <m>\leqq n</m> divisible by a prime <m>\lt \sqrt{n}</m> is
+<md>
+    <mrow>N=\Sigma\left[\frac{n}{r}\right]-\Sigma\left[\frac{n}{rs}\right]+\dots\pm\left[\frac{n}{2\cdot 3\cdot 5\dots p}\right],</mrow>
+</md>
+where <m>r, s,\dots</m> range over all the <m>H</m> primes <m>2, 3,\dots, p</m> less than <m>\sqrt{n}</m>. Thus there are <m>n-1-N+H</m> primes from 1 to <m>n</m>. The approximate value of <m>N</m> is
+<md>
+    <mrow>n\left\{\Sigma\frac{1}{r}-\Sigma\frac{1}{rs}+\dots\right\}=n\left\{1-\frac{\phi(2\cdot 3\dots p)}{2\cdot 3\dots p}\right\}.</mrow>
+</md>
+</p>
+
+<p>
+K. E. Hoffmann<!-- Original: footnote 221 --><fn xml:id="ch18-fn-221"><pubtitle>Archiv Math. Phys.</pubtitle>, 64, 1879, 333<ndash/>6.</fn> denoted by <m>N</m> the number of primes <m>\lt m</m>, by <m>\lambda</m> the number of distinct prime factors of <m>m</m>, by <m>\mu</m> the number of composite integers <m>\lt m</m> and prime to <m>m</m>. Evidently <m>N=\phi(M)-\mu+\lambda</m>. To find <m>N</m> it suffices to determine <m>\mu</m>. To that end he would count the products <m>\lt m</m> by twos, by threes, etc. (with repetitions) of the primes not dividing <m>m</m>.
+</p>
+
+<p>
+J. P. Gram<!-- Original: footnote 222 --><fn xml:id="ch18-fn-222"><pubtitle>K. Danske Vidensk. Selskabs. Skrifter</pubtitle>, (6), 2, 1881<ndash/>6, 183<ndash/>288; résumé in French, 289<ndash/>308. See pp. 220<ndash/>8, 296<ndash/>8.</fn> proved that the number of powers of primes <m>\leqq n</m> is
+<md>
+    <mrow>P(n)=\Sigma\left[\frac{n}{a}\right]-2\Sigma\left[\frac{n}{ab}\right]+3\Sigma\left[\frac{n}{abc}\right]-\dots.</mrow>
+</md>
+[Cf. Bougaief.<xref ref="ch18-fn-217" text="custom"><m>{}^{217}</m></xref>] Of the two proofs, one is by inversion from
+<md>
+    <mrow>P(n)+P\left(\frac{n}{2}\right)+P\left(\frac{n}{3}\right)+\dots=\Sigma\left[\frac{n}{p}\right]+\Sigma\left[\frac{n}{p^2}\right]+\Sigma\left[\frac{n}{p^3}\right]+\dots.</mrow>
+</md>
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 223 --><fn xml:id="ch18-fn-223"><pubtitle>Mém. Soc. Sc. Liège</pubtitle>, (2), 10,<!-- a stray mark follows the comma --> 1883, 287<ndash/>8.</fn> considered the number <m>x</m> of primes <m>\leqq qn</m> and <m>\gt n</m>, where <m>q</m> is a fixed prime. Let <m>\omega_1,\dots, \omega_\nu</m><!-- The subscript is tiny; read as nu by its v-shape (900 dpi). --> be the primes <m>\leqq n</m> other than 1 and <m>q</m>. Let <m>q^k\leqq n\lt q^{k+1}</m>. Then
+<md>
+    <mrow>k+2+x=qn-\Sigma\left[\frac{qn}{\omega_1}\right]+\Sigma\left[\frac{qn}{\omega_1\omega_2}\right]-\dots.</mrow>
+</md>
+Let <m>l_{r,s}</m> be the number of the <m>[qn/(\omega_1\dots\omega_s)]</m> which give the remainder <m>r</m> when divided by <m>q</m>. Set <m>t_s=\Sigma jl_{j,s}</m>. Then
+<md>
+    <mrow>x=(k+1)q-(k+2)-t_1+t_2-t_3+\dots.</mrow>
+</md>
+</p>
+
+<!-- page 431 (PDF 449) -->
+<p>
+E. Catalan<!-- Original: footnote 224 --><fn xml:id="ch18-fn-224"><pubtitle>Mém. Soc. Sc. Liège</pubtitle>, Mém. No. 1.</fn> obtained the preceding results for the case <m>q=2</m>; then <m>t_1</m> is the number of odd quotients <m>[2n/\beta]</m>, <m>t_2</m> the number of odd quotients <m>[2n/(\beta\gamma)],\dots</m>, where <m>\beta, \gamma,\dots</m> are the primes <m>\gt 2</m> and <m>\leqq n</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 225 --><fn xml:id="ch18-fn-225"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 89, II, 1884, 841<ndash/>850; 95, II, 1887, 291<ndash/>6.</fn> gave eight formulas, (29)<ndash/>(36)<!-- numbers of Gegenbauer's formulas, not of this book -->, of the type of Legendre's, a special case of one being
+<md>
+    <mrow>\sum_x S_k\left(\left[\frac{n}{x}\right]\right)\mu(x)=1+L_k(n),\qquad S_k(n)\equiv\sum_{t=1}^{n}t^k,</mrow>
+</md>
+where <m>x</m> ranges over the integers divisible by no prime <m>\gt \sqrt{n}</m>, while <m>\mu(x)</m> is Merten's function (<xref ref="ch19" text="custom">Ch. XIX</xref>) and <m>L_k(n)</m> is the sum of the <m>k</m>th powers of all primes <m>\gt \sqrt{n}</m> but <m>\leqq n</m>. The case <m>k=0</m> is Legendre's formula. The case <m>k=1</m> is Sylvester's<xref ref="ch18-fn-208" text="custom"><m>{}^{208}</m></xref><!-- As printed: no full stop. -->
+</p>
+
+<p>
+E. Meissel<!-- Original: footnote 226 --><fn xml:id="ch18-fn-226"><pubtitle>Math. Annalen</pubtitle>, 25, 1885, 251<ndash/>7.</fn> computed the number of primes <m>\lt 10^9</m>.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 226a (the footnote itself is printed with the number 216a) --><fn xml:id="ch18-fn-226a"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 94, II, 1886, 903<ndash/>10.</fn> gave complicated expressions for <m>\theta(n)</m>, one a generalization of Bougaief's.<xref ref="ch18-fn-217" text="custom"><m>{}^{217}</m></xref>
+</p>
+
+<p>
+A. Lugli<!-- Original: footnote 227 --><fn xml:id="ch18-fn-227"><pubtitle>Giornale di Mat.</pubtitle>, 26, 1888, 86<ndash/>95.</fn> wrote <m>\phi(n, i)</m> for the number of integers <m>\leqq n</m> which are divisible by no one of the first <m>i</m> primes <m>p_1=2</m>, <m>p_2=3,\dots</m>. If <m>i</m> is the number of primes <m>\leqq\sqrt{n}</m> and if <m>s</m> is the least integer such that
+<md>
+    <mrow>s-1=\psi[\sqrt{n/p_s}],</mrow>
+</md>
+the number <m>\psi(n)</m> of primes <m>\leqq n</m>, excluding 1, is proved to satisfy
+<md>
+    <mrow>\psi(n)=\left[\frac{n}{2}\right]-\sum_{j=2}^{s-1}\phi\left(\left[\frac{n}{p_j}\right], j-1\right)-\sum_{j=s}^{i}\psi\left[\frac{n}{p_j}\right]+\tfrac{1}{2}(i^2-s^2-i+5s+6).</mrow>
+</md>
+This method of computing <m>\psi(n)</m> is claimed to be simpler than that by Legendre or Meissel.
+</p>
+
+<p>
+J. J. van Laar<!-- Original: footnote 227a --><fn xml:id="ch18-fn-227a"><pubtitle>Nieuw Archief voor Wisk.</pubtitle>, 16, 1889, 209<ndash/>214.</fn> found the number of primes <m>\lt 30030</m> by use of the primes <m>\lt 1760</m>.
+</p>
+
+<p>
+C. Hossfeld<!-- Original: footnote 228 --><fn xml:id="ch18-fn-228"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 35, 1890, 382<ndash/>4.</fn> gave a direct proof of
+<md>
+    <mrow>\Phi(gp_1\dots p_n\pm r, n)=g(p_1-1)\dots(p_n-1)\pm\Phi(r, n),</mrow>
+</md>
+the case of the upper signs being due to Meissel.<xref ref="ch18-fn-215" text="custom"><m>{}^{215}</m></xref>
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 229 --><fn xml:id="ch18-fn-229"><pubtitle>Math. Annalen</pubtitle>, 36, 1890, 304<ndash/>315.</fn> gave a modification and extension of Meissel's<xref ref="ch18-fn-215" text="custom"><m>{}^{215}</m></xref> formula.
+</p>
+
+<p>
+H. Scheffler<!-- Original: footnote 230 --><fn xml:id="ch18-fn-230"><pubtitle>Beiträge zur Zahlentheorie</pubtitle>, 1891, 187.</fn> discussed the number of primes between <m>p</m> and <m>q</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 231 --><fn xml:id="ch18-fn-231">Lucas, <pubtitle>Théorie des nombres</pubtitle>, 1891, 411<ndash/>2. Proof by H. W. Curjel, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 57, 1892, 113.</fn> stated that the number of primes <m>\gt n</m> and <m>\lt 2n</m> is
+<md>
+    <mrow>n-\Sigma H\frac{n}{a}+\Sigma H\frac{n}{ab}-\Sigma H\frac{n}{abc}+\dots,</mrow>
+</md>
+if <m>a, b,\dots</m> are the primes <m>\leqq\sqrt{2n}</m> and <m>Hx</m> denotes <m>x</m> when its fractional part
+<!-- page 432 (PDF 450) -->
+is <m>1/2</m>, but the nearest integer to <m>x</m> in the contrary case. L. Gegenbauer<!-- Original: footnote 231a --><fn xml:id="ch18-fn-231a"><pubtitle>Denkschr. Akad. Wiss. Wien (Math.)</pubtitle>, 60, 1893, 47.</fn> gave a proof and generalization.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 231b --><fn xml:id="ch18-fn-231b"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 56, 1892, 67<ndash/>8.</fn> noted that, if <m>\theta(u)</m> is the number of primes <m>\leqq u</m>, and if <m>p_1,\dots, p_i</m> be the primes <m>\leqq\sqrt{x}</m>, and <m>q_1,\dots,q_j</m><!-- The page sets a short ellipsis here ("q1, . ,qj"). --> those between <m>\sqrt{x}</m> and <m>x</m>, then <m>\Sigma\theta(x/p)-\Sigma\theta(x/q)=\{\theta(\sqrt{x})\}^2</m>.
+</p>
+
+<p>
+H. W. Curjel<!-- Original: footnote 231c --><fn xml:id="ch18-fn-231c"><em>Ibid.</em>, 58, 1893, 127.</fn> noted that the number of primes <m>\gt p</m> and <m>\lt p^2</m> is <m>\geqq p</m> if <m>p</m> is a prime <m>\geqq 5</m>. We have only to delete from <m>1, 2,\dots, p^2</m> multiples of <m>2, 3, 5,\dots</m>, or <m>p</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 232 --><fn xml:id="ch18-fn-232"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 4, 1893, 98.</fn> considered the integers <m>x</m> divisible by no square and formed of the odd primes <m>\leqq m</m>, when <m>n\geqq m\geqq\sqrt{2n}</m>. Of the numbers <m>[2n/x]</m> which are of one of the forms <m>4s+1</m> and <m>4s+2</m>, count those in which <m>x</m> is formed of an even number of primes and those in which <m>x</m> is formed of an odd number; denote the difference of the counts by <m>\alpha</m>. He stated that the interval from <m>m+1</m> to <m>n</m> (limits included) contains <m>\alpha-1</m> more primes than the interval from <m>n+1</m> to <m>2n</m>.
+</p>
+
+<p>
+He gave (pp. 89<ndash/>93) an expression for the sum of the values taken by an arbitrary function <m>g(x)</m> when <m>x</m> ranges over the primes among the first <m>n</m> terms of an arithmetical progression; in particular, he enumerated the primes <m>\leqq n</m> of the form <m>4s+1</m> or <m>4s-1</m>.
+</p>
+
+<p>
+F. Graefe<!-- Original: footnote 233 --><fn xml:id="ch18-fn-233"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 39, 1894, 38<ndash/>50.</fn> would find the number of primes <m>\lt m=10000</m> by use of tables showing for each prime <m>p</m>, <m>5\leqq p\leqq\sqrt{m}</m>, the values of <m>n</m> for which <m>6n+1</m> or <m>6n+5</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 234 --><fn xml:id="ch18-fn-234"><pubtitle>Die Analytische Zahlentheorie</pubtitle>, 1894, 322<ndash/>5.</fn> quoted de Jonquières,<xref ref="ch18-fn-206" text="custom"><m>{}^{206}</m></xref> Lipschitz,<xref ref="ch18-fn-207" text="custom"><m>{}^{207}</m></xref> Sylvester,<xref ref="ch18-fn-208" text="custom"><m>{}^{208}</m></xref> and Cesàro.<xref ref="ch18-fn-223" text="custom"><m>{}^{223}</m></xref>
+</p>
+
+<p>
+H. von Koch<!-- Original: footnote 235 --><fn xml:id="ch18-fn-235"><pubtitle>Comptes Rendus Paris</pubtitle>, 118, 1894, 850<ndash/>3.</fn> wrote <m>f(x)=(x-1)(x-2)\dots(x-n)</m>,
+<md>
+    <mrow>\theta(x)=\prod_{\lambda=2}^{n}\left\{1-\frac{\rho(x)}{\lambda}\right\},\qquad \rho(x)=\sum_{\mu,\nu=2}\frac{f(x)}{(x-\mu\nu)f'(\mu\nu)}\qquad (\mu\nu\leqq n),</mrow>
+</md>
+and proved that, for positive integers <m>x\leqq n</m>, <m>\theta(x)=1</m> or 0 according as <m>x</m> is prime or composite. The number of primes <m>\leqq m\leqq n</m> is <m>\theta(1)+\dots+\theta(m)</m>.
+</p>
+
+<p>
+A. Baranowski<!-- Original: footnote 236 --><fn xml:id="ch18-fn-236"><pubtitle>Bull. Int. Ac. Sc. Cracovie</pubtitle>, 1894, 280<ndash/>1 (German). Cf. *<pubtitle>Rozprawy Akad. Umiej.</pubtitle>, Cracovie, (2), 8, 1895, 192<ndash/>219.</fn> noted the formula, simpler than Meissel's,<xref ref="ch18-fn-215" text="custom"><m>{}^{215}</m></xref>
+<md>
+    <mrow>\psi(n)=\phi[n, \psi(\sqrt{n})]+\psi(\sqrt{n})-1</mrow>
+</md>
+for computing the number <m>\psi(n)</m> of primes <m>\leqq n</m>.
+</p>
+
+<p>
+S. Wigert<!-- Original: footnote 236a --><fn xml:id="ch18-fn-236a"><pubtitle>Öfversigt K. Vetensk. Ak. Förhand.</pubtitle>, Stockholm, 52, 1895, 341<ndash/>7.</fn> noted that the number of primes <m>\lt n</m> is
+<md>
+    <mrow>\frac{1}{2\pi i}\int\frac{f'(x)dx}{f(x)},\quad\text{where } f(x)=\sin^2\pi x+\sin^2\pi\left(\frac{1+\Gamma(x)}{x}\right),</mrow>
+</md>
+<!-- page 433 (PDF 451) -->
+since the only real zeros of <m>f(x)</m> are the primes. The integration extends over a closed contour enclosing the segment of the <m>x</m>-axis from 1 to <m>n</m> and narrow enough to contain no complex zero of <m>f(x)</m>.
+</p>
+
+<p>
+T. Levi-Civita<!-- Original: footnote 236b --><fn xml:id="ch18-fn-236b"><pubtitle>Atti R. Accad. Lincei, Rendiconti</pubtitle>, (5), 4, 1895, I, 303<ndash/>9.</fn> gave an analytic formula, involving definite integrals and infinite series, for the number of primes between <m>\alpha</m> and <m>\beta</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 237 --><fn xml:id="ch18-fn-237"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 73.</fn> gave formulas, similar to that by von Koch,<xref ref="ch18-fn-235" text="custom"><m>{}^{235}</m></xref> for the number of primes <m>4s\pm 1</m> or <m>6s\pm 1</m> which are <m>\leqq n</m>.
+</p>
+
+<p>
+A. P. Minin<!-- Original: footnote 237a --><fn xml:id="ch18-fn-237a"><pubtitle>Bull. Math. Soc. Moscow</pubtitle>, 9, 1898, No. 2; <pubtitle>Fortschritte</pubtitle>, 1898, 165.</fn> wrote <m>\psi(y)=0</m> or 1 according as <m>y</m> is composite or prime; then
+<md>
+    <mrow>\theta(n-1)=[n-2]+[n-5]+[n-7]+\dots-\Sigma\psi(x-1)[n-x],</mrow>
+</md>
+summed for all composite integers <m>x</m>.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 237b --><fn xml:id="ch18-fn-237b"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 10, 1899, 370<ndash/>3.</fn> proved that Sylvester's<xref ref="ch18-fn-231" text="custom"><m>{}^{231}</m></xref> expression for the number of primes <m>\gt n</m> and <m>\lt 2n</m> equals <m>\Sigma\mu(x)[m/x+1/2]</m>, where <m>x</m> takes those integral values <m>\leqq 2n</m> which are products of primes <m>\leqq\sqrt{2n}</m>.
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 238 --><fn xml:id="ch18-fn-238"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 17, 1900, 225<ndash/>237.</fn> gave a recursion formula for the number of primes <m>\leqq m</m>.
+</p>
+
+<p>
+T. Hayashi<!-- Original: footnote 239 --><fn xml:id="ch18-fn-239"><pubtitle>Jour. of the Phys. School in Tokio</pubtitle>, 9, 1900; reprinted in <pubtitle>Abhand. Gesch. Math. Wiss.</pubtitle>, 28, 1900, 72<ndash/>5.</fn> wrote <m>Rf/q</m> for the remainder obtained on dividing <m>f</m> by <m>q</m>. By Laurent's<xref ref="ch18-fn-187" text="custom"><m>{}^{187}</m></xref> result, <m>-RF_n(x)/(x^n-1)n^{n-2}=0</m> or 1 according as <m>n</m> is composite or prime. Hence the sum of the <m>j</m>th powers of the primes between <m>s</m> and <m>t</m> is
+<md>
+    <mrow>-R\sum_{n=s}^{t}\frac{F_n(x)}{(x^n-1)n^{n-j-2}},</mrow>
+</md>
+which becomes the number of primes for <m>j=0</m>. If <m>\alpha</m> is a primitive <m>n</m>th root of unity, Wilson's theorem shows that
+<md>
+    <mrow>\sum_{j=0}^{n-1}\alpha^{jm}=n \text{ or } 0\qquad (m=(n-1)!+1),</mrow>
+</md>
+according as <m>n</m> is prime or composite. Hence <m>Rx^{(n-1)!}/(x^n-1)=1</m> or 0 according as <m>n</m> is prime or composite. Thus
+<md>
+    <mrow>R\sum_{n=s}^{t}x^{(n-1)!}/(x^n-1)</mrow>
+</md>
+is the number of primes between <m>s</m> and <m>t</m>.
+</p>
+
+<p>
+Hayashi<!-- Original: footnote 240 --><fn xml:id="ch18-fn-240"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 1, 1901, 246<ndash/>251.</fn> reproduced the second of his two preceding results and gave it the form
+<md>
+    <mrow>\int_0^{2\pi}r^{n-m}\frac{\{\cos(m-n)\theta-r^n\cos m\theta\}d\theta}{1-2r^n\cos n\theta+r^{2n}}=2\pi \text{ or } 0,</mrow>
+</md>
+according as <m>n</m> is prime or not, and gave a direct proof.
+</p>
+
+<p>
+J. V. Pexider<!-- Original: footnote 241 --><fn xml:id="ch18-fn-241"><pubtitle>Mitt. Naturforsch. Gesell. Bern</pubtitle>, 1906, 82<ndash/>91.</fn> investigated the number <m>\psi(x)</m> of primes <m>\leqq x</m>. Write
+<md>
+    <mrow>\Delta\left[\frac{n}{\mu}\right]=\left[\frac{n}{\mu}\right]-\left[\frac{n-1}{\mu}\right],\qquad \delta_\mu=\Delta\left[\frac{\alpha k}{\mu}\right].</mrow>
+</md>
+<!-- page 434 (PDF 452) -->
+Hence the number of integers <m>\leqq x</m> which are divisible by <m>\alpha</m>, but not by <m>\alpha-1, \alpha-2,\dots, 2</m>, is
+<md>
+    <mrow>\sigma_\alpha=\sum_{k=1}^{[x/\alpha]}\prod_{\mu=2}^{\alpha-1}(1-\delta_\mu).</mrow>
+</md>
+The number <m>\Psi(x)</m>, of primes <m>\leqq x</m> and <m>\gt \nu=[\sqrt{x}]</m> is <m>[x]-1-\Sigma_{\alpha=2}^{\alpha=\nu}\sigma_\alpha</m>. Let <m>p_1,\dots, p_\alpha</m> be the primes <m>\leqq\sqrt{\alpha}</m>. Let <m>p_\omega</m> be the greatest prime <m>\leqq\nu</m>. Then
+<md>
+    <mrow>\Psi(x)+1=[x]-\left[\frac{x}{2}\right]-\sum_{\alpha=3}^{\omega}\sum_{k=1}^{[x/p_\alpha]}\prod_{\mu=2}^{\alpha-1}\left\{1-\Delta\left[\frac{p_\alpha k}{p_\mu}\right]\right\},</mrow>
+</md>
+from which follows Legendre's formula.
+</p>
+
+<p>
+S. Minetola<!-- Original: footnote 242 --><fn xml:id="ch18-fn-242"><pubtitle>Giornale di Mat.</pubtitle>, 47, 1909, 305<ndash/>320.</fn> obtained a formula to compute the number of primes <m>\leqq K=2k+1</m>, not presupposing a knowledge of any primes <m>\gt 2</m>, by considering the sets of positive integers <m>n, n',\dots</m> for which
+<md>
+    <mrow>(2n+1)(2n'+1)\leqq K,\qquad (2n+1)(2n'+1)(2n''+1)\leqq K,\dots.</mrow>
+</md>
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 243 --><fn xml:id="ch18-fn-243"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 121, 1912, IIa, 1785<ndash/>1824; 122, 1913, IIa, 669<ndash/>700.</fn> started with Legendre's formula for the number <m>A(z)</m> of primes <m>\leqq z</m>, introduced the remainders <m>t-|t|</m><!-- As printed (900 dpi): vertical bars; probably t-[t] is meant. -->, and wrote <m>R_n(z)</m> for the sum of these partial remainders. He obtained relations between values of the <m>A</m>'s and <m>R</m>'s for various arguments <m>z</m>, and treated sums of such values. For arbitrary <m>x</m>'s (p. 1815),
+<md>
+    <mrow>\sum_{\nu=1}^{p_{n+1}-1}(x_{\nu+1}-x_\nu)A(\nu)=-\Sigma x_p+x_{p_{n+1}}A(p_n),</mrow>
+</md>
+summed for the primes <m>p</m> between 1 and the <m>n</m>th prime <m>p_n</m>. By special choice of the <m>x</m>'s, we get formulas involving Euler's <m>\phi</m>-function (p. 1818), and the number or sum of the divisors of an integer. See Rogel<m>{}^{22}</m><!-- XREF: ch11, footnote 22 --> of <xref ref="ch11" text="custom">Ch. XI</xref>.
+</p>
+
+<p>
+G. Andreoli<!-- Original: footnote 244 --><fn xml:id="ch18-fn-244"><pubtitle>Rendiconti Accad. Lincei</pubtitle>, (5), 21, II, 1912, 404<ndash/>7. Wigert.<xref ref="ch18-fn-236a" text="custom"><m>{}^{236a}</m></xref></fn> noted that, if <m>x</m> is real, and <m>\Gamma</m> is the gamma function,
+<md>
+    <mrow>\Phi(x)=\sin^2\frac{(\Gamma(x)+1)\pi}{x}+\sin^2\pi x</mrow>
+</md>
+is zero if and only if <m>x</m> is a prime. Hence the number of primes <m>\lt n</m> is
+<md>
+    <mrow>\frac{1}{2\pi i}\int_1^n\frac{\Phi'(x)dx}{\Phi(x)}.</mrow>
+</md>
+The sum of the <m>k</m>th powers of the primes <m>\lt n</m> is given asymptotically.
+</p>
+
+<p>
+M. Petrovitch<!-- Original: footnote 245 --><fn xml:id="ch18-fn-245"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 13, 1913, 406<ndash/>10.</fn> used a real function <m>\theta(x, u)</m>, like
+<md>
+    <mrow>a\cos 2\pi x+b\cos 2\pi u-a-b,</mrow>
+</md>
+which is zero for every pair of integers <m>x</m>, <m>u</m>, and not if <m>x</m> or <m>u</m> is fractional. Let <m>\Phi(x)</m> be the function obtained from <m>\theta(x, u)</m> by taking
+<md>
+    <mrow>u=\{1+\Gamma(x)\}/x.</mrow>
+</md>
+Thus <m>y=\Phi(x)</m> cuts the <m>x</m>-axis in points whose abscissas are the primes.
+</p>
+
+<!-- page 435 (PDF 453) -->
+<p>
+E. Landau<!-- Original: footnote 246 --><fn xml:id="ch18-fn-246"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 179; 15, 1908, 148; 16, 1909, 20<ndash/>1.</fn> indicated errors in <pubtitle>l'intermédiaire des mathématiciens</pubtitle> on the approximate number of primes <m>ax+b\lt N</m>.
+</p>
+
+<p>
+*M. Kössler<!-- Original: footnote 247 --><fn xml:id="ch18-fn-247"><pubtitle>Casopis</pubtitle>, Prag, 44, 1915, 38<ndash/>42.</fn> discussed the relation between Wilson's theorem and the number of primes between two limits.
+</p>
+
+<p>
+See Cesàro<m>{}^{64}</m><!-- XREF: ch5, footnote 64 --> of <xref ref="ch5" text="custom">Ch. V</xref>, Gegenbauer<m>{}^{12}</m><!-- XREF: ch11, footnote 12 --> of <xref ref="ch11" text="custom">Ch. XI</xref>, and papers 62<ndash/>81<!-- XREF: ch13, footnotes 62-81 --> of <xref ref="ch13" text="custom">Ch. XIII</xref>.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Bertrand's Postulate." -->
+<!-- The chapter prints no footnotes 248 to 259: the numbers pass from 247 to 260 here. -->
+<section xml:id="ch18-section-bertrand">
+<title>Bertrand's postulate</title>
+
+<p>
+J. Bertrand<!-- Original: footnote 260 --><fn xml:id="ch18-fn-260"><pubtitle>Jour. de l'école roy. polyt.</pubtitle>, cah. 30, tome 17, 1845, 129.</fn> verified for numbers <m>\lt 6\,000\,000</m> that for any integer <m>n\gt 6</m> there exists at least one prime between <m>n-2</m> and <m>n/2</m>.
+</p>
+
+<p>
+P. L. Tchebychef<!-- Original: footnote 261 --><fn xml:id="ch18-fn-261"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle>, 7, 1854 (1850), 17<ndash/>33, 27; <pubtitle>Oeuvres</pubtitle>, 1, 49<ndash/>70, 63. <pubtitle>Jour. de Math.</pubtitle>, 17, 1852, 366<ndash/>390, 381. Cf. Serret, <pubtitle>Cours d'algèbre supérieure</pubtitle>, ed. 2, 2, 1854, 587; ed. 6, 2, 1910, 226.</fn> obtained limits for the sum <m>\theta(z)</m> of the natural logarithms of all primes <m>\leqq z</m> and deduced Bertrand's postulate that, for <m>x\gt 3</m>, there exists a prime between <m>x</m> and <m>2x-2</m>. His investigation shows that for every <m>\epsilon\gt 1/5</m> there exists a number <m>\xi</m> such that for every <m>x\geqq\xi</m> there exists at least one prime between <m>x</m> and <m>(1+\epsilon)x</m>.
+</p>
+
+<p>
+A. Desboves,<!-- Original: footnote 262 --><fn xml:id="ch18-fn-262"><pubtitle>Nouv. Ann. Math.</pubtitle>, 14, 1855, 281<ndash/>295.</fn> assuming an unproved theorem of Legendre's,<xref ref="ch18-fn-22" text="custom"><m>{}^{22}</m></xref> concluded the existence of at least two primes between any number <m>\gt 6</m> and its double, also between the squares of two consecutive primes; also at least <m>p</m> primes between <m>2n</m> and <m>2n-k</m> for <m>p</m> and <m>k</m> given and <m>n</m> sufficiently large, and hence between a sufficiently large number and its square.
+</p>
+
+<p>
+F. Proth<!-- Original: footnote 263 --><fn xml:id="ch18-fn-263"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 236<ndash/>240.</fn> claimed to prove Bertrand's postulate.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 264 --><fn xml:id="ch18-fn-264"><pubtitle>Amer. Jour. Math.</pubtitle>, 4, 1881, 230.</fn> reduced Tchebychef's <m>\epsilon</m> to 0.16688.
+</p>
+
+<p>
+L. Oppermann<!-- Original: footnote 265 --><fn xml:id="ch18-fn-265"><pubtitle>Oversigt Videnskabs Selsk. Forh.</pubtitle>, 1882, 169.</fn> stated the unproved theorem that if <m>n\gt 1</m> there exists at least one prime between <m>n(n-1)</m> and <m>n^2</m>, and also between <m>n^2</m> and <m>n(n+1)</m>, giving a report on the distribution of primes.
+</p>
+
+<p>
+E. C. Catalan<!-- Original: footnote 266 --><fn xml:id="ch18-fn-266"><pubtitle>Mém. Soc. R. Sc. Liège</pubtitle>, (2), 15, 1888 (<m>=</m><pubtitle>Mélanges Math.</pubtitle>, III), 108<ndash/>110.</fn> proved that Bertrand's postulate is equivalent to
+<md>
+    <mrow>\frac{(2n)!}{n!\,n!}\gt \alpha^a\beta^b\dots\pi^p,</mrow>
+</md>
+where <m>\alpha,\dots,\pi</m> denote the primes <m>\leqq n</m>, while <m>a</m> is the number of odd integers among <m>[2n/\alpha]</m>, <m>[2n/\alpha^2],\dots</m>, <m>b</m> the number among <m>[2n/\beta]</m>, <m>[2n/\beta^2],\dots</m>. He noted (p. 31) that if the postulate is applied to <m>b-1</m> and <m>b+1</m>, we see the existence between <m>2b</m> and <m>4b</m> of at least one even number equal to the sum of two primes.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 267 --><fn xml:id="ch18-fn-267"><pubtitle>Messenger Math.</pubtitle>, (2), 21, 1891<ndash/>2, 120.</fn> reduced Tchebychef's <m>\epsilon</m> to 0.092; D. von Sterneck<!-- Original: footnote 268 --><fn xml:id="ch18-fn-268"><pubtitle>Sitzungsb. Akad. Wiss. Wien</pubtitle>, 109, 1900, IIa, 1137<ndash/>58.</fn> to 0.142.
+</p>
+
+<!-- page 436 (PDF 454) -->
+<p>
+T. J. Stieltjes stated and E. Cahen<!-- Original: footnote 269 --><fn xml:id="ch18-fn-269"><pubtitle>Comptes Rendus Paris</pubtitle>, 116, 1893, 490; Thèse, 1894, 45; <pubtitle>Ann. École Normale</pubtitle>, (3), 11, 1894.</fn> proved that we may take <m>\epsilon</m> to be any positive number however small, since <m>\theta(z)</m> is asymptotic<xref ref="ch18-fn-315" text="custom"><m>{}^{315-6}</m></xref><!-- printed "315-6": footnotes 315 and 316; the link goes to 315 --> to <m>z</m>.
+</p>
+
+<p>
+H. Brocard<!-- Original: footnote 270 --><fn xml:id="ch18-fn-270"><pubtitle>L'intermédiaire des math.</pubtitle>, 11, 1904, 149.</fn> stated that at least four primes lie between the squares of two consecutive primes, the first being <m>\gt 3</m>. He remarked that this and the similar theorem by Desboves<xref ref="ch18-fn-262" text="custom"><m>{}^{262}</m></xref> can apparently be deduced from Bertrand's postulate; but this was denied by E. Landau.<!-- Original: footnote 271 --><fn xml:id="ch18-fn-271"><em>Ibid.</em>, 20, 1913, 177.</fn>
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 272 --><fn xml:id="ch18-fn-272"><em>Ibid.</em>, 12, 1905, 110<ndash/>3.</fn> proved there is at least one prime between two consecutive squares <m>\lt 9\cdot 10^6</m> or two consecutive triangular numbers <m>\leqq 9\cdot 10^6</m>.
+</p>
+
+<p>
+E. Landau<xref ref="ch18-fn-47" text="custom"><m>{}^{47}</m></xref> (pp. 89<ndash/>92) proved Bertrand's postulate and hence the existence of a prime between <m>x</m> (excl.) and <m>2x</m> (incl.) for every <m>x\geqq 1</m>.
+</p>
+
+<p>
+A. Bonolis<!-- Original: footnote 273 --><fn xml:id="ch18-fn-273"><pubtitle>Atti Ac. Sc. Torino</pubtitle>, 47, 1911<ndash/>12, 576<ndash/>585.</fn> proved that.<!-- Misprint kept as printed: the page has a full stop after "that", where a comma is meant. --> if <m>x\gt 13</m> is a number of <m>p</m> digits and <m>\alpha</m> is the least integer <m>\gt x/\{10(p+1)\}</m>, there exist at least <m>\alpha</m> primes between <m>x</m> and <m>[\frac{3}{2}x-2]</m>, which implies Bertrand's postulate. If <m>x\gt 13</m> is a number of <m>p</m> digits and <m>\beta</m> is the greatest integer <m>\lt x/(3p-3)</m>, there are fewer than <m>\beta</m> primes from <m>x</m> to <m>[\frac{3}{2}x-2]</m>.
+</p>
+</section>
+
+<!-- Original: unnumbered section "Miscellaneous Results on Primes." -->
+<!-- The chapter prints no footnotes 274 to 279: the numbers pass from 273 to 280 here. -->
+<section xml:id="ch18-section-miscellaneous">
+<title>Miscellaneous results on primes</title>
+
+<p>
+H. F. Scherk<!-- Original: footnote 280 --><fn xml:id="ch18-fn-280"><pubtitle>Jour. für Math.</pubtitle>, 10, 1833, 201.</fn> stated the empirical theorems: Every prime of odd rank (the <m>n</m>th prime <m>1, 2, 3, 5,\dots</m> being of rank <m>n</m>) can be composed by addition and subtraction of all the smaller primes, each taken once; thus
+<md>
+    <mrow>13=1+2-3-5+7+11=-1+2+3+5-7+11.</mrow>
+</md>
+Every prime of even rank can be composed similarly, except that the next earlier prime is doubled; thus
+<md>
+    <mrow>17=1+2-3-5+7-11+2\cdot 13=-1-2+3-5+7-11+2\cdot 13.</mrow>
+</md>
+</p>
+
+<p>
+Märcker<!-- Original: footnote 281 --><fn xml:id="ch18-fn-281"><em>Ibid.</em>, 20, 1840, 350.</fn> noted that, if <m>a, b,\dots, m</m> are the primes between 1 and <m>A</m> and if <m>p</m> is their product, all the primes from <m>A</m> to <m>A^2</m> are given by
+<md>
+    <mrow>p\left(\frac{\alpha}{a}+\frac{\beta}{b}+\dots+\frac{\mu}{m}+n\right),</mrow>
+</md>
+and each but once if each numerator is positive and less than its denominator.
+</p>
+
+<p>
+O. Terquem<!-- Original: footnote 282 --><fn xml:id="ch18-fn-282"><pubtitle>Nouv. Ann. Math.</pubtitle>, 5, 1846, 609.</fn> noted that the primes <m>\lt n^2</m> are the odd numbers not included in the arithmetical progressions <m>q^2</m>, <m>q^2+2q</m>, <m>q^2+4q,\dots</m> up to <m>n^2</m>, for <m>q=3, 5,\dots, n-1</m>.
+</p>
+
+<p>
+H. J. S. Smith<!-- Original: footnote 283 --><fn xml:id="ch18-fn-283"><pubtitle>Proc. Ashmolean Soc.</pubtitle>, 3, 1857, 128<ndash/>131; <pubtitle>Coll. Math. Papers</pubtitle>, 1, 37.</fn> gave a theoretical method of finding the primes between the <m>x</m>th prime <m>P_x</m> and <m>{P^2}_{x+1}</m>, given the first <m>x</m> primes.
+</p>
+
+<p>
+C. de Polignac<!-- Original: footnote 283a --><fn xml:id="ch18-fn-283a"><pubtitle>Comptes Rendus Paris</pubtitle>, 54, 1862, 158<ndash/>9.</fn> considered the primes <m>\leqq x</m> in a progression <m>Km+h</m>.
+</p>
+
+<!-- page 437 (PDF 455) -->
+<p>
+E. Dormoy<!-- Original: footnote 284 --><fn xml:id="ch18-fn-284"><pubtitle>Comptes Rendus Paris</pubtitle>, 63, 1866, 178<ndash/>181.</fn> noted that, if <m>2, 3,\dots, r, s, t, u</m> are the primes in natural order, all primes (and no others) <m>\lt u^2</m> are given by
+<md>
+    <mrow>2\cdot 3\dots stm+D_ta_t+tC_tD_sa_s+tsC_tC_sD_ra_r+\dots</mrow>
+    <mrow>\qquad +tsr\dots 7\cdot 5C_tC_sC_r\dots C_5D_3a_3+ts\dots 5\cdot 3C_tC_s\dots C_3,</mrow>
+</md>
+where <m>C_t</m> is found from the quotients obtained in finding the g. c. d. of <m>t</m> and <m>2\cdot 3\dots rs</m> by a rule which if applied to four quotients <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> consists in forming in turn 1, <m>p=dc+1</m>, <m>pb+d</m>, <m>(pb+d)a+p=C_t</m>. Further, <m>D_t=tC_t\pm 1</m>, the sign being <m>+</m> or <m>-</m> according as there is an odd or an even number of operations in the g. c. d. process.
+</p>
+
+<p>
+C. de Polignac<!-- Original: footnote 284a --><fn xml:id="ch18-fn-284a"><pubtitle>Comptes Rendus Paris</pubtitle>, 104, 1887, 1688<ndash/>90.</fn> wrote <m>p_n</m> for the <m>n</m>th prime and discussed the expressibility of all numbers, under a specified limit and divisible by no one of <m>p_1,\dots, p_{n-1}</m>, in the form
+<md>
+    <mrow>(p_2, p_3,\dots, p_{n-1}, p_n)+(p_3, p_4,\dots, p_n\,p_1)+\dots+(p_1,\dots, p_{n-1}),</mrow>
+</md>
+where <m>(a, b,\dots)</m> denotes <m>\pm a^\alpha b^\beta\dots</m>. For example, every number <m>\lt 53</m> and divisible by neither 2 nor 3 is of the form <m>\pm 3^\alpha\pm 2^\beta</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 285 --><fn xml:id="ch18-fn-285"><pubtitle>Messenger Math.</pubtitle>, 21, 1891<ndash/>2, 1<ndash/>19, 192. <pubtitle>Math. Quest. Educ. Times</pubtitle>, 56, 1892, 25.</fn> proved that if <m>m</m> is prime to <m>i</m> and not less than <m>n</m>, the product <m>(m+i)(m+2i)\dots(m+ni)</m> is divisible by some prime <m>\gt n</m>.
+</p>
+
+<p>
+A. A. Markow<!-- Original: footnote 286 --><fn xml:id="ch18-fn-286"><pubtitle>Bull. Acad. Sc. St. Pétersbourg</pubtitle>, 3, 1895, 55<ndash/>8.</fn> found a fragment in a manuscript by Tchebychef aiding him to prove the latter's result that if <m>\mu</m> is the greatest prime divisor of <m>(1+2^2)\,(1+4^2)\dots(1+4N^2)</m>, then <m>\mu/N</m> increases without limit with <m>N</m> (cf. Hermite, <pubtitle>Cours</pubtitle>, ed. 4, 1891, 197).
+</p>
+
+<p>
+J. Iwanow<!-- Original: footnote 287 --><fn xml:id="ch18-fn-287"><em>Ibid.</em>, 361<ndash/>6.</fn> generalized the preceding theorem as follows: If <m>\mu</m> is the greatest prime divisor of <m>(A+1^2)\dots(A+L^2)</m>, then <m>\mu/L</m> increases without limit with <m>L</m>.
+</p>
+
+<p>
+C. Störmer<!-- Original: footnote 288 --><fn xml:id="ch18-fn-288"><pubtitle>Archiv Math. og Natur.</pubtitle>, Kristiania, 24, 1901<ndash/>2, No. 5.</fn> concluded the existence of an infinitude of primes from Tchebychef's<xref ref="ch18-fn-286" text="custom"><m>{}^{286}</m></xref> result and used the latter to prove that <m>i(i-1)(i-2)\dots(i-n)</m> is neither real nor purely imaginary if <m>n</m> is any integer <m>\neq 3</m>, and <m>i=\sqrt{-1}</m>.
+</p>
+
+<p>
+E. Landau<xref ref="ch18-fn-47" text="custom"><m>{}^{47}</m></xref> (pp. 559<ndash/>564) discussed the topics in the last three papers.
+</p>
+
+<p>
+Braun<xref ref="ch18-fn-13a" text="custom"><m>{}^{13a}</m></xref> proved that the <m>(n+1)</m>th prime is the only root <m>x\neq 1</m> of
+<md>
+    <mrow>x\cdot\prod_{i=1}^{n}{a_i}^{[x/a_i]+[x/{a_i}^2]+\cdots}=x!,</mrow>
+</md>
+where <m>a_1=2, a_2, \dots, a_n</m> are the first <m>n</m> primes.
+</p>
+
+<p>
+C. Isenkrahe<!-- Original: footnote 289 --><fn xml:id="ch18-fn-289"><pubtitle>Math. Annalen</pubtitle>, 53, 1900, 42.</fn> expressed a prime in terms of the preceding primes.
+</p>
+
+<p>
+R. Le Vavasseur<!-- Original: footnote 290 --><fn xml:id="ch18-fn-290"><pubtitle>Mém. Ac. Sc. Toulouse</pubtitle>, (10), 3, 1903, 36<ndash/>8.</fn> noted that all primes between <m>p_n</m> and <m>{p^2}_{n+1}</m>, where <m>p_n</m> is the <m>n</m>th prime, are given by <m>\Sigma_{i=1}^{i=n}\, q_iw_iP_n/p_i \pmod{P_n}</m>, where <m>P_n=p_1p_2\cdots p_n</m> and <m>w_iP_n/p_i\equiv 1 \pmod{p_i}</m>.
+</p>
+
+<!-- page 438 (PDF 456) -->
+<p>
+O. Meissner<!-- Original: footnote 291 --><fn xml:id="ch18-fn-291"><pubtitle>Archiv Math. Phys.</pubtitle>, 9, 1905, 97.</fn> stated that, if <m>n+1</m> successive integers <m>m,\dots, m+n</m> are given, we can not in general find another set <m>m_1,\dots, m_1+n</m> containing a prime <m>m_1+\nu</m> corresponding to every prime <m>m+\nu</m> of the first set. But for <m>n=2</m>, it is supposed true that there exist an infinitude of prime pairs.
+</p>
+
+<p>
+G. H. Hardy<!-- Original: footnote 292 --><fn xml:id="ch18-fn-292"><pubtitle>Messenger Math.</pubtitle>, 35, 1906, 145.</fn> noted that the largest prime dividing a positive integer <m>x</m> is
+<md>
+    <mrow>\lim_{r=\infty}\lim_{m=\infty}\lim_{n=\infty}\sum_{\nu=0}^{m}[1-(\cos\{(\nu!)^r\pi/x\})^{2n}].</mrow>
+</md>
+</p>
+
+<p>
+C. F. Gauss,<!-- Original: footnote 293 --><fn xml:id="ch18-fn-293">Cf. F. Klein, <pubtitle>Nachrichten Gesell. Wiss. Göttingen</pubtitle>, 1911, 26<ndash/>32.</fn> in a manuscript of 1796, stated empirically that the number <m>\pi_2(x)</m> of integers <m>\leqq x</m> which are products of two distinct primes, is approximately <m>x\log\log x/\log x</m>.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 294 --><fn xml:id="ch18-fn-294"><em>Ibid.</em>, 361<ndash/>381; <pubtitle>Handbuch<ellipsis/>der Primzahlen</pubtitle>, I, 1909, 205<ndash/>211; <pubtitle>Bull. Soc. Math. France</pubtitle>, 28, 1900, 25<ndash/>38.</fn> proved this result and the generalization
+<md>
+    <mrow>\pi_\nu(x)=\frac{1}{(\nu-1)!}\cdot\frac{x(\log\log x)^{\nu-1}}{\log x}+O\left\{\frac{x(\log\log x)^{\nu-2}}{\log x}\right\},</mrow>
+</md>
+where <m>\pi_\nu(x)</m> is the number of integers <m>\leqq x</m> which are products of <m>\nu</m> distinct primes; also related formulas for <m>\pi_\nu(x)</m>.
+</p>
+
+<p>
+Several writers<!-- Original: footnote 295 --><fn xml:id="ch18-fn-295"><pubtitle>L'intermédiaire des math.</pubtitle>, 18, 1911, 85<ndash/>6.</fn> gave numerous examples of a sum of consecutive primes equal to an exact power.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 296 --><fn xml:id="ch18-fn-296"><em>Ibid.</em>, 20, 1913, 180.</fn> proved that the probability that a number of <m>n</m> digits be a prime, when <m>n</m> increases indefinitely, is asymptotically equal to <m>1/(n\log 10)</m>.
+</p>
+
+<p>
+J. Barinaga<!-- Original: footnote 297 --><fn xml:id="ch18-fn-297"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 218.</fn> expressed the sum of the first <m>n</m> primes as a product of distinct primes for <m>n=3</m>, 7, 9, 11, 12, 16, 22, 27, 28, and asked if there is a general law.
+</p>
+
+<p>
+Coblyn<!-- Original: footnote 298 --><fn xml:id="ch18-fn-298"><pubtitle>Soc. Math. de France, C. R. des Séances</pubtitle>, 1913, 55.</fn> noted as to prime pairs that, when <m>4(6p-2)!</m> is divided by <m>36p^2-1</m>, the remainder is <m>-6p-3</m> if <m>6p-1</m> and <m>6p+1</m> are both primes, zero if both are composite, <m>-2(6p+1)</m> if only <m>6p-1</m> is prime, and <m>6p-1</m> if only <m>6p+1</m> is prime.
+</p>
+
+<p>
+J. Hammond<!-- Original: footnote 299 --><fn xml:id="ch18-fn-299"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 15, 1916<ndash/>7, Records of Meetings, Feb. 1916, xxvii.</fn> gave formulas connecting the number of odd primes <m>\lt 2n</m>, and the number of partitions of <m>2n</m> into two distinct primes or into two relatively prime composite numbers.
+</p>
+
+<p>
+V. Brun<!-- Original: footnote 300 --><fn xml:id="ch18-fn-300"><pubtitle>Nyt Tidsskrift for Matematik</pubtitle>, B, 27, 1916, 45<ndash/>58.</fn> proved that, however great <m>a</m> is, there exist <m>a</m> successive composite numbers of the form <m>1+u^2</m>. There exist <m>a</m> successive primes no two of which differ by 2. He determined a superior limit for the number of primes <m>\lt x</m> of a given class.
+</p>
+
+</section>
+
+<!-- page 439 (PDF 457) -->
+<!-- Original: unnumbered section "Diatomic Series." -->
+<!-- The chapter prints no footnotes 301 to 304: the numbers pass from 300 to 305 here. -->
+<section xml:id="ch18-section-diatomic-series">
+<title>Diatomic series</title>
+
+<p>
+A. de Polignac<!-- Original: footnote 305 --><fn xml:id="ch18-fn-305"><pubtitle>Recherches nouvelles sur les nombres premiers</pubtitle>, Paris, 1851, 28 pp. Abstract in <pubtitle>Comptes Rendus Paris</pubtitle>, 29, 1849, 397<ndash/>401, 738<ndash/>9; same in <pubtitle>Nouv. Ann. Math.</pubtitle>, 8, 1849, 423<ndash/>9. <pubtitle>Jour. de Math.</pubtitle>, 19, 1854, 305<ndash/>333.</fn> crossed out the multiples of 2 and 3 from the series of natural numbers and obtained the <q>table <m>a_2</m></q>:
+<md>
+    <mrow>(0)\quad 1\quad (2)\quad (3)\quad (4)\quad 5\quad (6)\quad 7\quad (8)\quad (9)\quad (10)\quad 11\dots.</mrow>
+</md>
+The numbers of terms in the successive sets of consecutive deleted numbers are <m>1, 3, 1, 3, 1,\dots</m>, which form the <q>diatomic series of 3.</q> Similarly, after deleting the multiples of the first <m>n</m> primes, we get a table <m>a_n</m> and the diatomic series of the <m>n</m>th prime <m>P_n</m>. That series is periodic and the terms after 1 of the period are symmetrically distributed (two terms equidistant from the ends are equal), while the middle term is 3. Let <m>\pi_n</m> denote the product of the primes <m>2, 3,\dots, P_n</m>. Then the number of terms in the period is <m>\phi(\pi_n)</m>. The sum of the terms in the period is <m>\pi_n-\phi(\pi_n)</m> and hence is the number of integers <m>\lt \pi_n</m> which are divisible by one or more primes <m>\leqq P_n</m>. As applications he stated that there exists a prime between <m>P_n</m> and <m>{P_n}^2</m>, also between <m>a^n</m> and <m>a^{n+1}</m>. He<!-- Original: footnote 306 --><fn xml:id="ch18-fn-306"><pubtitle>Nouv. Ann. Math.</pubtitle>, 10, 1851, 308<ndash/>12.</fn> stated that the middle terms other than 3 of a diatomic series tend as <m>n</m> increases to become <m>1, 3, 7, 15,\dots, 2^m-1,\dots</m>.
+</p>
+
+<p>
+J. Deschamps<!-- Original: footnote 307 --><fn xml:id="ch18-fn-307"><pubtitle>Bull. Soc. Philomathique de Paris</pubtitle>, (9), 9, 1907, 102<ndash/>112</fn> noted that, after suppressing from the series of natural numbers the multiples of the successive primes <m>2, 3,\dots, p</m>, the numbers left form a periodic series of period <m>2\cdot 3\dots p</m>; and similar theorems. Like remarks had been made previously by H. J. S. Smith.<!-- Original: footnote 308 --><fn xml:id="ch18-fn-308"><pubtitle>Proc. Ashmolean Soc.</pubtitle>, 3, 1857, 128<ndash/>131; <pubtitle>Coll. Math. Papers</pubtitle>, 1, 36.</fn>
+</p>
+</section>
+
+<!-- Original: unnumbered section "Asymptotic Distribution of Primes." -->
+<!-- The chapter prints no footnotes 309 to 313: the numbers pass from 308 to 314 here. -->
+<section xml:id="ch18-section-asymptotic">
+<title>Asymptotic distribution of primes</title>
+
+<p>
+P. L. Tchebychef's<xref ref="ch18-fn-261" text="custom"><m>{}^{261}</m></xref> investigation shows that for <m>x</m> sufficiently large the number <m>\pi(x)</m> of primes <m>\leqq x</m> is between <m>0{\cdot}921Q</m> and <m>1{\cdot}106Q</m>, where <m>Q=x/\log x</m>. He<!-- Original: footnote 314 --><fn xml:id="ch18-fn-314"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle>, 6, 1851, 146; <pubtitle>Jour. de Math.</pubtitle>, 17, 1852, 348; <pubtitle>Oeuvres</pubtitle>, 1, 34.</fn> proved that the limit, if existent, of <m>\pi(x)/Q</m> for <m>x=\infty</m> is unity. J. J. Sylvester<xref ref="ch18-fn-267" text="custom"><m>{}^{267}</m></xref> obtained by the same methods the limits <m>0{\cdot}95Q</m> and <m>1{\cdot}05Q</m>.
+</p>
+
+<p>
+By use of the function <m>\zeta(s)=\Sigma_{n=1}^{n=\infty}n^{-s}</m> of Riemann, J. Hadamard<!-- Original: footnote 315 --><fn xml:id="ch18-fn-315"><pubtitle>Bull. Soc. Math. de France</pubtitle>, 24, 1896, 199<ndash/>220.</fn> and Ch. de la Vallée-Poussin<!-- Original: footnote 316 --><fn xml:id="ch18-fn-316"><pubtitle>Annales de la Soc. Sc. de Bruxelles</pubtitle>, 20, II, 1896, 183<ndash/>256.</fn> independently proved that the sum of the natural logarithms of all primes <m>\leqq x</m> equals <m>x</m> asymptotically. Hence follows the fundamental theorem that <m>\pi(x)</m> is asymptotic to <m>Q</m>, i. e.,
+<md>
+    <mrow>\lim_{x=\infty}\pi(x)\cdot\frac{\log x}{x}=1.</mrow>
+</md>
+</p>
+
+<!-- page 440 (PDF 458) -->
+<p>
+Now <m>Q</m> is asymptotic to the <q>integral logarithm of <m>x</m></q>:
+<md>
+    <mrow>Li\,x=\lim_{\delta=0}\left(\int_0^{1-}\frac{du}{\log u}+\int_{1+\delta}^{x}\frac{du}{\log u}\right),</mrow>
+</md>
+<!-- As printed: the upper limit of the first integral is "1-" with no delta (300 dpi); probably 1-delta is meant. -->
+so that the latter is asymptotic to <m>\pi(x)</m>. De la Vallée-Poussin<!-- Original: footnote 317 --><fn xml:id="ch18-fn-317"><pubtitle>Mém. Couronnés Acad. Roy. Belgique</pubtitle>, 59, 1889, 1<ndash/>74.</fn> proved that <m>Li\,x</m> represents <m>\pi(x)</m> more exactly than <m>x/\log x</m> and its remaining approximations
+<md>
+    <mrow>\frac{x}{\log x}+\frac{x}{\log^2 x}+\dots+\frac{(m-1)!x}{\log^m x}.</mrow>
+</md>
+</p>
+
+<p>
+The history of this extensive subject is adequately presented in the luminous and exhaustive text by E. Landau,<xref ref="ch18-fn-47" text="custom"><m>{}^{47}</m></xref> in which is given (pp. 908<ndash/>961) a complete list of references. The reader may consult the article by J. Hadamard,<!-- Original: footnote 318 --><fn xml:id="ch18-fn-318"><pubtitle>Encyclopédie des sc. math.</pubtitle>, tome I, vol. 3, pp. 310<ndash/>345.</fn> the extensive report by G. Torelli,<!-- Original: footnote 319 --><fn xml:id="ch18-fn-319"><pubtitle>Atti R. Accad. Sc. Fis. Mat., Napoli</pubtitle>, (2), 11, 1902, No. 1, 222 pp.</fn> the summaries by Landau,<!-- Original: footnote 320 --><fn xml:id="ch18-fn-320"><pubtitle>Proc. Fifth Internat. Congress</pubtitle>, Cambridge, 1, 1913, 93<ndash/>108. <pubtitle>Math. Zeitschrift</pubtitle>, 1, 1918, 1<ndash/>24, 213<ndash/>9.</fn> also G. H. Hardy and J. E. Littlewood,<!-- Original: footnote 321 --><fn xml:id="ch18-fn-321"><pubtitle>Acta Math.</pubtitle>, 41, 1917, 119<ndash/>196.</fn> and the recent papers 42<ndash/>44<!-- XREF: ch19, footnotes 42-44 --> of <xref ref="ch19" text="custom">Chapter XIX</xref>.
+</p>
+</section>
 </chapter>

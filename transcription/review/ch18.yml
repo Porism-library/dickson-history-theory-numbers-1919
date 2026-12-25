@@ -1,0 +1,17 @@
+entry: ch18
+decisions:
+  - pdf_page: 432
+    where: "Existence of an infinitude of primes, paragraph of E. Cahen (fn 14) and Störmer (fn 288)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The Cahen line ends short after 'Kronecker.⁵' and 'Störmer²⁸⁸ gave a proof.' opens a new indented line; split into two paragraphs."
+  - pdf_page: 454
+    where: "Bertrand's postulate, A. Bonolis (fn 273), first line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the mark after 'that' is a clear full stop with no comma tail; the misprint is now kept as printed ('that.') with a comment, as the rule for printed misprints asks."
+summary: "Both findings confirmed on the scan and fixed: the Störmer sentence on p. 432 now stands as its own paragraph, and the printed full stop after 'that' in the Bonolis paragraph on p. 454 is kept as a misprint with a comment."

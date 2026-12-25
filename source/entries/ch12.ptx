@@ -1,8 +1,663 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XII. Criteria for divisibility by a given number -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript (as in ch1, ch10). -->
+<!-- The chapter has no numbered displays and no section headings at its start.  The two -->
+<!-- small-capital list headings at the end are titled paragraphs blocks, as in ch1. -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Criteria for divisibility by a given number</title>
-    <p>
-        Not yet transcribed (printed pages 337-346).
-    </p>
+
+<!-- page 337 (PDF 355) -->
+<p>
+In the Talmud<!-- Original: footnote 1 --><fn xml:id="ch12-fn-1">Babylonian Talmud, Wilna edition by Romm, Book Aboda Sara, p. 9b.</fn>, <m>100a+b</m> is stated to be divisible by 7 if <m>2a+b</m> is divisible by 7.
+</p>
+
+<p>
+Hippolytos<!-- Original: footnote 1a --><fn xml:id="ch12-fn-1a">M. Cantor, <pubtitle>Geschichte der Math.</pubtitle>, ed. 3, I, 1907, 461.</fn>, in the third century, examined the remainder on the division of certain sums of digits by 7 or 9, but made no application to checking numerical computation.
+</p>
+
+<p>
+Avicenna or Ibn Sînâ (980<ndash/>1037) is said to have been the discoverer of the familiar rule for casting out of nines (cf. Fontès<xref ref="ch12-fn-39" text="custom"><m>{}^{39}</m></xref>); but it seems to have been of Indian origin.<!-- Original: footnote 1b --><fn xml:id="ch12-fn-1b"><em>Ibid.</em>, 511, 611, 756<ndash/>7, 763<ndash/>6.</fn>
+</p>
+
+<p>
+Alkarkhi<!-- Original: footnote 1c --><fn xml:id="ch12-fn-1c">Cf. Carra de Vaux, <pubtitle>Bibliotheca Math.</pubtitle>, (2), 13, 1899, 33<ndash/>4.</fn> (about 1015) tested by 9 and 11.
+</p>
+
+<p>
+Ibn Mûsâ Alchwarizmî<!-- Original: footnote 1d --><fn xml:id="ch12-fn-1d">M. Cantor, <pubtitle>Geschichte der Math.</pubtitle>, ed. 3, I, 1907, 717.</fn> (first quarter of the ninth century) tested by 9.
+</p>
+
+<p>
+Leonardo Pisano<!-- Original: footnote 1e --><fn xml:id="ch12-fn-1e"><pubtitle>Scritti</pubtitle>, 1, 1857, 8, 20, 39, 45; Cantor, <pubtitle>Geschichte</pubtitle>, 2, 1892, 8<ndash/>10.</fn> gave in his <pubtitle>Liber Abbaci</pubtitle>, 1202, a proof of the<!-- A speck after "the" on the page; ignored. --> test for 9, and indicated tests for 7, 11.
+</p>
+
+<p>
+Ibn Albannâ<!-- Original: footnote 1f --><fn xml:id="ch12-fn-1f"><pubtitle>Le Talkhys d'Ibn Albannâ publié et traduit par A. Marre</pubtitle>, <pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 17, 1863<ndash/>4, 297. Cf. M. Cantor, <pubtitle>Geschichte Math.</pubtitle>, I, ed. 2, 757, 759; ed. 3, 805<ndash/>8.</fn> (born about 1252), an Arab, gave tests for 7, 8, 9.
+</p>
+
+<p>
+In the fifteenth century, the Arab Sibt el-Mâridini<xref ref="ch12-fn-1c" text="custom"><m>{}^{1c}</m></xref> tested addition by casting out multiples of 7 or 8.
+</p>
+
+<p>
+Nicolas Chuquet<!-- Original: footnote 1g --><fn xml:id="ch12-fn-1g"><pubtitle>Le Triparty en la science de nombres</pubtitle>, <pubtitle>Bull. Bibl. St. Sc. Math.</pubtitle>, 13, 1880, 602<ndash/>3.</fn> in 1484 checked the four operations by casting out 9's.
+</p>
+
+<p>
+J. Widmann<!-- Original: footnote 1h --><fn xml:id="ch12-fn-1h"><pubtitle>Behēde vnd hubsche Rechnung<ellipsis/></pubtitle>, Leipzig, 1489.</fn> tested by 7 and 9.
+</p>
+
+<p>
+Luca Paciuolo<!-- Original: footnote 2 --><fn xml:id="ch12-fn-2"><pubtitle>Summa de arithmetica geometria proportioni et proportionalita</pubtitle>, Venice, 1494, f. 22, r.</fn> tested by 7, as well as by 9, the fundamental operations, but gave no rule to calculate rapidly the remainder on division by 7.
+</p>
+
+<p>
+Petrus Apianus<!-- Original: footnote 2a --><fn xml:id="ch12-fn-2a"><pubtitle>Ein newe<ellipsis/>Kauffmans Rechnung</pubtitle>, Ingolstadt, 1527, etc.</fn> tested by 6, 7, 8, 9.
+</p>
+
+<p>
+Robert Recorde<!-- Original: footnote 2b --><fn xml:id="ch12-fn-2b"><pubtitle>The Grovnd of Artes</pubtitle>, London, c. 1542, etc.</fn> tested by 9.
+</p>
+
+<p>
+Pierre Forcadel<!-- Original: footnote 3 --><fn xml:id="ch12-fn-3"><pubtitle>L'Arithmeticqve de P. Forcadel de Beziers</pubtitle>, Paris, 1556, 59<ndash/>60.</fn> noted that to test by <m>7=10-3</m> we multiply the first digit by 3, subtract multiples of 7, add the residue to the next digit, then multiply the sum by 3, etc.
+</p>
+
+<p>
+Blaise Pascal<!-- Original: footnote 4 --><fn xml:id="ch12-fn-4"><pubtitle>De numeris multiplicibus</pubtitle>, presented to the Académie Parisienne, in 1654, first published in 1665; <pubtitle>Oeuvres de Pascal</pubtitle>, 3, Paris, 1908, 311<ndash/>339; 5, 1779, 123<ndash/>134.</fn> stated and proved a criterion for the divisibility of any number <m>N</m> by any number <m>A</m>. Let <m>r_1, r_2, r_3, \dots,</m> be the remainders obtained when <m>10, 10r_1, 10r_2, \dots</m> are divided by <m>A</m>. Then <m>N=a+10b+100c+\dots</m> is divisible by <m>A</m> if and only if <m>a+r_1b+r_2c+\dots</m> is divisible by <m>A</m>.
+</p>
+
+<!-- page 338 (PDF 356) -->
+<p>
+D'Alembert<!-- Original: footnote 5 --><fn xml:id="ch12-fn-5">Manuscript R. 240* 6 (8<degree/>), Bibl. Inst. France, 21, ff. 316<ndash/>330, <pubtitle>Sur une propriété des nombres</pubtitle>.</fn><!-- The asterisk in "240*" is raised on the page. --> noted that if <m>N=A\cdot 10^m+B\cdot 10^n+\dots+E</m> is divisible by <m>10-b</m>, then <m>Ab^m+Bb^n+\dots+E</m> is divisible by <m>10-b</m>; if <m>N</m> is divisible by <m>10+b</m>, then <m>A(-b)^m+B(-b)^n+\dots+E</m> is divisible by <m>10+b</m>. The case <m>b=1</m> gives the test for divisibility by 9 or 11. By separating <m>N</m> into parts each with an even number of digits, <m>N=A\cdot 10^m+\dots+E</m>, where <m>m, \dots</m> are even; then if <m>N</m> is divisible by <m>100-b</m>, <m>Ab^{m/2}+\dots+E</m> is divisible by <m>100-b</m>.
+</p>
+
+<p>
+De Fontenelle<!-- Original: footnote 6 --><fn xml:id="ch12-fn-6"><pubtitle>Histoire Acad. Paris</pubtitle>, année 1728, 51<ndash/>3.</fn> gave a test for divisibility<!-- A speck before "by" on the page; ignored. --> by 7 which is equivalent to the case <m>b=3</m> of D'Alembert; to test 3976 multiply the first digit by 3 and add to the second digit; it remains to test 1876. For proof see F. Sanvitali, <pubtitle>Hist. Literariae Italiae</pubtitle>, vol. 6, and Castelvetri.<!-- Original: footnote 8 --><fn xml:id="ch12-fn-8"><pubtitle>De Bononiensi Scientiarum et Artium Instituto atque Academia Comm.</pubtitle>, 4, 1757; commentarii, 113<ndash/>139; opuscula, 242<ndash/>260.</fn>
+</p>
+
+<p>
+G. W. Kraft<!-- Original: footnote 7 --><fn xml:id="ch12-fn-7"><pubtitle>Comm. Ac. Sc. Petrop</pubtitle>, 7, ad annos 1734<ndash/>5, p. 41.</fn> gave the same test as Pascal for the factor 7.
+</p>
+
+<p>
+J. A. A. Castelvetri<xref ref="ch12-fn-8" text="custom"><m>{}^{8}</m></xref> gave the test for 99: Separate the digits in pairs, add the two-digit components, and see if the sum is a multiple of 99. For 999 use triples of digits.
+</p>
+
+<p>
+Castelvetri<!-- Original: footnote 9 --><fn xml:id="ch12-fn-9"><pubtitle>De Bononiensi Scientiarum et Artium Instituto atque Academia Comm.</pubtitle>, vol. 5, 1767, part 1, pp. 134<ndash/>144; part 2, 108<ndash/>119.</fn> tested 1375, for example, for the factor 11 by noting that <m>13+75=88</m> is divisible by 11. If the resulting sum be composed of more than two digits, pair them, add and repeat. To test for the factor 111, separate the digits into triples and add. The proof follows from the fact that <m>10^{2k}</m> has the remainder 1 when divided by 11.
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 10 --><fn xml:id="ch12-fn-10"><pubtitle>Leçons élém. sur les math. données à l'école normale en 1795</pubtitle>, <pubtitle>Jour. de l'école polytechnique</pubtitle>, vols. 7, 8, 1812, 194<ndash/>9; <pubtitle>Oeuvres</pubtitle>, 7, pp. 203<ndash/>8.</fn> modified the method of Pascal by using the least residue modulo <m>A</m> (between <m>-A/2</m> and <m>A/2</m>) in place of the positive residue. He noted that if a number is written to any base <m>a</m> its remainder on division by <m>a-1</m> is the same as for the sum of its digits.
+</p>
+
+<p>
+J. D. Gergonne<!-- Original: footnote 11 --><fn xml:id="ch12-fn-11"><pubtitle>Annales de math.</pubtitle> (ed., Gergonne), 5, 1814<ndash/>5, 170<ndash/>2.</fn> noted that on dividing <m>N=A_0+A_1b^m+A_2b^{2m}+\dots,</m> written to base <m>b</m>, by a divisor of <m>b^m-1</m>, the remainder is the same as on dividing the sum <m>A_0+A_1+A_2+\dots</m> of its sets of <m>m</m> digits. Similarly for <m>b^m+1</m> and <m>A_0-A_1+A_2-A_3+\dots</m>.
+</p>
+
+<p>
+C. J. D. Hill<!-- Original: footnote 12 --><fn xml:id="ch12-fn-12"><pubtitle>Jour. für Math.</pubtitle>, 11, 1834, 251<ndash/>261; 12, 1834, 355. Also, <pubtitle>De factoribus numerorum compositorum dignoscendis</pubtitle>, Lund, 1838.</fn> gave rules for abbreviating the testing for a prime factor <m>p</m>, for <m>p\lt 300</m> and certain larger primes.
+</p>
+
+<p>
+C. F. Liljevalch<!-- Original: footnote 12a --><fn xml:id="ch12-fn-12a"><pubtitle>De factoribus numerorum compositorum dignoscendis</pubtitle>, Lund, 1838.</fn> noted that if <m>10^n\alpha-\beta</m> is divisible by <m>p</m> then <m>a-10^nb</m> will be a multiple of <m>p</m> if and only if <m>\alpha a-\beta b</m> is a multiple of <m>p</m>.
+</p>
+
+<p>
+J. M. Argardh<!-- Original: footnote 13 --><fn xml:id="ch12-fn-13"><pubtitle>De residuis ex divisione<ellipsis/></pubtitle>, Diss. Lund, 1839.</fn> used Hill's symbols, treating divisors 7, 17, 27, 1429.
+</p>
+
+<p>
+F. D. Herter<!-- Original: footnote 14 --><fn xml:id="ch12-fn-14"><pubtitle>Ueber die Kennzeichen der Theiler einer Zahl</pubtitle>, Progr. Berlin, 1844.</fn> noted that <m>a+10b+100c+\dots</m> is divisible by <m>10n\pm 1</m> if
+<!-- page 339 (PDF 357) -->
+<m>a\mp b/n+c/n^2\mp\dots</m> is divisible by <m>10n\pm 1</m>, with a like test for <m>10n\pm 3</m> (replacing <m>1/n</m> by <m>3/n</m>), and deduced the usual tests for 9, 11, 7, 13, etc.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 15 --><fn xml:id="ch12-fn-15"><pubtitle>Jour. für Math.</pubtitle>, 27, 1844, 125<ndash/>136.</fn> noted that to test <m>x_mA^m+\dots+x_1A+x_0</m> for the divisor <m>s</m> we may select any integer <m>n</m> prime to <m>s</m>, take <m>r\equiv nA \pmod{s}</m>, and test
+<md>
+<mrow>x_mr^m+nx_{m-1}r^{m-1}+\dots+n^mx_0</mrow>
+</md>
+for the divisor <m>s</m>. For example, if <m>A=10</m>, <m>s=7</m>, <m>10^3\equiv -1 \pmod{7}</m>, so that <m>x_0-x_1+x_2-\dots\pm x_m</m> is to be tested for the divisor 7, where <m>x_0, \dots</m> are the three-digit components of the proposed number from right to left. Similarly for <m>s=9</m>, 11, 13, 17, 19.
+</p>
+
+<p>
+A. Transon<!-- Original: footnote 16 --><fn xml:id="ch12-fn-16"><pubtitle>Nouv. Ann. Math.</pubtitle>, 4, 1845, 173<ndash/>4 (cf. 81<ndash/>82 by O. R.).</fn> gave a test for the divisibility of a number by any divisor of <m>10^a\cdot n\pm 1</m>.
+</p>
+
+<p>
+A. Niegemann<!-- Original: footnote 17 --><fn xml:id="ch12-fn-17"><pubtitle>Entwickelung u. Begründung neuer Gesetze über die Theilbarkeit der Zahlen</pubtitle>. Jahresber. Kath. Gym. Köln, 1847<ndash/>8.</fn> noted that 354578385 is divisible by 7 since <m>35457+2\times 8385</m> is divisible by 7. In general if the number formed by the last <m>m</m> digits of <m>N</m> is multiplied by <m>k</m>, and the product is added to the number derived from <m>N</m> by suppressing those digits, then <m>N</m> is divisible by <m>d</m> if the resulting sum is divisible by <m>d</m>. Here <m>k(0\lt k\lt d)</m> is chosen so that <m>10^mk-1</m> is divisible by <m>d</m>. Thus <m>k=2</m> if <m>m=4</m>, <m>d=7</m>.
+</p>
+
+<p>
+Many of the subsequent papers are listed at the end of the chapter.
+</p>
+
+<p>
+H. Wilbraham<!-- Original: footnote 18 --><fn xml:id="ch12-fn-18"><pubtitle>Cambridge and Dublin Math. Jour.</pubtitle>, 6, 1851, 32.</fn> considered the exponent <m>p</m> to which 10 belongs modulo <m>m</m>, where <m>m</m> is not divisible by 2 or 5. Then the decimal for <m>1/m</m> has a period of <m>p</m> digits. If any number <m>N</m> be marked off into periods of <m>p</m><!-- A faint raised dot after this p on the page; ignored. --> digits each, beginning with units, so that <m>N=a_1+10^pa_2+10^{2p}a_3+\dots,</m> then <m>a_1+a_2+\dots\equiv N \pmod{m}</m>, and <m>N</m> is divisible by <m>m</m> if and only if <m>a_1+a_2+\dots</m> is divisible by <m>m</m>.
+</p>
+
+<p>
+E. B. Elliott<!-- Original: footnote 19 --><fn xml:id="ch12-fn-19"><pubtitle>The Math. Monthly</pubtitle> (ed. Runkle), 1, 1859, 45<ndash/>49.</fn> let <m>10^p=MD+r_p</m>. Thus <m>N=10^pn_p+\dots+10n_1+n_0</m> is divisible by <m>D</m> if <m>N=\Sigma n_jMD+\Sigma n_jr_j</m> is divisible by <m>D</m>. The values of the <m>r</m>'s are tabulated for <m>D=3</m>, 7, 8, 9, 11, 13, 17.
+</p>
+
+<p>
+A. Zbikowski<!-- Original: footnote 20 --><fn xml:id="ch12-fn-20"><pubtitle>Bull. ac. sc. St. Pétersbourg</pubtitle>, (3), 3, 1861, 151<ndash/>3; <pubtitle>Mélanges math. astr. ac. St. Pétersbourg</pubtitle>, 3, 1859<ndash/>66, 312.</fn> noted that <m>N=a+10k</m> is divisible by 7 if <m>k-2a</m> is divisible by 7. If <m>\delta</m> is of the form <m>10n+1</m>, <m>N=a+10k</m> is divisible by <m>\delta</m> if <m>k-na</m> is divisible by <m>\delta</m>; this holds also if <m>\delta</m> is replaced by a divisor of a number <m>10n+1</m>.
+</p>
+
+<p>
+V. Zeipel<!-- Original: footnote 21 --><fn xml:id="ch12-fn-21"><pubtitle>Öfversigt finska vetensk. forhandl.</pubtitle>, Stockholm, 18, 1861, 425<ndash/>432.</fn> tests for a divisor <m>b</m> by use of <m>nb=10d+1</m>. Then <m>10a_2+a_1</m> is divisible by <m>b</m> if <m>a_2-a_1d</m> is divisible by <m>b</m>.
+</p>
+
+<p>
+J. C. Dupain<!-- Original: footnote 22 --><fn xml:id="ch12-fn-22"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 6, 1867, 368<ndash/>9.</fn> noted, for use when division by <m>p-1</m> is easy, that <m>N=(p-1)Q+R</m> is divisible by <m>p</m> if <m>R-Q</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+F. Folie<!-- Original: footnote 23 --><fn xml:id="ch12-fn-23"><pubtitle>Mém. Soc. Sc. Liège</pubtitle>, (2), 3, 1873, 85<ndash/>96.</fn> proved that if <m>a</m>, <m>c</m> are such that <m>ak'\pm ck=mp</m> then <m>AB+C</m> is divisible by the prime <m>p=aB+c</m> if <m>Ak'\pm Ck=m'p</m>, provided <m>a</m>, <m>c</m>, <m>k</m>, <m>k'</m> are
+<!-- page 340 (PDF 358) -->
+not multiples of <m>p</m>. Application is made to the primes <m>p\leqq 37</m>. Again, if <m>p</m> is a prime and
+<md>
+<mrow>aB^2+cB+d=ak''+ck'+dk=Ak''+Ck'+Dk=mp,</mrow>
+</md>
+where <m>k</m>, <m>k'</m>, <m>k''</m> are prime to <m>p</m>, then <m>AB^2+CB+D</m> is divisible by <m>p</m> provided <m>k'^2-kk''</m> is a multiple of <m>p</m>.
+</p>
+
+<p>
+C. F. Möller and C. Holten<!-- Original: footnote 24 --><fn xml:id="ch12-fn-24"><pubtitle>Tidsskrift for Math.</pubtitle>, (3), 5, 1875, 177<ndash/>180.</fn><!-- The closing parenthesis of "(3)" in footnote 24 is broken on the page. --> would test the divisibility of <m>n</m> by a given prime <m>p</m> by seeking <m>a</m> such that <m>ap\equiv\pm 1 \pmod{10}</m> and subtracting from <m>n</m> such a multiple of <m>ap</m> that the difference ends with zero.
+</p>
+
+<p>
+L. L. Hommel<!-- Original: footnote 25 --><fn xml:id="ch12-fn-25"><pubtitle>Tidsskrift for Math.</pubtitle>, (3), 6, 1876, 15<ndash/>19.</fn> made remarks on the preceding method.
+</p>
+
+<p>
+V. Schlegel<!-- Original: footnote 26 --><fn xml:id="ch12-fn-26"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 21, 1876, 365<ndash/>6.</fn> noted that if the divisor to be tested ends with 1, 3, 7 or 9, its product by 1, 7, 3 or 9 is of the form <m>d=10\lambda+1</m>. Then <m>a</m>, with the final digit <m>u</m>, is divisible by <m>d</m> if <m>a_1=(a-ud)/10</m> is. Then treat <m>a_1</m> as we did <m>a</m>, etc.
+</p>
+
+<p>
+P. Otto<!-- Original: footnote 27 --><fn xml:id="ch12-fn-27"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 21, 1876, 366<ndash/>370.</fn> would test <m>Z</m> for a given prime factor <m>p</m> by seeking a number <m>n</m> such that if the product by <m>n</m> of the number formed by the last <m>s</m> digits of <m>Z</m> be subtracted from the number represented by the remaining digits, the remainder is divisible by <m>p</m> if and only if <m>Z</m> is. Material is tabulated for the application of the method when <m>p\lt 100</m>.
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 27a --><fn xml:id="ch12-fn-27a"><pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 8, 1876, I, 501<ndash/>5.</fn> noted that <m>a_\mu\dots a_1</m> to base <m>B</m> is divisible by <m>D</m> if <m>a_1\dots a_\mu</m> to base <m>d</m> is divisible by <m>D</m>, where <m>dB\equiv 1 \pmod{D}</m>. For <m>B=10</m> and <m>D=10n+9</m>, 1, 3, 7, we may take <m>d=n+1</m>, <m>9n+1</m>, <m>3n+1</m>, <m>7n+5</m>, respectively. Again, <m>kB^2+aB+b</m> is divisible by <m>D</m> if <m>kB+a+bd</m> is divisible.
+</p>
+
+<p>
+W. Mantel and G. A. Oskamp<!-- Original: footnote 28 --><fn xml:id="ch12-fn-28"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, Amsterdam, 4, 1878, 57<ndash/>9, 83<ndash/>94.</fn> proved that, to test the divisibility of a number to any base by a prime, the value of the coefficient required to eliminate one, two,<ellipsis/> digits on subtraction is periodic. Also the number of terms of the period equals the length of the period of the periodic fraction arising on division by the same prime.
+</p>
+
+<p>
+G. Dostor<!-- Original: footnote 28a --><fn xml:id="ch12-fn-28a"><pubtitle>Archiv Math. Phys.</pubtitle>, 63, 1879, 221<ndash/>4.</fn> noted that <m>10t+u</m> is divisible by any divisor <m>a</m> of <m>10A\pm 1</m> if <m>t\mp Au</m> is divisible by <m>a</m>. [A case of Liljevalch<xref ref="ch12-fn-12a" text="custom"><m>{}^{12a}</m></xref>.]
+</p>
+
+<p>
+Hočevar<!-- Original: footnote 29 --><fn xml:id="ch12-fn-29"><pubtitle>Zur Lehre von der Teilbarkeit<ellipsis/></pubtitle>, Prog. Innsbruck, 1881.</fn> noted that if <m>N</m>, written to base <m>a</m>, is separated into groups <m>G_1, G_2, \dots</m> each of <m>q</m> digits, <m>N</m> is divisible by a factor of <m>a^q+1</m> if <m>G_1-G_2+G_3-\dots</m> is divisible. Thus, for <m>a=2</m>, <m>q=4</m>, <m>N=104533</m>, or 11001100001010101 to base 2 is divisible by 17 since <m>0101-0101+1000-1001+1=0</m>.
+</p>
+
+<p>
+J. Delboeuf<!-- Original: footnote 30 --><fn xml:id="ch12-fn-30"><pubtitle>La Revue Scientifique de France</pubtitle>, (3), 38, 1886, 377<ndash/>8.</fn> stated that if <m>p</m>, <m>q</m> are such that <m>pa+qb</m> is a multiple of <m>D</m> and if <m>N=A\alpha+B\beta</m> is a multiple of <m>D=a\alpha+b\beta</m>, then <m>pA+qB</m> is a multiple of <m>D</m>.
+</p>
+
+<p>
+E. Catalan (<em>ibid.</em>, p. 508)<!-- "p. 508" is a page of the journal of footnote 30, not of this book. --> stated and proved the preceding test in the following form: If <m>a</m>, <m>b</m> and also <m>a'</m>, <m>b'</m> are relatively prime, and
+<md>
+<mrow>N=aa'+bb', \qquad Nx=Aa+Bb, \qquad Nx'=A'a'+B'b',</mrow>
+</md>
+then <m>AA'+BB'</m> is a multiple of <m>N</m> (and a sum of 2 squares if <m>N</m> is).
+</p>
+
+<!-- page 341 (PDF 359) -->
+<p>
+Noël (<em>ibid.</em>, 378<ndash/>9) gave tests for divisors 11, 13, 17,<ellipsis/>, 43.
+</p>
+
+<p>
+Bougon (<em>ibid.</em>, 508) gave several tests for the divisor 7. For example, a number is divisible by 7 if the quadruple of the number of its tens diminished by the units digit is divisible by 7, as 1883 since <m>188\cdot 4-3=749</m> is divisible by 7. J. Heilmann (<em>ibid.</em>, 187) gave a test for the divisor 7.
+</p>
+
+<p>
+P. Breton and Schobbens (<em>ibid.</em>, 444<ndash/>5) gave tests for the divisor 13.
+</p>
+
+<p>
+S. Dickstein<!-- Original: footnote 31 --><fn xml:id="ch12-fn-31">Lemberg Museum (Polish), 1886.</fn> gave a rule to reduce the question of the divisibility of a number to any base by another to that for a smaller number.
+</p>
+
+<p>
+A. Loir<!-- Original: footnote 32 --><fn xml:id="ch12-fn-32"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 1070<ndash/>1; errata, 1194.</fn> gave a rule to test the divisibility of <m>N</m>, having the units digit <m>a</m>, by a prime <m>P</m>. From <m>(N-a)/10</m>, subtract the product of <m>a</m> by the number, say <m>(mP-1)/10</m>, of tens in such a multiple <m>mP</m> of <m>P</m> that the units digit is 1. To the difference obtained apply the same operation, etc., until we exhaust <m>N</m>. If the final difference<!-- A speck over the second e of "difference" on the page; ignored. --> be <m>P</m> or 0, <m>N</m> is divisible by <m>P</m>.
+</p>
+
+<p>
+R. Tucker<!-- Original: footnote 33 --><fn xml:id="ch12-fn-33"><pubtitle>Nature</pubtitle>, 40, 1889, 115<ndash/>6.</fn> started with a number <m>N</m>, say 5443, cut off the last digit 3 and defined <m>u_2=544-2\cdot 3=538</m>, <m>u_3=53-2\cdot 8</m>, etc. If any one of the <m>u</m>'s is divisible by 7, <m>N</m> is divisible by 7. R. W. D. Christie (p. 247)<!-- "p. 247" is a page of the volume of Nature of footnote 33, not of this book. --> extended the test to the divisors 11, 13, 17, 37, the respective multipliers being 1, 9, 5, 11, provided always the number tested ends with 1, 3, 7 or 9.
+</p>
+
+<p>
+R. Perrin<!-- Original: footnote 34 --><fn xml:id="ch12-fn-34"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 18, 1889, II, 24<ndash/>38.</fn> would find the minimum residue of <m>N</m> modulo <m>p</m> as follows. Decompose <m>N</m>, written to base <m>x</m>, into any series of digits, each with any number of digits, say <m>A, B_i, C_j, \dots,</m> where <m>B_i</m> has <m>i</m> digits. Let <m>p</m> be any integer prime to <m>x</m> and find <m>q_1</m> so that <m>q_1x\equiv 1 \pmod{p}</m>. Let <m>\alpha</m> be any one of the integers prime to <m>p</m> and numerically <m>\lt p/2</m>. Let <m>\beta</m> be the <m>i</m>th integer following <m>\alpha</m> in that one of the series containing <m>\alpha</m> which are defined thus: as the first series take the residues modulo <m>p</m> of<!-- A speck after "of" on the page; ignored. --> <m>1, q, q^2, \dots</m>; as the second series take the products of the preceding residues by any new integer prime to <m>p</m>; etc. Let <m>\gamma</m> be the <m>j</m>th integer following <m>\beta</m> in the same series, etc. Then <m>N'=A\alpha+B_i\beta+C_j\gamma+\dots</m> is or is not divisible by <m>p</m> according as <m>N</m> is or not. By repetitions of the process, we get the minimum residue of <m>N</m> modulo <m>p</m>. The special case <m>A+B_1q_1</m>, with <m>p</m> a prime, is due to Loir.<xref ref="ch12-fn-32" text="custom"><m>{}^{32}</m></xref>
+</p>
+
+<p>
+Dietrichkeit<!-- Original: footnote 35 --><fn xml:id="ch12-fn-35"><pubtitle>Zeitschr. Math. Phys.</pubtitle>, 36, 1891, 64.</fn> would test <m>Z=10k+a</m> for the divisor <m>n</m> by testing <m>k-xa</m>, where <m>10x+1</m> is some multiple of <m>n</m>. To test <m>Z</m> (pp. 316<ndash/>7)<!-- "pp. 316-7" are pages of the journal of footnote 35, not of this book. --> for the divisor 7, test the sum of the products of the units digit, tens digit,<ellipsis/> by 1, 3, 2, 6, 4, 5, taken in cyclic order beginning with any term (the remainders on converting <m>1/7</m> into a decimal fraction). Similarly for <m>1/n</m>, when <m>n</m> is prime to 10.
+</p>
+
+<p>
+J. Fontès<!-- Original: footnote 36 --><fn xml:id="ch12-fn-36"><pubtitle>Comptes Rendus Paris</pubtitle>, 115, 1892, 1259<ndash/>61.</fn> would test <m>N</m> for a divisor <m>M</m> by using a number <m>\lt N</m> and <m>\equiv N \pmod{M}</m>, found as follows. For the base <m>B</m>, let <m>q</m> be the absolutely least residue of <m>B^m</m> modulo <m>M</m>. Commencing at the right, decompose <m>N</m> into sets of <m>m</m> digits, as <m>\lambda_m, \dots, \alpha_m,</m> and set <m>f(x)=\alpha_mx^n+\beta_mx^{n-1}+\dots+\lambda_m,</m> whence <m>N=f(B^m)</m>. By expanding <m>N=f(q+M\Omega)</m>, we see that <m>f(q)</m> is the desired number <m>\lt N</m> and <m>\equiv N \pmod{M}</m>.
+</p>
+
+<p>
+S. Levänen<!-- Original: footnote 37 --><fn xml:id="ch12-fn-37"><pubtitle>Öfversigt af finska vetenskaps-soc. förhandlingar</pubtitle>, 34, 1892, 109<ndash/>162. Cf. <pubtitle>Jahrbuch Fortschr. Math.</pubtitle>, 24, 1892, 164<ndash/>5.</fn> gave a table showing the exponent to which 10 belongs for
+<!-- page 342 (PDF 360) -->
+primes <m>b\lt 200</m> and certain larger primes, from which are easily deduced tests for the divisor <m>b</m>.
+</p>
+
+<p>
+Several<!-- Original: footnote 37a --><fn xml:id="ch12-fn-37a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 57, 1892, 111.</fn> noted that if 10 belongs to the exponent <m>n</m> modulo <m>d</m>, and if <m>S_1, S_2, \dots</m> denote the sums of every <m>n</m>th digit of <m>N</m> beginning with the first, second,<ellipsis/> at the right, the remainder on the division of <m>N</m> by <m>d</m> is that of <m>S_1+10S_2+10^2S_3+\dots</m>
+</p>
+
+<p>
+J. Fontès<!-- Original: footnote 38 --><fn xml:id="ch12-fn-38"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 22, 1893, II, 240<ndash/>254.</fn> would find the least residue of <m>N</m> modulo <m>M</m>. If <m>10^n</m> has the residue <m>q</m> modulo <m>M</m>, we do not change the least residue of <m>N</m> if we multiply a set of <m>n</m> digits of <m>N</m> by the same power of <m>q</m> as of <m>10^n</m>. Thus for <m>M=19</m>, <m>N=10433=10^4+4\cdot 10^2+33</m>, <m>10^2</m> has the residue 5 modulo 19 and we may replace <m>N</m> by <m>5^2+4\cdot 5+33</m>. The method is applied to each prime <m>M\leqq 149</m>.
+</p>
+
+<p>
+Fontès<!-- Original: footnote 39 --><fn xml:id="ch12-fn-39"><pubtitle>Mém. ac. sc. Toulouse</pubtitle>, (9), 5, 1893, 459<ndash/>475.</fn> gave a history of the tests for divisibility, and an <q>extension of the method of Pascal,</q> similar to that in his preceding paper.
+</p>
+
+<p>
+P. Valerio<!-- Original: footnote 40 --><fn xml:id="ch12-fn-40"><pubtitle>La Revue Scientifique de France</pubtitle>, (3), 52, 1893, 765.</fn><!-- The period after 765 in footnote 40 is faint. --> would test the divisibility of <m>N</m> by 39, for example, by subtracting from <m>N</m> a multiple of 39 with the same ending as <m>N</m>.
+</p>
+
+<p>
+F. Bělohlávek<!-- Original: footnote 41 --><fn xml:id="ch12-fn-41"><pubtitle>Casopis</pubtitle>, Prag, 23, 1894, 59.</fn> noted that <m>10A+B</m> is divisible by <m>10p\pm 1</m> if <m>A\mp pB</m> is.
+</p>
+
+<p>
+C. Börgen<!-- Original: footnote 42 --><fn xml:id="ch12-fn-42"><pubtitle>Nature</pubtitle>, 57, 1897<ndash/>8, 54.</fn> noted that <m>Z=a_n\cdot 10^n+\dots+a_1\cdot 10+a_0</m> is divisible by <m>N</m> if
+<md>
+<mrow>\sum_{\nu=0}^{n-a+1}(a_{\nu-a+1}\cdot 10^{a-1}+\dots+a_\nu)(10^a-N)^{\nu/a}</mrow>
+</md>
+is divisible by <m>N</m>. For <m>N=7</m>, take <m>a=1</m>; then <m>10^a-N=3</m> and <m>Z</m> is divisible by 7 if <m>a_0+3a_1+2a_2-a_3-3a_4-2a_5+\dots</m> is divisible by 7.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 42a --><fn xml:id="ch12-fn-42a"><pubtitle>Educat. Times</pubtitle>, March, 1897. Proofs, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 66, 1897, 108. Cf. W. E. Heal, <pubtitle>Amer. Math. Monthly</pubtitle>, 4, 1897, 171<ndash/>2.</fn> noted that, if the <m>r</m> digits of <m>N</m>, read from left to right, be multiplied by the first <m>r</m> terms of the recurring series <m>1, 4, 3, -1, -4, -3; 1, 4, \dots</m> [the residues, in reverse order, of <m>10, 10^2, \dots,</m> modulo 13], the sum of the products is divisible by 13 if and only if <m>N</m> is divisible by 13.
+</p>
+
+<p>
+C. L. Dodgson<!-- Original: footnote 42b --><fn xml:id="ch12-fn-42b"><pubtitle>Nature</pubtitle>, 56, 1897, 565<ndash/>6.</fn> discussed the quotient and remainder on division by 9 or 11.
+</p>
+
+<p>
+L. T. Riess<!-- Original: footnote 43 --><fn xml:id="ch12-fn-43"><pubtitle>Russ. Nat.</pubtitle>, 1898, 329. Cf. <pubtitle>Jahrb. Fortschritte Math.</pubtitle>, 29, 1898, 137.</fn> noted that, if <m>p</m> is not divisible by 2 or 5, <m>10b+a(a\lt 10)</m> is divisible by <m>p</m> if <m>b-xa</m> is divisible by <m>p</m>, where <m>mp=10x+\alpha</m> <m>(\alpha\lt 10)</m> and <m>m=1, 7, 3, 9</m> according as <m>p\equiv 1, 3, 7, 9 \pmod{10}</m>, respectively.
+</p>
+
+<p>
+A. Loir<!-- Original: footnote 44 --><fn xml:id="ch12-fn-44"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 27, 1898, II, 144<ndash/>6.</fn> gave tests for prime divisors <m>\lt 100</m> by uniting them by twos or threes so that the product <m>P</m> ends in 01, as <m>7\cdot 43=301</m>. To test <m>N</m>, multiply the number formed of the last two digits of <m>N</m> by the number preceding 01 in <m>P</m>, subtract the product from <m>N</m>, and proceed in the same manner with the difference. Then <m>P</m> is a factor if we finally get a difference which is zero. If a difference is a multiple of a prime factor <m>p</m> of <m>P</m>, then <m>N</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+Plakhowo<!-- Original: footnote 45 --><fn xml:id="ch12-fn-45"><pubtitle>Bull. des sc. math. et phys. élémentaires</pubtitle>, 4, 1898<ndash/>9, 241<ndash/>3.</fn> gave the test by Bougaief, but without using congruences.
+<!-- page 343 (PDF 361) -->
+To test <m>N=a_0+a_1B+\dots+a_nB^n</m> for the divisor <m>D</m> prime to <m>B</m>, determine <m>d</m> and <m>x</m> so that <m>Bd=Dx+1</m>. Multiply this equation by <m>a_0</m> and subtract from <m>N</m>. Thus
+<md>
+<mrow>N=BN'-Da_0x, \qquad N'=a_0d+(a_1+a_2B+\dots+a_nB^{n-1})B.</mrow>
+</md>
+Hence <m>N</m> is divisible by <m>D</m> if and only if <m>N'</m> is divisible by <m>D</m>. Now, <m>N'</m> is derived from <m>N</m> by supressing<!-- As printed: "supressing". --> the units digit <m>a_0</m> and adding to the result the product <m>a_0d</m>. Next operate with <m>N'</m> as we did with <m>N</m>.
+</p>
+
+<p>
+J. Malengreau<!-- Original: footnote 46 --><fn xml:id="ch12-fn-46"><pubtitle>Mathesis</pubtitle>, (3), 1, 1901, 197<ndash/>8.</fn> would test <m>N</m> for a factor <m>q</m> prime to 10 by seeking a multiple <m>11\dots 1</m> (to <m>m</m> digits) of <m>q</m>, then an exponent <m>t</m> such that the number of digits of <m>10^t\cdot N</m> is a multiple of <m>m</m>. From each set of <m>m</m> digits of <m>10^t\cdot N</m> subtract the nearest multiple of <m>1\dots 1</m> (to <m>m</m> digits). The sum of the residues is divisible by <m>q</m> if and only if <m>N</m> is divisible by <m>q</m>.
+</p>
+
+<p>
+G. Loria<!-- Original: footnote 47 --><fn xml:id="ch12-fn-47"><pubtitle>Rendiconti Accad. Lincei</pubtitle> (Math.), (5), 10, 1901, sem. 2, 150<ndash/>8. <pubtitle>Mathesis</pubtitle>, (3), 2, 1902, 33<ndash/>39.</fn> proved that <m>N=a_0+ga_1+\dots+g^ka_k</m> is divisible by <m>a</m> if and only if <m>a</m> divides the sum <m>a_0+\dots+a_k</m> of the digits of <m>N</m> written to a base <m>g</m> of the form <m>ka+1</m>; or if <m>a</m> divides <m>a_0-a_1+a_2-\dots</m> when the base <m>g</m> is of the form <m>ka-1</m>. Taking <m>g=10^m</m>, we have the test, in Gelin's <pubtitle>Arithmétique</pubtitle>, in terms of groups of <m>m</m> digits. We may select <m>m</m> to be <m>\frac{1}{2}\phi(a)</m> or a number such that <m>10^m\pm 1</m> has the factor <m>a</m>. In place of <m>a_0+a_1+\dots</m> when <m>g=10^m</m>, we may employ
+<md>
+<mrow>\rho a_0+\lambda a_1+10\lambda a_2+\dots+10^{m-2}\lambda a_{m-1}</mrow>
+<mrow>\qquad +\sum_{k=1}^{n-1}10^{km-1}\lambda(a_{km}+10a_{km+1}+\dots+10^{m-1}a_{km+m-1}),</mrow>
+</md>
+where <m>\lambda=1</m>, 2 or 5, and <m>\rho</m> is determined by <m>10\rho/\lambda\equiv 1 \pmod{a}</m>. Taking <m>a=7</m>, 13, 17, 19, 23, special tests for divisors are obtained.
+</p>
+
+<p>
+G. Loria<!-- Original: footnote 48 --><fn xml:id="ch12-fn-48"><pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, Bologna, 1, 1902. Cf. A. Bindoni, <em>ibid.</em>, 4, 1905, 87.</fn> proved that, if <m>a_0, a_1, \dots</m> are successive sets of <m>t</m> digits of <m>N</m>, counted from the right, and <m>\sigma=a_0\pm a_1+a_2\pm a_3+\dots,</m> then
+<md>
+<mrow>N-\sigma=a_1(10^t\mp 1)+a_2(10^{2t}-1)+a_3(10^{3t}\mp 1)+\dots,</mrow>
+</md>
+so that a factor of <m>10^t\mp 1</m> divides <m>N</m> if and only if it divides <m>\sigma</m>.
+</p>
+
+<p>
+A. Tagiuri<!-- Original: footnote 49 --><fn xml:id="ch12-fn-49"><pubtitle>Periodico di Mat.</pubtitle>, 18, 1903, 43<ndash/>45.</fn> extended the last result to any base <m>g</m>. We have
+<md>
+<mrow>N=a_0+ga_1+\dots=N_{0m}+g^mN_{1m}+g^{2m}N_{2m}+\dots</mrow>
+</md>
+if <m>N_{\rho m}=a_{\rho m}+a_{\rho m+1}g+\dots+a_{\rho m+m-1}g^{m-1}</m>. Hence, if <m>g^m\equiv\pm 1 \pmod{a}</m>,
+<md>
+<mrow>N\equiv N_{0m}\pm N_{1m}+N_{2m}\pm\dots \pmod{a}.</mrow>
+</md>
+</p>
+
+<p>
+L. Ripert<!-- Original: footnote 50 --><fn xml:id="ch12-fn-50"><pubtitle>L'enseignement math.</pubtitle>, 6, 1904, 40<ndash/>46.</fn> noted that <m>10D+u</m> is divisible by <m>10\delta+i</m> if <m>Di-\delta u</m> is divisible, and gave many tests for small divisors.
+</p>
+
+<p>
+G. Biase<!-- Original: footnote 51 --><fn xml:id="ch12-fn-51"><pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, Bologna, 4, 1905, 92<ndash/>6.</fn> derived tests that <m>10d+u</m> has the factor 7 or 19 from
+<md>
+<mrow>2(10d+u)\equiv 2u-d \pmod{7}, \qquad 2(10d+u)\equiv 2u+d \pmod{19}.</mrow>
+</md>
+</p>
+
+<p>
+O. Meissner<!-- Original: footnote 52 --><fn xml:id="ch12-fn-52"><pubtitle>Math. Naturw. Blätter</pubtitle>, 3, 1906, 97<ndash/>99.</fn> reported on certain tests cited above.
+</p>
+
+<!-- page 344 (PDF 362) -->
+<p>
+E. Nannei<!-- Original: footnote 53 --><fn xml:id="ch12-fn-53"><pubtitle>Il Pitagora</pubtitle>, Palermo, 13, 1906<ndash/>7, 54<ndash/>9.</fn> employed <m>r_1=a_1-a_0x</m>, <m>r_2=a_2-r_1x, \dots</m> <m>(x\lt 10)</m>. Then, if <m>r_n=0</m>, <m>N=10^na_n+\dots+10a_1+a_0</m> is divisible by <m>10x+1</m> and the quotient has the digits <m>r_{n-1}, r_{n-2}, \dots, r_1, a_0</m>. The cases <m>x=1</m>, 2 are discussed and several tests for 7 deduced. For <m>x=1/3</m>, we conclude that, if <m>r_n=0</m>, <m>N</m> is divisible by 13 and the digits of the quotient are <m>r_{n-1}/3, \dots, r_1/3, a_0/3</m>.
+</p>
+
+<p>
+A. Chiari<!-- Original: footnote 54 --><fn xml:id="ch12-fn-54"><em>Ibid.</em>, 14, 1907<ndash/>8, 35<ndash/>7.</fn> employed D'Alembert's<xref ref="ch12-fn-5" text="custom"><m>{}^{5}</m></xref> method for <m>10+b</m>, <m>b=3</m>, 7, 9.
+</p>
+
+<p>
+G. Bruzzone<!-- Original: footnote 55 --><fn xml:id="ch12-fn-55"><em>Ibid.</em>, 15, 1908<ndash/>9, 119<ndash/>123.</fn> noted that, to find the remainder <m>R</m> when <m>N</m> is divided by an integer <m>x</m> of <m>r</m> digits, we may choose <m>y</m> such that <m>x+y=10^r</m>, form the groups of <m>r</m> digits counting from the right of <m>N</m>, and multiply the successive groups (from the right) by <m>1, y, y^2, \dots</m> or by their residues modulo <m>x</m>; then <m>R</m> equals the remainder on dividing the sum of the products by <m>x</m>. If we choose <m>x-y=10^r</m>, we must change alternate signs before adding. For practical use, take <m>y=1</m>.
+</p>
+
+<p>
+Fr. Schuh<!-- Original: footnote 56 --><fn xml:id="ch12-fn-56"><pubtitle>Supplem. De Vriend der Wiskunde</pubtitle>, 24, 1912, 89<ndash/>103.</fn> gave three methods to determine the residue of large numbers for a given modulus.
+</p>
+
+<p>
+Stuyvaert<!-- Original: footnote 57 --><fn xml:id="ch12-fn-57"><pubtitle>Les Nombres Positifs</pubtitle>, Gand, 1912, 59<ndash/>62.</fn> let <m>a, b, \dots</m> be the successive sets of <m>n</m> digits of <m>N</m> to the base <m>B</m>, so that <m>N=a+bB^n+cB^{2n}+\dots</m>. Then <m>N</m> is divisible by a factor <m>D</m> of <m>B^n\mp R^n</m> if and only if <m>a\pm bR^n+cR^{2n}\pm\dots</m> is divisible by <m>D</m>. For <m>R=1</m>, <m>B=10</m>, <m>n=1, 2, \dots,</m> we obtain tests for divisors of 9, 99, 11, 101, etc. A divisor, prime to <m>B</m>, of <m>mB+1</m> divides <m>N=a+bB</m> if and only if it divides <m>b-ma</m>.
+</p>
+
+<!-- Original: unnumbered list heading, small capitals -->
+<paragraphs xml:id="ch12-paragraphs-further-papers">
+<title>Further Papers Giving Tests for a Given Divisor <m>d</m></title>
+<p>
+J. R. Young and Mason for <m>d=7</m>, 13 [Pascal<xref ref="ch12-fn-4" text="custom"><m>{}^{4}</m></xref>], <pubtitle>Ladies' Diary</pubtitle>, 1831, 34<ndash/>5, Quest. 1512.
+</p>
+<p>
+P. Gorini [Pascal<xref ref="ch12-fn-4" text="custom"><m>{}^{4}</m></xref>], <pubtitle>Annali di Fis., Chim. Mat.</pubtitle>, (ed., Majocchi), 1,1841, 237.<!-- As printed: no space in "1,1841". -->
+</p>
+<p>
+A. Pinaud for <m>d=7</m>, 13, <pubtitle>Mém. Acad. Sc. Toulouse</pubtitle>, 1, 1844, 341, 347.
+</p>
+<p>
+*Dietz and Vincenot, <pubtitle>Mém. Acad. Metz</pubtitle>, 33, 1851<ndash/>2, 37.
+</p>
+<p>
+Anonymous writer for <m>d=9</m>, 11, <pubtitle>Jour. für Math.</pubtitle>, 50, 1855, 187<ndash/>8.
+</p>
+<p>
+*H. Wronski, <pubtitle>Principes de la phil. des math.</pubtitle> Cf. de Montferrier, <pubtitle>Encyclopédie math.</pubtitle>, 2, 1856, p. 95.
+</p>
+<p>
+O. Terquem for <m>d\leqq 19</m>, 23, 37, 101, <pubtitle>Nouv. Ann. Math.</pubtitle>, 14, 1855, 118<ndash/>120.
+</p>
+<p>
+A. P. Reyer for <m>d=7</m>, <pubtitle>Archiv Math. Phys.</pubtitle>, 25, 1855, 176<ndash/>196.
+</p>
+<p>
+C. F. Lindman for <m>d=7</m>, 13, <em>ibid.</em>, 26, 1856, 467<ndash/>470.
+</p>
+<p>
+P. Buttel for <m>d=7</m>, 9, 11, 17, 19, <em>ibid.</em>, 241<ndash/>266.
+</p>
+<p>
+De Lapparent [Herter<xref ref="ch12-fn-14" text="custom"><m>{}^{14}</m></xref>], <pubtitle>Mém. soc. imp. sc. nat. Cherbourg</pubtitle>, 4, 1856, 235<ndash/>258.
+</p>
+<p>
+Karwowski [Pascal<xref ref="ch12-fn-4" text="custom"><m>{}^{4}</m></xref>], <pubtitle>Ueber die Theilbarkeit<ellipsis/></pubtitle>, II, Progr., Lissa, 1856.
+</p>
+<p>
+*D. van Langeraad, <pubtitle>Kenmerken van deelbarheid der geheele getallen</pubtitle>, Schoonhoven, 1857.
+</p>
+<p>
+Flohr, <pubtitle>Ueber Theilbarkeit und Reste der Zahlen</pubtitle>, Progr., Berlin, 1858.
+</p>
+<p>
+V. Bouniakowsky for <m>d=37</m>, 989, <pubtitle>Nouv. Ann. Math.</pubtitle>, 18, 1859, 168.
+</p>
+<p>
+Elefanti for <m>d=7\cdot 13</m>, <pubtitle>Proc. Roy. Soc. London</pubtitle>, 10, 1859<ndash/>60, 208.
+</p>
+<p>
+A. Niegemann for <m>d=10^m\cdot n+a</m>, <pubtitle>Archiv Math. Phys.</pubtitle>, 38, 1862, 384<ndash/>8.
+</p>
+<p>
+J. A. Grunert for <m>d=7</m>, 11, 13, <em>ibid.</em>, 42, 1864, 478<ndash/>482.
+</p>
+<p>
+V. A. Lebesgue, <pubtitle>Tables diverses pour la décomposition des nombres</pubtitle>, Paris, 1864, p. 13.
+</p>
+<!-- page 345 (PDF 363) -->
+<p>
+C. M. Ingleby for <m>d=9</m>, 11, <pubtitle>British Assoc. Report</pubtitle>, 35, 1865, 7 (trans.).
+</p>
+<p>
+M. Jenkins for any prime <m>d</m>, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 8, 1868, 69, 111.
+</p>
+<p>
+F. Unferdinger [Gergonne<xref ref="ch12-fn-11" text="custom"><m>{}^{11}</m></xref>], <pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 59, 1869, II, 465<ndash/>6.
+</p>
+<p>
+H. Anton for <m>d=9</m>, 11, 13, 101, <pubtitle>Archiv Math. Phys.</pubtitle>, 49, 1869, 241<ndash/>308.
+</p>
+<p>
+W. H. Walenn, <pubtitle>British Assoc. Report</pubtitle>, 40, 1870, 16<ndash/>17 (trans.); <pubtitle>Phil. Mag.</pubtitle>, (4), 36, 1868, 346<ndash/>8; (4), 46, 1873, 36<ndash/>41; (4), 49, 1875, 346<ndash/>351; (5), 2, 1876, 345; 4, 1877, 378; 9, 1880, 56, 121, 271.
+</p>
+<p>
+M. A. X. Stouff for <m>d\lt 100</m>, <pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 10, 1871, 104.
+</p>
+<p>
+J. Lubin, <em>ibid.</em>, (2), 12, 1874, 528<ndash/>30 (trivial).
+</p>
+<p>
+Szenic for <m>d=7</m>, 9, 37, <pubtitle>Von der Kongruenz der Z.</pubtitle>, Progr. Schrimm, 1873.
+</p>
+<p>
+E. Brooks for <m>d=7</m>, <pubtitle>Des Moines Analyst</pubtitle>, 2, 1875, 129.
+</p>
+<p>
+W. J. Greenfield and M. Collins for <m>d=47</m>, 73, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 22, 1875, 87.
+</p>
+<p>
+F. da Ponte Horta for <m>d=7</m>, 9, 11, 13, <pubtitle>Jornal de Sciencias Mat. Ast.</pubtitle>, 1, 1877, 57<ndash/>62.
+</p>
+<p>
+Mennesson for <m>d=7</m>, <pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 151; generalization by Cesàro, p. 156.<!-- "p. 156" is a page of the same volume, not of this book. -->
+</p>
+<p>
+C. Lange, for <m>d=7</m>, 13, 17, 19, <pubtitle>Ueber die Teilbarkeit der Zahlen</pubtitle>, Progr., Berlin, 1879.
+</p>
+<p>
+F. Jorcke for <m>d=7</m>, 9, 11, <pubtitle>Ueber Zahlenkongruenzen<ellipsis/></pubtitle>, Progr. Fraustadt, 1878.
+</p>
+<p>
+K. Broda for any base, <pubtitle>Archiv Math. Phys.</pubtitle>, 63, 1879, 413<ndash/>428.
+</p>
+<p>
+A. Badoureau for <m>d=19</m>, <pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 18, 1879, 35<ndash/>6.
+</p>
+<p>
+S. M. Drach for <m>d=7</m>, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 35, 1881, 71<ndash/>2.
+</p>
+<p>
+W. A. Pick for <m>d=7</m>, <em>ibid.</em>, 38, 1883, 64.
+</p>
+<p>
+A. Evans for <m>d=7</m>, <pubtitle>Des Moines Analyst</pubtitle>, 10, 1883, 134.
+</p>
+<p>
+K. Haas, <pubtitle>Theilbarkeitsregeln<ellipsis/></pubtitle>, Progr., Wien, 1883.
+</p>
+<p>
+G. Wertheim, <pubtitle>Elemente der Zahlentheorie</pubtitle>, 1887, 31<ndash/>33.
+</p>
+<p>
+B. Adam for <m>d\lt 100</m>, <pubtitle>Ueber die Teilbarkeit<ellipsis/></pubtitle>, Progr. Gym. Clausthal, 1889.
+</p>
+<p>
+A. Loir for <m>d\lt 138</m>, <pubtitle>Jour. de math. élém.</pubtitle>, 1889, 66, 107<ndash/>10, 121<ndash/>3.
+</p>
+<p>
+A. G. Fazio [Schlegel<xref ref="ch12-fn-26" text="custom"><m>{}^{26}</m></xref>], <pubtitle>Sui caratteri<ellipsis/></pubtitle>, Palermo, 1889.
+</p>
+<p>
+E. Gelin, <pubtitle>Mathesis</pubtitle>, (2), 2, 1892, 65, 93; (2), 12, 1902, 65<ndash/>74, 93<ndash/>99 (extract in <pubtitle>Mathesis</pubtitle>, (3), 10, 1910, Suppl. I); <pubtitle>Ann. Soc. Sc. Bruxelles</pubtitle>, 34, 1909<ndash/>10, 66; <pubtitle>Recueil de problèmes d'arith.</pubtitle>, 1896. Extracts by M. Nassò, <pubtitle>Revue de Math.</pubtitle> (ed., Peano), 7, 1900<ndash/>1, 42<ndash/>52.
+</p>
+<p>
+Speckmann, Dorsten, Haas, Dörr, <pubtitle>Zeitschrift Math. Phys.</pubtitle>, 37, 1892, 58, 63, 128, 192, 383.
+</p>
+<p>
+Lalbaletrier, <pubtitle>Jour. de Math.</pubtitle> (ed., de Longchamps), 1894, 54.
+</p>
+<p>
+H. T. Burgess [Pascal<xref ref="ch12-fn-4" text="custom"><m>{}^{4}</m></xref>], <pubtitle>Nature</pubtitle>, 57, 1897<ndash/>8, 8<ndash/>9, 30, 55.
+</p>
+<p>
+A. Conti [Pascal<xref ref="ch12-fn-4" text="custom"><m>{}^{4}</m></xref>], <pubtitle>Periodico di Mat.</pubtitle>, 13, 1898, 180<ndash/>6, 207-9.<!-- As printed: "207-9" with a short hyphen, where the other ranges have an en dash. -->
+</p>
+<p>
+F. Mariantoni, <em>ibid.</em>, 149<ndash/>151, 191<ndash/>2, 217<ndash/>8.
+</p>
+<p>
+T. Lange for <m>d\lt 30</m>, <pubtitle>Archiv. Math. Phys.</pubtitle>, (2), 16, 1898, 220<ndash/>3.
+</p>
+<p>
+W. J. Greenstreet, <pubtitle>Math. Gazette</pubtitle>, 1, 1900, 186<ndash/>7.
+</p>
+<p>
+Christie for <m>d=2^np, 5^np</m> (<m>p</m> prime), <pubtitle>Math. Quest. Educ. Times</pubtitle>, 73, 1900, 119.
+</p>
+<p>
+A. Cunningham and D. Biddle for <m>d=rp\pm 1</m>, <em>ibid.</em>, 75, 1901, 49<ndash/>50.
+</p>
+<p>
+M. Zuccagni for <m>d=7</m>, <pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 6, fasc. V.
+</p>
+<p>
+Calvitti for <m>d=7</m>, <em>ibid.</em>, 8, fasc. IV.
+</p>
+<p>
+S. Dickstein, <pubtitle>Wiad. Mat.</pubtitle>, Warsaw, 6, 1902, 253<ndash/>7 (Polish).
+</p>
+<p>
+B. Niewenglowski, <em>ibid.</em>, 252<ndash/>3.
+</p>
+<p>
+Pietzker for <m>d=7</m>, 11, 13, 27, 37, <pubtitle>Unterrichtsblätter Math. Naturwiss.</pubtitle>, 9, 1903, 85<ndash/>110.
+</p>
+<p>
+A. Church for <m>d=7</m>, 13, 17, <pubtitle>Amer. Math. Monthly</pubtitle>, 12, 1905, 102<ndash/>3.
+</p>
+<p>
+E. A. Cazes, <pubtitle>Assoc. franç.</pubtitle>, 36, 1907, 55<ndash/>63.
+</p>
+<p>
+A. Gérardin for <m>d=7</m>, 13, 17, 37, 43, <pubtitle>Sphinx-Oedipe</pubtitle>, 1907<ndash/>8, 2.
+</p>
+<p>
+M. Morale for <m>d=7</m>, <pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 11, 1908, 103.
+</p>
+<p>
+*T. Ghezzi, <em>ibid.</em>, 12, 1908<ndash/>9, 129<ndash/>130.
+</p>
+<p>
+Lenzi, <pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, 7, 1908.
+</p>
+<!-- page 346 (PDF 364) -->
+<p>
+R. Polpi, <em>ibid.</em>, 8, 1909, 281<ndash/>5.
+</p>
+<p>
+M. Morale for <m>d=7</m>, 13, <pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 13, 1909<ndash/>10, 38<ndash/>9.
+</p>
+<p>
+A. L. Csada, <em>ibid.</em>, 56<ndash/>8.
+</p>
+<p>
+*A. La Paglia, <em>ibid.</em>, 14, 1910<ndash/>11, 136<ndash/>7, extension of Morale to any <m>d</m>.
+</p>
+<p>
+A. V. Filippov, 8 methods for <m>d=9</m>, <pubtitle>Kagans Bote</pubtitle>, 1910, 88<ndash/>92, No. 520.
+</p>
+<p>
+P. Cattaneo for <m>d=11</m>, <pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, 9, 1910, 305<ndash/>6.
+</p>
+<p>
+*L. Miceli, <pubtitle>Condizioni di divisibilità di un numero <m>N</m> per un numero <m>a</m><ellipsis/></pubtitle>, Matera, 1911, 8 pp.
+</p>
+<p>
+R. Ayza for <m>d=a\cdot 10^n\pm 1</m>, <pubtitle>Revista sociedad mat. española</pubtitle>, Madrid, 1, 1911, 162<ndash/>6.
+</p>
+<p>
+*Paoletti, <pubtitle>Il Pitagora</pubtitle>, Palermo, 18, 1911<ndash/>12, 128<ndash/>132.
+</p>
+<p>
+*R. La Marca, <pubtitle>Criterî di congruenza e criterî di divisibilità</pubtitle>, Torre del Greco, 1912, 30 pp.
+</p>
+<p>
+K. W. Lichtenecker, <pubtitle>Zeitschr. für Realschulwesen</pubtitle>, 37, 1912, 338<ndash/>49.
+</p>
+<p>
+R. E. Cicero, <pubtitle>Sociedad Cientifica Antonio Alzate</pubtitle>, 32, 1912<ndash/>3, 317<ndash/>331.
+</p>
+<p>
+J. G. Galé for <m>d=7</m>, <pubtitle>Revista sociedad mat. española</pubtitle>, 3, 1913<ndash/>4, 46<ndash/>7.
+</p>
+<p>
+C. F. Iodi for <m>d=7</m>, 13, 17, 19, <pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 18, 1914, 20<ndash/>3.
+</p>
+<p>
+E. Kylla for <m>d=11</m>, <pubtitle>Unterrichtsblätter Math. Naturwiss.</pubtitle>, 20, 1914, 156.
+</p>
+<p>
+R. Krahl for <m>d=7</m>, <pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 45, 1914, 562.
+</p>
+<p>
+P. A. Fontebasso, <pubtitle>Il Boll. Matematica</pubtitle>, 13, 1914<ndash/>5.
+</p>
+<p>
+G. M. Persico, <pubtitle>Periodico di Mat.</pubtitle>, 32, 1917, 105<ndash/>124.
+</p>
+<p>
+Sammlung der Aufgaben in <pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 1898: for <m>d=7</m>, II, 337; IV, 404, 407; for <m>d=9</m>, 11, XXIV, 606; XXV, 587<ndash/>8; for <m>d=37</m>, etc., XXVI, 18, 25<ndash/>27.
+</p>
+<p>
+Criteria for divisibility in connection with tables were given by Barlow,<m>{}^{48}</m><!-- XREF: ch13, footnote 48 --> Tarry<m>{}^{86}</m><!-- XREF: ch13, footnote 86 --> and Lebon<m>{}^{87}</m><!-- XREF: ch13, footnote 87 --> of <xref ref="ch13" text="custom">Ch. XIII</xref>, and Harmuth<m>{}^{31}</m><!-- XREF: ch14, footnote 31 --> of <xref ref="ch14" text="custom">Ch. XIV</xref>.
+</p>
+</paragraphs>
+
+<!-- Original: unnumbered list heading, small capitals -->
+<paragraphs xml:id="ch12-paragraphs-not-available">
+<title>Papers on Divisibility not Available for report</title>
+<p>
+Joubin, <pubtitle>Jour. Acad. Soc. Sc. France et de l'Etranger</pubtitle>, Paris, 2, 1834, 230.
+</p>
+<p>
+J. Lenthéric, <pubtitle>Théorie de la divisibilité des nombres</pubtitle>, Paris, 1838.
+</p>
+<p>
+R. Volterrani, <pubtitle>Saggio sulla divisione ragionata dei n. interi</pubtitle>, Pisa, 1871.
+</p>
+<p>
+F. Tirelli, <pubtitle>Teoria della divisibilità de' numeri</pubtitle>, Napoli, 1875.
+</p>
+<p>
+E. Tiberi, <pubtitle>Teoria generale sulle condizioni di divisibilità<ellipsis/></pubtitle>, Arezzo, 1890.
+</p>
+<p>
+J. Kroupa, <pubtitle>Casopis</pubtitle>, Prag, 43, 1914, 117<ndash/>120.
+</p>
+<p>
+G. Schröder, <pubtitle>Unterrichtsblätter für Math. Naturwiss.</pubtitle>, 21, 1915, 152<ndash/>5.
+</p>
+</paragraphs>
+
 </chapter>

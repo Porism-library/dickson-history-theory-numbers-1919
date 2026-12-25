@@ -1,8 +1,435 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XI. Miscellaneous theorems on divisibility, greatest common divisor, least common multiple -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript (as in ch1 and ch10). -->
+<!-- Displays numbered (1), (2) in print have number="yes" and an Original comment; -->
+<!-- references to them are xrefs with the printed label. -->
+<!-- The two unnumbered small-capital headings of the chapter are sections; PreTeXt numbers them. -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Miscellaneous theorems on divisibility, greatest common divisor, least common multiple</title>
-    <p>
-        Not yet transcribed (printed pages 327-336).
-    </p>
+
+<!-- page 327 (PDF 345) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch11-section-divisibility">
+<title>Theorems on Divisibility</title>
+
+<p>
+An anonymous author<!-- Original: footnote 1 --><fn xml:id="ch11-fn-1"><pubtitle>Jour. für Math.</pubtitle>, 6, 1830, 100<ndash/>4.</fn> noted that for <m>n</m> a prime the sum of <m>1, 2, \dots, n-1</m> taken by twos (as <m>1+2</m>, <m>1+3, \dots</m>), by fours, by sixes, etc., when divided by <m>n</m> give equally often the residues <m>1, 2, \dots, n-1</m>, and once oftener the residue 0. The sum by threes, fives, <m>\dots</m>, give equally often the residues <m>1, \dots, n-1</m> and once fewer the residue 0.
+</p>
+
+<p>
+J. Dienger<!-- Original: footnote 2 --><fn xml:id="ch11-fn-2"><pubtitle>Archiv Math. Phys.</pubtitle>, 12, 1849, 425<ndash/>9.</fn> noted that if <m>m^{2r+1}\pm 1</m> and <m>(m^{4r+2}-1)/(m^2-1)</m> are divisible by the prime <m>p</m>, then the sum of any <m>2r+1</m> consecutive terms of the set <m>1, m^{2^n}, m^{2\cdot 2^n}, m^{3\cdot 2^n}, \dots</m> is divisible by <m>p</m>. The case <m>m=2</m>, <m>r=1</m>, <m>p=3</m> or 7 was noted by Stifel (<pubtitle>Arith. Integra</pubtitle>).
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 3 --><fn xml:id="ch11-fn-3"><pubtitle>Abh. Ak. Wiss. Berlin</pubtitle>, 1849, 75<ndash/>6; <pubtitle>Werke</pubtitle>, 2, 57<ndash/>58. Cf. Sylvester, <pubtitle>Amer. Jour. Math.</pubtitle>, 5, 1882, 298<ndash/>303; <pubtitle>Coll. Math. Papers</pubtitle>, IV, 49<ndash/>54.</fn> proved that when <m>n</m> is divided by <m>1, 2, \dots, n</m> in turn the number of cases in which the remainder is less than half the divisor bears to <m>n</m> a ratio which, as <m>n</m> increases, has the limit <m>2-\log 4=0.6137\dots</m>; the sum of the quotients of the <m>n</m> remainders by the corresponding divisors bears to <m>n</m> a ratio with the limit <m>0.423\dots</m>.
+</p>
+
+<p>
+Dirichlet<!-- Original: footnote 4 --><fn xml:id="ch11-fn-4"><pubtitle>Jour. für. Math.</pubtitle>, 47, 1854, 151<ndash/>4.<!-- As printed: "für." with a period. --> <pubtitle>Berlin Berichte</pubtitle>, 1851, 20<ndash/>25; <pubtitle>Werke</pubtitle>, 2, 97<ndash/>104; French transl. by O. Terquem, <pubtitle>Nouv. Ann. Math.</pubtitle>, 13, 1854, 396.</fn> generalized his preceding result. The number <m>h</m> of those divisors <m>1, 2, \dots, p</m> <m>(p\leqq n)</m>, which yield a remainder whose ratio to the divisor is less than a given proper fraction <m>\alpha</m>, is
+<md>
+<mrow>h=\sum_{s=1}^{p}\left\{\left[\frac{n}{s}\right]-\left[\frac{n}{s}-\alpha\right]\right\}.</mrow>
+</md>
+Assuming that <m>p^2/n</m> increases indefinitely with <m>n</m>, the limit of <m>h/p</m> is <m>\alpha</m> if <m>n/p</m> increases indefinitely with <m>n</m>, but if <m>n/p</m> remains finite is
+<md>
+<mrow>\frac{n}{p}\int_0^1\frac{1-\phi^{\alpha}}{1-\phi}d\phi-\frac{n}{p}\sum_{s=1}^{q}\left(\frac{1}{s}-\frac{1}{s+\alpha}\right)+\left\{1-\frac{n}{p(p+\alpha)}\right\}\left\{q-\left[\frac{n}{p}-\alpha\right]\right\}, \quad q=\left[\frac{n}{p}\right].</mrow>
+</md>
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 5 --><fn xml:id="ch11-fn-5"><pubtitle>Quar. Journ. Math.</pubtitle>, 1, 1857, 185. <pubtitle>Lady's and Gentleman's Diary</pubtitle>, London, 1857, 60<ndash/>1.</fn> noted that <m>2^{m+1}</m> is a factor of the integral part of <m>k^{2m+1}</m> and of the integer just exceeding <m>k^{2m}</m>, where <m>k=1+\sqrt{3}</m>.
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 6 --><fn xml:id="ch11-fn-6"><pubtitle>Comptes Rendus Paris</pubtitle>, 74, 1872, 449<ndash/>450. <pubtitle>Bull. Sc. Math. Astr.</pubtitle>, 10, I, 1876, 24. <pubtitle>Math. Sbornik</pubtitle> (Math. Soc. Moscow), 6, 1872<ndash/>3, I, 317<ndash/>9, 323<ndash/>331.</fn> called a number primitive if divisible by no square <m>\gt 1</m>, secondary if divisible by no cube. The number of primitive numbers <m>\leqq n</m> is
+<md>
+<mrow>H_1(n)=\sum_1^{t_1}q(u)+\sum_1^{t_2}q(u)+\dots, \qquad t_i=[\sqrt{n/i}],</mrow>
+</md>
+where <m>q(u)</m> is zero if <m>u</m> is not primitive, but is <m>+1</m> or <m>-1</m> for a primitive <m>u</m>, according as <m>u</m> is a product of an even or odd number of prime factors.
+<!-- page 328 (PDF 346) -->
+To obtain the number <m>H_2(n)</m> of secondary numbers <m>\leqq n</m>, replace square roots by cube roots in the <m>t_i</m>. We have
+<md>
+<mrow>H_1(n)+H_1\left(\left[\frac{n}{2^2}\right]\right)+H_1\left(\left[\frac{n}{3^2}\right]\right)+\dots=n, \qquad H_2(n)+H_2\left(\left[\frac{n}{2^3}\right]\right)+\dots=n,</mrow>
+</md>
+and similarly for <m>H_{\lambda-1}(n)</m> given by <xref ref="ch11-eq-2" text="custom">(2)</xref> below.
+</p>
+
+<p>
+J. Grolous<!-- Original: footnote 7 --><fn xml:id="ch11-fn-7"><pubtitle>Bull. Sc. Soc. Philomatique de Paris</pubtitle>, 1872, 119<ndash/>128.</fn> considered the probability <m>R_k</m> that a number be divisible by at least one of the integers <m>Q_1, \dots, Q_k</m>, relatively prime by twos, and showed that
+<md>
+<mrow>R_n=\frac{1}{Q_1}+\frac{1}{Q_2}(1-R_1)+\dots+\frac{1}{Q_n}(1-R_{n-1}).</mrow>
+</md>
+</p>
+
+<p>
+Chr. Zeller<!-- Original: footnote 7a --><fn xml:id="ch11-fn-7a"><pubtitle>Nachrichten Gesell. Wiss. Göttingen</pubtitle>, 1879, 265<ndash/>8.</fn> modified Dirichlet's<xref ref="ch11-fn-4" text="custom"><m>{}^{4}</m></xref> expression for <m>h</m>. The sums
+<md>
+<mrow>\sum_{s=1}^{p}\left[\frac{n}{s}-\alpha\right], \qquad \sum_{s=1}^{p-1}\left[\frac{n}{s+\alpha}\right]</mrow>
+</md>
+are equal. The sum of the terms of the second with <m>s\gt\mu=[\sqrt{p}]</m> equals the excess of the sum of the first <m>\mu</m> terms of the first over <m>\mu^2</m> or <m>\mu^2-1</m>, the latter in the case of numbers between <m>\mu^2</m> and <m>\mu^2+\mu</m>. Hence we may abbreviate the computation of <m>h</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 8 --><fn xml:id="ch11-fn-8"><pubtitle>Mém. Soc. R. Sc. de Liège</pubtitle>, (2), 10, 1883, No. 6, 175<ndash/>191, 219<ndash/>220 (corrections, p. 343).</fn> obtained Dirichlet's<xref ref="ch11-fn-3" text="custom"><m>{}^{3,}</m></xref><xref ref="ch11-fn-4" text="custom"><m>{}^{4}</m></xref> results and similar ones. The mean (p. 174) of the number of decompositions of <m>N</m> into two factors having <m>p</m> as their g. c. d. is <m>6(\log N)/(p^2\pi^2)</m>. The mean (p. 230) of the number of divisors common to two positive integers <m>n</m>, <m>n'</m> is <m>\pi^2/6</m>, that of the sum of their common divisors is
+<md>
+<mrow>\tfrac{1}{2}\log_e nn'+2C-\frac{\pi^2}{12}+\tfrac{1}{2},</mrow>
+</md>
+where <m>C=0.57721\dots</m>. The sum of the inverses of the <m>n</m>th powers of two positive integers is in mean <m>\zeta(n+2)</m> where <m>\zeta</m> is defined by <xref ref="ch10-eq-12" text="custom">(12)</xref> of <xref ref="ch10" text="custom">Ch. X</xref>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 9 --><fn xml:id="ch11-fn-9"><pubtitle>Annali di mat.</pubtitle>, (2), 13, 1885, 235<ndash/>351, <q>Excursions arith. à l'infini.</q></fn> proved the preceding results on mean values; showed that the number of couples of integers whose l. c. m. is <m>n</m> is the number of divisors of <m>n^2</m>, if <m>(a, b)</m> and <m>(b, a)</m> are both counted when <m>a\neq b</m>; found the mean of the l. c. m. of two numbers; found the probability that in a random division the quotient is odd, and the mean of the first or last digit of the quotient; the probability that the g.c.d. of several numbers shall have specified properties.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 9a --><fn xml:id="ch11-fn-9a"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 4, 1885, 421.</fn> noted that the probability that an integer has no divisor <m>\gt 1</m> which is an exact <m>r</m>th power is <m>1/\zeta(r)</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 10 --><fn xml:id="ch11-fn-10"><pubtitle>Denkschr. Akad. Wien</pubtitle> (Math.), 49, I, 1885, 47<ndash/>8. <pubtitle>Sitzungsber. Akad. Wien</pubtitle>, 112, II a, 1903, 562; 115, II a, 1906, 589. Cf. A. Berger, <pubtitle>Nova Acta Soc. Upsal.</pubtitle>, (3), 14, 1891, Mém. 2, p. 110; E. Landau, <pubtitle>Bull. Soc. Math. France</pubtitle>, 33, 1905, 241. See Gegenbauer,<xref ref="ch10-fn-72" text="custom"><m>{}^{72,}</m></xref><xref ref="ch10-fn-79" text="custom"><m>{}^{79}</m></xref> <xref ref="ch10" text="custom">Ch. X</xref>.</fn> proved that the number of integers <m>\leqq x</m> and divisible by no square is asymptotic to <m>6x/\pi^2</m>, with an error of order inferior to <m>\sqrt{x}</m>. He proved the final formulas of Bougaief.<xref ref="ch11-fn-6" text="custom"><m>{}^{6}</m></xref>
+</p>
+
+<!-- page 329 (PDF 347) -->
+<p>
+Gegenbauer<!-- Original: footnote 10a --><fn xml:id="ch11-fn-10a"><pubtitle>Denkschr. Akad. Wien</pubtitle> (Math.), 49, II, 1885, 108.</fn> proved that the arithmetical mean of the greatest integers contained in <m>k</m> times the remainders on the division of <m>n</m> by <m>1, 2, \dots, n</m> approaches
+<md>
+<mrow>k\log k+k-1-k\sum_{x=1}^{k-1}1/x</mrow>
+</md>
+as <m>n</m> increases. The case <m>k=2</m> is due to Dirichlet.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 11 --><fn xml:id="ch11-fn-11"><pubtitle>Sitzungsber. Akad. Wiss. Wien</pubtitle> (Math.), 94, 1886, II, 714.</fn> gave formulas involving the greatest divisor <m>t_{\alpha}(n)</m>, not divisible by <m>\alpha</m>, of the integer <m>n</m>. In particular, he gave the mean value of the greatest divisor not divisible by an <m>\alpha</m>th power.
+</p>
+
+<p>
+L. Gegenbauer,<!-- Original: footnote 12 --><fn xml:id="ch11-fn-12"><em>Ibid.</em>, 97, 1888, IIa, 420<ndash/>6.</fn> employing Merten's function <m>\mu</m> (<xref ref="ch19" text="custom">Ch. XIX</xref>) and <m>R(\alpha)=\alpha-[\alpha]</m>,<!-- The brackets round the last alpha print with very short arms and look almost like bars; read as the integral-part brackets [ ], which make R(alpha) the fractional part. --> gave the three general formulas
+<md>
+<mrow>\sum_{x_1}\sum_{y=1}^{r+n}\mu\left(\frac{x_1}{y}\right)f(y)=\sum_{k=1}^{r+n}f(k)-\sum_{k=1}^{r}f(k)-\sum_{k=1}^{n}f(k),</mrow>
+<mrow>\sum_{x_2}\sum_{y=1}^{rn}\mu\left(\frac{x_2}{y}\right)f(y)=\sum_{k=(r-1)n+1}^{rn}f(k)-\sum_{k=1}^{n}f(k),</mrow>
+<mrow>\sum_{x, y=1}^{rn}\mu\left(\frac{x}{y}\right)f(y)\left\{\frac{1}{n}R\left(\frac{n}{x}\right)-\frac{1}{r}R\left(\frac{r}{x}\right)\right\}=\frac{1}{r}\sum_{k=1}^{r}f(k)-\frac{1}{n}\sum_{k=1}^{n}f(k),</mrow>
+</md>
+where <m>x_2</m> ranges over the divisors <m>\gt n</m> of <m>(r-1)n+1</m>, <m>(r-1)n+2, \dots, rn</m>, while <m>x_1</m> ranges over all positive integers for which
+<md>
+<mrow>\frac{\alpha+\beta-1}{r+n}\leqq\frac{R(g/x_1)}{g}\lt\frac{\alpha}{r}, \frac{\beta}{n} \qquad \left(\alpha=1, \dots, \frac{r}{g};\ \beta=1, \dots, \frac{n}{g}\right),</mrow>
+</md>
+where <m>g</m> is the g. c. d. of <m>r</m>, <m>n</m>. Take <m>f(x)=1</m> or 0 according as <m>x</m> is an <m>s</m>th power or not. Then the functions
+<!-- Original: (1) -->
+<md xml:id="ch11-eq-1" number="yes">\sum_{k=1}^{m}f(k), \qquad \sum_{y=1}^{x}\mu\left(\frac{x}{y}\right)f(y)</md>
+become <m>[\sqrt[s]{m}]</m> and <m>\lambda_s(x)</m>, with the value 0 if the exponent of any prime factor of <m>x</m> is <m>\not\equiv 0, 1 \pmod{s}</m>, otherwise the value <m>(-1)^{\sigma}</m>, where <m>\sigma</m> is the number of primes occurring in <m>x</m> to the power <m>ks+1</m>. Thus
+<md>
+<mrow>\sum_{x_1}\lambda_s(x_1)=\left[\sqrt[s]{r+n}\right]-\left[\sqrt[s]{r}\right]-\left[\sqrt[s]{n}\right],</mrow>
+<mrow>\sum_{x_2}\lambda_s(x_2)=\left[\sqrt[s]{rn}\right]-\left[\sqrt[s]{(r-1)n}\right]-\left[\sqrt[s]{n}\right].</mrow>
+</md>
+If <m>f(x)=0</m> or 1 according as <m>x</m> is divisible by an <m>s</m>th power or not, the functions <xref ref="ch11-eq-1" text="custom">(1)</xref> become <m>Q_s(m)</m> and <m>\mu(\sqrt[s]{x})</m>, the former being the number of integers <m>\leqq m</m> divisible by no <m>s</m>th power. If <m>f(x)=1</m> or 0 according as <m>x</m> is prime or not, the functions <xref ref="ch11-eq-1" text="custom">(1)</xref> become the number of primes <m>\leqq m</m> and a simple function <m>\alpha(x)</m>; then the third formula shows that the mean density of the primes <m>\leqq r</m> is
+<md>
+<mrow>\sum_{y=1}^{r}\alpha(y)\left\{R\left(\frac{1}{y}\right)-\frac{1}{r}R\left(\frac{r}{y}\right)\right\}.</mrow>
+</md>
+<!-- page 330 (PDF 348) -->
+If <m>f(x)=\log x</m>, the second function <xref ref="ch11-eq-1" text="custom">(1)</xref> becomes <m>\nu(x)</m>, having the value<!-- Original: footnote * --><fn xml:id="ch11-fn-star-nu">Cf. Bougaief<m>{}^{16}</m><!-- XREF: ch19, footnote 16 --> of <xref ref="ch19" text="custom">Ch. XIX</xref>.</fn> <m>\log p</m> when <m>x</m> is a power of the prime <m>p</m>, otherwise the value 0. Besides the resulting formulas, others are found by taking <m>f(x)=\nu(x)</m>, Jacobi's symbol <m>(\Delta/x)</m> in the theory of quadratic residues, and finally the number of representations of <m>x</m> by the system of quadratic forms of discriminant <m>\Delta</m>.
+</p>
+
+<p>
+L. Saint-Loup<!-- Original: footnote 13 --><fn xml:id="ch11-fn-13"><pubtitle>Comptes Rendus Paris</pubtitle>, 107, 1888, 24; <pubtitle>École Norm. Sup.</pubtitle>, 7, 1890, 89.</fn> represented graphically the divisors of a number. Write the first 300 odd numbers in a horizontal line; the 300 following numbers are represented by points above the first, etc. Take any prime as 17 and mark all its multiples; we get a rectilinear distribution of these multiples, which are at the points of intersection of two sets of parallel lines.
+</p>
+
+<p>
+J. Hacks<!-- Original: footnote 14 --><fn xml:id="ch11-fn-14"><pubtitle>Acta Math.</pubtitle>, 14, 1890<ndash/>1, 329<ndash/>336.</fn> proved that the number of integers <m>\leqq m</m> which are divisible by an <m>n</m>th power<m>\gt 1</m> is
+<md>
+<mrow>p_n(m)=\Sigma\left[\frac{m}{k_1{}^n}\right]-\Sigma\left[\frac{m}{k_1{}^nk_2{}^n}\right]+\Sigma\left[\frac{m}{k_1{}^nk_2{}^nk_3{}^n}\right]-\dots,</mrow>
+</md>
+where the <m>k</m>'s range over the primes <m>\gt 1</m> [Bougaief<xref ref="ch11-fn-6" text="custom"><m>{}^{6}</m></xref>]. Then <m>\psi_2(m)=m-p_2(m)</m> is the number of integers <m>\leqq m</m> not divisible by a square <m>\gt 1</m>, and
+<md>
+<mrow>\psi_2(m)+\psi_2\left(\frac{m}{4}\right)+\psi_2\left(\frac{m}{9}\right)+\dots+\psi_2\left(\frac{m}{[\sqrt{m}]^2}\right)=m.</mrow>
+</md>
+A like formula holds for <m>\psi_3=m-p_3(m)</m>, using quotients of <m>m</m> by cubes.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 14a --><fn xml:id="ch11-fn-14a"><pubtitle>Sitzungsber. Ak. Wien</pubtitle> (Math.), 100, IIa, 1891, 1018<ndash/>1053.</fn> found the mean of the sum of the reciprocals of the <m>k</m>th powers of those divisors of a term of an unlimited arithmetical progression which are <m>r</m>th powers; also the probability that a term be divisible by no <m>r</m>th power; and many such results.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 15 --><fn xml:id="ch11-fn-15"><em>Ibid.</em>, 100, 1891, IIa, 1054. <pubtitle>Denkschr. Akad. Wien</pubtitle> (Math.), 49 I, II, 1885; 50 I, 1885. Cf. Gegenbauer<xref ref="ch10-fn-79" text="custom"><m>{}^{79}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>.</fn> noted that the number of integers <m>1, \dots, n</m> not divisible by a <m>\lambda</m>th power is
+<!-- Original: (2) -->
+<md xml:id="ch11-eq-2" number="yes">Q_{\lambda}(n)=\sum_{x=1}^{[n^{1/\lambda}]}\left[\frac{n}{x^{\lambda}}\right]\mu(x).</md>
+</p>
+
+<p>
+Ch. de la Vallée Poussin<!-- Original: footnote 16 --><fn xml:id="ch11-fn-16"><pubtitle>Annales de la soc. sc. Bruxelles</pubtitle>, 22, 1898, 84<ndash/>90.</fn> proved that, if <m>x</m> is divided by each positive number <m>ky+b\leqq x</m>, the mean of the fractional parts of the quotients has for <m>x=\infty</m> the limit <m>1-C</m>; if <m>x</m> is divided by the primes <m>\leqq x</m>, the mean of the fractional parts of the quotients has for <m>x=\infty</m> the limit <m>1-C</m>. Here <m>C</m> is Euler's constant.<xref ref="ch11-fn-8" text="custom"><m>{}^{8}</m></xref>
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 17 --><fn xml:id="ch11-fn-17"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle> (Math.), 110, 1901, II a, 148<ndash/>161.</fn> proved, concerning Dirichlet's<xref ref="ch11-fn-3" text="custom"><m>{}^{3}</m></xref> quotients <m>Q</m> of the remainders (found on dividing <m>n</m> by <m>1, 2, \dots, n</m> in turn) by the corresponding divisors, that the number of <m>Q</m>'s between 0 and <m>1/3</m> exceeds the number of <m>Q</m>'s between <m>2/3</m> and 1 by approximately <m>0.179n</m>, and similar theorems.
+<!-- page 331 (PDF 349) -->
+He investigated the related problem of Dirichlet.<xref ref="ch11-fn-4" text="custom"><m>{}^{4}</m></xref> Finally, he used as divisors all the <m>s</m>th powers <m>\leqq n</m> and found the ratio of the number of remainders less than half of the corresponding divisors to the number of the others.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 17a --><fn xml:id="ch11-fn-17a"><pubtitle>Amer. Math. Monthly</pubtitle>, 10, 1903, 272; 11, 1904, 38<ndash/>9.</fn> and H. S. Vandiver proved that <m>2^n\gt 2(n+1)(n'+1)\dots</m>, if <m>1, n, n', \dots</m> are the divisors of an odd number <m>n\gt 3</m>.
+</p>
+
+<p>
+R. Birkeland<!-- Original: footnote 18 --><fn xml:id="ch11-fn-18"><pubtitle>Archiv Math. og Natur.</pubtitle>, Kristiania, 26, 1904, No. 10.</fn> considered the sum <m>s_q</m> of the <m>q</m>th powers of the roots <m>a_1, \dots, a_m</m> of <m>z^m+A_1z^{m-1}+\dots+A_m=0</m>. If <m>s_1, \dots, s_m</m> are divisible by the power <m>\alpha^p</m> of a prime <m>\alpha</m>, then <m>A_q</m> is divisible by <m>\alpha^p</m> unless <m>q</m> is divisible by <m>\alpha</m>. If <m>q</m> is divisible by <m>\alpha</m>, and <m>\alpha^{p_1}</m> is the highest power of <m>\alpha</m> dividing <m>q</m>, then <m>A_q</m> is divisible by <m>\alpha^{p-p_1}</m>. Then <m>(n+\alpha a_1)\dots(n+\alpha a_m)-n^m</m> is divisible by <m>\alpha^p</m>. In particular, the product of <m>m</m> consecutive odd integers is of the form <m>1+2^pt</m> if <m>m</m> is divisible by <m>2^p</m>.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 19 --><fn xml:id="ch11-fn-19"><pubtitle>Bull. Acad. Roy. Belgique</pubtitle>, 1911, 443<ndash/>472.</fn> reproduced Poussin's<xref ref="ch11-fn-16" text="custom"><m>{}^{16}</m></xref> proof of the final theorem and added a simplification. He then proved a theorem which includes as special cases the two of Poussin and the final one by Dirichlet<xref ref="ch11-fn-3" text="custom"><m>{}^{3}</m></xref>. Given an infinite class of positive numbers <m>q</m> without a finite limit point and such that the number of <m>q</m>'s <m>\leqq x</m> is asymptotic to <m>x/w(x)</m>, where <m>w(x)</m> is a non-decreasing positive function having
+<md>
+<mrow>\lim_{x=\infty}\frac{w(2x)}{w(x)}=1;</mrow>
+</md>
+then if <m>x</m> is divided by all the <m>q</m>'s <m>\leqq x</m>, the mean of the fractional parts of the quotients has for <m>x=\infty</m> the limit <m>1-C</m>.
+</p>
+
+<p>
+St. Guzel<!-- Original: footnote 20 --><fn xml:id="ch11-fn-20"><pubtitle>Wiadomosci mat.</pubtitle>, Warsaw, 14, 1910, 171<ndash/>180.</fn> wrote <m>\delta(n)</m> for the greatest odd divisor of <m>n</m> and proved in an elementary way the asymptotic formulas
+<md>
+<mrow>\sum_{n=1}^{[x]}\delta(n)=\frac{x^2}{3}+O(x), \qquad \sum_{n=1}^{[x]}\frac{\delta(n)}{n}=\tfrac{2}{3}x+O(1),</mrow>
+</md>
+for <m>O</m> as in Pfeiffer<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref>, <xref ref="ch10" text="custom">Ch. X</xref>.
+</p>
+
+<p>
+A. Axer<!-- Original: footnote 21 --><fn xml:id="ch11-fn-21"><pubtitle>Prace mat. fiz.</pubtitle>, 22, 1911, 73<ndash/>99 (Polish), 99<ndash/>102 (German). Review in <pubtitle>Bull. des sc. math.</pubtitle>, (2), 38, II, 1914, 11<ndash/>13.</fn> considered the <m>\chi^{\lambda, \nu}(n)</m> decompositions of <m>n</m> into such a pair of factors that always the first factor is not divisible by a <m>\lambda</m>th power and the second factor not by a <m>\nu</m>th power, <m>\lambda\geqq 2</m>, <m>\nu\geqq 2</m>. Then <m>\Sigma_{n=1}^{n=x}\chi^{\lambda, \nu}(n)</m> is given asymptotically by a complicated formula involving the zeta function.
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 22 --><fn xml:id="ch11-fn-22"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 121, IIa, 1912, 2419<ndash/>52.</fn> wrote <m>R_{\lambda, n}</m> for the algebraic sum of the partial remainders <m>t-[t]</m> in <xref ref="ch11-eq-2" text="custom">(2)</xref>, with <m>n</m> replaced by <m>z</m>, and obtained
+<md>
+<mrow>Q_{\lambda}(z)=zP_{\lambda, n}+R_{\lambda, n}, \qquad P_{\lambda, n}=\prod_{\nu=2}^{n}\left(1-\frac{1}{p_{\nu}{}^{\lambda}}\right),</mrow>
+</md>
+where <m>p_n</m> is the <m>n</m>th prime and <m>p_n{}^{\lambda}\leqq z\lt p_{n+1}^{\lambda}</m>. He gave relations between the values of <m>Q_{\lambda}(z)</m> for various <m>z</m>'s and treated sums of such values, and tabulated the values of <m>Q_2(z)</m> and <m>R_{2, n}</m> for <m>z\leqq 288</m>. He<!-- Original: footnote 22a --><fn xml:id="ch11-fn-22a"><em>Ibid.</em>, 122, IIa, 1913, 669<ndash/>700. See Rogel<m>{}^{243}</m><!-- XREF: ch18, footnote 243 --> of <xref ref="ch18" text="custom">Ch. XVIII</xref>.</fn> gave many relations
+<!-- page 332 (PDF 350) -->
+between the <m>Q_r(z)</m>,<!-- The subscript is read as Latin r by its shape at 600 dpi (Q_lambda is used just above). --> relations involving the number <m>A(z)</m> of primes <m>\leqq z</m>, and relations involving both <m>Q</m>'s and <m>A</m>'s.
+</p>
+
+<p>
+A. Rothe<!-- Original: footnote 23 --><fn xml:id="ch11-fn-23"><pubtitle>Zeitschrift Math.-Naturw. Unterricht</pubtitle>, 44, 1913, 317<ndash/>320.</fn> called <m>b</m> a maximal divisor of <m>a</m> if no larger divisor of <m>a</m> contains <m>b</m> as a factor. Then <m>a/b</m> is called the index of <m>b</m> with respect to <m>a</m>. If also <m>c</m> is a maximal divisor of <m>b</m>, etc., <m>a, b, c, \dots, 1</m> are said to form a series of composition of <m>a</m>. In all series of composition of <m>a</m>, the sets of indices are the same apart from order [a corollary of Jordan's theorem on finite groups applied to the case of a cyclic group of order <m>a</m>].
+</p>
+
+<p>
+*Weitbrecht<!-- Original: footnote 24 --><fn xml:id="ch11-fn-24"><pubtitle>Vom Zablenkunststück zur Zahlentheorie</pubtitle>,<!-- Misprint kept as printed: "Zablenkunststück" for "Zahlenkunststück" (the page prints a closed b, unlike the h of "Zahlentheorie"). --> <pubtitle>Korrespondenz-Blatt d. Schulen Württembergs</pubtitle>, Stuttgart, 20, 1913, 200<ndash/>6.</fn> noted tricks on the divisibility of numbers.
+</p>
+
+<p>
+*E. Moschietti<!-- Original: footnote 25 --><fn xml:id="ch11-fn-25"><pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 17, 1914, 115<ndash/>6.</fn> discussed the product of the divisors of a number.
+</p>
+
+<p>
+Each<!-- Original: footnote 26 --><fn xml:id="ch11-fn-26"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 36, 1881, 48.</fn> of the consecutive numbers 242, 243, 244, 245 has a square factor <m>\gt 1</m>; likewise for the sets of three consecutive numbers beginning with 48 or 98 or 124.
+</p>
+
+<p>
+C. Avery and N. Verson<!-- Original: footnote 27 --><fn xml:id="ch11-fn-27"><pubtitle>Math. Miscellany</pubtitle>, Flushing, N. Y., 1, 1836, 370<ndash/>1.</fn> noted that the consecutive numbers 1375, 1376, 1377 are divisible by <m>5^3</m>, <m>2^3</m>, <m>3^3</m>, respectively.
+</p>
+
+<p>
+J. G. van der Corput<!-- Original: footnote 28 --><fn xml:id="ch11-fn-28"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, (2), 12, 1918, 213<ndash/>27.</fn> evaluated the sum of the <m>n</m>th powers of all integers, not divisible by a square <m>\gt 1</m>, which are <m>\leqq x</m> and are formed of <m>r</m> prime factors of <m>m</m>.
+</p>
+<!-- Footnotes 29 to 32 are not printed: footnote 28 is followed by footnote 33 on this page. -->
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch11-section-gcd-lcm">
+<title>Greatest Common Divisor, Least Common Multiple</title>
+
+<p>
+On the number of divisions in finding the g. c. d. of two integers, see Lamé<m>{}^{11}</m><!-- XREF: ch17, footnote 11 --> <em>et seq.</em> in <xref ref="ch17" text="custom">Ch. XVII</xref>; also Binet<!-- Original: footnote 33 --><fn xml:id="ch11-fn-33"><pubtitle>Jour. de Math.</pubtitle>, (1), 6, 1841, 453.</fn> and Dupré<!-- Original: footnote 34 --><fn xml:id="ch11-fn-34"><em>Ibid.</em>, (1), 11, 1846, 41.</fn>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 35 --><fn xml:id="ch11-fn-35"><pubtitle>Nouv. Ann. Math.</pubtitle>, 8, 1849, 350; <pubtitle>Introduction à la théorie des nombres</pubtitle>, 1862, 51<ndash/>53; <pubtitle>Exercises d'analyse numérique</pubtitle>, 1859, 31<ndash/>32, 118<ndash/>9.</fn> noted that the l. c. m. of <m>a, \dots, k</m> is <m>(p_1p_3p_5\dots)/(p_2p_4p_6\dots)</m> if <m>p_1</m> is the product of <m>a, \dots, k</m>, while <m>p_2</m> is the product of their g. c. d.'s two at a time, and <m>p_3</m> the product of their g. c. d.'s three at a time, etc. If <m>a</m>, <m>b</m>, <m>c</m> have no common divisor, there exist an infinitude of numbers <m>ax+b</m> relatively prime to <m>c</m>.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 36 --><fn xml:id="ch11-fn-36"><pubtitle>Mém. acad. sc. St. Pétersbourg</pubtitle>, (6), sc. math. et phys. 6 (sc. matb.<!-- Misprint kept as printed: "matb." for "math." (the page prints a closed b, unlike the earlier "math." in this footnote). --> phys. et nat. 8), 1857 305<ndash/>329 (read 1854); extract in <pubtitle>Bulletin</pubtitle>, 13, 149.</fn> determined the g. c. d. <m>N</m> of all integers represented by a polynomial <m>f(x)</m> with integral coefficients without a common factor. Since <m>N</m> divides the constant term of <m>f(x)</m>, it remains to find the highest power <m>p^{\mu}</m> of a prime <m>p</m> which divides <m>f(x)</m> identically, <em>i. e.</em>, for <m>x=1, 2, \dots, p^{\mu}</m>. Divide <m>f(x)</m> by <m>X_p=(x-1)\dots(x-p)</m> and call the quotient <m>Q</m> and remainder <m>R</m>. Then must <m>R\equiv 0 \pmod{p^{\mu}}</m> for <m>x=1, \dots, p</m>, so that each coefficient of <m>R</m> is divisible by <m>p^{\mu}</m>, and <m>\mu\leqq\mu_1</m>, where <m>p^{\mu_1}</m> is the highest power of <m>p</m> dividing the coefficients of <m>R</m>. If <m>\mu_1=1</m>, we have <m>\mu=1</m>. Next, let <m>\mu_1\gt 1</m>. Divide
+<!-- page 333 (PDF 351) -->
+<m>Q</m> by <m>(x-p-1)\dots(x-2p)</m> and call the quotient <m>Q'</m> and remainder <m>R'</m>. Then must <m>X_pR'+X_{2p}Q'\equiv 0</m> and hence <m>X_pR'\equiv 0 \pmod{p^{\mu}}</m>. Thus if <m>\mu_2</m> is the exponent of the highest power of <m>p</m> dividing the coefficients of <m>R'</m>, we have <m>\mu\leqq\mu_2+1</m>. In general, if <m>\mu_k</m> and <m>\lambda_{k-1}</m> are the exponents of the highest powers of <m>p</m> dividing the coefficients of the remainder <m>R^{(k-1)}</m> and <m>X_{(k-1)p}</m> identically, then <m>\mu\leqq\mu_k+\lambda_{k-1}</m>. Finally, if <m>l=[m/p]</m>, <m>\mu\leqq\lambda_l</m>. The extension to several variables is said to present difficulties. [For simpler methods, see Hensel<xref ref="ch11-fn-44" text="custom"><m>{}^{44}</m></xref> and Borel.<xref ref="ch11-fn-48" text="custom"><m>{}^{48}</m></xref>] It is noted (p. 323) that
+<md>
+<mrow>(x^p-x)^n, \qquad (x^{\phi(p^n)}-1)x^n</mrow>
+</md>
+are identically divisible by <m>p^n</m>. It is conjectured (p. 328) that <m>f(x)/N</m> represents an infinitude of primes when <m>f(x)</m> is irreducible.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 37 --><fn xml:id="ch11-fn-37"><pubtitle>Mathesis</pubtitle>, 1, 1881, 184; <pubtitle>Johns Hopkins Univ. Circ.</pubtitle>, 2, 1882<ndash/>3, 85.</fn> and J. J. Sylvester<!-- Original: footnote 38 --><fn xml:id="ch11-fn-38"><pubtitle>Johns Hopkins Univ. Circ.</pubtitle>, 2, 1883, 45; <pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 409; <pubtitle>Coll. Papers</pubtitle>, 3, 675; 4, 86.</fn> proved that the probability that two numbers taken at random from <m>1, \dots, n</m> be relatively prime is <m>6/\pi^2</m> asymptotically.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 39 --><fn xml:id="ch11-fn-39"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle> (Math.) 92, 1885, II, 1290<ndash/>1306.</fn> gave 16 sums involving the g. c. d. of several integers and deduced 37 asymptotic theorems such as the fact that the square of the g. c. d. of four integers has the mean value <m>15/\pi^2</m>. He gave the mean of the <m>k</m>th power of the g. c. d. of <m>r</m> integers.
+</p>
+
+<p>
+J. Neuberg<!-- Original: footnote 39a --><fn xml:id="ch11-fn-39a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 50, 1889, 113<ndash/>4.</fn> noted that, if two numbers be selected at random from <m>1, \dots, N</m>, the probability that their sum is prime to <m>N</m> is <m>k=\phi(N)</m> or <m>k/(N-1)</m> according as <m>N</m> is odd or even.
+</p>
+
+<p>
+T. J. Stieltjes,<!-- Original: footnote 40 --><fn xml:id="ch11-fn-40"><articletitle>Sur la théorie des nombres</articletitle>, <pubtitle>Annales de la fac. des sciences de Toulouse</pubtitle>, 4, 1890, final paper.</fn> starting with a set of <m>n</m> integers, replaced two of them by their g. c. d. and l. c. m., repeated the same operation on the new set, etc. Finally, we get a set such that one number of every pair divides the other. Such a reduced set is unique. The l. c. m. of <m>a, \dots, l</m> can be expressed (pp. 14<ndash/>16) as a product <m>a'\dots l'</m> of relatively prime factors dividing <m>a, \dots, l</m>, respectively. The l. c. m. (or g. c. d.) of <m>a, b, \dots, l</m> equals the quotient of <m>P=ab\dots l</m> by the g. c. d. (or l. c. m.) of <m>P/a, P/b, \dots, P/l</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 41 --><fn xml:id="ch11-fn-41"><pubtitle>Théorie des nombres</pubtitle>, 1891, 345<ndash/>6; 369, exs. 4, 5.</fn> gave theorems on g. c. d. and l. c. m.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 41a --><fn xml:id="ch11-fn-41a"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 3, 1892, 319<ndash/>335.</fn> considered in connection with the theory of primes, the g. c. d. of <m>r</m> numbers with specified properties.
+</p>
+
+<p>
+J. Hacks<!-- Original: footnote 42 --><fn xml:id="ch11-fn-42"><pubtitle>Acta Math.</pubtitle>, 17, 1893, 208.</fn> expressed the g. c. d. of <m>m</m> and <m>n</m> in the forms
+<md>
+<mrow>2\sum_{s=1}^{n-1}\left[\frac{sm}{n}\right]-mn+m+n, \qquad 2\sum_{s=1}^{[n/2]}\left[\frac{sm}{n}\right]+2\sum_{s=1}^{[m/2]}\left[\frac{sn}{m}\right]-2\left[\frac{m}{2}\right]\left[\frac{n}{2}\right]+\epsilon,</mrow>
+</md>
+where <m>\epsilon=0</m> or 1 according as <m>m</m>, <m>n</m> are both or not both even.
+</p>
+
+<p>
+J. Hammond<!-- Original: footnote 43 --><fn xml:id="ch11-fn-43"><pubtitle>Messenger Math.</pubtitle> 24 1894<ndash/>5 17<ndash/>19.<!-- As printed: no commas. --></fn> considered arbitrary functions <m>f</m> and <m>F</m> of <m>p</m> and <m>\alpha</m>, such
+<!-- page 334 (PDF 352) -->
+that <m>f(p, 0)=1</m>, <m>F(p, 0)=0</m>, and any two integers <m>m=\Pi p^{\alpha}</m>, <m>n=\Pi p^{\beta}</m>, where the <m>p</m>'s are distinct primes and, for any <m>p</m>, <m>\alpha\geqq 0</m>, <m>\beta\geqq 0</m>. Set
+<md>
+<mrow>\psi(m)=\Pi f(p, \alpha), \qquad \Phi=\Sigma F(p, \alpha).</mrow>
+</md>
+By the usual proof that <m>mn</m> equals the product of the g. c. d. <m>M</m> of <m>m</m> and <m>n</m> by their l. c. m. <m>\mu</m>, we get
+<md>
+<mrow>\psi(m)\psi(n)=\psi(M)\psi(\mu), \qquad \Phi(m)+\Phi(n)=\Phi(M)+\Phi(\mu).</mrow>
+</md>
+In particular, if <m>m</m> and <m>n</m> are relatively prime,
+<md>
+<mrow>\psi(m)\psi(n)=\psi(mn), \qquad \Phi(m)+\Phi(n)=\Phi(mn).</mrow>
+</md>
+These hold if <m>\psi</m> is Euler's <m>\phi</m>-function, the sum <m>\sigma(m)</m> of the divisors of <m>m</m> or the number <m>\tau(m)</m> of divisors of <m>m</m>; also, if <m>\Phi(m)</m> is the number of prime factors of <m>m</m> or the sum of the exponents <m>\alpha</m> in <m>m=\Pi p^{\alpha}</m>.
+</p>
+
+<p>
+K. Hensel<!-- Original: footnote 44 --><fn xml:id="ch11-fn-44"><pubtitle>Jour. für Math.</pubtitle>, 116, 1896, 350<ndash/>6.</fn> proved that the g. c. d. of all numbers represented by a polynomial <m>F(u)</m> of degree <m>n</m> with integral coefficients equals the g. c. d. of the values of <m>F(u)</m> for any <m>n+1</m> consecutive arguments. For a polynomial of degree <m>n_1</m> in <m>u_1</m>, <m>n_2</m> in <m>u_2</m>, <m>\dots</m> we have only to use <m>n_1+1</m> consecutive values of <m>u_1</m>, <m>n_2+1</m> consecutive values of <m>u_2</m>, etc.
+</p>
+
+<p>
+F. Klein<!-- Original: footnote 45 --><fn xml:id="ch11-fn-45"><pubtitle>Ausgewählte Kapitel der Zahlentheorie</pubtitle>, I, 1896.</fn> discussed geometrically Euclid's g. c. d. process.
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 46 --><fn xml:id="ch11-fn-46"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle> (Math.), 106, 1897, II a, 132<ndash/>3.</fn> calls a set of numbers primitive if their g. c. d. is unity. If <m>m\neq 0</m>, <m>k\gt 1</m>, and <m>a_1, \dots, a_k, m</m> is a primitive set, we can find integers <m>x_1, \dots, x_k</m> so that <m>a_1+mx_1, \dots, a_k+mx_k</m> is a primitive set. Let <m>d</m> be the g. c. d. of <m>a_1, \dots, a_k</m> and find <m>\delta</m>, <m>\mu</m> so that <m>d\delta+m\mu=1</m>. Take integral solutions <m>\alpha</m> of <m>a_1\alpha_1+\dots+a_k\alpha_k=d</m> and primitive solutions <m>\beta_i</m> not all zero of <m>a_1\beta_1+\dots+a_k\beta_k=0</m>. Then <m>\gamma_i=\beta_i+\delta\alpha_i (i=1, \dots, k)</m> is a primitive set. Determine integers <m>\xi</m> so that <m>\gamma_1\xi_1+\dots+\gamma_k\xi_k=1</m> and set <m>x_i=\mu\xi_i</m>. Then <m>a_i+mx_i</m> form a primitive set.
+</p>
+
+<p>
+R. Dedekind<!-- Original: footnote 47 --><fn xml:id="ch11-fn-47"><pubtitle>Ueber Zerlegungen von Zahlen durch d. grössten gemeinsamen Teiler</pubtitle>, Braunschweig, 1897.</fn> employed the g. c. d. <m>d</m> of <m>a</m>, <m>b</m>, <m>c</m>; the g. c. d. <m>(b, c)=a_1</m>, <m>(c, a)=b_1</m>, <m>(a, b)=c_1</m>. Then <m>a'=a_1/d</m>, <m>b'=b_1/d</m>, <m>c'=c_1/d</m> are relatively prime in pairs. Then <m>db'c'</m> is the l. c. m. of <m>b_1</m>, <m>c_1</m>, and hence is a divisor of <m>a</m>. Thus <m>a=db'c'a''</m>, <m>b=dc'a'b''</m>, <m>c=da'b'c''</m>. The 7 numbers <m>a', \dots, a'', \dots, d</m> are called the <q>Kerne</q> of <m>a</m>, <m>b</m>, <m>c</m>. The generalization from 3 to <m>n</m> numbers is given.
+</p>
+
+<p>
+E. Borel<!-- Original: footnote 48 --><fn xml:id="ch11-fn-48"><pubtitle>Bull. Sc. Math. Astr.</pubtitle>, (2), 24 I, 1900, 75<ndash/>80. Cf. Borel and Drach<m>{}^{180}</m><!-- XREF: ch3, footnote 180 --> of <xref ref="ch3" text="custom">Ch. III</xref>.</fn> considered the highest power of a prime <m>p</m> which divides a polynomial <m>P(x, y, \dots)</m> with integral coefficients for all integral values of <m>x, y, \dots</m>. If each exponent is less than <m>p</m>, we have only to find the highest power of <m>p</m> dividing all the coefficients. In the contrary case, reduce all exponents below <m>p</m> by use of <m>x^p=x+px_1, x_1{}^p=x_1+px_2, \dots</m> and proceed as above with the new polynomial in <m>x, x_1, x_2, \dots, y, y_1, \dots</m>. Then to find all arithmetical divisors of a polynomial <m>P</m>, take as <m>p</m> in turn each prime less than the highest exponent appearing in <m>P</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 49 --><fn xml:id="ch11-fn-49"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 306<ndash/>312.</fn> found the number of pairs of integers <m>i</m>, <m>k</m> having <m>t</m> as their g. c. d., where <m>1\leqq i\leqq m</m>, <m>1\leqq k\leqq n</m>. The quotient of this number by
+<!-- page 335 (PDF 353) -->
+<m>mn</m> is the mean. When <m>m</m> and <m>n</m> increase indefinitely, the mean becomes <m>6/(\pi^2t^2)</m>. The case <m>t=1</m> gives the probability that two arbitrarily chosen integers are relatively prime; the proof in Dirichlet's <pubtitle>Zahlentheorie</pubtitle> fails to establish the existence of the probability.
+</p>
+
+<p>
+E. Dintzl<!-- Original: footnote 50 --><fn xml:id="ch11-fn-50"><pubtitle>Zeitschrift für das Realschulwesen</pubtitle>, Wien, 27. 1902, 654<ndash/>9, 722.<!-- As printed: "27." with a period. --></fn> proved that the g. c. d. <m>\Delta(a, \dots, e)</m> is a linear function of <m>a, \dots, e</m>, and reproduced the proof of Lebesgue's<xref ref="ch11-fn-35" text="custom"><m>{}^{35}</m></xref> formula as given in Merten's <pubtitle>Vorlesungen über Zahlentheorie</pubtitle> and by de Jough.<!-- Original: footnote 51 --><fn xml:id="ch11-fn-51"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, (2), 5, 1901, 262<ndash/>7.</fn>
+</p>
+
+<p>
+A. Pichler,<!-- Original: footnote 50a --><fn xml:id="ch11-fn-50a"><em>Ibid.</em>, 26, 1901, 331<ndash/>8.</fn> given the l. c. m. or g. c. d. of two numbers and one of them, found values of the other number.
+</p>
+
+<p>
+J. C. Kluyver<!-- Original: footnote 52 --><fn xml:id="ch11-fn-52"><pubtitle>K. Ak. Wetenschappen Amsterdam, Proceedings of the Section of Sciences</pubtitle>, 5, II 1903, 658<ndash/>662. (<pubtitle>Versl. Ak. Wet.</pubtitle>, 11, 1903, 782<ndash/>6.)</fn> constructed several functions <m>z</m> (involving infinite series or definite integrals) which for positive integral values of the two real variables equals their g. c. d. He gave to Stern's<!-- Original: footnote 53 --><fn xml:id="ch11-fn-53"><pubtitle>Jour. für Math.</pubtitle>, 102, 1888, 9<ndash/>19.</fn> function the somewhat different form
+<md>
+<mrow>z=2\sum_{\mu=0}^{[x]}P\left(\frac{\mu y}{x}\right), \qquad P(u)\equiv u-[u]-\tfrac{1}{2}.</mrow>
+</md>
+</p>
+
+<p>
+W. Sierpinski<!-- Original: footnote 54 --><fn xml:id="ch11-fn-54"><pubtitle>Wiadomosci Mat.</pubtitle>, Warsaw, 11, 1907, 77<ndash/>80.</fn> stated that the probability that two integers <m>\leqq n</m> are relatively prime is
+<md>
+<mrow>\frac{1}{n^2}\sum_{k=1}^{n}\mu(k)\left[\frac{n}{k}\right]^2,</mrow>
+</md>
+contrary to Bachmann, <pubtitle>Analyt. Zahlentheorie</pubtitle>, 1894, 430.
+</p>
+
+<p>
+G. Darbi<!-- Original: footnote 55 --><fn xml:id="ch11-fn-55"><pubtitle>Giornale di Mat.</pubtitle>, 46, 1908, 20<ndash/>30.</fn> noted that if <m>\alpha=(a, N)</m> is the g. c. d. of <m>a</m>, <m>N</m>,
+<md>
+<mrow>(N, abc\dots)=\alpha\left(b, \frac{N}{\alpha}\right)\left(c, \frac{N}{\alpha(b, N/\alpha)}\right)\dots</mrow>
+</md>
+and gave a method of finding the g. c. d. and l. c. m. of rational fractions without bringing them to a common denominator.
+</p>
+
+<p>
+E. Gelin<!-- Original: footnote 56 --><fn xml:id="ch11-fn-56"><pubtitle>Il Pitagora</pubtitle>, Palermo, 16, 1909<ndash/>10, 26<ndash/>27.</fn> noted that the product of <m>n</m> numbers equals <m>ab</m>, where <m>a</m> is the l. c. m. of their products <m>r</m> at a time, and <m>b</m> is the g. c. d of their products <m>n-r</m> at a time.
+</p>
+
+<p>
+B. F. Yanney<!-- Original: footnote 57 --><fn xml:id="ch11-fn-57"><pubtitle>Amer. Math. Monthly</pubtitle>, 19, 1912, 4<ndash/>6.</fn> considered the greatest common divisors <m>D_1, D_2, \dots</m> of <m>a_1, \dots, a_n</m> in sets of <m>k</m>, and their l. c. m.'s <m>L_1, L_2, \dots</m>. Then
+<md>
+<mrow>\prod_{i=1}^{b}D_iL_i^{k-1}\geqq(a_1\dots a_n)^c\geqq\prod_{i=1}^{b}D_i^{k-1}L_i, \qquad b=\binom{n}{k}, \quad c=\binom{n-1}{k-1}.</mrow>
+</md>
+The limits coincide if <m>k=2</m>. The products have a single term if <m>k=n</m>.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 58 --><fn xml:id="ch11-fn-58"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 19, 1912, 283<ndash/>5.</fn> showed how to find the number <m>N</m> obtained by ridding a given number <m>n</m> of its multiple prime factors. Let <m>d</m> be the g. c. d. of <m>n</m> and <m>\phi(n)</m>. If <m>\delta=n/d</m> occurs to the <m>r</m>th power, but not to the <m>(r+1)</m>th power in <m>n</m>, set <m>n_1=n/\delta^r</m>. From <m>n_1</m> build <m>\delta_1</m> as before, etc. Then <m>N=\delta\delta_1\delta_2\dots</m>.
+</p>
+
+<!-- page 336 (PDF 354) -->
+<p>
+Erroneous remarks<!-- Original: footnote 59 --><fn xml:id="ch11-fn-59"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 112, 183<ndash/>4, 228; 21, 1914, 36<ndash/>7.</fn> have been made on the g. c. d. of <m>2^x-1</m>, <m>3^x-1</m>.
+</p>
+
+<p>
+M. Lecat<!-- Original: footnote 60 --><fn xml:id="ch11-fn-60"><em>Ibid.</em>, 21, 1914, 91<ndash/>2.</fn> noted that, if <m>a_{ij}</m> is the l. c. m. of <m>i</m> and <m>j</m>, the determinant <m>|a_{ij}|</m> was evaluated by L. Gegenbauer,<!-- Original: footnote 61 --><fn xml:id="ch11-fn-61"><pubtitle>Sitzungs. Ak. Wiss. Wien</pubtitle> (Math.), 101, 1892, IIa, 425<ndash/>494.</fn> who, however, used a law of multiplication of determinants valid only when the factors are both of odd class.
+</p>
+
+<p>
+J. Barinaga<!-- Original: footnote 61a --><fn xml:id="ch11-fn-61a"><pubtitle>Annaes Sc. Acad. Polyt. do Porto</pubtitle>, 8, 1913, 248<ndash/>253.</fn> proved that, if <m>\delta</m> is prime to <m>N=nk</m>, the sum of those terms of the progression <m>N, N+\delta, N+2\delta, \dots</m>, which are between <m>nk</m> and <m>n(k+h\delta)</m> and which have with <m>n=mp</m> the g. c. d. <m>p</m>, is <m>\tfrac{1}{2}n\phi(n/p)(2k+h\delta)h</m>.
+</p>
+
+<p>
+R. P. Willaert<!-- Original: footnote 62 --><fn xml:id="ch11-fn-62"><pubtitle>Mathesis</pubtitle>, (4), 4, 1914, 57.</fn> noted that, if <m>P(n)</m> is a polynomial in <m>n</m> of degree <m>p</m> with integral coefficients, <m>f(n)=aA^{an}+P(n)</m><!-- The first letter of the exponent is read as Latin a, like the coefficient, by its shape at 900 dpi; it is very small. --> is divisible by <m>D</m> for every integral value of <m>n</m> if and only if the difference <m>\Delta^kf(0)</m> of the <m>k</m>th order is divisible by <m>D</m> for <m>k=0, 1, \dots, p+1</m>. Thus, if <m>p=1</m>, the conditions are that <m>f(0)</m>, <m>f(1)</m>, <m>f(2)</m> be divisible by <m>D</m>.
+</p>
+
+<p>
+*H. Verhagen<!-- Original: footnote 63 --><fn xml:id="ch11-fn-63"><pubtitle>Nieuw Tijdschrift voor Wiskunde</pubtitle>, 2, 1915, 143<ndash/>9.</fn> gave theorems on the g. c. d. and l. c. m.
+</p>
+
+<p>
+H. H. Mitchell<!-- Original: footnote 64 --><fn xml:id="ch11-fn-64"><pubtitle>Annals of Math.</pubtitle>, (2), 18, 1917, 121<ndash/>5.</fn> determined the number of pairs of residues <m>a</m>, <m>b</m> modulo <m>\lambda</m> whose g. c. d. is prime to <m>\lambda</m>, such that <m>ka</m>, <m>kb</m> is regarded as the same pair as <m>a</m>, <m>b</m> when <m>k</m> is prime to <m>\lambda</m>, and such that <m>\lambda</m> and <m>ax+by</m> have a given g. c. d.
+</p>
+
+<p>
+W. A. Wijthoff<!-- Original: footnote 65 --><fn xml:id="ch11-fn-65"><pubtitle>Wiskundige Opgaven</pubtitle>, 12, 1917, 249<ndash/>251.</fn> compared the values of the sums
+<md>
+<mrow>\sum_{m=1}^{ab}(-1)^{m-1}m^sF\{(m, a)\}, \qquad \sum_{m=1}^{(ab-1)/2}m^sF\{(m, a)\}, \quad s=1, 2,</mrow>
+</md>
+where <m>(m, a)</m> is the g. c. d. of <m>m</m>, <m>a</m>, while <m>F</m> is any arithmetical function.
+</p>
+
+<p>
+F. G. W. Brown and C. M. Ross<!-- Original: footnote 66 --><fn xml:id="ch11-fn-66"><pubtitle>Math. Quest. and Solutions</pubtitle>, 5, 1918, 17<ndash/>18.</fn> wrote <m>l_1, l_2, \dots, l_n</m> for the l. c. m. of the pairs <m>A_1, A_2</m>; <m>A_2, A_3</m>; <m>\dots</m>; <m>A_n, A_1</m>, and <m>g_1, g_2, \dots, g_n</m> for the g. c. d. of these pairs, respectively. If <m>L</m>, <m>G</m> are the l. c. m. and g. c. d. of <m>A_1, A_2, \dots, A_n</m>, then
+<md>
+<mrow>g_1g_2\dots g_n=G^n, \quad \frac{l_1l_2\dots l_n}{g_1g_2\dots g_n}=\frac{L^2}{G^2}.</mrow>
+</md>
+</p>
+
+<p>
+C. de Polignac<!-- Original: footnote 67 --><fn xml:id="ch11-fn-67"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 181<ndash/>3.</fn> obtained for the g. c. d. <m>(a, b)</m> of <m>a</m>, <m>b</m> results like
+<md>
+<mrow>(a\lambda, b\mu)=(a, b)\cdot(\lambda, \mu).\left(\frac{a}{(a, b)}, \frac{\mu}{(\lambda, \mu)}\right).\left(\frac{b}{(a, b)}, \frac{\lambda}{(\lambda, \mu)}\right).</mrow>
+</md>
+<!-- As printed: a raised dot after (a, b), and dots on the line after (lambda, mu) and after the first large parenthesis. -->
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 68 --><fn xml:id="ch11-fn-68"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 36, 1881, 97<ndash/>8; correction, 117<ndash/>8.</fn> and others considered the g. c. d. of <m>D_n</m> and <m>D_{n+1}</m> where <m>D_n</m> is the <m>n</m>-rowed determinant whose diagonal elements are <m>1, 3, 5, 7, \dots</m>, and having <m>1, 2, 3, 4, \dots</m> in the line parallel to that diagonal and just above it, and units in the parallel just below it, and zeros elsewhere.
+</p>
+
+<p>
+On the g. c. d., see papers 33<ndash/>88, 215<ndash/>6, 223<!-- XREF: ch5, papers 33-88, 215-6, 223 --> of <xref ref="ch5" text="custom">Ch. V</xref>, Cesàro<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>, Cesàro<xref ref="ch11-fn-8" text="custom"><m>{}^{8,}</m></xref><xref ref="ch11-fn-9" text="custom"><m>{}^{9}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, and Kronecker<m>{}^{30}</m><!-- XREF: ch19, footnote 30 --> of <xref ref="ch19" text="custom">Ch. XIX</xref>.
+</p>
+</section>
+
 </chapter>

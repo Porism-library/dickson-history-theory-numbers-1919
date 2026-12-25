@@ -1,0 +1,10 @@
+entry: ch6
+decisions:
+  - pdf_page: 177
+    where: "footnote 1a, \"Bibliotheca Matb.\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the page clearly prints \"Matb.\" (a b with a closed bowl, not an h). This is a misprint, and the file already keeps it as printed with a comment saying so."
+summary: "The only finding came from the worker's checks: \"Matb.\" in footnote 1a. It was rejected because the scan really prints \"Matb.\", a misprint the transcription already keeps with a comment. The Claude reviewer found no errors, and the transcription was not changed."

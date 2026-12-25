@@ -1,8 +1,2065 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Fermat's and Wilson's theorems, generalizations and converses; symmetric functions of 1, 2, ..., p-1 modulo p -->
+<!-- The heading sets the title in capitals, so p shows as P. -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  Any other mention of the same reference number (earlier or -->
+<!-- later) is an xref to that fn showing the printed number as a superscript (as in ch1, ch10, ch15). -->
+<!-- Mentions of a footnote of another chapter are the superscript number and an XREF comment. -->
+<!-- Numbered displays: PreTeXt numbers them with the chapter prefix; each has an Original comment -->
+<!-- with its printed label. -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Fermat's and Wilson's theorems, generalizations and converses; symmetric functions of 1, 2, ..., p-1 modulo p</title>
-    <p>
-        Not yet transcribed (printed pages 59-103).
-    </p>
+    <title>Fermat's and Wilson's theorems, generalizations and converses; symmetric functions of <m>1, 2, \dots, p-1</m> modulo <m>p</m></title>
+    <!-- Short title in plain text, as the survey writes the title. -->
+    <shorttitle>Fermat's and Wilson's theorems, generalizations and converses; symmetric functions of 1, 2, ..., p-1 modulo p</shorttitle>
+
+<!-- page 59 (PDF 77) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch3-section-fermat-wilson">
+<title>Fermat's and Wilson's Theorems; Immediate Generalizations</title>
+
+<p>
+The Chinese<!-- Original: footnote 1 --><fn xml:id="ch3-fn-1">G. Peano, <pubtitle>Formulaire math.</pubtitle>, 3, Turin, 1901, p. 96. Jeans.<xref ref="ch3-fn-220" text="custom"><m>{}^{220}</m></xref></fn> seem to have known as early as 500 B. C. that <m>2^p-2</m> is divisible by the prime <m>p</m>. This fact was rediscovered by P. de Fermat<!-- Original: footnote 2 --><fn xml:id="ch3-fn-2"><pubtitle>Oeuvres de Fermat</pubtitle>, Paris, 2, 1894, p. 198, 2<degree/>, letter to Mersenne, June (?), 1640; also p. 203, 2; p. 209.</fn> while investigating perfect numbers. Shortly afterwards, Fermat<!-- Original: footnote 3 --><fn xml:id="ch3-fn-3"><pubtitle>Oeuvres</pubtitle>, 2, 209, letter to Frenicle de Bessy, Oct. 18, 1640; <pubtitle>Opera Math.</pubtitle>, Tolosae, 1679, 163.</fn> stated that he had a proof of the more general fact now known as Fermat's theorem: If <m>p</m> is any prime and <m>x</m> is any integer not divisible by <m>p</m>, then <m>x^{p-1}-1</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+G. W. Leibniz<!-- Original: footnote 4 --><fn xml:id="ch3-fn-4"><pubtitle>Leibnizens Math. Schriften</pubtitle>, herausgegeben von G. J. Gerhardt, VII, 1863, 180<ndash/>1, <q>nova algebrae promotio.</q></fn> (1646<ndash/>1716) left a manuscript giving a proof of Fermat's theorem. Let <m>p</m> be a prime and set <m>x=a+b+c+\dots</m>. Then each multinominal coefficient appearing in the expansion of <m>x^p-\Sigma a^p</m> is divisible by <m>p</m>. Take <m>a=b=c=\dots=1</m>. Thus <m>x^p-x</m> is divisible by <m>p</m> for every integer <m>x</m>.
+</p>
+
+<p>
+G. Vacca<!-- Original: footnote 5 --><fn xml:id="ch3-fn-5"><pubtitle>Bibliotheca math.</pubtitle>, (2), 8, 1894, 46<ndash/>8.</fn> called attention to this proof by Leibniz.
+</p>
+
+<p>
+Vacca<!-- Original: footnote 6 --><fn xml:id="ch3-fn-6"><pubtitle>Bolletino di Bibliografia Storia Sc. Mat.</pubtitle>, 2, 1899, 113<ndash/>6.</fn> cited manuscripts of Leibniz in the Hannover Library showing that he proved Fermat's theorem before 1683 and that he knew the theorem now known as Wilson's<xref ref="ch3-fn-17" text="custom"><m>{}^{17}</m></xref> theorem: If <m>p</m> is a prime, <m>1+(p-1)!</m> is divisible by <m>p</m>. But Vacca did not explain an apparent obscurity in Leibniz's statement [cf. Mahnke<!-- Original: footnote 7 --><fn xml:id="ch3-fn-7"><pubtitle>Bibliotheca math.</pubtitle>, (3), 13, 1912<ndash/>3, 29<ndash/>61.</fn>].
+</p>
+
+<p>
+D. Mahnke<xref ref="ch3-fn-7" text="custom"><m>{}^{7}</m></xref> gave an extensive account of those results in the manuscripts of Leibniz in the Hannover Library which relate to Fermat's and Wilson's theorems. As early as January 1676 (p. 41) Leibniz concluded, from the expressions for the <m>y</m>th triangular and <m>y</m>th pyramidal numbers, that
+<md>
+<mrow>(y+1)y\equiv y^2-y\equiv 0 \pmod{2}, \qquad (y+2)(y+1)y\equiv y^3-y\equiv 0 \pmod{3},</mrow>
+</md>
+and similarly for moduli 5 and 7, whereas the corresponding formula for modulus 9 fails for <m>y=2</m>,<mdash/>thus forestalling the general formula by Lagrange.<xref ref="ch3-fn-18" text="custom"><m>{}^{18}</m></xref> On September 12, 1680 (p. 49), Leibniz gave the formula now known as Newton's formula for the sum of like powers and noted (by incomplete induction) that all the coefficients except the first are divisible by the exponent <m>p</m>, when <m>p</m> is a prime, so that
+<md>
+<mrow>a^p+b^p+c^p+\dots\equiv (a+b+c+\dots)^p \qquad \pmod{p}.</mrow>
+</md>
+Taking <m>a=b=\dots=1</m>, we obtain Fermat's theorem as above.<xref ref="ch3-fn-4" text="custom"><m>{}^{4}</m></xref> That the binomial coefficients in <m>(1+1)^p-1-1</m> are divisible by the prime <m>p</m> was
+<!-- page 60 (PDF 78) -->
+proved in 1681 (p. 50). Mahnke gave reasons (pp. 54<ndash/>7) for believing that Leibniz rediscovered independently Fermat's theorem before he became acquainted, about 1681<ndash/>2, with Fermat's <pubtitle>Varia opera math.</pubtitle> of 1679. In 1682 (p. 42), Leibniz stated that <m>(p-2)!\equiv 1 \pmod{p}</m> if <m>p</m> is a prime [equivalent to Wilson's theorem], but that <m>(p-2)!\equiv m \pmod{p}</m>, if <m>p</m> is composite, <m>m</m> having a factor <m>\gt 1</m> in common with <m>p</m>.
+</p>
+
+<p>
+De la Hire<!-- Original: footnote 8 --><fn xml:id="ch3-fn-8"><pubtitle>Hist. Acad. Sc. Paris</pubtitle>, année 1704, pp. 42<ndash/>4; mém., 358<ndash/>362.</fn> stated that if <m>k^{2r+1}</m> is divided by <m>2(2r+1)</m> we get <m>k</m> as a remainder, perhaps after adding a multiple of the divisor. For example, if <m>k^5</m> is divided by 10 we get the remainder <m>k</m>. He remarked that Carré had observed that the cube of any number <m>k\lt 6</m> has the remainder <m>k</m> when divided by 6.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 9 --><fn xml:id="ch3-fn-9"><pubtitle>Comm. Ac. Petrop.</pubtitle>, 6, 1732<ndash/>3, 106; <pubtitle>Comm. Arith.</pubtitle>, 1, 1849, p. 2. [<pubtitle>Opera postuma</pubtitle>, I, 1862, 167<ndash/>8 (about 1778)].</fn> stated Fermat's theorem in the form: If <m>n+1</m> is a prime dividing neither <m>a</m> nor <m>b</m>, then <m>a^n-b^n</m> is divisible by <m>n+1</m>. He was not able to give a proof at that time. He stated the generalization: If <m>e=p^{m-1}(p-1)</m> and if <m>p</m> is a prime, the remainder obtained on dividing <m>a^e</m> by <m>p^m</m> is 0 or 1 [a special case of Euler<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref>]. He stated also that if <m>m, n, p, \dots</m> are distinct primes not dividing <m>a</m> and if <m>A</m> is the l. c. m. of <m>m-1, n-1, p-1, \dots</m>, then <m>a^A-1</m> is divisible by <m>mnp\dots</m> [and <m>a^k - 1</m> by <m>m^r n^s\dots</m> if <m>k = A m^{r-1}n^{s-1}\dots</m>].
+</p>
+
+<p>
+Euler<!-- Original: footnote 10 --><fn xml:id="ch3-fn-10"><pubtitle>Comm. Ac. Petrop.</pubtitle>, 8, ad annum 1736, p. 141; <pubtitle>Comm. Arith.</pubtitle>, 1, p. 21.</fn> first published a proof of Fermat's theorem. For a prime <m>p</m>,
+<md>
+<mrow>2^p=(1+1)^p=1+p+\binom{p}{2}+\dots+p+1=2+mp,</mrow>
+<mrow>3^p=(1+2)^p=1+kp+2^p, \qquad 3^p-3-(2^p-2)=kp,</mrow>
+<mrow>(1+a)^p= 1+np+a^p, \qquad (1+a)^p-(1+a)-(a^p-a)=np.</mrow>
+</md>
+Hence if <m>a^p-a</m> is divisible by <m>p</m>, also <m>(1+a)^p-(1+a)</m> is, and hence also <m>(a+2)^p-(a+2), \dots, (a+b)^p-(a+b)</m>. For <m>a=2</m>, <m>2^p-2</m> was proved divisible by <m>p</m>. Hence, writing <m>x</m> for <m>2+b</m>, we conclude that <m>x^p-x</m> is divisible by <m>p</m> for any integer <m>x</m>.
+</p>
+
+<p>
+G. W. Kraft<!-- Original: footnote 11 --><fn xml:id="ch3-fn-11"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 3, ad annos 1750<ndash/>1, 121<ndash/>2.</fn> proved similarly that <m>2^p-2=mp</m>.
+</p>
+
+<p>
+L. Euler's<!-- Original: footnote 12 --><fn xml:id="ch3-fn-12"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 1, 1747<ndash/>8, 20; <pubtitle>Comm. Arith.</pubtitle>, 1, 50. Also, letter to Goldbach, Mar. 6, 1742, <pubtitle>Corresp. Math. Phys.</pubtitle> (ed. Fuss), I, 1843, 117. An extract of the letter is given in <pubtitle>Nouv. Ann. Math.</pubtitle>, 12, 1853, 47.</fn> second proof is based, like his first, on the binomial theorem. If <m>a, b</m> are integers and <m>p</m> is a prime, <m>(a+b)^p-a^p-b^p</m> is divisible by <m>p</m>. Then, if <m>a^p-a</m> and <m>b^p-b</m> are divisible by <m>p</m>, also <m>(a+b)^p-a-b</m> is divisible by <m>p</m>. Take <m>b=1</m>. Thus <m>(a+1)^p-a-1</m> is divisible by <m>p</m> if <m>a^p-a</m> is. Taking <m>a=1, 2, 3, \dots</m> in turn, we conclude that <m>2^p-2, 3^p-3, \dots, c^p-c</m> are divisible by <m>p</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 13 --><fn xml:id="ch3-fn-13"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 7, 1758<ndash/>9, p. 70 (ed. 1761, p. 49); 18, 1773, p. 85; <pubtitle>Comm. Arith.</pubtitle>, 1, 260<ndash/>9, 518<ndash/>9. Reproduced by Gauss, <pubtitle>Disq. Arith.</pubtitle>, art. 49; <pubtitle>Werke</pubtitle>, 1, 1863, p. 40.</fn> preferred his third proof to his earlier proofs since it avoids the use of the binomial theorem. If <m>p</m> is a prime and <m>a</m> is any integer not
+<!-- page 61 (PDF 79) -->
+divisible by <m>p</m>, at most <m>p-1</m> of the positive residues <m>\lt p</m>, obtained by dividing <m>1, a, a^2, \dots</m> by <m>p</m>, are distinct. Let, therefore;<!-- As printed: a semicolon after "therefore" (zoomed). --> <m>a^\mu</m> and <m>a^v</m>, where <m>\mu\gt v</m>, have the same residue. Then <m>a^{\mu-v}-1</m> is divisible by <m>p</m>. Let <m>\lambda</m> be the least positive integer for which <m>a^\lambda-1</m> is divisible by <m>p</m>. Then <m>1, a, a^2, \dots, a^{\lambda-1}</m> have distinct residues when divided by <m>p</m>, so that <m>\lambda\leqq p-1</m>. If <m>\lambda=p-1</m>, Fermat's theorem is proved. If <m>\lambda\lt p-1</m>, there exists a positive integer <m>k</m> <m>(k\lt p)</m> which is not the residue of a power of <m>a</m>. Then <m>k, ak, a^2k, \dots, a^{\lambda-1}k</m> have distinct residues, no one the residue of a power of <m>a</m>. Since the two sets give <m>2\lambda</m> distinct residues, we have <m>2\lambda\leqq p-1</m>. If <m>\lambda\lt (p-1)/2</m>, we start with a new residue <m>s</m> and see that <m>s, as, a^2s, \dots, a^{\lambda-1}s</m> have distinct residues, no one the residue of a power of <m>a</m> or of <m>a^\mu k</m>. Hence <m>\lambda\leqq (p-1)/3</m>. Proceeding in this manner, we see that <m>\lambda</m> divides <m>p-1</m>. Thus <m>a^{p-1}-1</m> is divisible by <m>a^\lambda-1</m> and hence by <m>p</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 14 --><fn xml:id="ch3-fn-14"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 8, 1760<ndash/>1, p. 74; <pubtitle>Comm. Arith.</pubtitle>, 1, 274<ndash/>286; 2, 524<ndash/>6.</fn> soon gave his fundamental generalization of Fermat's theorem from the case of a prime to any integer <m>N</m>:
+</p>
+
+<!-- Original: run-in "Euler's theorem:" in the text, no heading -->
+<theorem xml:id="ch3-thm-euler">
+<title>Euler's theorem</title>
+<statement>
+<p>
+If <m>n=\phi(N)</m> is the number of positive integers not exceeding <m>N</m> and relatively prime to <m>N</m>, then <m>x^n-1</m> is divisible by <m>N</m> for every integer <m>x</m> relatively prime to <m>N</m>.
+</p>
+</statement>
+</theorem>
+
+<p>
+Let <m>v</m> be the least positive integer for which <m>x^v</m> has the residue 1 when divided by <m>N</m>. Then the residues of <m>1, x, x^2, \dots, x^{v-1}</m> are distinct and prime to <m>N</m>. Thus <m>v\leqq n</m>. If <m>v\lt n</m>, there is an additional positive integer <m>\alpha</m> less than <m>N</m> and prime to <m>N</m>. Then, when <m>\alpha, \alpha x, \alpha x^2, \dots, \alpha x^{v-1}</m> are divided by <m>N</m>, the residues are distinct from each other and from those of the powers of <m>x</m>. Thus, <m>2v\leqq n</m>. Similarly, if <m>2v\lt n</m>, then <m>3v\leqq n</m>. It follows in this manner that <m>v</m> divides <m>n</m>.
+</p>
+
+<p>
+J. H. Lambert<!-- Original: footnote 15 --><fn xml:id="ch3-fn-15"><pubtitle>Nova Acta Eruditorum</pubtitle>, Lipsiae, 1769, 109.</fn> gave a proof of Fermat's theorem differing slightly from the first proof by Euler.<xref ref="ch3-fn-10" text="custom"><m>{}^{10}</m></xref> If <m>b</m> is not divisible by the prime <m>p</m>, <m>b^{p-1}-1</m> is divisible by <m>p</m>. For, set <m>b=c+1</m>. Then
+<md>
+<mrow>b^{p-1}-1 \amp = -1+c^{p-1}+(p-1)c^{p-2}+\dots+1</mrow>
+<mrow>\amp = -1+c^{p-1}-c^{p-2}+c^{p-3}-\dots+1+Ap,</mrow>
+</md>
+where <m>A</m> is an integer. The intermediate terms equal
+<md>
+<mrow>\frac{c^p+1}{c+1}=c^{p-1}-\frac{c^{p-1}-1}{c+1}.</mrow>
+</md>
+Hence
+<md>
+<mrow>\frac{b^{p-1}-1}{p}=\frac{c^{p-1}-1}{p}+A-f, \qquad f=\frac{c^{p-1}-1}{p(c+1)}.</mrow>
+</md>
+The theorem will thus follow by induction if <m>f</m> is shown to be integral. [Take <m>p\gt 2</m>, so that <m>p-1</m> is even.] Then <m>c^{p-1}-1</m> is divisible by <m>c+1</m>, and by the hypothesis for the induction, by <m>p</m>. Since <m>c+1=b</m> is relatively prime to <m>p</m>, <m>f</m> is an integer.
+</p>
+
+<!-- page 62 (PDF 80) -->
+<p>
+E. Waring<!-- Original: footnote 16 --><fn xml:id="ch3-fn-16"><pubtitle>Meditationes algebraicae</pubtitle>, Cambridge, 1770, 218; ed. 3, 1782, 380.</fn> first published the theorem that [Leibniz<xref ref="ch3-fn-6" text="custom"><m>{}^{6}</m></xref>] <m>1+(p-1)!</m> is divisible by the prime <m>p</m>, ascribing it to Sir John Wilson<!-- Original: footnote 17 --><fn xml:id="ch3-fn-17">On his biography see <pubtitle>Nouv. Corresp. Math.</pubtitle>, 2, 1876, 110<ndash/>114; M. Cantor, <pubtitle>Bibliotheca math.</pubtitle>, (3), 3, 1902, 412; 4, 1903, 91.</fn> (1741<ndash/>1793). Waring (p. 207; ed. 3, p. 356) proved that if <m>a^p-a</m> is divisible by <m>p</m>, then <m>(a+1)^p-a-1</m> is, since <m>(a+1)^p=a^p+pA+1</m>, <q>a property first invented by Dom. Beaufort and first proved by Euler.</q>
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 18 --><fn xml:id="ch3-fn-18"><pubtitle>Nouv. Mém. Acad. Roy. Berlin</pubtitle>, 2, 1773, année 1771, p. 125; <pubtitle>Oeuvres</pubtitle>, 3, 1869, 425. Cf. N. Nielsen, <pubtitle>Danske Vidensk. Selsk. Forh.</pubtitle>, 1915, 520.</fn> was the first to publish a proof of Wilson's theorem. Let
+<md>
+<mrow>(x+1)(x+2)\dots(x+p-1)=x^{p-1}+A_1x^{p-2}+\dots+A_{p-1}.</mrow>
+</md>
+Replace <m>x</m> by <m>x+1</m> and multiply the resulting equation by <m>x+1</m>. Comparing with the original equation multiplied by <m>x+p</m>, we get
+<md>
+<mrow>(x+p)(x^{p-1}+\dots+A_{p-1})=(x+1)^p+A_1(x+1)^{p-1}+\dots+A_{p-1}(x+1).</mrow>
+</md>
+Apply the binomial theorem and equate coefficients of like powers of <m>x</m>. Thus
+<md>
+<mrow>A_1=\binom{p}{2}, 2A_2=\binom{p}{3}+\binom{p-1}{2}A_1, 3A_3=\binom{p}{4}+\binom{p-1}{3}A_1+\binom{p-2}{2}A_2, \dots.</mrow>
+</md>
+Let <m>p</m> be a prime. Then, for <m>0\lt k\lt p</m>, <m>\binom{p}{k}</m> is an integer divisible by <m>p</m>. Hence <m>A_1, 2A_2, \dots, (p-2)A_{p-2}</m> are divisible by <m>p</m>. Also,
+<md>
+<mrow>(p-1)A_{p-1}=\binom{p}{p}+\binom{p-1}{p-1}A_1+\binom{p-2}{p-2}A_2+\dots=1+A_1+A_2+\dots+A_{p-2}.</mrow>
+</md>
+Thus <m>1+A_{p-1}</m> is divisible by <m>p</m>. By the original equation, <m>A_{p-1}=(p-1)!</m>, so that Wilson's theorem follows.
+</p>
+
+<p>
+Moreover, if <m>x</m> is any integer, the proof shows that
+<md>
+<mrow>x^{p-1}-1-(x+1)(x+2)\dots(x+p-1)</mrow>
+</md>
+is divisible by the prime <m>p</m>. If <m>x</m> is not divisible by <m>p</m>, some one of the integers <m>x+1, \dots, x+p-1</m> is divisible by <m>p</m>. Hence <m>x^{p-1}-1</m> is divisible by <m>p</m>, giving Fermat's theorem.
+</p>
+
+<p>
+Lagrange deduced Wilson's theorem from Fermat's. By the formula<!-- Original: footnote 19 --><fn xml:id="ch3-fn-19">Euler, <pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 5, 1754<ndash/>5, p. 6; <pubtitle>Comm. Arith.</pubtitle>, 1, p. 213; 2, p. 532; <pubtitle>Opera postuma</pubtitle>, Petropoli, 1, 1862, p. 32.</fn> for the differences of order <m>p-1</m> of <m>1^{p-1}, \dots, n^{p-1}</m>,
+<!-- Original: display (1) -->
+<md>
+<mrow xml:id="ch3-eq-1" number="yes">(p-1)! \amp =p^{p-1}-(p-1)(p-1)^{p-1}+\binom{p-1}{2}(p-2)^{p-1}</mrow>
+<mrow>\amp \qquad -\binom{p-1}{3}(p-3)^{p-1}+\dots+(-1)^{p-1}.</mrow>
+</md>
+Dividing the second member by <m>p</m>, and applying Fermat's theorem, we obtain the residue
+<md>
+<mrow>-(p-1)+\binom{p-1}{2}-\binom{p-1}{3}+\dots+(-1)^{p-1}=(1-1)^{p-1}-1=-1.</mrow>
+</md>
+</p>
+
+<!-- page 63 (PDF 81) -->
+<p>
+Finally, Lagrange proved the converse of Wilson's theorem: If <m>n</m> divides <m>1+(n-1)!</m>, then <m>n</m> is a prime. For <m>n=4m+1</m>, <m>n</m> is a prime if <m>(2\cdot 3\dots 2m)^2</m> has the remainder <m>-1</m> when divided by <m>n</m>. For <m>n=4m-1</m>, if <m>(2m-1)!</m> has the remainder <m>\pm 1</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 20 --><fn xml:id="ch3-fn-20"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 13, 1768, 28<ndash/>30.</fn> also proved by induction from <m>x=n</m> to <m>n+1</m> that
+<!-- Original: display (2) -->
+<md>
+<mrow xml:id="ch3-eq-2" number="yes">x!=a^x-x(a-1)^x+\binom{x}{2}(a-2)^x-\binom{x}{3}(a-3)^x+\dots,</mrow>
+</md>
+which reduces to <xref ref="ch3-eq-1" text="custom">(1)</xref> for <m>x=p-1</m>, <m>a=p</m>; and more generally,
+<!-- Original: display (3) -->
+<md>
+<mrow xml:id="ch3-eq-3" number="yes">a^x-n(a-1)^x+\binom{n}{2}(a-2)^x-\dots+(-1)^k\binom{n}{k}(a-k)^x+\dots=\begin{cases}0 \amp \text{if } x\lt n\\ n! \amp \text{if } x=n.\end{cases}</mrow>
+</md>
+</p>
+
+<p>
+D'Alembert<!-- Original: footnote 21 --><fn xml:id="ch3-fn-21">Letter to Turgot, Nov. 11, 1772, in unedited papers in the Bibliothèque de l'Institut de France. Cf. <pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 18, 1885, 531.</fn> stated that the theorem that the difference of order <m>m</m> of <m>a^m</m> is <m>m!</m> had been long known and gave a proof.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 22 --><fn xml:id="ch3-fn-22"><pubtitle>Opuscula analytica</pubtitle>, St. Petersburg, 1, 1783 [Nov. 15, 1773], p. 329; <pubtitle>Comm. Arith.</pubtitle>, 2, p. 44; letter to Lagrange (<pubtitle>Oeuvres</pubtitle>, 14, p. 235), Sept. 24, 1773; Euler's <pubtitle>Opera postuma</pubtitle>, I, 583.</fn> made use of a primitive root <m>a</m> of the prime <m>p</m> to prove Wilson's theorem (though his proof of the existence of <m>a</m> was defective). When <m>1, a, a^2, \dots, a^{p-2}</m> are divided by <m>p</m>, the remainders are <m>1, 2, 3, \dots, p-1</m> in some order. Hence <m>a^{(p-1)(p-2)/2}</m> has the same remainder as <m>(p-1)!</m>. Taking <m>p\gt 2</m>, we may set <m>p=2n+1</m>. Since <m>a^n</m> has the remainder <m>-1</m>, then <m>a^na^{2n(n-1)}</m>, and hence also <m>(p-1)!</m>, has the remainder <m>-1</m>.
+</p>
+
+<p>
+P. S. Laplace<!-- Original: footnote 23 --><fn xml:id="ch3-fn-23">De la Place, <pubtitle>Théorie abrégée des nombres premiers</pubtitle>, 1776, 16<ndash/>23. His proofs of Fermat's and Wilson's theorems were inserted at the end of Bossut's <pubtitle>Algèbre</pubtitle>, ed. 1776, and reproduced by S. F. Lacroix, <pubtitle>Traité du Calcul Diff. Int.</pubtitle>, Paris, ed. 2, vol. 3, 1818, 722<ndash/>4, on p. 10 of which is a proof of <xref ref="ch3-eq-2" text="custom">(2)</xref> for <m>a=x</m> by the calculus of differences.</fn> proved Fermat's theorem essentially by the first method of Euler<xref ref="ch3-fn-10" text="custom"><m>{}^{10}</m></xref> without citing him: If <m>a</m> is an integer <m>\lt p</m> not divisible by the prime <m>p</m>,
+<md>
+<mrow>\frac{a^p}{a}=\frac{1}{a}(a-1+1)^p=\frac{1}{a}\{(a-1)^p+p(a-1)^{p-1}+\dots+1\},</mrow>
+<mrow>a^{p-1}-1=\frac{1}{a}\{(a-1)^p+1-a+hp(a-1)\} =\frac{a-1}{a}\{(a-1)^{p-1}-1+hp\}.</mrow>
+</md>
+Hence by induction <m>a^{p-1}-1</m> is divisible by <m>p</m>. For <m>a\gt p</m>, set <m>a=np+q</m> and use the theorem for <m>q</m>.
+</p>
+
+<p>
+He gave a proof of Euler's<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref> generalization by the method of powering: if <m>n=p^\mu p_1^{\mu_1}\dots</m>, where <m>p, p_1, \dots</m> are distinct primes, and if <m>a</m> is prime to <m>n</m>, then <m>a^v-1</m> is divisible by <m>n</m>, where
+<md>
+<mrow>v=n\left(\frac{p-1}{p}\right)\left(\frac{p_1-1}{p_1}\right)\dots=qr,</mrow>
+<mrow>q=p^{\mu-1}(p-1), \qquad r=p_1^{\mu_1-1}(p_1-1)p_2^{\mu_2-1}(p_2-1)\dots.</mrow>
+</md>
+Set <m>a^q=x</m>. Then <m>a^v-1=x^r-1</m> is divisible by <m>x-1</m>. Using the binomial theorem and <m>a^{p-1}-1=hp</m>, we find that <m>x-1</m> is divisible by <m>p^\mu</m>.
+</p>
+
+<!-- page 64 (PDF 82) -->
+<p>
+From the <m>(p-1)</m>th order of differences for <m>x^{p-1}-1</m>,
+<md>
+<mrow>(x+p-1)^{p-1}-1-(p-1)\{(x+p-2)^{p-1}-1\}+\binom{p-1}{2}\{(x+p-3)^{p-1}-1\}</mrow>
+<mrow>-\dots+x^{p-1}-1=(p-1)!.</mrow>
+</md>
+Set <m>x=1</m> and use Fermat's theorem. Hence <m>1+(p-1)!</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+E. Waring,<xref ref="ch3-fn-16" text="custom"><m>{}^{16}</m></xref> 1782, 380<ndash/>2, made use of
+<md>
+<mrow>x^r \amp =x(x-1)\dots(x-r+1)+Px(x-1)\dots(x-r+2)</mrow>
+<mrow>\amp \qquad +Qx(x-1)\dots(x-r+3)+\dots+Hx(x-1)+Ix,</mrow>
+</md>
+where <m>P=1+2+\dots+(r-1)</m>, <m>Q=PA^1-B</m>, etc., <m>B</m> denoting the sum of the products of <m>1, 2, \dots, r-1</m> two at a time, and <m>A^1=1+2+\dots+(r-2)</m>. Then
+<md>
+<mrow>1^r+2^r+\dots+x^r=\frac{1}{r+1}(x+1)x(x-1)\dots(x-r+1)+\frac{P}{r}(x+1)x\dots(x-r+2)</mrow>
+<mrow>+\frac{Q}{r-1}(x+1)x\dots(x-r+3)+\dots+\frac{H}{3}(x+1)x(x-1)+\frac{I}{2}(x+1)x.</mrow>
+</md>
+Take <m>r=x</m> and let <m>x+1</m> be a prime. By Fermat's theorem, <m>1^x, 2^x, \dots, x^x</m> each has the remainder unity when divided by <m>x+1</m>, so that their sum has the remainder <m>x</m>. Thus <m>1+x!</m> is divisible by <m>x+1</m>.
+</p>
+
+<p>
+Genty<!-- Original: footnote 24 --><fn xml:id="ch3-fn-24"><pubtitle>Histoire et mém. de l'acad. roy. sc. insc. de Toulouse</pubtitle>, 3, 1788 (read Dec. 4, 1783), p. 91.</fn> proved the converse of Wilson's theorem and noted that an equivalent test for the primality of <m>p</m> is that <m>p</m> divide <m>(p-n)!(n-1)!-(-1)^n</m>. For <m>n=(p+1)/2</m>, the latter expression is <m>\{(\tfrac{p-1}{2})!\}^2\pm 1</m> [Lagrange<xref ref="ch3-fn-18" text="custom"><m>{}^{18}</m></xref>].
+</p>
+
+<p>
+Franz von Schaffgotsch<!-- Original: footnote 25 --><fn xml:id="ch3-fn-25"><pubtitle>Abhandlungen d. Böhmischen Gesell. Wiss.</pubtitle>, Prag, 2, 1786, 134.</fn> was led by induction to the fact (of which he gave no proof) that, if <m>n</m> is a prime, the numbers <m>2, 3, \dots, n-2</m> can be paired so that the product of the two in any pair is of the form <m>xn+1</m> and the two of a pair are distinct. Hence, by multiplication, <m>2\cdot 3\dots(n-2)</m> has the remainder unity when divided by <m>n</m>, so that <m>(n-1)!</m> has the remainder <m>n-1</m>. For example, if <m>n=19</m>, the pairs are <m>2\cdot 10</m>, <m>4\cdot 5</m>, <m>3\cdot 13</m>, <m>7\cdot 11</m>, <m>6\cdot 16</m>, <m>8\cdot 12</m>, <m>9\cdot 17</m>, <m>14\cdot 15</m>. Similarly, for <m>n</m> any power of a prime <m>p</m>, we can so pair the integers <m>\lt n-1</m> which are not divisible by <m>p</m>. But for <m>n=15</m>, 4 and 4 are paired, also 11 and 11. Euler<!-- Original: footnote 26 --><fn xml:id="ch3-fn-26"><pubtitle>Opusc. anal.</pubtitle>, 1, 1783 (1772), 64, 121; <pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 18, 1773, 85, §26; <pubtitle>Comm. Arith.</pubtitle> 1, 480, 494, 519.</fn> had already used these associated residues (residua sociata).
+</p>
+
+<p>
+F. T. Schubert<!-- Original: footnote 26a --><fn xml:id="ch3-fn-26a"><pubtitle>Nova Acta Acad. Petrop.</pubtitle>, 11, ad annum 1793, 1798, mem., 174<ndash/>7.</fn> proved by induction that the <m>n</m>th order of differences of <m>1^n, 2^n, \dots</m> is <m>n!</m>.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 27 --><fn xml:id="ch3-fn-27"><pubtitle>Théorie des nombres</pubtitle>, 1798, 181<ndash/>2; ed. 2, 1808, 166<ndash/>7.</fn> reproduced the second proof by Euler<xref ref="ch3-fn-12" text="custom"><m>{}^{12}</m></xref> of Fermat's theorem and used the theory of differences to prove <xref ref="ch3-eq-2" text="custom">(2)</xref> for <m>a=x</m>. Taking <m>x=p-1</m> and using Fermat's theorem, we get <m>(p-1)!\equiv (1-1)^p-1 \pmod{p}</m>.
+</p>
+
+<!-- page 65 (PDF 83) -->
+<p>
+C. F. Gauss<!-- Original: footnote 28 --><fn xml:id="ch3-fn-28"><pubtitle>Disquisitiones Arith.</pubtitle>, 1801, arts. 24, 77; <pubtitle>Werke</pubtitle>, 1, 1863, 19, 61.</fn> proved that, if <m>n</m> is a prime, <m>2, 3, \dots, n-2</m> can be associated in pairs such that the product of the two of a pair is of the form <m>xn+1</m>. This step completes Schaffgotsch's<xref ref="ch3-fn-25" text="custom"><m>{}^{25}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 29 --><fn xml:id="ch3-fn-29"><pubtitle>Disq. Arith.</pubtitle>, art. 51, footnote to art. 50.</fn> proved Fermat's theorem by the method now known to be that used by Leibniz<xref ref="ch3-fn-4" text="custom"><m>{}^{4}</m></xref> and mentioned the fact that the reputed proof by Leibniz had not then been published.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 30 --><fn xml:id="ch3-fn-30"><pubtitle>Disq. Arith.</pubtitle>, art. 75.</fn> proved that if <m>a</m> belongs to the exponent <m>t</m> modulo <m>p</m>, a prime, then <m>a\cdot a^2\cdot a^3\dots a^t\equiv (-1)^{t+1} \pmod{p}</m>. In fact, a primitive root <m>\rho</m> of <m>p</m> may be chosen so that <m>a\equiv \rho^{(p-1)/t}</m>. Thus the above product is congruent to <m>\rho^k</m>, where
+<md>
+<mrow>k=(1+2+\dots+t)\left(\frac{p-1}{t}\right)=\frac{(t+1)(p-1)}{2}.</mrow>
+</md>
+Thus <m>\rho^k=\left(\rho^{\frac{p-1}{2}}\right)^{t+1}\equiv (-1)^{t+1} \pmod{p}</m>. When <m>a</m> is a primitive root, <m>a, a^2, \dots, a^{p-1}</m> are congruent to <m>1, 2, \dots, p-1</m> in some order. Hence <m>(p-1)!\equiv (-1)^p</m>. This method of proving Wilson's theorem is essentially that of Euler.<xref ref="ch3-fn-22" text="custom"><m>{}^{22}</m></xref>
+</p>
+
+<p>
+Gauss<!-- Original: footnote 31 --><fn xml:id="ch3-fn-31"><pubtitle>Disq. Arith.</pubtitle>, art. 78.</fn> stated the generalization of Wilson's theorem: The product of the positive integers <m>\lt A</m> and prime to <m>A</m> is congruent modulo <m>A</m> to <m>-1</m> if <m>A=4</m>, <m>p^m</m> or <m>2p^m</m>, where <m>p</m> is an odd prime, but to <m>+1</m> if <m>A</m> is not of one of these three forms. He remarked that a proof could be made by use of associated numbers<xref ref="ch3-fn-28" text="custom"><m>{}^{28}</m></xref> with the difference that <m>x^2\equiv 1 \pmod{A}</m> may now have roots other than <m>\pm 1</m>; also by use of indices and primitive roots<xref ref="ch3-fn-30" text="custom"><m>{}^{30}</m></xref> of a composite modulus.
+</p>
+
+<p>
+S. F. Lacroix<!-- Original: footnote 32 --><fn xml:id="ch3-fn-32"><pubtitle>Complément des élémens d'algèbre</pubtitle>, Paris, ed. 3, 1804, 298<ndash/>303; ed. 4, 1817, 313<ndash/>7.</fn> reproduced Euler's<xref ref="ch3-fn-13" text="custom"><m>{}^{13}</m></xref> third proof of Fermat's theorem without giving a reference.
+</p>
+
+<p>
+James Ivory<!-- Original: footnote 33 --><fn xml:id="ch3-fn-33"><pubtitle>New Series of the Math. Repository</pubtitle> (ed. Th. Leybourn), vol. 1, pt. 2, 1806, 6<ndash/>8.</fn> obtained Fermat's theorem by a proof later rediscovered by Dirichlet.<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref> Let <m>N</m> be any integer not divisible by the prime <m>p</m>. When the multiples <m>N, 2N, 3N, \dots, (p-1)N</m> are divided by <m>p</m>, there result <m>p</m> distinct positive remainders <m>\lt p</m>, so that these remainders are <m>1, 2, \dots, p-1</m> in some order.<!-- Original: footnote 34 --><fn xml:id="ch3-fn-34">A fact known to Euler, <pubtitle>Novi Comm. Acad. Petrop.</pubtitle>, 8, 1760<ndash/>1, 75; <pubtitle>Comm. Arith.</pubtitle>, 1, 275; and to Gauss, <pubtitle>Disq. Arith.</pubtitle>, art. 23. Cf. G. Tarry, <pubtitle>Nouv. Ann. Math.</pubtitle>, 18, 1899, 149, 292.</fn> By multiplication, <m>N^{p-1}Q=Q+mp</m>, where <m>Q=(p-1)!</m>. Hence <m>p</m> divides <m>N^{p-1}-1</m> since it does not divide <m>Q</m>.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 35 --><fn xml:id="ch3-fn-35"><pubtitle>Comm. soc. reg. sc. Gottingensis</pubtitle>, 16, 1808; <pubtitle>Werke</pubtitle>, 2, 1<ndash/>8. Gauss' <pubtitle>Höhere Arith.</pubtitle>, German transl. by H. Maser, Berlin, 1889, p. 458.</fn> used the last method in his proof of the lemma (employed in his third proof of the quadratic reciprocity law): If <m>k</m> is not divisible by the odd prime <m>p</m>, and if exactly <m>\mu</m> of the least positive residues of <m>k, 2k, \dots, \frac{1}{2}(p-1)k</m> modulo <m>p</m> exceed <m>p/2</m>, then <m>k^{(p-1)/2}\equiv (-1)^\mu \pmod{p}</m>. [Cf. Grunert.<xref ref="ch3-fn-45" text="custom"><m>{}^{45}</m></xref>]
+</p>
+
+<!-- page 66 (PDF 84) -->
+<p>
+J. A. Grunert<!-- Original: footnote 36 --><fn xml:id="ch3-fn-36"><pubtitle>Math. Abhandlungen</pubtitle>, Erste Sammlung, Altona, 1822, 67<ndash/>93. Some of the results were quoted by Grunert, <pubtitle>Archiv Math. Phys.</pubtitle>, 32, 1859, 115<ndash/>8. For an interpretation in factoring of <m>[m, n]</m>, see Minetola<xref ref="ch10-fn-166" text="custom"><m>{}^{166}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>.</fn> considered the series
+<md>
+<mrow>[m, n]=n^m-\binom{n}{1}(n-1)^m+\binom{n}{2}(n-2)^m-\dots,</mrow>
+</md>
+to which Euler's <xref ref="ch3-eq-3" text="custom">(3)</xref> reduces for <m>a=n</m>, <m>x=m</m>, and proved that
+<md>
+<mrow>[m, n]=n\{[m-1, n-1]+[m-1, n]\}.</mrow>
+</md>
+This recursion formula gives
+<md>
+<mrow>[m, n]=0 \ (m=0, 1, \dots, n-1); \qquad [n, n]=n! \text{ [cf. (2)]},</mrow>
+<mrow>[n+1, n]=n!\binom{n+1}{2}, \qquad [n+2, n]=n!\binom{n+2}{3}\cdot\frac{3n+1}{4},</mrow>
+<mrow>[n+3, n]=n!\binom{n+1}{2}\binom{n+3}{4}.</mrow>
+</md>
+<!-- The "(2)" inside the display above is Euler's formula (2), ch3-eq-2; it cannot be a link inside mathematics. -->
+Any <m>[m, n]</m> is divisible by <m>n!</m>. As by the proof of Lagrange,<xref ref="ch3-fn-18" text="custom"><m>{}^{18}</m></xref> <m>[m, n]+(-1)^n</m> is divisible by <m>m+1</m> if the latter is a prime <m>\gt n</m>. Again,
+<md>
+<mrow>m!h^m=(x+mh)^m-m\{x+(m-1)h\}^m+\binom{m}{2}\{x+(m-2)h\}^m+\dots+(-1)^mx^m,</mrow>
+</md>
+which for <m>x=0</m>, <m>h=1</m>, gives <m>[m, m]=m!</m>.
+</p>
+
+<p>
+W. G. Horner<!-- Original: footnote 37 --><fn xml:id="ch3-fn-37"><pubtitle>Annals of Phil.</pubtitle> (<pubtitle>Mag. Chem. <ellipsis/></pubtitle>), new series, 11, 1826, 81.</fn> proved Euler's theorem by generalizing Ivory's<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref> method. If <m>r_1, \dots, r_\phi</m> are the integers <m>\lt m</m> and prime to <m>m</m>, then <m>r_1N, \dots, r_\phi N</m> have the <m>r</m>'s as their residues modulo <m>m</m>.
+</p>
+
+<p>
+P. F. Verhulst<!-- Original: footnote 38 --><fn xml:id="ch3-fn-38"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed. Quételet), 3, 1827, 71.</fn> gave Euler's proof<xref ref="ch3-fn-22" text="custom"><m>{}^{22}</m></xref> in a slightly different form.
+</p>
+
+<p>
+F. T. Poselger<!-- Original: footnote 39 --><fn xml:id="ch3-fn-39"><pubtitle>Abhand. Ak. Wiss. Berlin</pubtitle> (Math.), 1827, 21.</fn> gave essentially Euler's<xref ref="ch3-fn-10" text="custom"><m>{}^{10}</m></xref> first proof.
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 40 --><fn xml:id="ch3-fn-40"><pubtitle>Jour. für Math.</pubtitle>, 3, 1828, 390; <pubtitle>Werke</pubtitle>, 1, 1889, 105. Dirichlet,<xref ref="ch3-fn-86" text="custom"><m>{}^{86}</m></xref> §34.</fn> derived Fermat's and Wilson's theorems from a common source. Call <m>m</m> and <m>n</m> corresponding numbers if each is less than the prime <m>p</m> and if <m>mn\equiv a \pmod{p}</m>, where <m>a</m> is a fixed integer not divisible by <m>p</m> (thus generalizing Euler's<xref ref="ch3-fn-26" text="custom"><m>{}^{26}</m></xref> associated numbers). Each number <m>1, 2, \dots, p-1</m> has one and but one corresponding number. If <m>x^2\equiv a \pmod{p}</m> has no integral solution, corresponding numbers are distinct and
+<md>
+<mrow>(p-1)!\equiv a^{(p-1)/2} \pmod{p}.</mrow>
+</md>
+But if <m>k</m> is a positive integer <m>\lt p</m> such that <m>k^2\equiv a \pmod{p}</m>, the second root is <m>p-k</m>, and the product of the numbers <m>1, \dots, p-1</m>, other than <m>k</m> and <m>p-k</m>, has the same residue as <m>a^{(p-3)/2}</m>, whence
+<md>
+<mrow>(p-1)!\equiv -a^{(p-1)/2} \pmod{p}.</mrow>
+</md>
+The case <m>a=1</m> leads to Wilson's theorem. By the latter, we have
+<md>
+<mrow>a^{(p-1)/2}\equiv \pm 1 \pmod{p},</mrow>
+</md>
+<!-- page 67 (PDF 85) -->
+the sign being <m>+</m> or <m>-</m> according as <m>k^2\equiv a \pmod{p}</m> has or has not integral solutions (Euler's criterion). Squaring, we obtain Fermat's theorem. Finally, Dirichlet rediscovered the proof by Ivory.<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref> [Cf. Moreau.<xref ref="ch3-fn-123" text="custom"><m>{}^{123}</m></xref>]
+</p>
+
+<p>
+J. Binet<!-- Original: footnote 41 --><fn xml:id="ch3-fn-41"><pubtitle>Jour. de l'école polytechnique</pubtitle>, 20, 1831, 291 (read 1827). Cauchy, <pubtitle>Comptes Rendus Paris</pubtitle>, 12, 1841, 813, ascribed the proof to Binet.</fn> also rediscovered the proof by Ivory.<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref>
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 42 --><fn xml:id="ch3-fn-42"><pubtitle>Exer. de math.</pubtitle>, 4, 1829, 221; <pubtitle>Oeuvres</pubtitle>, (2), 9, 263. <pubtitle>Résumé analyt.</pubtitle>, Turin, 1, 1833, 10.</fn> gave a proof analogous to that by Euler.<xref ref="ch3-fn-10" text="custom"><m>{}^{10}</m></xref>
+</p>
+
+<p>
+An anonymous writer<!-- Original: footnote 43 --><fn xml:id="ch3-fn-43"><pubtitle>Jour. für Math.</pubtitle>, 6, 1830, 100<ndash/>6.</fn> proved that if <m>n</m> is a prime the binomial coefficient <m>(n-1)_k</m> has the residue <m>(-1)^k</m> modulo <m>n</m>, so that
+<md>
+<mrow>(1+x)^{n-1}-1\equiv -x+x^2-\dots+x^{n-1}, \quad (1+x)\{(1+x)^{n-1}-1\}\equiv x(x^{n-1}-1),</mrow>
+</md>
+modulo <m>n</m>. Thus Fermat's theorem follows by induction on <m>x</m> as in the proof by Euler.<xref ref="ch3-fn-12" text="custom"><m>{}^{12}</m></xref>
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 44 --><fn xml:id="ch3-fn-44"><pubtitle>Mém. Ac. Sc. St. Pétersbourg, Sc. Math. Phys. et Nat.</pubtitle>, (6), 1, 1831, 139 (read Apr. 1, 1829).</fn> gave a proof of Euler's theorem similar to that by Laplace.<xref ref="ch3-fn-23" text="custom"><m>{}^{23}</m></xref> If <m>a\pm b</m> is divisible by a prime <m>p</m>, <m>a^{p^{n-1}}\pm b^{p^{n-1}}</m> is divisible by <m>p^n</m>, provided <m>p\gt 2</m> when the sign is plus. Hence if <m>p, p', \dots</m> are distinct primes, <m>a^t\pm b^t</m> is divisible by <m>N=p^np'^{n'}\dots</m>, where <m>t=p^{n-1}p'^{n'-1}\dots</m>, if <m>a\pm b</m> is divisible by <m>pp'\dots</m>, provided the <m>p</m>'s are <m>\gt 2</m> if the sign is plus. Replace <m>a</m> by its <m>(p-1)</m>th power and <m>b</m> by 1 and use Fermat's theorem; we see that <m>a^e-1</m> is divisible by <m>N</m> if <m>e=\phi(N)</m>. The same result gives a generalization of Wilson's theorem<xref ref="ch3-fn-6" text="custom"><m>{}^{6}</m></xref>
+<md>
+<mrow>\{(p-1)!\}^{p^{n-1}}+1\equiv 0 \pmod{p^n}.</mrow>
+</md>
+He gave (<em>ibid.</em>, 563<ndash/>4) Gauss'<xref ref="ch3-fn-30" text="custom"><m>{}^{30}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+J. A. Grunert<!-- Original: footnote 45 --><fn xml:id="ch3-fn-45">Klügel's <pubtitle>Math. Wörterbuch</pubtitle>, 5, 1831, 1076<ndash/>9.</fn> used the known fact that, if <m>0\lt k\lt p</m>, then <m>k, 2k, \dots, (p-1)k</m> are congruent to <m>1, 2, \dots, p-1</m> in some order modulo <m>p</m>, a prime, to show that <m>kx\equiv 1 \pmod{p}</m> has a unique root <m>x</m>. Wilson's theorem then follows as by Gauss. If (<em>ibid.</em>, p. 1095) we square Gauss' formula,<xref ref="ch3-fn-35" text="custom"><m>{}^{35}</m></xref> we get Fermat's theorem.
+</p>
+
+<p>
+Giovanni de Paoli<!-- Original: footnote 46 --><fn xml:id="ch3-fn-46"><pubtitle>Opuscoli Matematici e Fisici di Diversi Autori</pubtitle>, Milano, 1, 1832, 262<ndash/>272.</fn> proved Fermat's and Euler's theorems. In
+<md>
+<mrow>(x+1)^p=x^p+1+pS_x,</mrow>
+</md>
+where <m>p</m> is a prime, <m>S_x</m> is an integer. Change <m>x</m> to <m>x-1, \dots, 2, 1</m> and add the resulting equations. Thus
+<md>
+<mrow>x^p-x=p\sum_{z=1}^{x-1} S_z.</mrow>
+</md>
+Replace <m>x</m> by <m>x^m</m>, divide by <m>x^m</m> and set <m>y=x^{p-1}</m>. Thus
+<md>
+<mrow>y^m-1=pX_m, \qquad X_m=\Sigma S_z{}^m/x^m=\text{integer}.</mrow>
+</md>
+Replace <m>m</m> by <m>2m, \dots, (p-1)m</m>, add the resulting equations, and set <m>Y_m=1+X_m+X_{2m}+\dots+X_{(p-1)m}</m>. Thus
+<md>
+<mrow>y^{mp}-1=p(y^m-1)Y_m=p^2X_mY_m.</mrow>
+</md>
+<!-- page 68 (PDF 86) -->
+Change <m>m</m> to <m>mp, \dots, mp^{n-2}</m>. Thus
+<md>
+<mrow>y^{mp^2}-1=p(y^{mp}-1)Y_{mp}=p^3X_mY_mY_{mp},</mrow>
+<mrow>y^{mp^3}-1=p^4X_mY_mY_{mp}Y_{mp^2}, \dots, \qquad y^{mp^{n-1}}-1=p^n(\ ).</mrow>
+</md>
+Hence <m>x^{\phi(N)}-1</m> is divisible by <m>N</m> for <m>N=p^n</m> and so for any <m>N</m>.
+</p>
+
+<p>
+For <m>x</m> odd, <m>x^2-1</m> is divisible by 8, and <m>x^{4m}-1</m> by <m>2(x^{2m}-1)</m>. As above, he found that <m>x^t-1</m> is divisible by <m>2^i</m> for <m>t=m\cdot 2^{i-2}</m>, <m>i\gt 2</m>. Thus, if <m>N=2^in</m>, <m>n</m> odd, <m>x^k-1</m> is divisible by <m>N</m> for <m>k=2^{i-2}\phi(n)</m>.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 47 --><fn xml:id="ch3-fn-47"><pubtitle>Abh. Ak. Wiss. Berlin</pubtitle> (Math.), 1832, 66. Reprinted.<xref ref="ch3-fn-65" text="custom"><m>{}^{65}</m></xref></fn> employed a fixed quadratic non-residue <m>v</m> of the prime <m>p</m>, and set <m>j^2\equiv r_j</m>, <m>vj^2\equiv v_j \pmod{p}</m>. By multiplication of
+<md>
+<mrow>(p-j)^2\equiv r_j, \qquad vj^2\equiv v_j \pmod{p} \qquad \left(j=1, \dots, \frac{p-1}{2}\right)</mrow>
+</md>
+and use of <m>v^{(p-1)/2}\equiv -1</m>, we get
+<md>
+<mrow>-\{(p-1)!\}^2\equiv \Pi r_jv_j\equiv (p-1)! \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+F. Minding<!-- Original: footnote 48 --><fn xml:id="ch3-fn-48"><pubtitle>Anfangsgründe der Höheren Arith.</pubtitle>, 1832, 75<ndash/>78.</fn> proved the generalized Wilson theorem. Let <m>P</m> be the product of the <m>\pi</m> integers <m>\alpha, \beta, \dots, \lt A</m> and relatively prime to <m>A</m>. Let <m>A=2^\mu p^mq^nr^k\dots</m>, where <m>p, q, r, \dots</m> are distinct odd primes, and <m>m\gt 0</m>. Take a quadratic non-residue <m>t</m> of <m>p</m> and determine <m>a</m> so that <m>a\equiv t \pmod{p}</m>, <m>a\equiv 1 \pmod{2qr\dots}</m>. Then <m>a</m> is an odd quadratic non-residue of <m>A</m>. Let <m>\alpha x\equiv a \pmod{A}</m>. For <m>\beta\neq x, \alpha</m>, let <m>\beta y\equiv a \pmod{A}</m>. Then <m>y\neq \alpha, x, \beta</m>. In this way the <m>\pi</m> numbers <m>\alpha, \beta, \dots</m> can be paired so that the product of the two in any pair is <m>\equiv a \pmod{A}</m>, whence <m>P\equiv a^{\pi/2} \pmod{A}</m>.
+</p>
+
+<p>
+First, let <m>A=2^\mu p^m</m>. Then <m>a^s\equiv -1 \pmod{p^m}</m>, <m>s=p^{m-1}(p-1)/2</m>, whence <m>P\equiv -1 \pmod{A}</m> if <m>\mu=0</m> or 1. But, if <m>\mu\gt 1</m>,
+<md>
+<mrow>a^{\frac{\pi}{2}}\equiv (-1)^{2^{\mu-1}}\equiv 1 \pmod{p^m}, \qquad a^{\frac{\pi}{2}}\equiv a^{2^{\mu-1}}\equiv 1 \pmod{2^\mu}, \qquad P\equiv +1 \pmod{A}.</mrow>
+</md>
+</p>
+
+<p>
+Next, let <m>m\gt 1</m>, <m>n\gt 1</m>, in <m>A</m>. Raising the above <m>a^s\equiv -1</m> to the power <m>2^{\mu-1}q^{n-1}(q-1)\dots</m>, we get <m>a^{\pi/2}\equiv +1 \pmod{p^n}</m>. A like congruence holds moduli <m>q^n, r^k, \dots</m>, and <m>2^\mu</m>, whence <m>P\equiv +1 \pmod{A}</m>.
+</p>
+
+<p>
+Finally, let <m>A=2^\mu</m>, <m>\mu\gt 1</m>. Then <m>a=-1</m> is a quadratic non-residue of <m>2^\mu</m> and, as above, <m>P\equiv (-1)^l \pmod{A}</m>, <m>l=2^{\mu-2}</m>. The proof of Fermat's theorem due to Ivory<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref> is given by Minding on p. 32.
+</p>
+
+<p>
+J. A. Grunert<!-- Original: footnote 49 --><fn xml:id="ch3-fn-49"><pubtitle>Math. Wörterbuch</pubtitle>, 1831, pp. 1072<ndash/>3; <pubtitle>Jour. für Math.</pubtitle> 8, 1832, 187.</fn> gave Horner's<xref ref="ch3-fn-37" text="custom"><m>{}^{37}</m></xref> proof of Euler's theorem, attributing the case of a prime to Dirichlet instead of Ivory.<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref> A part of the generalized Wilson theorem was proved as follows: Let <m>r_1, \dots, r_q</m> denote the positive integers <m>\lt p</m> and prime to <m>p</m>. Let <m>a</m> be prime to <m>p</m>. In the table
+<md>
+<mrow>r_1a^2r_1, r_2a^2r_1, \dots, r_qa^2r_1</mrow>
+<mrow>\dots\dots\dots\dots\dots\dots</mrow>
+<mrow>r_1a^2r_q, r_2a^2r_q, \dots, r_qa^2r_q</mrow>
+</md>
+<!-- page 69 (PDF 87) -->
+a single term of a row is <m>\equiv 1 \pmod{p}</m>. If this term be <m>r_ka^2r_k</m>, replace it by <m>(p-r_k)a^2r_k\equiv -1</m>. Next, if <m>r_na^2r_k\equiv \mp 1</m>, <m>r_na^2r_l\equiv \pm 1</m>, then <m>r_k+r_l=p</m> and one of the <m>r_n</m> is replaced by <m>p-r_n</m>. Hence we may separate <m>r_1a, \dots, r_qa</m> into <m>q/2</m> pairs such that the product of the two of a pair is <m>\equiv \pm 1 \pmod{p}</m>. Taking <m>a=1</m>, we get <m>r_1\dots r_q\equiv \pm 1 \pmod{p}</m>. The sign was determined only for the case <m>p</m> a prime (by Gauss' method).
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 50 --><fn xml:id="ch3-fn-50"><pubtitle>Résumé analyt.</pubtitle>, Turin, 1, 1833, 35.</fn> derived Wilson's theorem from <xref ref="ch3-eq-1" text="custom">(1)</xref>, <xref ref="ch3-eq-1" text="custom">page 62</xref> above.
+</p>
+
+<p>
+*Caraffa<!-- Original: footnote 51 --><fn xml:id="ch3-fn-51"><pubtitle>Elem. di mat. commentati da Volpicelli</pubtitle>, Rome, 1836, I, 89.</fn> gave a proof of Fermat's theorem.
+</p>
+
+<p>
+E. Midy<!-- Original: footnote 52 --><fn xml:id="ch3-fn-52"><pubtitle>De quelques propriétés des nombres</pubtitle>, Nantes, 1836.</fn> gave Ivory's<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref> proof of Fermat's theorem.
+</p>
+
+<p>
+W. G. Horner<!-- Original: footnote 53 --><fn xml:id="ch3-fn-53"><pubtitle>London and Edinb. Phil. Mag.</pubtitle>, 11, 1837, 456.</fn> gave Euler's<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref> proof of his theorem.
+</p>
+
+<p>
+G. Libri<!-- Original: footnote 54 --><fn xml:id="ch3-fn-54"><pubtitle>Mém. divers savants ac. sc. Institut de France</pubtitle> (math.), 5, 1838, 19.</fn> reproduced Euler's proof<xref ref="ch3-fn-12" text="custom"><m>{}^{12}</m></xref> without a reference.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 55 --><fn xml:id="ch3-fn-55"><pubtitle>Phil. Mag.</pubtitle>, 13, 1838, 454 (14, 1839, 47); <pubtitle>Coll. Math. Papers</pubtitle>, 1, 1904, 39.</fn> gave the generalized Wilson theorem in the incomplete form that the residue is <m>\pm 1</m>.
+</p>
+
+<p>
+Th. Schönemann<!-- Original: footnote 56 --><fn xml:id="ch3-fn-56"><pubtitle>Jour. für Math.</pubtitle>, 19, 1839, 290; 31, 1846, 288. Cf. J. J. Sylvester, <pubtitle>Phil. Mag.</pubtitle>, (4), 18, 1859, 281.</fn> proved by use of symmetric functions of the roots that if <m>z^n+b_1z^{n-1}+\dots=0</m> is the equation for the <m>p</m>th powers of the roots of <m>x^n+a_1x^{n-1}+\dots=0</m>, where the <m>a</m>'s are integers and <m>p</m> is a prime, then <m>b_i\equiv a_i^p \pmod{p}</m>. If the latter equation is <m>(x-1)^n=0</m>, the former is <m>z^n-(n^p+pQ)z^{n-1}+\dots=0</m>, and yet is evidently <m>(z-1)^n=0</m>. Hence <m>n^p\equiv n \pmod{p}</m>.
+</p>
+
+<p>
+W. Brennecke<!-- Original: footnote 57 --><fn xml:id="ch3-fn-57"><pubtitle>Jour. für Math.</pubtitle>, 19, 1839, 319.</fn> elaborated one of Gauss'<xref ref="ch3-fn-31" text="custom"><m>{}^{31}</m></xref> suggestions for a proof of the generalized Wilson theorem. For <m>\alpha\gt 2</m>, <m>x^2\equiv 1 \pmod{2^\alpha}</m> has exactly four incongruent roots, <m>\pm 1</m>, <m>\pm(1+2^{\alpha-1})</m>, since one of the factors <m>x\pm 1</m>, of difference 2, must be divisible by 2 and the other by <m>2^{\alpha-1}</m>. For <m>p</m> an odd prime, let <m>r_1, \dots, r_\mu</m> be the positive integers <m>\lt p^\alpha</m> and prime to <m>p^\alpha</m>, taking <m>r_1=1</m>, <m>r_\mu=p^\alpha-1</m>. For <m>2\leqq s\leqq \mu-1</m>, the root <m>x</m> of <m>r_sx\equiv 1 \pmod{p^\alpha}</m> is distinct from <m>r_1, r_\mu, r_s</m>. Thus <m>r_2, \dots, r_{\mu-1}</m> may be paired so that the product of the two of a pair is <m>\equiv 1 \pmod{p^\alpha}</m>. Hence <m>r_1\dots r_\mu\equiv -1 \pmod{p^\alpha}</m>. This holds also for modulus <m>2p^\alpha</m>. For <m>\alpha\gt 2</m>,
+<md>
+<mrow>(2^{\alpha-1}-1)(2^{\alpha-1}+1)\equiv -1, \qquad r_1\dots r_\mu\equiv +1 \pmod{2^\alpha}.</mrow>
+</md>
+Finally, let <m>N=p^\alpha M</m>, where <m>M</m> is divisible by an odd prime, but not by <m>p</m>. Then <m>m=\phi(M)</m> is even. The integers <m>\lt N</m> and prime to <m>p</m> are
+<md>
+<mrow>r_j, r_j+p^\alpha, r_j+2p^\alpha, \dots, r_j+(M-1)p^\alpha \qquad (j=1, \dots, \mu).</mrow>
+</md>
+For a fixed <m>j</m>, we obtain <m>m</m> integers <m>\lt N</m> and prime to <m>N</m>. Hence if <m>\{N\}</m> denotes the product of all the integers <m>\lt N</m> and prime to <m>N</m>,
+<md>
+<mrow>\{N\}\equiv (r_1\dots r_\mu)^m\equiv 1 \pmod{p^\alpha}.</mrow>
+</md>
+For <m>N=p^\alpha q^\beta\dots</m>, <m>\{N\}\equiv 1 \pmod{q^\beta}, \dots</m>, whence <m>\{N\}\equiv 1 \pmod{N}</m>.
+</p>
+
+<!-- page 70 (PDF 88) -->
+<p>
+A. L. Crelle<!-- Original: footnote 58 --><fn xml:id="ch3-fn-58"><pubtitle>Jour. für Math.</pubtitle>, 20, 1840, 29<ndash/>56. Abstract in <pubtitle>Bericht Akad. Wiss. Berlin</pubtitle>, 1839, 133<ndash/>5.</fn> proved the generalized Wilson theorem. By pairing each root <m>\sigma</m> of <m>x^2\equiv 1 \pmod{s}</m> with the root <m>s-\sigma</m>, and each integer <m>a\lt s</m>, prime to <m>s</m> and not a root, with its associated number <m>a'</m>, where <m>aa'\equiv 1 \pmod{s}</m>, we see that the product of all the integers <m>\lt s</m> and prime to <m>s</m> is <m>\equiv +1</m> or <m>-1 \pmod{s}</m> according as the number <m>n</m> of pairs of roots <m>\sigma, s-\sigma</m> is even or odd. To find <m>n</m>, express <m>s</m> in every way as a product of two factors <m>u, v</m>, whose g. c. d. is 1 or 2; in the respective cases, each factor pair gives a single root <m>\sigma</m> or two roots. Treating four subcases at length it is shown that the number of factor pairs is <m>2^k</m> in each case, where <m>k</m> is the number of distinct odd primes dividing <m>s</m>; and then that <m>n</m> is odd if <m>s=4</m>, <m>p^m</m> or <m>2p^n</m>, but even if <m>n</m> is not of one of these three forms.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 58a --><fn xml:id="ch3-fn-58a"><pubtitle>Mém. Ac. Sc. Paris</pubtitle>, 17, 1840, 436; <pubtitle>Oeuvres</pubtitle>, (1), 3, 163<ndash/>4.</fn> proved Fermat's theorem as had Leibniz.<xref ref="ch3-fn-4" text="custom"><m>{}^{4}</m></xref>
+</p>
+
+<p>
+V<!-- Original: footnote 59 --><fn xml:id="ch3-fn-59"><pubtitle>Cambr. Math. Jour.</pubtitle>, 2, 1841, 79<ndash/>81.</fn> (S. Earnshaw?) proved Wilson's theorem by Lagrange's method and noted that, if <m>S_r</m> is the sum of the products of the roots of <m>A_0x^m+A_1x^{m-1}+\dots\equiv 0 \pmod{p}</m> taken <m>r</m> at a time, then <m>A_0S_i-(-1)^iA_i</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+Paolo Gorini<!-- Original: footnote 60 --><fn xml:id="ch3-fn-60"><pubtitle>Annali di Fisica, Chimica e Mat.</pubtitle> (ed., G. A. Majocchi), Milano, 1, 1841, 255<ndash/>7.</fn> proved Euler's theorem <m>b^t\equiv 1 \pmod{\Delta}</m>, where <m>t=\phi(\Delta)</m>, by arranging in order of magnitude the integers (A) <m>p', p'', \dots, p^{(t)}</m> which are less than <m>\Delta</m> and prime to <m>\Delta</m>. After omitting the numbers in (A) which are divisible by <m>b</m>, we obtain a set (B) <m>q', \dots, q^{(l)}</m>. Let <m>q^{(\omega)}</m> be the least of the latter which when increased by <m>\Delta</m> gives a multiple of <m>b</m>:
+<!-- Original: display (C) -->
+<md>
+<mrow xml:id="ch3-eq-gorini-C">q^{(\omega)}+\Delta=p^{(a)}b. \tag{C}</mrow>
+</md>
+The numbers<!-- Original: footnote * --><fn xml:id="ch3-fn-star-gorini">To follow the author's steps, take <m>\Delta=15</m>, <m>b=2</m>, whence <m>t=8</m>, <m>l=4</m>, (A) 1, 2, 4, 7, 8, 11, 13, 14; (B) 1, 7, 11, 13; (C) <m>1+15=8\cdot 2</m>, <m>p^{(a)}=8</m>, <m>a=5</m>; (D) 2, 4, 8, 14; (F) <m>1\cdot 7\cdot 11\cdot 13\cdot 2^4=8\cdot 11\cdot 13\cdot 14</m>; (G) <m>1+15</m>, <m>7+15</m>, <m>11+15</m>; <m>13+15</m>, each <m>g=1</m>; the quotients of the latter by 2 are 8, 11, 13, 14, viz., last four in (A); (H) <m>P\cdot 15+1\cdot 7\cdot 11\cdot 13=8\cdot 11\cdot 13\cdot 14\cdot 2^4</m><!-- The products in (H) are printed with periods on the baseline: "P.15+1.7.11.13=8.11.13.14.2^4". -->; the second member is <m>1\cdot 7\cdot 11\cdot 13\cdot 2^8</m> by (F). Hence <m>1\cdot 7\cdot 11\cdot 13\ (2^8-1)=15P</m>.</fn> (A) coincide with those in sets (B) and (D):
+<!-- Original: display (D) -->
+<md>
+<mrow xml:id="ch3-eq-gorini-D">p'b, p''b, \dots, p^{(a-1)}b. \tag{D}</mrow>
+</md>
+Hence by multiplication and cancellation of <m>p', \dots, p^{(a-1)}</m>,
+<!-- Original: display (F) -->
+<md>
+<mrow xml:id="ch3-eq-gorini-F">q'\dots q^{(l)}b^{a-1}=p^{(a)}\dots p^{(t)}. \tag{F}</mrow>
+</md>
+To each number (B) add the least multiple of <m>\Delta</m> which gives a sum divisible by <m>b</m>, say (G) <m>q'+g'\Delta, \dots, q^{(l)}+g^{(l)}\Delta</m>. The least of these is <m>q^{(\omega)}+\Delta=p^{(a)}b</m>, by <xref ref="ch3-eq-gorini-C" text="custom">(C)</xref>. Each number (G) is <m>\lt b\Delta</m> and all are distinct. The quotients obtained by dividing the numbers (G) by <m>b</m> are prime to <m>\Delta</m> and hence included among the <m>p^{(a)}, \dots, p^{(t)}</m>, whose number is <m>t-a+1=l</m>, so that each arises as a quotient. Hence
+<!-- Original: display (H) -->
+<md>
+<mrow xml:id="ch3-eq-gorini-H">\prod_{i=1}^{l}(q^{(i)}+g^{(i)}\Delta)=P\Delta+q'\dots q^{(l)}=p^{(a)}p^{(a+1)}\dots p^{(t)}b^{t-a+1}. \tag{H}</mrow>
+</md>
+Combine this with <xref ref="ch3-eq-gorini-F" text="custom">(F)</xref> to eliminate the <m>p</m>'s. We get
+<md>
+<mrow>q'\dots q^{(l)}b^{a-1}b^{t-a+1}=P\Delta+q'\dots q^{(l)}, \qquad q'\dots q^{(l)}(b^t-1)=P\Delta, \qquad b^t-1=Q\Delta.</mrow>
+</md>
+</p>
+
+<!-- page 71 (PDF 89) -->
+<p>
+E. Lionnet<!-- Original: footnote 61 --><fn xml:id="ch3-fn-61"><pubtitle>Nouv. Ann. Math.</pubtitle>, 1, 1842, 175<ndash/>6.</fn> proved that, if <m>p</m> is an odd prime, the sum of the <m>m</m>th powers of <m>1, \dots, p-1</m> is divisible by <m>p</m> for <m>0\lt m\lt p-1</m>. Hence the sum <m>P_m</m> of the products of <m>1, \dots, p -1</m> taken <m>m</m> at a time is divisible by <m>p</m> [Lagrange<xref ref="ch3-fn-18" text="custom"><m>{}^{18}</m></xref>]. Since
+<md>
+<mrow>(1+1)(1+2)\dots(1+p-1)=1+P_1+P_2+\dots+P_{p-2}+(p-1)!,</mrow>
+</md>
+<m>1+(p-1)!</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 62 --><fn xml:id="ch3-fn-62"><em>Ibid.</em>, 462<ndash/>4.</fn> gave the proofs by Ivory<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref> and Horner.<xref ref="ch3-fn-37" text="custom"><m>{}^{37}</m></xref> C. F. Arndt<!-- Original: footnote 63 --><fn xml:id="ch3-fn-63"><pubtitle>Archiv Math. Phys.</pubtitle>, 2, 1842, 7, 22, 23.</fn> gave Horner's proof; and proved the generalized Wilson theorem by associated numbers. O. Terquem<!-- Original: footnote 64 --><fn xml:id="ch3-fn-64"><pubtitle>Nouv. Ann. Math.</pubtitle>, 2, 1843, 193; 4, 1845, 379.</fn> gave the proofs by Gauss<xref ref="ch3-fn-28" text="custom"><m>{}^{28}</m></xref> and Dirichlet.<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref>
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 65 --><fn xml:id="ch3-fn-65"><pubtitle>Jour. für Math.</pubtitle>, 28, 1844, 176<ndash/>8.</fn> republished his proof<xref ref="ch3-fn-47" text="custom"><m>{}^{47}</m></xref> of Wilson's theorem, as well as that by Gauss<xref ref="ch3-fn-30" text="custom"><m>{}^{30}</m></xref> and Dirichlet.<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref> Crelle<!-- Original: footnote 66 --><fn xml:id="ch3-fn-66"><em>Ibid.</em>, 29, 1845, 103<ndash/>176.</fn> gave two proofs of the generalized Wilson theorem, essentially that by Minding<xref ref="ch3-fn-48" text="custom"><m>{}^{48}</m></xref> and that given by himself.<xref ref="ch3-fn-58" text="custom"><m>{}^{58}</m></xref> If <m>\mu</m> is the number of distinct odd prime factors of <m>z</m>, and <m>2^m</m> is the highest power of 2 dividing <m>z</m>, and <m>r</m> is a quadratic residue of <m>z</m>, then (p. 150) the number <m>n</m> of pairs of roots <m>\pm x</m> of <m>x^2\equiv r \pmod{z}</m> is <m>2^{\mu-1}</m> if <m>m=0</m> or 1, <m>2^\mu</m> if <m>m=2</m>, <m>2^{\mu+1}</m> if <m>m\gt 2</m>. Using the fact (p. 122) that the quadratic residues of <m>z</m> are the <m>e=\phi(z)/(2n)</m> roots of <m>r^e\equiv 1 \pmod{z}</m>, it is shown (p. 173) that, if <m>v</m> is any integer prime to <m>z</m>, <m>v^{\phi(z)/n}\equiv 1 \pmod{z}</m>, <q>a perfection of the Euler-Fermat theorem.</q>
+</p>
+
+<p>
+L. Poinsot<!-- Original: footnote 67 --><fn xml:id="ch3-fn-67"><pubtitle>Jour. de Math.</pubtitle>, 10, 1845, 25<ndash/>30. German exposition by J. A. Grunert, <pubtitle>Archiv Math. Phys.</pubtitle>, 7, 1846, 168, 367.</fn> failed in his attempt to prove the generalized Wilson theorem. He began as had Crelle.<xref ref="ch3-fn-58" text="custom"><m>{}^{58}</m></xref> But he stated incorrectly that the number <m>n</m> of pairs of roots <m>\pm x</m> of <m>x^2\equiv 1 \pmod{s}</m> equals the number <m>v</m> of ways of expressing <m>s</m> as a product of two factors <m>P, Q</m> whose g. c. d. is 1 or 2. For each pair <m>\pm x</m>, it is implied that <m>x-1</m> and <m>x+1</m> uniquely determine <m>P, Q</m>. For <m>s = 24</m>, <m>n = v = 4</m>; but for the root <m>x = 7</m> (or for <m>x = 17</m>), <m>x \pm 1</m> yield <m>P,Q=3, 8</m>, and <m>6, 4</m>. To correct another error by Poinsot, let <m>\mu</m> be the number of distinct odd prime factors of <m>s</m> and let <m>2^m</m> be the highest power of 2 dividing <m>s</m>; then <m>v=2^{\mu-1}, 2^\mu, 3\cdot 2^{\mu-1}</m> or <m>2^{\mu+1}</m>, according as <m>m=0, 1, 2</m>, or <m>\geqq 3</m>, whereas [Crelle<xref ref="ch3-fn-66" text="custom"><m>{}^{66}</m></xref>] <m>n=2^{\mu-1}, 2^{\mu-1}, 2^\mu, 2^{\mu+1}</m>. No difficulty is met (pp. 53<ndash/>5) in case the modulus is a power of a prime. He noted (p. 33) that if <m>r_1, r_2, \dots</m> are the integers <m>\lt N</m> and prime to <m>N</m>, and <m>\pi</m> is their product, they are congruent modulo <m>N</m> to <m>\pi/r_1, \pi/r_2, \dots</m>, whence <m>\pi\equiv \pi^{\nu-1} \pmod{N}</m>, where <m>\nu=\phi(N)</m>. Thus, by Euler's theorem, <m>\pi^2\equiv 1</m>. This does not imply that <m>\pi\equiv \pm 1</m> as cited by Aubry,<xref ref="ch3-fn-137" text="custom"><m>{}^{137}</m></xref> pp. 300<ndash/>1.
+</p>
+
+<p>
+Poinsot (p. 51) proved Euler's theorem by considering a regular polygon of <m>N</m> sides. Let <m>x</m> be prime to <m>N</m> and <m>\lt N</m>. Join any vertex with the <m>x</m>th vertex following it, the new vertex with the <m>x</m>th vertex following it, etc., thus defining a regular (star) polygon of <m>N</m> sides. With the same <m>x</m>, derive
+<!-- page 72 (PDF 90) -->
+similarly a new <m>N</m>-gon, etc., until the initial polygon is reached.<!-- Original: footnote 68 --><fn xml:id="ch3-fn-68">Cf. P. Bachmann, <pubtitle>Die Elemente der Zahlentheorie</pubtitle>, 1892, 19<ndash/>23.</fn> The number <m>\mu</m> of distinct polygons thus obtained is seen to be a divisor of <m>\phi(N)</m>, the number of polygons corresponding to the various <m>x</m>'s. If in the initial polygon we take the <m>x^\mu</m>th vertex following any one, etc., we obtain the initial polygon. Hence <m>x^\mu</m> and thus also <m>x^{\phi(N)}</m> has the remainder unity when divided by <m>N</m>. [When completed this proof differs only slightly from that by Euler.<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref>]
+</p>
+
+<p>
+E. Prouhet<!-- Original: footnote 69 --><fn xml:id="ch3-fn-69"><pubtitle>Nouv. Ann. Math.</pubtitle>, 4, 1845, 273<ndash/>8.</fn> modified Poinsot's method and obtained a correct proof of the generalized Wilson theorem. Let <m>r</m> be the number of roots of <m>x^2\equiv 1 \pmod{N}</m>, and <m>w</m> the number of ways of expressing <m>N</m> as a product of two relatively prime factors. If <m>N=2^mp_1^{\pi_1}\dots p_\mu^{\pi_\mu}</m>, where the <m>p</m>'s are distinct odd primes, evidently <m>w=2^\mu</m> if <m>m\gt 0</m>, <m>w=2^{\mu-1}</m> if <m>m=0</m>. By considering divisors of <m>x\pm 1</m>, it is proved that <m>r=2w</m> if <m>m=0</m> or 2, <m>r=w</m> if <m>m=1</m>, <m>r=4w</m> if <m>m\gt 2</m>. Hence <m>r=2^\mu</m> if <m>m=0</m> or 1, <m>2^{\mu+1}</m> if <m>m=2</m>, <m>2^{\mu+2}</m> if <m>m\gt 2</m>. By Crelle,<xref ref="ch3-fn-58" text="custom"><m>{}^{58}</m></xref> the product <m>P</m> of the integers <m>\lt N</m> and prime to <m>N</m> is <m>\equiv (-1)^{r/2} \pmod{N}</m>. Thus for <m>\mu\gt 0</m>, <m>P\equiv +1</m> unless <m>m=0</m> or 1, <m>\mu=1</m>, viz., <m>N=p^\pi</m> or <m>2p^\pi</m>; while, for <m>\mu=0</m>, <m>N=2^m</m>, <m>m\gt 2</m>, we have <m>r=4</m>, <m>P\equiv +1</m>.
+</p>
+
+<p>
+Friderico Arndt<!-- Original: footnote 70 --><fn xml:id="ch3-fn-70"><pubtitle>Jour. für Math.</pubtitle>, 31, 1846, 329<ndash/>332.</fn> elaborated Gauss'<xref ref="ch3-fn-31" text="custom"><m>{}^{31}</m></xref> second suggestion for a proof of the generalized Wilson theorem. Let <m>g</m> be a primitive root of the modulus <m>p^n</m> or <m>2p^n</m>, where <m>p</m> is an odd prime. Set <m>v=\phi(p^n)</m>. Then <m>g, g^2, \dots, g^v</m> are congruent to the numbers less than the modulus and prime to it. If <m>P</m> is the product of the latter, <m>P\equiv g^{v(v+1)/2}</m>. But <m>g^{v/2}\equiv -1</m>. Hence <m>P\equiv -1</m>. Next, if <m>n\gt 2</m>, the product of the incongruent numbers belonging to an exponent <m>2^{n-m}</m> is <m>\equiv 1 \pmod{2^n}</m>. Next, consider the modulus <m>M=AB</m>, where <m>A</m> and <m>B</m> are relatively prime. The positive integers <m>\lt M</m> and prime to <m>M</m> are congruent modulo <m>M</m> to <m>Ay_i+Bx_j</m>, where the <m>x_i</m> are <m>\lt A</m> and prime to <m>A</m>, the <m>y_i</m> are <m>\lt B</m> and prime to <m>B</m>. But, if <m>a=\phi(A)</m>,
+<md>
+<mrow>\pi_1=\prod_{j=1}^{a}(Ay_1+Bx_j)\equiv B^ax_1\dots x_a\equiv x_1\dots x_a \pmod{A},</mrow>
+<mrow>P=\pi_1\pi_2\dots\equiv (x_1\dots x_a)^{\phi(B)} \pmod{A}.</mrow>
+</md>
+By resolving <m>M</m> into a product of powers of primes and applying the above results, we determine the sign in <m>P\equiv \pm 1 \pmod{M}</m>.
+</p>
+
+<p>
+J. A. Grunert<!-- Original: footnote 71 --><fn xml:id="ch3-fn-71"><pubtitle>Archiv Math. Phys.</pubtitle>, 10, 1847, 312.</fn> proved that if a prime <m>n+1\gt 2</m> divides no one of the integers <m>\alpha_1, \dots, \alpha_n</m>, nor any of their differences, it divides <m>\alpha_1\alpha_2\dots\alpha_n+1</m>, and stated that this result is much more general than Wilson's theorem (the case <m>\alpha_j=j</m>). But the generalization is only superficial since <m>\alpha_1, \dots, \alpha_n</m> are congruent modulo <m>n+1</m> to <m>1, \dots, n</m> in some order. His proof employed Fermat's theorem and certain complex equations involving products of differences of <m>n</m> numbers and sums of products of <m>n</m> numbers taken <m>m</m> at a time.
+</p>
+
+<p>
+J. F. Heather<!-- Original: footnote 72 --><fn xml:id="ch3-fn-72"><pubtitle>The Mathematician</pubtitle>, London, 2, 1847, 296.</fn> gave without reference the first results of Grunert.<xref ref="ch3-fn-36" text="custom"><m>{}^{36}</m></xref>
+</p>
+
+<!-- page 73 (PDF 91) -->
+<p>
+A. Lista<!-- Original: footnote 73 --><fn xml:id="ch3-fn-73"><pubtitle>Periodico Mensual Ciencias Mat. y Fis.</pubtitle>, Cadiz, 1, 1848, 63.</fn> gave Lagrange's proof of Wilson's theorem.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 74 --><fn xml:id="ch3-fn-74"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 6, 1848, 205.</fn> gave Euler's<xref ref="ch3-fn-22" text="custom"><m>{}^{22}</m></xref> proof.
+</p>
+
+<p>
+P. L. Tchebychef<!-- Original: footnote 75 --><fn xml:id="ch3-fn-75"><pubtitle>Theorie der Congruenzen</pubtitle>, 1849 (Russian); in German, 1889, §19. Same proof by J. A. Serret, <pubtitle>Cours d'algèbre supérieure</pubtitle>, ed. 2, 1854, 324.</fn> concluded from Fermat's theorem that
+<md>
+<mrow>(x-1)(x-2)\dots(x-p+1)-x^{p-1}+1\equiv 0 \pmod{p}</mrow>
+</md>
+is an identity if <m>p</m> is a prime. Hence if <m>s_j</m> is the sum of the products of <m>1, \dots, p-1</m> taken <m>j</m> at a time, <m>s_j\equiv 0</m> <m>(j\lt p-1)</m>, <m>s_{p-1}\equiv -1 \pmod{p}</m>, the last being Wilson's theorem.
+</p>
+
+<p>
+Sir F. Pollock<!-- Original: footnote 76 --><fn xml:id="ch3-fn-76"><pubtitle>Proc. Roy. Soc. London</pubtitle>, 5, 1851, 664.</fn> gave an incomplete statement and proof of the generalized Wilson theorem by use of associated numbers. Likewise futile was his attempt to extend Dirichlet's<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref> method [not cited] of association into pairs with the product<m>\equiv a \pmod{m}</m> to the case of a composite <m>m</m>.
+</p>
+
+<p>
+E. Desmarest<!-- Original: footnote 77 --><fn xml:id="ch3-fn-77"><pubtitle>Théorie des nombres</pubtitle>, Paris, 1852, 223<ndash/>5.</fn> gave Euler's<xref ref="ch3-fn-13" text="custom"><m>{}^{13}</m></xref> proof of Fermat's theorem.
+</p>
+
+<p>
+O. Schlömilch<!-- Original: footnote 77a --><fn xml:id="ch3-fn-77a"><pubtitle>Jour. für Math.</pubtitle>, 44, 1852, 348.</fn> considered the quotient
+<md>
+<mrow>\left\{n^p-\binom{n}{1}(n-1)^p+\binom{n}{2}(n-2)^p-\dots\right\}/n!.</mrow>
+</md>
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 78 --><fn xml:id="ch3-fn-78"><pubtitle>Cambridge and Dublin Math. Jour.</pubtitle>, 9, 1854, 84; <pubtitle>Coll. Math. Papers</pubtitle>, 2, 1908, 10.</fn> took <m>x=1, 2, \dots, p-1</m> in turn in
+<md>
+<mrow>(x-1)(x-2)\dots(x-p+1)=x^{p-1}+A_1x^{p-2}+\dots+A_{p-1},</mrow>
+</md>
+where <m>p</m> is a prime. Since <m>x^{p-1}\equiv 1 \pmod{p}</m>, there result <m>p-1</m> congruences linear and homogeneous in <m>A_1, \dots, A_{p-2}, A_{p-1}+1</m>, the determinant of whose coefficients is the product of the differences of <m>1, 2, \dots, p-1</m> and hence not divisible by <m>p</m>. Thus <m>A_1\equiv 0, \dots, A_{p-1}+1\equiv 0</m>, the last giving Wilson's theorem.
+</p>
+
+<p>
+W. Brennecke<!-- Original: footnote 79 --><fn xml:id="ch3-fn-79"><pubtitle>Einige Sätze aus den Anfangsgründen der Zahlenlehre</pubtitle>, Progr. Realschule Posen, 1855.</fn> proved Euler's theorem by the methods of Horner<xref ref="ch3-fn-37" text="custom"><m>{}^{37}</m></xref> and Laplace,<xref ref="ch3-fn-23" text="custom"><m>{}^{23}</m></xref> noting that
+<md>
+<mrow>(a^{p-1})^p\equiv 1 \pmod{p^2}, \qquad (a^{p-1})^{p^2}\equiv 1 \pmod{p^3}, \dots.</mrow>
+</md>
+He gave the proof by Tchebychef<xref ref="ch3-fn-75" text="custom"><m>{}^{75}</m></xref> and his own proof.<xref ref="ch3-fn-57" text="custom"><m>{}^{57}</m></xref>
+</p>
+
+<p>
+J. T. Graves<!-- Original: footnote 80 --><fn xml:id="ch3-fn-80"><pubtitle>British Assoc. Report</pubtitle>, 1856, 1<ndash/>3.</fn> employed <m>nx\equiv n+1 \pmod{p}</m>, where <m>p</m> is a prime, and stated that, for <m>n=1, \dots, p-1</m>, then <m>x\equiv 2, \dots, p</m> in some order. Also <m>x\equiv p</m> for <m>n=p-1</m>. Hence <m>2\cdot 3\dots(p-1)\equiv p-1 \pmod{p}</m>.
+</p>
+
+<p>
+H. Durège<!-- Original: footnote 81 --><fn xml:id="ch3-fn-81"><pubtitle>Archiv Math. Phys.</pubtitle>, 30, 1858, 163<ndash/>6.</fn> obtained <xref ref="ch3-eq-2" text="custom">(2)</xref> for <m>a=x</m> and Grunert's<xref ref="ch3-fn-36" text="custom"><m>{}^{36}</m></xref> results on the series <m>[m, n]</m> by use of partial fractions for the reciprocal of <m>x(x-1)\dots(x-n)</m>.
+</p>
+
+<p>
+E. Lottner<!-- Original: footnote 82 --><fn xml:id="ch3-fn-82"><em>Ibid.</em>, 32, 1859, 111<ndash/>5.</fn> employed for the same purpose infinite trigonometric and algebraic series, obtaining recursion formulæ for the coefficients.
+</p>
+
+<!-- page 74 (PDF 92) -->
+<p>
+J. Toeplitz<!-- Original: footnote 83 --><fn xml:id="ch3-fn-83"><pubtitle>Archiv Math. Phys.</pubtitle>, 32, 1859, 104.</fn> gave Lagrange's proof of Wilson's theorem.
+</p>
+
+<p>
+M. A. Stern<!-- Original: footnote 84 --><fn xml:id="ch3-fn-84"><pubtitle>Lehrbuch der Algebraischen Analysis</pubtitle>, Leipzig, 1860, 391.</fn> made use of the series for <m>\log(1-x)</m> to show that
+<md>
+<mrow>1+x+x^2+\dots=\frac{1}{1-x}=e^{x+x^2/2+x^3/3+\dots}.</mrow>
+</md>
+Multiply together the series for <m>e^x</m>, <m>e^{x^2/2}</m>, etc. By the coefficient of <m>x^p</m>,
+<md>
+<mrow>1=\frac{1}{p!}+s+\frac{1}{p}, \qquad s=\frac{1/2}{(p-2)!}+\dots.</mrow>
+</md>
+Take <m>p</m> a prime. No term of <m>s</m> has a factor <m>p</m> in the denominator. Hence
+<md>
+<mrow>(1-s)\cdot(p-1)!=\frac{1+(p-1)!}{p}=\text{integer}.</mrow>
+</md>
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 85 --><fn xml:id="ch3-fn-85"><pubtitle>Introd. théorie des nombres</pubtitle>, Paris, 1862, 80, 17.</fn> obtained Wilson's theorem by taking <m>x=p-1</m> in
+<md>
+<mrow>p\sum_{k=1}^{x} k(k+1)\dots(k+p-2)=x(x+1)\dots(x+p-1).</mrow>
+</md>
+If <m>P</m> is a composite number <m>\neq 4</m>, <m>(P-1)!</m> is divisible by <m>P</m>. He (p. 74) attributed Ivory's<xref ref="ch3-fn-33" text="custom"><m>{}^{33}</m></xref> proof of Fermat's theorem to Gauss, without reference.
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 86 --><fn xml:id="ch3-fn-86"><pubtitle>Zahlentheorie</pubtitle> (ed. Dedekind), §§19, 20, 127, 1863; ed. 2, 1871; ed. 3, 1879, ed. 4, 1894.</fn> gave Horner's<xref ref="ch3-fn-37" text="custom"><m>{}^{37}</m></xref> and Euler's<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref> proof of Euler's theorem and derived it from Fermat's by the method of powering. His proof (§38) of the generalized Wilson theorem is by associated numbers, but is somewhat simpler than the analogous proofs.
+</p>
+
+<p>
+Jean Plana<!-- Original: footnote 87 --><fn xml:id="ch3-fn-87"><pubtitle>Mem. Acad. Turin</pubtitle>, (2), 20, 1863, 148<ndash/>150.</fn> used the method of powering. Let <m>N=p^kp_1^{k_1}\dots</m>. For <m>M</m> prime to <m>N</m>, <m>M^{p-1}=1+pQ</m>. Hence
+<md>
+<mrow>M^{\phi(p^k)}=(1+pQ)^{p^{k-1}}=1+p^kU, \quad M^{\phi(p_1^{k_1})}=1+p_1^{k_1}U_1, \dots</mrow>
+</md>
+Thus for <m>e=\phi(p^kp_1^{k_1})</m>, <m>M^e-1</m> is divisible by <m>p^k</m> and <m>p_1^{k_1}</m> and hence by their product, etc. Plana gave also a modification of Lagrange's proof of Wilson's theorem by use of <xref ref="ch3-eq-2" text="custom">(2)</xref>; take <m>x=a=p-1</m>, subtract the expansion of <m>(1-1)^{p-1}</m> and write the resulting series in reverse order:
+<md>
+<mrow>(p-1)!+1 \amp =\tbinom{p-1}{2}(2^{p-1}-1)-\tbinom{p-1}{3}(3^{p-1}-1)+\dots</mrow>
+<mrow>\amp \qquad -\tbinom{p-1}{p-2}\{(p-2)^{p-1}-1\}+\{(p-1)^{p-1}-1\}.</mrow>
+</md>
+</p>
+
+<p>
+H. F. Talbot<!-- Original: footnote 88 --><fn xml:id="ch3-fn-88"><pubtitle>Trans. Roy. Soc. Edinburgh</pubtitle>, 23, 1864, 45<ndash/>52.</fn> gave Euler's<xref ref="ch3-fn-12" text="custom"><m>{}^{12}</m></xref> proof of Fermat's theorem.
+</p>
+
+<p>
+J. Blissard<!-- Original: footnote 88a --><fn xml:id="ch3-fn-88a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 6, 1866, 26<ndash/>7.</fn> proved the last statement of Euler.<xref ref="ch3-fn-9" text="custom"><m>{}^{9}</m></xref>
+</p>
+
+<p>
+C. Sardi<!-- Original: footnote 89 --><fn xml:id="ch3-fn-89"><pubtitle>Giornale di Mat.</pubtitle>, 5, 1867, 371<ndash/>6.</fn> gave Lagrange's proof of Wilson's theorem.
+</p>
+
+<p>
+P. A. Fontebasso<!-- Original: footnote 90 --><fn xml:id="ch3-fn-90"><pubtitle>Saggio di una introd. arit. trascendente</pubtitle>, Treviso, 1867, 77<ndash/>81.</fn> proved <xref ref="ch3-eq-2" text="custom">(2)</xref> for <m>x=a</m> by finding the first term of the <m>a</m>th order of differences of <m>y^a, (y+h)^a, (y+2h)^a, \dots</m> and then setting <m>y=0</m>, <m>h=1</m>.
+</p>
+
+<!-- page 75 (PDF 93) -->
+<p>
+C. A. Laisant and E. Beaujeux<!-- Original: footnote 91 --><fn xml:id="ch3-fn-91"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 7, 1868, 292<ndash/>3.</fn> used the period <m>\alpha_1\dots\alpha_n</m> of the periodic fraction to base <m>B</m> for the irreducible fraction <m>p_1/q</m>, where <m>q</m> is prime to <m>B</m>. If <m>p_2, \dots, p_n</m> are the successive remainders,
+<md>
+<mrow>Bp_1=\alpha_1q+p_2, \qquad Bp_2=\alpha_2q+p_3, \dots, \qquad Bp_n=\alpha_nq+p_1.</mrow>
+</md>
+Starting with the second equation, we obtain the period <m>\alpha_2\dots\alpha_n\alpha_1</m> for <m>p_2/q</m>. Similarly for <m>p_3/q, \dots, p_n/q</m>. Thus the <m>f=\phi(q)</m> irreducible fractions with denominator <m>q</m> separate into sets of <m>n</m> each. Hence <m>f=kn</m>. Since <m>B^n\equiv 1</m>, <m>B^f\equiv 1 \pmod{q}</m>.
+</p>
+
+<p>
+L. Ottinger<!-- Original: footnote 92 --><fn xml:id="ch3-fn-92"><pubtitle>Archiv Math. Phys.</pubtitle>, 48, 1868, 159<ndash/>185.</fn> employed differential calculus to show that, in
+<md>
+<mrow>P=(a+d)(a+2d)\dots\{a+(p-1)d\} =a^{p-1}+C_1^{p-1}a^{p-2}d+C_2^{p-1}a^{p-3}d^2+\dots,</mrow>
+<mrow>rC_r^{p-1}=\sum_{q=1}^{r}\frac{qp(p-1)\dots(p-q)}{q+1}C_{r-q}^{p-q-2} \qquad (r\leqq p-2),</mrow>
+</md>
+<m>C_r^k</m> being the sum of the products of <m>1, 2, \dots, k</m> taken <m>r</m> at a time. Hence, if <m>p</m> is a prime, <m>C_r^{p-1}</m> <m>(r=1, \dots, p-2)</m> is divisible by <m>p</m>, and
+<md>
+<mrow>P\equiv a^{p-1}+d\cdot 2d\dots(p-1)d \pmod{p}.</mrow>
+</md>
+For <m>a=d=1</m>, this gives <m>0\equiv 1+(p-1)! \pmod{p}</m>.
+</p>
+
+<p>
+H. Anton<!-- Original: footnote 93 --><fn xml:id="ch3-fn-93"><em>Ibid.</em>, 49, 1869, 297<ndash/>8.</fn> gave Gauss'<xref ref="ch3-fn-28" text="custom"><m>{}^{28}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+J. Petersen<!-- Original: footnote 94 --><fn xml:id="ch3-fn-94"><pubtitle>Tidsskrift for Mathematik</pubtitle>, (3), 2, 1872, 64<ndash/>65 (Danish).</fn> proved Wilson's theorem by dividing the circumference of a circle into <m>p</m> equal parts, where <m>p</m> is a prime, and marking the points <m>1, \dots, p</m>. Designate by <m>12\dots p</m> the polygon obtained by joining 1 with 2, 2 with 3, <m>\dots</m>, <m>p</m> with 1. Rearranging these numbers we obtain new polygons, not all convex. While there are <m>p!</m> rearrangements, each polygon can be designated in <m>2p</m> ways [beginning with any one of the <m>p</m> numbers as first and reading forward or backward], so that we get <m>(p-1)!/2</m> figures. Of these <m>\frac{1}{2}(p-1)</m> are regular. The others are congruent in sets of <m>p</m>, since by rotation any one of them assumes <m>p</m> positions. Hence <m>p</m> divides <m>(p-1)!/2-(p-1)/2</m> and hence <m>(p-2)!-1</m>. Cf. Cayley<xref ref="ch3-fn-101" text="custom"><m>{}^{101}</m></xref>.
+</p>
+
+<p>
+To prove Fermat's theorem, take <m>p</m> elements from <m>q</m> with repetitions in all ways, that is, in <m>q^p</m> ways. The <m>q</m> sets with elements all alike are not changed by a cyclic permutation of the elements, while the remaining <m>q^p-q</m> sets are permuted in sets of <m>p</m>. Hence <m>p</m> divides <m>q^p-q</m>. [Cf. Perott,<xref ref="ch3-fn-126" text="custom"><m>{}^{126}</m></xref> Bricard.<xref ref="ch3-fn-131" text="custom"><m>{}^{131}</m></xref>]
+</p>
+
+<p>
+F. Unferdinger<!-- Original: footnote 95 --><fn xml:id="ch3-fn-95"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle>, 67, 1873, II, 363.</fn> proved by use of series of exponentials that
+<md>
+<mrow>z^n-\binom{m}{1}(z-1)^n+\binom{m}{2}(z-2)^n-\dots+(-1)^m\binom{m}{m}(z-m)^n</mrow>
+</md>
+<!-- page 76 (PDF 94) -->
+is zero if <m>n\lt m</m>, but, if <m>n\geqq m</m>, equals
+<md>
+<mrow>E_m+\binom{z-m}{1}E_{m+1}+\binom{z-m}{2}E_{m+2}+\dots+\binom{z-m}{n-m}E_n,</mrow>
+</md>
+where
+<md>
+<mrow>E_k=k^n-\binom{k}{1}(k-1)^n+\binom{k}{2}(k-2)^n-\dots+(-1)^{k-1}\binom{k}{k-1}1^n.</mrow>
+</md>
+For <m>n=m</m>, the initial sum equals <m>E_m=m!</m>.
+</p>
+
+<p>
+P. Mansion<!-- Original: footnote 96 --><fn xml:id="ch3-fn-96"><pubtitle>Messenger Math.</pubtitle>, 5, 1876, 33 (140); <pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 72<ndash/>6.</fn> noted that Euler's theorem may be identified with a property of periodic fractions [cf. Laisant<xref ref="ch3-fn-91" text="custom"><m>{}^{91}</m></xref>]. Let <m>N</m> be prime to <m>R</m>. Taking <m>R</m> as the base of a scale of notation, divide <m>100\dots</m> by <m>N</m> and let <m>q_1\dots q_n</m> be the repetend. Then <m>(R^n-1)/N=q_1\dots q_n</m>. Unless the <m>n</m> remainders <m>r_i</m> exhaust the integers <m>\lt N</m> and prime to <m>N</m>, we divide <m>r_1'\,00\dots</m> by <m>N</m>, where <m>r_1'</m> is one of the integers distinct from the <m>r_i</m>, and obtain <m>n</m> new remainders <m>r_i'</m>. In this way it is seen that <m>n</m> divides <m>\phi(N)</m>, so that <m>N</m> divides <m>R^{\phi(N)}-1</m>. [At bottom this is Euler's<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref> proof.]
+</p>
+
+<p>
+P. Mansion<!-- Original: footnote 97 --><fn xml:id="ch3-fn-97"><pubtitle>Théorie des nombres</pubtitle>, 1878, Gand (tract).</fn> reproduced this proof, made historical remarks on the theorem and indicated an error by Poinsot.<xref ref="ch3-fn-67" text="custom"><m>{}^{67}</m></xref>
+</p>
+
+<p>
+Franz Jorcke<!-- Original: footnote 98 --><fn xml:id="ch3-fn-98"><pubtitle>Über Zahlenkongruenzen</pubtitle>, Progr. Fraustadt, 1878, p. 31.</fn> reproduced Euler's<xref ref="ch3-fn-22" text="custom"><m>{}^{22}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+G. L. P. v. Schaewen<!-- Original: footnote 99 --><fn xml:id="ch3-fn-99"><pubtitle>Die Binomial Coefficienten</pubtitle>, Progr. Saarbrücken, 1881, p. 20.</fn> proved <xref ref="ch3-eq-2" text="custom">(2)</xref> with <m>a</m> changed to <m>-p</m>, by expanding the binomials.
+</p>
+
+<p>
+Chr. Zeller<!-- Original: footnote 100 --><fn xml:id="ch3-fn-100"><pubtitle>Bull. des sc. math. astr.</pubtitle>, (2), 5, 1881, 211<ndash/>4.</fn> proved that, for <m>n\neq 4</m>,
+<md>
+<mrow>n^x-(n-1)(n-1)^x+\binom{n-1}{2}(n-2)^x-\binom{n-1}{3}(n-3)^x+\dots</mrow>
+</md>
+is divisible by <m>n</m> unless <m>n</m> is a prime such that <m>n-1</m> divides <m>x</m>, in which case the expression is <m>\equiv -1 \pmod{n}</m>.
+</p>
+
+<p>
+A. Cayley<!-- Original: footnote 101 --><fn xml:id="ch3-fn-101"><pubtitle>Messenger of Math.</pubtitle>, 12, 1882<ndash/>3, 41; <pubtitle>Coll. Math. Papers</pubtitle>, 12, p. 45.</fn> proved Wilson's theorem as had Petersen.<xref ref="ch3-fn-94" text="custom"><m>{}^{94}</m></xref>
+</p>
+
+<p>
+E. Schering<!-- Original: footnote 102 --><fn xml:id="ch3-fn-102"><pubtitle>Acta Math.</pubtitle>, 1, 1882, 153<ndash/>170; <pubtitle>Werke</pubtitle>, 2, 1909, 69<ndash/>86.</fn> took <m>a</m> prime to <m>m=2^\pi p_1^{\pi_1}\dots p_\mu^{\pi_\mu}</m>, where the <m>p</m>'s are distinct odd primes and proved that <m>x^2\equiv a \pmod{m}</m> has roots if and only if <m>a</m> is a quadratic residue of each <m>p_i</m> and if <m>a\equiv 1 \pmod{4}</m> when <m>\pi=2</m>, <m>a\equiv 1 \pmod{8}</m> when <m>\pi\gt 2</m>, and then has <m>\psi(m)</m> roots, where <m>\psi(m)=2^\mu, 2^{\mu+1}</m> or <m>2^{\mu+2}</m>, according as <m>\pi\lt 2</m>, <m>\pi=2</m>, or <m>\pi\gt 2</m>. Let <m>a</m> be a fixed quadratic residue of <m>m</m> and denote the roots by <m>\pm\alpha_j</m> <m>(j=1, \dots, \psi/2)</m>. Set <m>\alpha_j'=m-\alpha_j</m>. The <m>\phi(m)-\psi(m)</m> integers <m>\lt m</m> and prime to <m>m</m>, other than the <m>\alpha_j, \alpha_j'</m>, may be denoted by <m>\alpha_j, \alpha_j'</m> <m>(j=\frac{1}{2}\psi+1, \dots, \frac{1}{2}\phi)</m>, where <m>\alpha_j\alpha'_j\equiv a \pmod{m}</m>. From the latter and <m>-\alpha_j\alpha_j'\equiv a</m> <m>(j=1, \dots, \psi/2)</m>, we obtain, by multiplication,
+<md>
+<mrow>a^{\frac{1}{2}\phi(m)}\equiv (-1)^{\frac{1}{2}\psi(m)}r_1\dots r_\phi \pmod{m},</mrow>
+</md>
+<!-- page 77 (PDF 95) -->
+where the <m>r_j</m> are the integers <m>\lt m</m> and prime to <m>m</m>. Taking <m>a=1</m>, we have the generalized Wilson theorem. Applying a like argument when <m>a</m> is a quadratic non-residue of <m>m</m> [Minding<xref ref="ch3-fn-48" text="custom"><m>{}^{48}</m></xref>], we get
+<md>
+<mrow>a^{\frac{1}{2}\phi(m)}\equiv r_1\dots r_\phi\equiv (-1)^{\frac{1}{2}\psi(m)} \pmod{m}.</mrow>
+</md>
+This investigation is a generalization of that by Dirichlet.<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 103 --><fn xml:id="ch3-fn-103"><pubtitle>Bull. Soc. Math. France</pubtitle>, 11, 1882<ndash/>3, 69<ndash/>71; <pubtitle>Mathesis</pubtitle>, 3, 1883, 25<ndash/>8.</fn> wrote <m>X_p</m> for <m>x(x+1)\dots(x+p-1)</m>, and <m>\Gamma_p^q</m> for the sum of the products of <m>1, \dots, p</m> taken <m>q</m> at a time. Thus
+<md>
+<mrow>x^p+\Gamma_{p-1}^1x^{p-1}+\dots+\Gamma_{p-1}^{p-1}x=X_p.</mrow>
+</md>
+Replacing <m>p</m> by <m>1, \dots, n</m> in turn and solving, we get
+<md>
+<mrow>x^n=X_n+\Delta_1X_{n-1}+\dots+\Delta_{n-1}X_1,</mrow>
+</md>
+where
+<md>
+<mrow>(-1)^{n-p+1}\Delta_{n-p+1}=\left|\begin{array}{l}\Gamma^1\Gamma^2\dots\ \Gamma^{n-p+1}\\ 1\ \ \Gamma^1\dots\ \Gamma^{n-p}\\ .\quad .\quad .\quad .\quad .\\ 0\ \ 0\dots 1\ \Gamma^1\end{array}\right|,</mrow>
+</md>
+the subscript <m>p-1</m> on the <m>\Gamma</m>'s being dropped. After repeating the argument by Tchebychef<xref ref="ch3-fn-75" text="custom"><m>{}^{75}</m></xref>, Lucas noted that, if <m>p</m> is an odd prime, <m>\Delta_{n-p+1}\equiv 1</m> or <m>0 \pmod{p}</m>, according as <m>p-1</m> is or is not a divisor of <m>n</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 104 --><fn xml:id="ch3-fn-104"><pubtitle>Elemente der Zahlentheorie</pubtitle>, 1887, 186<ndash/>7; <pubtitle>Anfangsgründe der Zahlenlehre</pubtitle>, 1902, 343<ndash/>5 (331<ndash/>2).</fn> gave Dirichlet's<xref ref="ch3-fn-86" text="custom"><m>{}^{86}</m></xref> proof of the generalized Wilson theorem; also the first step in the proof by Arndt.<xref ref="ch3-fn-70" text="custom"><m>{}^{70}</m></xref>
+</p>
+
+<p>
+W. E. Heal<!-- Original: footnote 105 --><fn xml:id="ch3-fn-105"><pubtitle>Annals of Math.</pubtitle>, 3, 1887, 97<ndash/>98.</fn> gave without reference Euler's<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref> proof.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 106 --><fn xml:id="ch3-fn-106"><pubtitle>Mém. soc. roy. sc. Liége</pubtitle>, (2), 15, 1888 (<pubtitle>Mélanges Math.</pubtitle>, III, 1887, 139).</fn> noted that if <m>2n+1</m> is composite, but not the square of a prime, <m>n!</m> is divisible by <m>2n+1</m>; if <m>2n+1</m> is the square of a prime, <m>(n!)^2</m> is divisible by <m>2n+1</m>.
+</p>
+
+<p>
+C. Garibaldi<!-- Original: footnote 107 --><fn xml:id="ch3-fn-107"><pubtitle>Giornale di Mat.</pubtitle>, 26, 1888, 197.</fn> proved Fermat's theorem by considering the number <m>N</m> of combinations of <m>ap</m> elements <m>p</m> at a time, a single element being selected from each row of the table
+<md>
+<mrow>e_{11}\ e_{12}\dots e_{1a}</mrow>
+<mrow>\dots\dots\dots</mrow>
+<mrow>e_{p1}\ e_{p2}\dots e_{pa}.</mrow>
+</md>
+From all possible combinations are to be omitted those containing elements from exactly <m>n</m> rows, for <m>n=1, \dots, p-1</m>. Let <m>A_n</m> denote the number of combinations <m>p</m> at a time of <m>an</m> elements forming <m>n</m> rows, such that in each combination occur elements from each row. Then
+<md>
+<mrow>N=\binom{ap}{p}-\sum_{n=1}^{p-1}\binom{p}{n}A_n.</mrow>
+</md>
+<!-- page 78 (PDF 96) -->
+Take each <m>e_{ij}=1</m>; then <m>N=a^p</m> since the number of the specified combinations becomes the sum of all products of <m>p</m> factors unity, one from each row of the table. Thus
+<md>
+<mrow>a^p\equiv \binom{ap}{a}\equiv a \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+R. W. Genese<!-- Original: footnote 108 --><fn xml:id="ch3-fn-108"><pubtitle>British Association Report</pubtitle>, 1888, 580<ndash/>1.</fn> proved Euler's theorem essentially as did Laisant.<xref ref="ch3-fn-91" text="custom"><m>{}^{91}</m></xref>
+</p>
+
+<p>
+M. F. Daniëls<!-- Original: footnote 109 --><fn xml:id="ch3-fn-109"><pubtitle>Lineaire Congruenties</pubtitle>, Diss. Amsterdam, 1890, 104<ndash/>114.</fn> proved the generalized Wilson theorem. If <m>\psi(n)</m> denotes the product of the integers <m>\lt n</m> and prime to <m>n</m>, he proved by induction that <m>\psi(p^\pi)\equiv -1 \pmod{p^\pi}</m> for <m>p</m> an odd prime. For, if <m>\rho_1, \dots, \rho_n</m> are the integers <m>\lt p^\pi</m> and prime to it, then <m>\rho_1+jp^\pi, \dots, \rho_n+jp^\pi</m> <m>(j=0, 1, \dots, p-1)</m> are the integers <m>\lt p^{\pi+1}</m> and prime to it. He proved similarly by induction that <m>\psi(2^\pi)\equiv +1 \pmod{2^\pi}</m> if <m>\pi\gt 2</m>. Evidently <m>\psi(2)\equiv 1 \pmod{2}</m>, <m>\psi(4)\equiv -1 \pmod{4}</m>. If <m>m=a^\alpha b^\beta\dots</m> and <m>n=l^\lambda</m>, where <m>l</m> is a new prime, then <m>\psi(m)\equiv \epsilon \pmod{m}</m>, <m>\psi(n)\equiv \eta \pmod{n}</m> lead by the preceding method to <m>\psi(mn)\equiv \epsilon^{\phi(n)} \pmod{m}</m>, viz., 1, unless <m>n=2</m>. The theorem now follows easily.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 110 --><fn xml:id="ch3-fn-110"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 33, 1890, 496.</fn> noted that, if <m>x</m> is prime to <m>n=AB\dots</m>, where <m>A, B, \dots</m> are powers of distinct primes, and if <m>\phi</m> is the l. c. m. of <m>\phi(A), \phi(B), \dots</m>, then <m>x^\phi\equiv 1 \pmod{n}</m>. In case <m>A=2^k</m>, <m>k\gt 2</m>, we may replace <m>\phi(A)</m> by its half. To get a congruence holding whether or not <m>x</m> is prime to <m>n</m>, multiply the former congruence by <m>x^\sigma</m>, where <m>\sigma</m> is the greatest exponent of the prime factors of <m>n</m>. Note that <m>\phi+\sigma\lt n</m> [Bachmann<xref ref="ch3-fn-129" text="custom"><m>{}^{129,}</m></xref><xref ref="ch3-fn-143" text="custom"><m>{}^{143}</m></xref>]. Carmichael<xref ref="ch3-fn-139" text="custom"><m>{}^{139}</m></xref> wrote <m>\lambda(n)</m> for <m>\phi</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 111 --><fn xml:id="ch3-fn-111"><pubtitle>Mathesis</pubtitle>, (2), 1, 1891, 11; <pubtitle>Théorie des nombres</pubtitle>, 1891, 432.</fn> found <m>\Delta^{p-1}x^{p-1}</m> in two ways by the theory of differences. Equating the two results, we have
+<md>
+<mrow>(p-1)!=(p-1)^{p-1}-\binom{p-1}{1}(p-2)^{p-1}+\dots-\binom{p-1}{p-2}1^{p-1}.</mrow>
+</md>
+Each power on the right is <m>\equiv 1 \pmod{p}</m>. Thus
+<md>
+<mrow>(p-1)!\equiv (1-1)^{p-1}-1\equiv -1 \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+P. A. MacMahon<!-- Original: footnote 112 --><fn xml:id="ch3-fn-112"><pubtitle>Proc. London Math. Soc.</pubtitle>, 23, 1891<ndash/>2, 305<ndash/>313.</fn> proved Fermat's theorem by showing that the number of circular permutations of <m>p</m> distinct things <m>n</m> at a time, repetitions allowed, is
+<md>
+<mrow>\frac{1}{n}\Sigma\phi(d)p^{n/d},</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m>. For <m>n</m> a prime, this gives
+<md>
+<mrow>p^n+(n-1)p\equiv 0, \qquad p^n\equiv p \pmod{n}.</mrow>
+</md>
+Another specialization led to Euler's generalization.
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 113 --><fn xml:id="ch3-fn-113"><pubtitle>Recherches sur les substitutions</pubtitle>, Thèse, Paris, 1892, 115.</fn> applied Sylow's theorem on subgroups whose order is the highest power <m>p^h</m> of a prime <m>p</m> dividing the order <m>m</m> of a group, viz.,
+<!-- page 79 (PDF 97) -->
+<m>m=pN(1+np)</m>, when <m>h=1</m>. For the symmetric group on <m>p</m> letters, <m>m=p!</m> and <m>N=p-1</m>, so that <m>(p-1)!\equiv -1 \pmod{p}</m>. There is exhibited a special group for which <m>m=p\alpha^p</m>, <m>N=\alpha</m>, whence <m>\alpha^p\equiv \alpha \pmod{p}</m>.
+</p>
+
+<p>
+G. Levi<!-- Original: footnote 114 --><fn xml:id="ch3-fn-114"><pubtitle>Atti del R. Istituto Veneto di Sc.</pubtitle>, (7), 4, 1892<ndash/>3, pp. 1816<ndash/>42.</fn> failed in his attempt to prove Wilson's theorem. Let <m>b</m> and <m>a=(p-1)b</m> have the least positive residues <m>r_1</m> and <m>r</m> when divided by <m>p</m>. Then <m>r+r_1=p</m>. Multiply <m>b/p=q+r_1/p</m> by <m>p-1</m>. Thus <m>r_1(p-1)</m> has the same residue as <m>a</m>, so that
+<md>
+<mrow>r_1(p-1)=r+mp, \qquad \frac{a}{p}=q(p-1)+m+\frac{r}{p}.</mrow>
+</md>
+He concluded that <m>r_1(p-1)=r</m>, falsely, as the example <m>p=5</m>, <m>b=7</m>, shows. He added the last equation to <m>r+r_1=p</m> and concluded that <m>r_1=1</m>, <m>r=p-1</m>, so that <m>(a+1)/p</m> is an integer. The fact that this argument is independent of Levi's initial choice that <m>b=(p-2)!</m> and his assumption that <m>p</m> is a prime shows that the proof is fallacious.
+</p>
+
+<p>
+Axel Thue<!-- Original: footnote 115 --><fn xml:id="ch3-fn-115"><pubtitle>Archiv Math. og Natur.</pubtitle>, Kristiania, 16, 1893, 255<ndash/>265.</fn> obtained Fermat's theorem by adding
+<md>
+<mrow>a^p-(a-1)^p=1+kp, \quad (a-1)^p-(a-2)^p=1+hp, \quad \dots, \quad 1^p-0^p=1</mrow>
+</md>
+[Paoli<xref ref="ch3-fn-46" text="custom"><m>{}^{46}</m></xref>]. Then the differences <m>\Delta^1F(j)</m> of the first order of <m>F(x)=x^{p-1}</m> are divisible by <m>p</m> for <m>j=1, \dots, p-2</m>; likewise <m>\Delta^2F(1), \dots, \Delta^{p-2}F(1)</m>. By adding
+<md>
+<mrow>\Delta^{j+1}F(0)=\Delta^jF(1)-\Delta^jF(0) \quad (j=1, \dots, p-2),</mrow>
+</md>
+we get
+<md>
+<mrow>-\Delta^{p-1}F(0)=1+\Delta^1F(1)-\Delta^2F(1)+\dots+\Delta^{p-2}F(1), \quad (p-1)!+1\equiv 0 \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+N. M. Ferrers<!-- Original: footnote 116 --><fn xml:id="ch3-fn-116"><pubtitle>Messenger Math.</pubtitle>, 23, 1893<ndash/>4, 56.</fn> repeated Sylvester's<xref ref="ch3-fn-78" text="custom"><m>{}^{78}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 117 --><fn xml:id="ch3-fn-117"><pubtitle>Jour. de l'école polyt.</pubtitle>, 64, 1894, 200<ndash/>1.</fn> proved the identity in <m>r</m>:
+<md>
+<mrow>(r+1)^{k+1}+\frac{(k+1)}{q!}\sum_{i=1}^{q} P_{k-1}^{(i-1)}P_q^{(q-i)}(r+1)^{k+1-2i}(-r)^i\equiv r^{k+1}+1,</mrow>
+</md>
+where <m>q=[(k+1)/2]</m> and <m>P_m^{(n)}</m> is the product of <m>n</m> consecutive integers of which <m>m</m> is the largest, while <m>P_n^0=1</m>. Hence if <m>k+1</m> is a prime, it divides <m>(r+1)^{k+1}-r^{k+1}-1</m>, and Fermat's theorem follows. The case <m>k=p-1</m> shows that if <m>p</m> is a prime, <m>q=(p-1)/2</m>, and <m>r</m> is any integer,
+<md>
+<mrow>\sum_{i=1}^{q} P_{p-2}^{(i-1)}\, P_q^{(q-i)}(r+1)^{p-2i}(-r)^i\equiv 0 \pmod{q!}.</mrow>
+</md>
+</p>
+
+<p>
+T. del Beccaro<!-- Original: footnote 118 --><fn xml:id="ch3-fn-118"><pubtitle>Atti R. Ac. Lincei</pubtitle> (Fis. Mat.), 1, 1894, 344<ndash/>371.</fn> used products of linear functions to obtain a very complicated proof of the generalized Wilson theorem.
+</p>
+
+<p>
+A. Schmidt<!-- Original: footnote 119 --><fn xml:id="ch3-fn-119"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 40, 1895, 124.</fn> regarded two permutations of <m>1, 2, \dots, p</m> as identical if one is derived from the other by a cyclic substitution of its elements. From one of the <m>(p-1)!</m> distinct permutations he derived a second by adding
+<!-- page 80 (PDF 98) -->
+unity to each element and replacing <m>p+1</m> by 1. Let <m>m</m> be the least number of repetitions of this process which will yield the initial permutation. For <m>p</m> a prime, <m>m=1</m> or <m>p</m>. There are <m>p-1</m> cases in which <m>m=1</m>. Hence <m>(p-1)!-(p-1)</m> is divisible by <m>p</m>. Cf. Petersen.<xref ref="ch3-fn-94" text="custom"><m>{}^{94}</m></xref>
+</p>
+
+<p>
+Many proofs of <xref ref="ch3-eq-3" text="custom">(3)</xref>, <xref ref="ch3-eq-3" text="custom">p. 63</xref>, have been given.<!-- Original: footnote 120 --><fn xml:id="ch3-fn-120"><pubtitle>L'intermédiaire des math.</pubtitle>, 3, 1896, 26<ndash/>28, 229<ndash/>231; 7, 1900, 22<ndash/>30; 8, 1901, 164. A. Capelli <pubtitle>Giornale di Mat.</pubtitle>, 31, 1893, 310. S. Pincherle, <em>ibid.</em>, 40, 1902, 180<ndash/>3.</fn>
+</p>
+
+<p>
+D. von Sterneck<!-- Original: footnote 121 --><fn xml:id="ch3-fn-121"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 145.</fn> gave Legendre's proof of Wilson's theorem.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 122 --><fn xml:id="ch3-fn-122"><pubtitle>Annals of Math.</pubtitle>, (1), 11, 1896<ndash/>7, 120.</fn> noted that, if <m>p</m> is a prime, <m>p(p-1)</m> of the <m>p!</m> substitutions on <m>p</m> letters have a linear representation <m>x'\equiv ax+b</m>, <m>a\not\equiv 0 \pmod{p}</m>, while the remaining ones are represented analytically by functions of degree <m>\gt 1</m> which fall into sets of <m>p^2(p-1)</m> each, viz., <m>af(x+b)+c</m>, where <m>a</m> is prime to <m>p</m>. Hence <m>p!-p(p-1)</m> is a multiple of <m>p^2(p-1)</m>, and therefore <m>(p-1)!+1</m> is a multiple of <m>p</m>.
+</p>
+
+<p>
+C. Moreau<!-- Original: footnote 123 --><fn xml:id="ch3-fn-123"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 17, 1898, 296<ndash/>302.</fn> gave without references Schering's<xref ref="ch3-fn-102" text="custom"><m>{}^{102}</m></xref> extension to any modulus of Dirichlet's<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref> proof of the theorems of Fermat and Wilson.
+</p>
+
+<p>
+H. Weber<!-- Original: footnote 124 --><fn xml:id="ch3-fn-124"><pubtitle>Lehrbuch der Algebra</pubtitle>, II, 1896, 55; ed. 2, 1899, 61.</fn> deduced Euler's theorem from the fact that the integers <m>\lt m</m> and prime to <m>m</m> form a group under multiplication, whence every integer belongs to an exponent dividing the order <m>\phi(m)</m> of the group.
+</p>
+
+<p>
+E. Cahen<!-- Original: footnote 125 --><fn xml:id="ch3-fn-125"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 111<ndash/>2.</fn> proved that the elementary symmetric functions of <m>1, \dots, p-1</m> of order <m>\lt p-1</m> are divisible by the prime <m>p</m>. Hence
+<md>
+<mrow>(x-1)(x-2)\dots(x-p+1)\equiv x^{p-1}+(p-1)! \pmod{p},</mrow>
+</md>
+identically in <m>x</m>. The case <m>x=1</m> gives Wilson's theorem, so that also Fermat's theorem follows.
+</p>
+
+<p>
+J. Perott<!-- Original: footnote 126 --><fn xml:id="ch3-fn-126"><pubtitle>Bull. des Sc. Math.</pubtitle>, 24, I, 1900, 175.</fn> gave Petersen's<xref ref="ch3-fn-94" text="custom"><m>{}^{94}</m></xref> proof of Fermat's theorem, using <m>q^p</m> <q>configurations</q> obtained by placing the numbers <m>1, 2, \dots, q</m> into <m>p</m> cases, arranged in a line. It is noted that the proof is not valid for <m>p</m> composite; for example, if <m>p=4</m>, <m>q=2</m>, the set of configurations derived from 1212 by cyclic permutations contains but one additional configuration 2121.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 127 --><fn xml:id="ch3-fn-127"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 1901, I, 127<ndash/>130.</fn> proved the generalized Wilson theorem essentially as had Brennecke.<xref ref="ch3-fn-57" text="custom"><m>{}^{57}</m></xref>
+</p>
+
+<p>
+G. Candido<!-- Original: footnote 128 --><fn xml:id="ch3-fn-128"><pubtitle>Giornale di Mat.</pubtitle>, 40, 1902, 223.</fn> made use of the identity
+<md>
+<mrow>a^p+b^p \amp =(a+b)^p-pab(a+b)^{p-2}+\dots</mrow>
+<mrow>\amp \qquad +(-1)^r\frac{p(p-2r+1)\dots(p-r-1)}{1\cdot 2\dots r}a^rb^r(a+b)^{p-2r}+\dots.</mrow>
+</md>
+Take <m>p</m> a prime and <m>b=-1</m>. Thus <m>a^p-a\equiv (a-1)^p-(a-1) \pmod{p}</m>.
+</p>
+
+<!-- page 81 (PDF 99) -->
+<p>
+P. Bachmann<!-- Original: footnote 129 --><fn xml:id="ch3-fn-129"><pubtitle>Niedere Zahlentheorie</pubtitle>, I, 1902, 157<ndash/>8.</fn> proved the first statement of Lucas.<xref ref="ch3-fn-110" text="custom"><m>{}^{110}</m></xref> He gave as a <q>new</q> proof of Euler's theorem (p. 320) the proof by Euler,<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref> and of the generalized Wilson theorem (p. 336) essentially the proof by Arndt.<xref ref="ch3-fn-70" text="custom"><m>{}^{70}</m></xref>
+</p>
+
+<p>
+J. W. Nicholson<!-- Original: footnote 130 --><fn xml:id="ch3-fn-130"><pubtitle>Amer. Math. Monthly</pubtitle>, 9, 1902, 187, 211.</fn> proved the last formula of Grunert.<xref ref="ch3-fn-36" text="custom"><m>{}^{36}</m></xref>
+</p>
+
+<p>
+Bricard<!-- Original: footnote 131 --><fn xml:id="ch3-fn-131"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 3, 1903, 340<ndash/>2.</fn> changed the wording of Petersen's<xref ref="ch3-fn-94" text="custom"><m>{}^{94}</m></xref> proof of Fermat's theorem. Of the <m>q^p</m> numbers with <m>p</m> digits written to the base <m>q</m>, omit the <m>q</m> numbers with a single repeated digit. The remaining <m>q^p-q</m> numbers fall into sets each of <m>p</m> distinct numbers which are derived from one another by cyclic permutations of the digits.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 132 --><fn xml:id="ch3-fn-132"><pubtitle>Annals of Math.</pubtitle>, (2), 4, 1903, 188<ndash/>190. Cf. V. d'Escamard, <pubtitle>Giornale di Mat.</pubtitle>, 41, 1903, 203<ndash/>4; U. Scarpis, <em>ibid.</em>, 43, 1905, 323<ndash/>8.</fn> proved the generalized Wilson theorem by group theory. The integers relatively prime to <m>g</m> taken modulo <m>g</m> form under multiplication an abelian group of order <m>\phi(g)</m> which is the group of isomorphisms of a cyclic group of order <m>g</m>. But in an abelian group the product of all the elements is the identity if and only if there is a single element of period 2. It is shown that a cyclic group is of order <m>p^a</m>, <m>2p^a</m> or 4 if its group of isomorphisms contains a single element of period 2.
+</p>
+
+<p>
+V. d'Escamard<!-- Original: footnote 133 --><fn xml:id="ch3-fn-133"><pubtitle>Giornale di Mat.</pubtitle>, 43, 1905, 379<ndash/>380.</fn> reproduced Sylvester's<xref ref="ch3-fn-78" text="custom"><m>{}^{78}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+K. Petr<!-- Original: footnote 134 --><fn xml:id="ch3-fn-134"><pubtitle>Casopis</pubtitle>, Prag, 34, 1905, 164.</fn> gave Petersen's<xref ref="ch3-fn-94" text="custom"><m>{}^{94}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+Prompt<!-- Original: footnote 135 --><fn xml:id="ch3-fn-135"><pubtitle>Remarques sur le théorème de Fermat</pubtitle>, Grenoble, 1905, 32 pp.</fn> gave an obscure proof that <m>2^{p-1}-1</m> is divisible by the prime <m>p</m>.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 136 --><fn xml:id="ch3-fn-136"><pubtitle>Arithmétique Graphique; Fonctions Arith.</pubtitle>, 1906, 24.</fn> proved Euler's theorem. Let <m>\lambda</m> be any one of the <m>v=\phi(m)</m> integers <m>\alpha, \beta, \gamma, \dots</m>, prime to <m>m</m> and <m>\lt m</m>. We can solve the congruences
+<md>
+<mrow>\alpha\alpha'\equiv \beta\beta'\equiv \gamma\gamma'=\dots\equiv \lambda \pmod{m}.</mrow>
+</md>
+Here <m>\alpha', \beta', \dots</m> form a permutation of <m>\alpha, \beta, \dots</m>. Thus
+<md>
+<mrow>\alpha\alpha'\beta\beta'\dots\equiv (\alpha\beta\dots)^2\equiv \lambda^v.</mrow>
+</md>
+In particular, for <m>\lambda=1</m>, we get <m>(\alpha\beta\dots)^2\equiv 1</m>. Hence for any <m>\lambda</m> prime to <m>m</m>, <m>\lambda^v\equiv 1 \pmod{m}</m>. [Cf. Dirichlet,<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref> Schering,<xref ref="ch3-fn-102" text="custom"><m>{}^{102}</m></xref> C. Moreau.<xref ref="ch3-fn-123" text="custom"><m>{}^{123}</m></xref>]
+</p>
+
+<p>
+R. A. Harris<!-- Original: footnote 136a --><fn xml:id="ch3-fn-136a"><pubtitle>Math. Magazine</pubtitle>, 2, 1904, 272.</fn> proved that <m>(\alpha\beta\dots)^2 \equiv 1</m> as did Arnoux<xref ref="ch3-fn-136" text="custom"><m>{}^{136}</m></xref>, but inferred falsely that <m>\alpha.\beta\dots\equiv \pm 1</m>.<!-- As printed: a period between alpha and beta. -->
+</p>
+
+<p>
+A. Aubry<!-- Original: footnote 137 --><fn xml:id="ch3-fn-137"><pubtitle>L'enseignement math.</pubtitle>, 9, 1907, 434<ndash/>5, 440.</fn> started, as had Waring in 1782, with
+<md>
+<mrow>x^n=Y_n+AY_{n-1}+\dots+MY_2+Y_1,</mrow>
+</md>
+where <m>Y_p=x(x-1)\dots(x-p+1)</m>. Then
+<md>
+<mrow>x^{n+1}-x^n=Y_{n+1}+AY_n+\dots+MY_3+Y_2.</mrow>
+</md>
+Summing for <m>x=1, \dots, p-1</m> and setting <m>s_k=1^k+2^k+\dots+(p-1)^k</m>, we get
+<md>
+<mrow>s_{n+1}-s_n=\frac{\{n+1\}}{n+2}+A\frac{\{n\}}{n+1}+\dots+\frac{M\{3\}}{4}+\frac{\{2\}}{3},</mrow>
+</md>
+<!-- page 82 (PDF 100) -->
+where <m>\{k\}=p(p-1)\dots(p-k)</m>. Hence, if <m>p</m> is a prime and <m>n\lt p-1</m>, <m>s_{n+1}-s_n\equiv 0</m>. But <m>s_1\equiv 0</m>. Hence <m>s_n\equiv 0 (n\lt p-1)</m>, <m>s_{p-1}\equiv -(p-1)!</m>. Thus Wilson's theorem follows from Fermat's.
+</p>
+
+<p>
+Without giving references, Aubry (p. 298) attributed Horner's<xref ref="ch3-fn-37" text="custom"><m>{}^{37}</m></xref> proof of Euler's theorem to Gauss; the proof (pp. 439<ndash/>440) by Paoli<xref ref="ch3-fn-46" text="custom"><m>{}^{46}</m></xref> (and Thue<xref ref="ch3-fn-115" text="custom"><m>{}^{115}</m></xref>) of Fermat's theorem to Euler<xref ref="ch3-fn-12" text="custom"><m>{}^{12}</m></xref>; the proof (p. 458) by Laplace<xref ref="ch3-fn-23" text="custom"><m>{}^{23}</m></xref> of Euler's theorem by powering to Euler.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 138 --><fn xml:id="ch3-fn-138"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 15, 1908<ndash/>9, 221<ndash/>2.</fn> noted that, if <m>L</m> is the l. c. m. of all the roots <m>z</m> of <m>\phi(z)=a</m>, and if <m>x</m> is prime to <m>L</m>, then <m>x^a\equiv 1 \pmod{L}</m>. Hence except when <m>n</m> and <m>n/2</m> are the only numbers whose <m>\phi</m>-function is the same as that of <m>n</m>, <m>x^{\phi(n)}\equiv 1</m> holds for a modulus <m>M</m> which is some multiple of <m>n</m>. A practical method of finding <m>M</m> is given.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 139 --><fn xml:id="ch3-fn-139"><em>Ibid.</em>, 16, 1909<ndash/>10, 232<ndash/>3.</fn> proved the first result by Lucas.<xref ref="ch3-fn-110" text="custom"><m>{}^{110}</m></xref>
+</p>
+
+<p>
+J. A. Donaldson<!-- Original: footnote 140 --><fn xml:id="ch3-fn-140"><pubtitle>Edinburgh Math. Soc. Notes</pubtitle>, 1909<ndash/>11, 79<ndash/>84.</fn> deduced Fermat's theorem from the theory of periodic fractions.
+</p>
+
+<p>
+W. A. Lindsay<!-- Original: footnote 141 --><fn xml:id="ch3-fn-141"><em>Ibid.</em>, 78<ndash/>79.</fn> proved Fermat's theorem by use of the binomial theorem.
+</p>
+
+<p>
+J. I. Tschistjakov<!-- Original: footnote 142 --><fn xml:id="ch3-fn-142"><pubtitle>Tagbl. XII Vers. Russ. Nat.</pubtitle>, 124, 1910 (Russian).</fn> extended Euler's theorem as had Lucas.<xref ref="ch3-fn-110" text="custom"><m>{}^{110}</m></xref>
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 143 --><fn xml:id="ch3-fn-143"><pubtitle>Niedere Zahlentheorie</pubtitle>, II, 1910, 43<ndash/>44.</fn> proved the remarks by Lucas,<xref ref="ch3-fn-110" text="custom"><m>{}^{110}</m></xref> but replaced <m>\phi+\sigma\lt n</m> by <m>n\geqq \phi+\sigma</m>, stating that the sign is <m>\gt</m> if <m>n</m> is divisible by at least two distinct primes.
+</p>
+
+<p>
+A. Thue<!-- Original: footnote 144 --><fn xml:id="ch3-fn-144"><pubtitle>Skrifter Videnskabs-Selskabet</pubtitle>, Christiania, 1910, No. 3, 7 pp.</fn> noted that <m>a</m> different kinds of objects can be placed into <m>n</m> given places in <m>a^n</m> ways. Of these let <m>U_a^n</m> be the number of placings such that each is converted into itself by not fewer than <m>n</m> applications of the operation which replaces each by the next and the last by the first. Then <m>U_a^n</m> is divisible by <m>n</m>. If <m>n</m> is a prime, <m>U_a^n=a^n-a</m> and we have Fermat's theorem. Next, <m>a^n=\Sigma U_a^d</m>, where <m>d</m> ranges over the divisors of <m>n</m>. Finally, if <m>p, q, \dots, r</m> are the distinct prime factors of <m>n</m>,
+<md>
+<mrow>U_a^n=\Sigma(-1)^\theta a^{n/D}\equiv 0 \pmod{n},</mrow>
+</md>
+where <m>D</m> ranges over the distinct divisors of <m>pq\dots r</m>, while <m>\theta</m> is the number of prime factors of <m>D</m>. Euler's theorem is deduced from this.
+</p>
+
+<p>
+H. C. Pocklington<!-- Original: footnote 145 --><fn xml:id="ch3-fn-145"><pubtitle>Nature</pubtitle>, 84, 1910, 531.</fn> repeated Bricard's<xref ref="ch3-fn-131" text="custom"><m>{}^{131}</m></xref> proof.
+</p>
+
+<p>
+U. Scarpis<!-- Original: footnote 146 --><fn xml:id="ch3-fn-146"><pubtitle>Periodico di Mat.</pubtitle>, 27, 1912, 231<ndash/>3.</fn> proved the generalized Wilson theorem by a method similar to Arndt's.<xref ref="ch3-fn-70" text="custom"><m>{}^{70}</m></xref> The case of modulus <m>2^\lambda</m> <m>(\lambda\gt 2)</m> is treated by induction. Assume that <m>\Pi r\equiv 1 \pmod{2^\lambda}</m>, where <m>r_1, \dots, r_v</m> are the <m>v=\phi(2^\lambda)</m> odd integers <m>\lt 2^\lambda</m>. Then <m>r_1, \dots, r_v, r_1+2^\lambda, \dots, r_v+2^\lambda</m> are the residues modulo <m>2^{\lambda+1}</m> and their product is seen to be <m>\equiv 1 \pmod{2^{\lambda+1}}</m>. Next, let the modulus be
+<!-- page 83 (PDF 101) -->
+<m>n=p_1^{\alpha_1}\dots p_h^{\alpha_h}</m> <m>(h\gt 2)</m>, <m>n\neq 2p^\lambda</m>. Then a system of residues modulo <m>n</m>, each prime to <m>n</m>, is given by <m>\sum_{i=1}^{h} A_ir_i</m>, with
+<md>
+<mrow>A_i=\left(\frac{n}{p_i^{\alpha_i}}\right)^{\phi(p_i^{\alpha_i})},</mrow>
+</md>
+where <m>r_i</m> ranges over a system of residues modulo <m>p_i^{\alpha_i}</m>, each prime to <m>p_i</m>. Let <m>P</m> be the product of these <m>\Sigma A_ir_i</m>. Since <m>A_iA_j</m> is divisible by <m>n</m> if <m>i\neq j</m>,
+<md>
+<mrow>P\equiv \sum_{i=1}^{h} A_i^{\phi(n)}(\Pi r_i)^{\phi(n/p_i^{\alpha_i})} \pmod{n}.</mrow>
+</md>
+Thus <m>P-1</m> is divisible by each <m>p_k^{\alpha_k}</m> and hence by <m>n</m>.
+</p>
+
+<p>
+*Illgner<!-- Original: footnote 147 --><fn xml:id="ch3-fn-147"><articletitle>Lehrsatz über <m>x^n-x</m></articletitle>,<pubtitle>Unterrichts Blätter für Math. u. Naturwiss.</pubtitle>, Berlin, 18, 1912, 15.</fn> proved Fermat's theorem.
+</p>
+
+<p>
+A. Bottari<!-- Original: footnote 148 --><fn xml:id="ch3-fn-148"><pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, 11, 1912, 289.</fn> proved Wilson's theorem by use of a primitive root [Gauss<xref ref="ch3-fn-30" text="custom"><m>{}^{30}</m></xref>].
+</p>
+
+<p>
+J. Schumacher<!-- Original: footnote 149 --><fn xml:id="ch3-fn-149"><pubtitle>Zeitschrift Math.-naturwiss. Unterricht</pubtitle>, 44, 1913, 263<ndash/>4.</fn> reproduced Cayley's<xref ref="ch3-fn-101" text="custom"><m>{}^{101}</m></xref> proof of Wilson's theorem.
+</p>
+
+<p>
+A. Arévalo<!-- Original: footnote 150 --><fn xml:id="ch3-fn-150"><pubtitle>Revista de la Sociedad Mat. Española</pubtitle>, 2, 1913, 123<ndash/>131.</fn> employed the sum <m>S_n</m> of the products taken <m>n</m> at a time of <m>1, 2, \dots, p-1</m>. By the known formula
+<md>
+<mrow>S_n=\frac{1}{n}\left\{\binom{p}{n+1}+\binom{p-1}{n}S_1+\binom{p-2}{n-1}S_2+\dots+\binom{p-n+1}{2}S_{n-1}\right\},</mrow>
+</md>
+it follows by induction that <m>S_n</m> is divisible by the prime <m>p</m> if <m>n\lt p-1</m>. In the notation of Wronski, write <m>a^{p/r}</m> for
+<md>
+<mrow>a(a+r)\dots\{a+(p-1)r\} =a^p+S_1a^{p-1}r+\dots+S_{p-1}ar^{p-1}.</mrow>
+</md>
+For <m>a=r=1</m>, we have <m>p!=1+S_1+\dots+S_{p-1}</m>, whence <m>S_{p-1}\equiv -1 \pmod{p}</m>, giving Wilson's theorem. Also, <m>a^{p/r}\equiv a^p-a\cdot r^{p-1}</m>. Dividing by <m>a</m> and taking <m>r=1</m>, we have
+<md>
+<mrow>(a+1)^{(p-1)/1}\equiv a^{p-1}-1 \pmod{p}.</mrow>
+</md>
+The left member is divisible by <m>p</m> if <m>a</m> is not. Hence we have Fermat's theorem. Another proof follows from Vandermonde's formula
+<md>
+<mrow>(x+a)^{p/r}=\sum_{h=0}^{p}\binom{p}{h}x^{(p-h)/r}a^{h/r}\equiv x^{p/r}+a^{p/r} \pmod{p},</mrow>
+<mrow>(x_1+\dots+x_a)^{p/r}\equiv x_1^{p/r}+\dots+x_a^{p/r}, \qquad a^{p/r}\equiv a\cdot 1^{p/r}.</mrow>
+</md>
+Remove the factor <m>a</m> and set <m>r=0</m>; we obtain Fermat's theorem.
+</p>
+
+<p>
+Prompt<!-- Original: footnote 151 --><fn xml:id="ch3-fn-151"><pubtitle>Démonstrations nouvelles des théorèmes de Fermat et de Wilson</pubtitle>, Paris, Gauthier-Villars, 1913, 18 pp. Reprinted in <pubtitle>l'intermédiaire des math.</pubtitle>, 20, 1913, end.</fn> gave Euler's<xref ref="ch3-fn-14" text="custom"><m>{}^{14}</m></xref> proof of his theorem and two proofs of the type sketched by Gauss of his generalization of Wilson's theorem; but obscured the proofs by lengthy numerical computations and the use of unconventional notations.
+</p>
+
+<p>
+F. Schuh<!-- Original: footnote 152 --><fn xml:id="ch3-fn-152"><pubtitle>Suppl. de Vriend der Wiskunde</pubtitle>, 25, 1913, 33<ndash/>59, 143<ndash/>159, 228<ndash/>259.</fn> proved Euler's theorem, the generalized Wilson theorem, and discussed the symmetric functions of the roots of a congruence for a prime modulus.
+</p>
+
+<!-- page 84 (PDF 102) -->
+<p>
+G. Frattini<!-- Original: footnote 153 --><fn xml:id="ch3-fn-153"><pubtitle>Periodico di Mat.</pubtitle>, 29, 1913, 49<ndash/>53.</fn> noted that, if <m>F(\alpha, \beta, \dots)</m> is a homogeneous symmetric polynomial, of degree <m>g</m> with integral coefficients, in the integers <m>\alpha, \beta, \dots</m> less than <m>m</m> and prime to <m>m</m>, and if <m>F</m> is prime to <m>m</m>, then <m>k^g\equiv 1 \pmod{m}</m> for every integer <m>k</m> prime to <m>m</m>. In fact,
+<md>
+<mrow>F(\alpha, \beta, \dots)\equiv F(k\alpha, k\beta, \dots)\equiv k^gF(\alpha, \beta, \dots) \qquad \pmod{m}.</mrow>
+</md>
+Taking <m>F</m> to be the product <m>\alpha\beta\dots</m>, we have Euler's theorem. Another corollary is
+<md>
+<mrow>\prod_{j=1}^{p-1}(1+j)\equiv 1+(p-1)! \qquad \pmod{p},</mrow>
+</md>
+for <m>p</m> a prime, which implies Wilson's theorem.
+</p>
+
+<p>
+*J. L. Wildschütz-Jessen<!-- Original: footnote 154 --><fn xml:id="ch3-fn-154"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, 25, A, 1914, 1<ndash/>24, 49<ndash/>68 (Danish).</fn> gave an historical account of Fermat's and Wilson's theorems.
+</p>
+
+<p>
+E. Piccioli<!-- Original: footnote 155 --><fn xml:id="ch3-fn-155"><pubtitle>Periodico di Mat.</pubtitle>, 32, 1917, 132<ndash/>4.</fn> repeated the work of Dirichlet.<xref ref="ch3-fn-40" text="custom"><m>{}^{40}</m></xref>
+</p>
+
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch3-section-generalization-F">
+<title>The Generalization <m>F(a, N)\equiv 0 \pmod{N}</m> of Fermat's Theorem</title>
+
+<p>
+C. F. Gauss<!-- Original: footnote 160 --><fn xml:id="ch3-fn-160">Posthumous paper, <pubtitle>Werke</pubtitle>, 2, 1863, 222; Gauss-Maser, 611.</fn> noted that, if <m>N=p_1^{e_1}\dots p_s^{e_s}</m> (<m>p</m>'s distinct primes),
+<md>
+<mrow>F(a, N)=a^N-\sum_{i=1}^{s} a^{N/p_i}+\sum_{i\lt j} a^{N/p_ip_j}-\sum_{i\lt j\lt k} a^{N/p_ip_jp_k}+\dots+(-1)^sa^{N/p_1\dots p_s}</mrow>
+</md>
+is divisible by <m>N</m> when <m>a</m> is a prime, the quotient being the number of irreducible congruences modulo <m>a</m> of degree <m>N</m> and highest coefficient unity. He proved that
+<!-- Original: display (1); the numbering of displays begins again at (1) in this section -->
+<md>
+<mrow xml:id="ch3-eq-gen-1" number="yes">a^N=\Sigma F(a, d), \qquad F(a, 1)=a,</mrow>
+</md>
+where <m>d</m> ranges over all the divisors of <m>N</m>, and stated that this relation readily leads to the above expression for <m>F(a, N)</m>. [See <xref ref="ch19" text="custom">Ch. XIX</xref> on inversion.]
+</p>
+
+<p>
+Th. Schönemann<!-- Original: footnote 161 --><fn xml:id="ch3-fn-161"><pubtitle>Jour. für Math.</pubtitle>, 31, 1846, 269<ndash/>325. Progr. Brandenburg, 1844.</fn> gave the generalization that if <m>a</m> is a power <m>p^n</m> of a prime, the number of congruences of degree <m>N</m> irreducible in the Galois field of order <m>a</m> is <m>N^{-1}F(a, N)</m>.
+</p>
+
+<p>
+An account of the last two papers and later ones on irreducible congruences will be given in <xref ref="ch8" text="custom">Ch. VIII</xref>.
+</p>
+
+<p>
+J. A. Serret<!-- Original: footnote 162 --><fn xml:id="ch3-fn-162"><pubtitle>Nouv. Ann. Math.</pubtitle>, 14, 1855, 261<ndash/>2.</fn> stated that, for any integers <m>a</m> and <m>N</m>, <m>F(a, N)</m> is divisible by <m>N</m>. For <m>N=p^e</m>, <m>p</m> a prime, this implies that
+<md>
+<mrow>a^{\phi(p^e)}\equiv 1 \pmod{p^e},</mrow>
+</md>
+when <m>a</m> is prime to <m>p</m>, a case of Euler's theorem.
+</p>
+
+<p>
+S. Kantor<!-- Original: footnote 163 --><fn xml:id="ch3-fn-163"><pubtitle>Annali di Mat.</pubtitle>, (2), 10, 1880, 64<ndash/>73. <pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 1423.</fn> showed that the number of cyclic groups of order <m>N</m> in any birational transformation of order <m>a</m> in the plane is <m>N^{-1}F(a, N)</m>. He obtained <xref ref="ch3-eq-gen-1" text="custom">(1)</xref> and then the expression for <m>F(a, N)</m> by a lengthy method completed for special cases.
+</p>
+
+<!-- page 85 (PDF 103) -->
+<p>
+Ed. Weyr<!-- Original: footnote 164 --><fn xml:id="ch3-fn-164"><pubtitle>Casopis</pubtitle>, Prag, 11, 1882, 39.</fn>, E. Lucas<!-- Original: footnote 165 --><fn xml:id="ch3-fn-165"><pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 1300<ndash/>2.</fn>, and Pellet<xref ref="ch3-fn-165" text="custom"><m>{}^{165}</m></xref><!-- As printed: Pellet carries the mark 165, the same as Lucas. --> gave direct proofs that <m>F(a, N)</m> is divisible by <m>N</m> for any integers <m>a, N</m>.
+</p>
+
+<p>
+H. Picquet<!-- Original: footnote 166 --><fn xml:id="ch3-fn-166"><em>Ibid.</em>, p. 1136, 1424. <pubtitle>Jour. de l'école polyt.</pubtitle>, cah. 54, 1884, 61, 85<ndash/>91.</fn> noted the divisibility of <m>F(3m-1, N)</m> by <m>N</m> in an enumeration of certain curvilinear polygons of <m>N</m> sides, at the same time inscribed and circumscribed in a given cubic curve. He gave a proof of the divisibility of <m>F(a, N)</m> by <m>N</m>, requiring various subcases. He stated that the function <m>F(a, N)</m> is characterized by the two relations
+<!-- Original: display (2) -->
+<md>
+<mrow xml:id="ch3-eq-gen-2" number="yes">F(a, np^s)=F(a^{p^s}, n)-F(a^{p^{s-1}}, n), \qquad F(a, p^s)=a^{p^s}-a^{p^{s-1}},</mrow>
+</md>
+where <m>a</m> is any integer, <m>n</m> an integer not divisible by the prime <m>p</m>.
+</p>
+
+<p>
+A. Grandi<!-- Original: footnote 167 --><fn xml:id="ch3-fn-167"><pubtitle>Atti R. Istituto Veneto di Sc.</pubtitle>, (6), 1, 1882<ndash/>3, 809.</fn> proved that <m>F(a, N)</m> is divisible by <m>N</m> by writing it as
+<md>
+<mrow>a^N-a^{N/p_1}-\{(a^{N/p_2}-a^{N/p_1p_2})+(a^{N/p_3}-a^{N/p_1p_3})+\dots\}</mrow>
+<mrow>+\{(a^{N/p_2p_3}-a^{N/p_1p_2p_3})+\dots\}+\dots.</mrow>
+</md>
+Each of these binomials is divisible by <m>p_1^{e_1}</m> since
+<md>
+<mrow>a^{(p-1)p^{e-1}}\equiv 1, \qquad a^{p^e}\equiv a^{p^{e-1}} \pmod{p^e}.</mrow>
+</md>
+</p>
+
+<p>
+G. Koenigs<!-- Original: footnote 168 --><fn xml:id="ch3-fn-168"><pubtitle>Bull. des sciences math.</pubtitle>, (2), 8, 1884, 286.</fn> considered a uniform substitution <m>z'=\phi(z)</m> and its <m>n</m>th power <m>z''=\phi_n(z)</m>. Those roots of <m>z-\phi_n(z)=0</m> which satisfy no like equation of lower index are said to belong to the index <m>n</m>. If <m>x</m> belongs to the index <m>n</m>, so do also <m>\phi_i(x)</m> for <m>i=1, \dots, n-1</m>. Thus the roots belonging to the index <m>n</m> are distributed into sets of <m>n</m>. If <m>a</m> is the degree of the polynomials in the numerator and denominator of <m>\phi(z)</m>, the number of roots belonging to the index <m>n</m> is <m>F(a, n)</m>, which is therefore divisible by <m>n</m>.
+</p>
+
+<p>
+MacMahon's<xref ref="ch3-fn-112" text="custom"><m>{}^{112}</m></xref> paper contains in a disguised form the fact that <m>F(a, N)</m> is divisible by <m>N</m>. Proofs were given by E. Maillet<xref ref="ch3-fn-113" text="custom"><m>{}^{113}</m></xref> by substitution groups, and by G. Cordone.<!-- Original: footnote 169 --><fn xml:id="ch3-fn-169"><pubtitle>Rivista di Mat.</pubtitle>, Torino, 5, 1895, 25.</fn>
+</p>
+
+<p>
+Borel and Drach<!-- Original: footnote 170 --><fn xml:id="ch3-fn-170"><pubtitle>Introd. théorie des nombres</pubtitle>, 1895, 50.</fn> made use of Gauss' result that <m>F(p, N)</m> is divisible by <m>N</m> for every prime <m>p</m> and integer <m>N</m>, and Dirichlet's theorem that there exist an infinitude of primes <m>p</m> congruent modulo <m>N</m> to any given integer <m>a</m> prime to <m>N</m>, to conclude that <m>F(a, N)</m> is divisible by <m>N</m>.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 171 --><fn xml:id="ch3-fn-171"><pubtitle>Annals of Math.</pubtitle>, (2), 1, 1899, 35. Abstr. in <pubtitle>Comptes Rendus Paris</pubtitle>, 128, 1899, 1083<ndash/>5.</fn> proved by induction (from <m>k</m> to <m>k+1</m> primes) that <m>F(a, N)</m> is characterized by properties <xref ref="ch3-eq-gen-2" text="custom">(2)</xref> and concluded by induction that <m>F(a, N)</m> is divisible by <m>N</m>. A like conclusion was drawn from
+<md>
+<mrow>\{F(a, N)\}^q-F(a, N)\equiv F(a, qN) \pmod{q},</mrow>
+</md>
+where <m>q</m> is a prime. He gave the relations
+<md>
+<mrow>F(a, nN) \amp =F(a^N, n)-\sum_{i=1}^{s} F(a^{N/p_i}, n)+\sum_{i\lt j} F(a^{N/p_ip_j}, n)-\dots</mrow>
+<mrow>\amp \qquad +(-1)^sF(a^{N/p_1\dots p_s}, n),</mrow>
+<mrow>F(a, N) \amp =\Sigma\phi(d),</mrow>
+</md>
+<!-- page 86 (PDF 104) -->
+where <m>d</m> ranges over those divisors of <m>a^N-1</m> which do not divide <m>a^v-1</m> for <m>0\lt v\lt N</m>; while, in the former, <m>p_1, \dots, p_s</m> are the distinct prime factors of <m>N</m>, and <m>n</m> is prime to <m>N</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 172 --><fn xml:id="ch3-fn-172"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 11, 1900, 287<ndash/>8.</fn> wrote <m>F(a, n)</m> in the form <m>\Sigma\mu(d)a^{n/d}</m>, where <m>d</m> ranges over the divisors of <m>n</m>, and <m>\mu(d)</m> is the function discussed in <xref ref="ch19" text="custom">Chapter XIX</xref> on Inversion. As there shown, <m>\Sigma\mu(d)=0</m> if <m>n\gt 1</m>. This case <m>f(x)=\mu(x)</m> is used to prove the generalization: If the function <m>f(x)</m> has the property that <m>\Sigma f(d)</m> is divisible by <m>n</m>, then for every integer <m>a</m> the function <m>\Sigma f(d)a^{n/d}</m> is divisible by <m>n</m>, where in each sum <m>d</m> ranges over the divisors of <m>n</m>. Another special case, <m>f(x)=\phi(x)</m>, was noted by MacMahon.<xref ref="ch3-fn-112" text="custom"><m>{}^{112}</m></xref>
+</p>
+
+<p>
+J. Westlund<!-- Original: footnote 173 --><fn xml:id="ch3-fn-173"><pubtitle>Proc. Indiana Ac. Sc.</pubtitle>, 1902, 78<ndash/>79.</fn> considered any ideal <m>A</m> in a given algebraic number field, the distinct prime factors <m>P_1, \dots, P_i</m> of <m>A</m>, the norm <m>n(A)</m> of <m>A</m>, and proved that if <m>a</m> is any algebraic integer,
+<md>
+<mrow>a^{n(A)}-\Sigma a^{n(A)/n(P_1)}+\Sigma a^{n(A)/n(P_1P_2)}-\dots+(-1)^ia^{n(A)/n(P_1\dots P_i)}</mrow>
+</md>
+is always divisible by <m>A</m>.
+</p>
+
+<p>
+J. Vályi<!-- Original: footnote 174 --><fn xml:id="ch3-fn-174"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 14, 1903, 243<ndash/>253.</fn> noted that the number of triangles similar to their <m>n</m>th pedal but not to the <m>d</m>th pedal <m>(d\lt n)</m> is
+<md>
+<mrow>\chi(n)=\psi(n)-\Sigma\psi\left(\frac{n}{p_1}\right)+\Sigma\psi\left(\frac{n}{p_1p_2}\right)-\dots,</mrow>
+</md>
+if <m>p_1, p_2, \dots</m> are the distinct prime factors of <m>n</m>, and <m>\psi(k)=2^k(2^k-1)</m>. He proved that <m>\chi(n)</m> is divisible by <m>n</m>, since if the <m>n</m>th pedal to <m>ABC</m> is the first one similar to <m>ABC</m>, a like property is true of the first pedal, <m>\dots</m>, <m>(n-1)</m>th pedal, so that the <m>\chi(n)</m> triangles fall into sets of <m>n</m> each of period <m>n</m>. [Note that <m>\chi(n)=F(4, n)-F(2, n)</m>.]
+</p>
+
+<p>
+A. Axer<!-- Original: footnote 175 --><fn xml:id="ch3-fn-175"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 22, 1911, 187<ndash/>194.</fn> proved the following generalization of Gegenbauer's<xref ref="ch3-fn-172" text="custom"><m>{}^{172}</m></xref> theorem: If <m>G(r_1, \dots, r_h)</m> is any polynomial with integral coefficients, and if, when <m>d</m> ranges over all the divisors of <m>n</m>,
+<md>
+<mrow>\Sigma f(d)G(r_1^{n/d}, \dots, r_h^{n/d})\equiv 0 \pmod{n}</mrow>
+</md>
+for a particular function <m>G=G_0</m> and a particular set of values <m>r_{10}, \dots, r_{h0}</m>, not a set of solutions of <m>G_0</m>, and for which <m>G_0</m> is prime to <m>n</m>, then it holds for every <m>G</m> and every set <m>r_1, \dots, r_h</m>.
+</p>
+
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch3-section-further-generalizations">
+<title>Further Generalizations of Fermat's Theorem</title>
+
+<p>
+For the generalization to Galois imaginaries, see <xref ref="ch8" text="custom">Ch. VIII</xref>.
+</p>
+
+<p>
+For the generalization by Lucas, see <xref ref="ch17" text="custom">Ch. XVII</xref>, Lucas,<xref ref="ch17-fn-39" text="custom"><m>{}^{39}</m></xref> Carmichael.<xref ref="ch17-fn-89" text="custom"><m>{}^{89}</m></xref>
+</p>
+
+<p>
+On <m>x^I\equiv 1 \pmod{n}</m> for <m>x</m> prime to <m>n</m>, see Cauchy,<m>{}^{26}</m><!-- XREF: ch7, footnote 26 --> Moreau,<m>{}^{93}</m><!-- XREF: ch7, footnote 93 --> Epstein,<m>{}^{112}</m><!-- XREF: ch7, footnote 112 --> of <xref ref="ch7" text="custom">Ch. VII</xref>.
+</p>
+
+<p>
+O. H. Mitchell<!-- Original: footnote 178 --><fn xml:id="ch3-fn-178"><pubtitle>Amer. Jour. Math.</pubtitle>, 3, 1880, 300; <pubtitle>Johns Hopkins Univ. Circular</pubtitle>, 1, 1880<ndash/>1, 67, 97.</fn> considered the <m>2^i</m> products <m>s</m> of distinct primes dividing <m>k=p_1^{e_1}\dots p_i^{e_i}</m> and denoted by <m>\tau_s(k)</m> the number of positive integers <m>X_s\lt k</m> which are divisible by <m>s</m> but by no prime factor of <m>k</m> not dividing <m>s</m>.
+<!-- page 87 (PDF 105) -->
+The products of the various <m>X_s</m> by any one of them are congruent modulo <m>k</m> to the <m>X_s</m> in some order. Hence
+<md>
+<mrow>X_s^{\tau_s(k)}\equiv R_s \quad \pmod{k},</mrow>
+</md>
+where <m>R_s</m> is the corresponding one of the <m>2^i</m> roots of <m>x^2\equiv x \pmod{k}</m>. The analogous extension of Wilson's theorem is <m>\Pi X_s\equiv \pm R_s \pmod{k}</m>, the sign being minus only when <m>k/\sigma=p^\pi</m>, <m>2p^\pi</m> or 4 and at the same time <m>\sigma/s</m> is odd. Here <m>\sigma=\Pi p_j^{e_j}</m> if <m>s=\Pi p_j</m>. Cf. Mitchell,<m>{}^{50}</m><!-- XREF: ch5, footnote 50 --> <xref ref="ch5" text="custom">Ch. V</xref>.
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 179 --><fn xml:id="ch3-fn-179"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 10, 1891, 84<ndash/>94 (210).</fn> proved that, if <m>p</m> is a prime not dividing <m>n</m>,
+<md>
+<mrow>n^{p-1}=1+\binom{p}{1}(n-1)+\binom{p}{2}(n-1)^2+\dots+\binom{p}{k}(n-1)^k+\rho, \qquad k=\frac{p-1}{2},</mrow>
+</md>
+where <m>\rho</m> is divisible by every prime lying between <m>k</m> and <m>p+1</m>.
+</p>
+
+<p>
+Borel and Drach<!-- Original: footnote 180 --><fn xml:id="ch3-fn-180"><pubtitle>Introduction théorie des nombres</pubtitle>, 1895, 339<ndash/>342.</fn> investigated the most general polynominal in <m>x</m> divisible by <m>m</m> for all integral values of <m>x</m>, but not having all its coefficients divisible by <m>m</m>. If <m>m=p^\alpha q^\beta, \dots</m>, where <m>p, q, \dots</m> are distinct primes, and if <m>P(x), Q(x), \dots</m> are the most general polynomials divisible by <m>p^\alpha, q^\beta, \dots</m>, respectively, that for <m>m</m> is evidently
+<md>
+<mrow>\{P(x)+p^\alpha f(x)\}\{Q(x)+q^\beta g(x)\}\dots.</mrow>
+</md>
+For <m>\alpha\lt p+1</m>, the most general <m>P(x)</m> is proved to be
+<md>
+<mrow>\sum_{k=1}^{\alpha} f_k(x)\phi_k(x), \qquad \phi_k(x)=p^{\alpha-k}(x^p-x)^k,</mrow>
+</md>
+where the <m>f</m>'s are arbitrary polynomials. For <m>\alpha\lt 2(p+1)</m>, the most general <m>P(x)</m> is
+<md>
+<mrow>\sum_{k=1}^{\alpha} f_k\phi_k+\sum_{k=1}^{\alpha-p}\psi_kg_k, \qquad \psi_k=\phi(x)(x^p-x)^{k-1}p^{\alpha-p-k},</mrow>
+</md>
+where <m>\phi(x)=(x^p-x)^p-p^{p-1}(x^p-x)</m>, and the <m>f</m>'s, <m>g</m>'s are arbitrary polynomials. Note that <m>\phi^p(x)-p^{p^2-1}\phi(x)</m> is divisible by <m>p^{p^2+p+1}</m>. Cf. Nielsen.<xref ref="ch3-fn-194" text="custom"><m>{}^{194}</m></xref>
+</p>
+
+<p>
+E. H. Moore<!-- Original: footnote 181 --><fn xml:id="ch3-fn-181"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 2, 1896, 189; cf. 13, 1906<ndash/>7, 280.</fn> proved the generalization of Fermat's theorem:
+<md>
+<mrow>\left|\begin{array}{ll} x_1^{pm-1} \amp \dots x_m^{p^{m-1}}\\ \dots\dots \amp \dots\dots\\ x_1^p \amp \dots x_m^p\\ x_1 \amp \dots x_m\end{array}\right| \equiv\prod_{k=1}^{m}\prod_{c_{k+1}=0}^{p-1}\dots\prod_{c_m=0}^{p-1}(x_k+c_{k+1}x_{k+1}+\dots+c_mx_m) \pmod{p}.</mrow>
+</md>
+<!-- As printed: the first entry of the determinant has the exponent "pm-1" on one level, where the entry beside it has p^{m-1} (zoomed at 600 dpi). -->
+</p>
+
+<p>
+F. Gruber<!-- Original: footnote 182 --><fn xml:id="ch3-fn-182"><pubtitle>Math. Nat. Berichte aus Ungarn</pubtitle>, 13, 1896, 413<ndash/>7; <pubtitle>Math. termés ertesito</pubtitle>, 14, 1896, 22<ndash/>25.</fn> showed that, if <m>n</m> is composite and <m>a_1, \dots, a_t</m> are the <m>t=\phi(n)</m> integers <m>\lt n</m> and prime to <m>n</m>, the congruence
+<!-- Original: display (1); the numbering of displays begins again at (1) in this section -->
+<md>
+<mrow xml:id="ch3-eq-further-1" number="yes">x^t-1\equiv (x-a_1)\dots(x-a_t) \quad \pmod{n}</mrow>
+</md>
+is an identity in <m>x</m> if and only if <m>n=4</m> or <m>2p</m>, where <m>p</m> is a prime <m>2^i+1</m>.
+</p>
+
+<!-- page 88 (PDF 106) -->
+<p>
+E. Malo<!-- Original: footnote 183 --><fn xml:id="ch3-fn-183"><pubtitle>L'intermédiaire des math.</pubtitle>, 7, 1900, 281, 312.</fn> employed integers <m>A_i'</m> and set <m>u=x^\mu z</m>,
+<md>
+<mrow>z=\Sigma A_i'x^i, \quad z^k=\Sigma A_i^{(k)}x^i, \qquad \theta=\frac{u^{n-1}du}{1-u^m}=\Sigma\omega_px^{p-1}dx.</mrow>
+</md>
+Since <m>\int_0^u \theta=\Sigma u^k/k</m> <m>(k=n, m+n, 2m+n, \dots)</m>,
+<md>
+<mrow>\Sigma\frac{\omega_p}{p}x^p=\Sigma\frac{x^{\mu k}z^k}{k}, \qquad \frac{\omega_p}{p}=\Sigma\frac{1}{k}A_{p-\mu k}^{(k)},</mrow>
+</md>
+where <m>k</m> takes the values <m>n, m+n, \dots</m> which are <m>\leqq p/\mu</m>. If no prime factor of such a <m>k</m> occurs in the denominator of the expansion of <m>\omega_p/p</m>, the latter is an integer; this is the case if <m>p</m> is a prime and <m>\mu\geqq 2</m>. For <m>m=n=1</m>, <m>\mu=2</m>,
+<md>
+<mrow>z(1-x)^a=\binom{a}{2}-\binom{a}{3}x+\dots\mp ax^{a-3}\pm x^{a-2},</mrow>
+</md>
+we get <m>\omega_p=a^p-a</m> and hence Fermat's theorem.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 184 --><fn xml:id="ch3-fn-184"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 167, 192, 220<ndash/>2.</fn> generalized Fermat's and Wilson's theorems to modular systems.
+</p>
+
+<p>
+R. Le Vavasseur<!-- Original: footnote 185 --><fn xml:id="ch3-fn-185"><pubtitle>Comptes Rendus Paris</pubtitle>, 135, 1902, 949; <pubtitle>Mém. Ac. Sc. Toulouse</pubtitle>, (10), 3, 1903, 39<ndash/>48.</fn> obtained a result evidently equivalent to that by Moore<xref ref="ch3-fn-181" text="custom"><m>{}^{181}</m></xref> for the non-homogeneous case <m>x_m=1</m>.
+</p>
+
+<p>
+M. Bauer<!-- Original: footnote 186 --><fn xml:id="ch3-fn-186"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 2, 1902, 256<ndash/>264.</fn> proved that if <m>n=p^\pi m</m>, where <m>m</m> is not divisible by the odd prime <m>p</m>, and <m>a_1, \dots, a_t</m> are the <m>t=\phi(n)</m> integers <m>\lt n</m> and prime to <m>n</m>,
+<md>
+<mrow>(x-a_1)\dots(x-a_t)\equiv (x^{p-1}-1)^{t/(p-1)} \pmod{p^\pi},</mrow>
+</md>
+identically in <m>x</m>. If <m>p=2</m> and <m>\pi\gt 1</m>, the product is identically congruent to <m>(x^2-1)^{t/2}</m>. Hence he found the values of <m>d, n</m> for which <xref ref="ch3-eq-further-1" text="custom">(1)</xref> holds modulo <m>d</m>, when <m>d</m> is a divisor of <m>n</m>. If <m>p</m> denotes an odd prime and <m>q</m> a prime <m>2^i+1</m>, the values are
+<md>
+<mrow>\begin{array}{c||c|c|c|c|} d \amp 2q \amp 4 \amp p \amp 2\\ \hline n \amp 2q \amp 4 \amp p^\alpha, 2p^\alpha \amp 2^\alpha, 2^\alpha q_1q_2\dots \end{array}.</mrow>
+</md>
+</p>
+
+<p>
+M. Bauer<!-- Original: footnote 187 --><fn xml:id="ch3-fn-187"><pubtitle>Math. Nat. Berichte aus Ungarn</pubtitle>, 20, 1902, 34<ndash/>38; <pubtitle>Math. és Phys. Lapok</pubtitle>, 10, 1901, 274<ndash/>8 (pp. 145<ndash/>152 relate to the <q>theory of Fermat's congruence</q>; no report is available).</fn> determined how <m>n</m> and <m>N</m> must be chosen so that <m>x^n-1</m> shall be congruent modulo <m>N</m> to a product of linear functions. We may restrict <m>N</m> to the case of a power of a prime. If <m>p</m> is an odd prime, <m>x^n-1</m> is congruent modulo <m>p^\alpha</m> to a product of linear functions only when <m>p\equiv 1 \pmod{n}</m>, <m>\alpha</m> arbitrary, or when <m>n=p^\pi m</m>, <m>\alpha=1</m>, <m>p\equiv 1 \pmod{m}</m>. For <m>p=2</m>, only when <m>n=2^\beta</m>, <m>\alpha=1</m>, or <m>n=2</m>, <m>\alpha</m> arbitrary. For the case <m>n</m> a prime, the problem was treated otherwise by Perott.<!-- Original: footnote 188 --><fn xml:id="ch3-fn-188"><pubtitle>Amer. Jour. Math.</pubtitle>, 11, 1888; 13, 1891.</fn>
+</p>
+
+<p>
+M. Bauer<!-- Original: footnote 189 --><fn xml:id="ch3-fn-189"><pubtitle>Math. és Phys. Lapok</pubtitle>, 12, 1903, 159<ndash/>160.</fn> noted that, if <m>n=p^\pi m</m>, where <m>m</m> is not divisible by the odd prime <m>p</m>,
+<md>
+<mrow>\prod_{i=1}^{n}(x-i)\equiv (x^p-x)^{n/p} \pmod{p^\pi}.</mrow>
+</md>
+</p>
+
+<!-- page 89 (PDF 107) -->
+<p>
+Richard Sauer<!-- Original: footnote 190 --><fn xml:id="ch3-fn-190"><pubtitle>Eine polynomische Verallgemeinerung des Fermatschen Satzes</pubtitle>, Diss., Giessen, 1905.</fn> proved that, if <m>a, b, a-b</m> are prime to <m>k</m>,
+<md>
+<mrow>a^\phi+a^{\phi-1}b+a^{\phi-2}b^2+\dots+b^\phi\equiv 1 \pmod{k}, \qquad \phi=\phi(k),</mrow>
+</md>
+since <m>a^{\phi+1}-b^{\phi+1}\equiv a-b</m>. Changing alternate signs to minus, we have a congruence valid if <m>a, b</m> are prime to <m>k</m>, and if <m>a+b</m> is not divisible by <m>k</m>. If <m>p</m> is an odd prime dividing <m>a\mp b</m>,
+<md>
+<mrow>a^{p-1}\pm a^{p-2}b+\dots+b^{p-1}</mrow>
+</md>
+is divisible by <m>p</m>, but not by <m>p^2</m>.
+</p>
+
+<p>
+A. Capelli<!-- Original: footnote 191 --><fn xml:id="ch3-fn-191"><pubtitle>Dritter Internat. Math. Kongress</pubtitle>, Leipzig, 1905, 148<ndash/>150.</fn> showed that, if <m>a, b</m> are relatively prime,
+<md>
+<mrow>\frac{a^{\phi(b)}+b^{\phi(a)}-1}{ab}=\left[\frac{a^{\phi(b)-1}}{b}\right]+\left[\frac{b^{\phi(a)-1}}{a}\right]+1,</mrow>
+</md>
+where <m>[x]</m> is the greatest integer <m>\leqq x</m>.
+</p>
+
+<p>
+M. Bauer<!-- Original: footnote 192 --><fn xml:id="ch3-fn-192"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 17, 1910, 252<ndash/>3. Cf. Bouniakowsky<xref ref="ch11-fn-36" text="custom"><m>{}^{36}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>.</fn> proved that, if <m>p</m> is an odd prime and <m>m=p^a</m> or <m>2p^a</m>, every integer <m>x</m> relatively prime to <m>m</m> satisfies the congruence
+<md>
+<mrow>(x^{p-1}-1)^{p^{a-1}}\equiv (x+k_1)\dots(x+k_l) \pmod{m},</mrow>
+</md>
+where <m>k_1, \dots, k_l</m> denote the <m>l=\phi(m)</m> integers <m>\lt m</m> and prime to <m>m\gt 2</m>. If <m>m</m> is not 4, <m>p^a</m> or <m>2p^a</m>, every integer <m>x</m> prime to <m>m</m> satisfies the congruence
+<md>
+<mrow>(x^{\phi(m)/2}-1)^2\equiv (x+k_1)\dots(x+k_l) \pmod{m}.</mrow>
+</md>
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 193 --><fn xml:id="ch3-fn-193"><pubtitle>Trans. Amer. Math. Soc.</pubtitle>, 12, 1911, 76; <pubtitle>Madison Colloquium of the Amer. Math. Soc.</pubtitle>, 1914, 39<ndash/>40.</fn> proved Moore's<xref ref="ch3-fn-181" text="custom"><m>{}^{181}</m></xref> theorem by invariantive theory.
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 194 --><fn xml:id="ch3-fn-194"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, (2), 10, 1913, 100<ndash/>6.</fn> proved that, if <m>\Phi(x)</m> is a polynomial with integral coefficients not having a common factor <m>\gt 1</m>, and if for every integral value of <m>x</m> the value of <m>\Phi(x)</m> is divisible by the positive integer <m>m</m>, then
+<md>
+<mrow>\Phi(x)=\phi(x)\, \omega_p(x)+\sum_{s=1}^{p-1} m_{p-s}\, A_s\, \omega_s(x), \quad \omega_n(x)\equiv x(x+1)\dots(x+n-1),</mrow>
+</md>
+where <m>\phi(x)</m> is a polynomial with integral coefficients, the <m>A_s</m> are integers, <m>p</m> is the least positive integer for which <m>p!</m> is divisible by <m>m</m>, and <m>m_{p-s}</m> is the least positive integer <m>l</m> for which <m>s!l</m> is divisible by <m>m</m>. Cf. Borel and Drach.<xref ref="ch3-fn-180" text="custom"><m>{}^{180}</m></xref>
+</p>
+
+<p>
+H. S. Vandiver<!-- Original: footnote 195 --><fn xml:id="ch3-fn-195"><pubtitle>Annals of Math.</pubtitle>, (2), 18, 1917, 119.</fn> proved that, if <m>V</m> ranges over a complete set of incongruent residues modulo <m>m=p_1^a\dots p_k^{a_k}</m>, while <m>U</m> ranges over those <m>V</m>'s which are prime to <m>m</m>,
+<md>
+<mrow>\Pi(x-V)\equiv \sum_{s=1}^{k} t_s(x^{p_s}-x)^{m/p_s}, \quad \Pi(x-U)\equiv \Sigma t_s(x^{p_s-1}-1)^{\phi(m)/(p_s-1)},</mrow>
+</md>
+modulo <m>m</m>, where <m>t_s=(m/p_s^{a_s})^e</m>, <m>e=\phi(p_s^{a_s})</m>. For <m>m=p^a</m>, the second congruence is due to Bauer.<xref ref="ch3-fn-186" text="custom"><m>{}^{186,}</m></xref><xref ref="ch3-fn-192" text="custom"><m>{}^{192}</m></xref>
+</p>
+
+</section>
+
+<!-- page 90 (PDF 108) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch3-section-generalizations-wilson">
+<title>Further Generalizations of Wilson's Theorem; Related Problems</title>
+
+<p>
+J. Steiner<!-- Original: footnote 200 --><fn xml:id="ch3-fn-200"><pubtitle>Jour. für Math.</pubtitle>, 13, 1834, 356; <pubtitle>Werke</pubtitle> 2, p. 9.</fn> proved that, if <m>A_k</m> is the sum of all products of powers of <m>a_1, a_2, \dots, a_{p-k}</m> of degree <m>k</m>, and the <m>a</m>'s have incongruent residues <m>\neq 0</m> modulo <m>p</m>, a prime, then <m>A_1, \dots, A_{p-2}</m> are divisible by <m>p</m>.
+</p>
+
+<p>
+He first showed by induction that
+<md>
+<mrow>x^{p-1}=X_{p-1}+A_1X_{p-2}+\dots+A_{p-2}X_1+A_{p-1},</mrow>
+<mrow>X_k\equiv (x-a_1)\dots(x-a_k), \quad A_1=a_1+\dots+a_{p-1},</mrow>
+<mrow>A_2=a_1{}^2+a_1a_2+\dots+a_1a_{p-2}+a_2{}^2+a_2a_3+\dots+a_{p-2}^2, \dots.</mrow>
+</md>
+For example, to obtain <m>x^3</m> he multiplied the respective terms of
+<md>
+<mrow>x^2=(x-a_1)(x-a_2)+(a_1+a_2)(x-a_1)+a_1{}^2</mrow>
+</md>
+by <m>x</m>, <m>(x-a_3)+a_3</m>, <m>(x-a_2)+a_2</m>, <m>(x-a_1)+a_1</m>. Let <m>a_1, \dots, a_{p-1}</m> have the residues <m>1, \dots, p-1</m> in some order, modulo <m>p</m>. For <m>x-a_2</m> divisible by <m>p</m>, <m>x^{p-1}\equiv A_{p-1}=a_1^{p-1} \pmod{p}</m>, so that <m>A_{p-2}X_1</m> and hence also <m>A_{p-2}</m> is divisible by <m>p</m>. Then for <m>x\equiv a_3</m>, <m>A_{p-3}X_2</m> and <m>A_{p-3}</m> are divisible by <m>p</m>. For <m>x=0</m>, <m>a_1=1</m>, the initial equation yields Wilson's theorem.
+</p>
+
+<p>
+C. G. J. Jacobi<!-- Original: footnote 201 --><fn xml:id="ch3-fn-201"><em>Ibid.</em>, 14, 1835, 64<ndash/>5; <pubtitle>Werke</pubtitle> 6, 252<ndash/>3.</fn> proved the generalization: If <m>a_1, \dots, a_n</m> have distinct residues <m>\neq 0</m>, modulo <m>p</m>, a prime, and <m>P_{nm}</m> is the sum of their multiplicative combinations with repetitions <m>m</m> at a time, <m>P_{nm}</m> is divisible by <m>p</m> for <m>m=p-n, p-n+1, \dots, p-2</m>.
+</p>
+
+<p>
+Note that Steiner's <m>A_k</m> is <m>P_{p-k, k}</m>. We have
+<!-- Original: display (1); the numbering of displays begins again at (1) in this section -->
+<md>
+<mrow xml:id="ch3-eq-wilson-1" number="yes">\frac{1}{(x-a_1)\dots(x-a_n)}=\frac{1}{x^n}+\frac{P_{n1}}{x^{n+1}}+\frac{P_{n2}}{x^{n+2}}+\dots, \qquad P_{nm}=\sum_{j=1}^{n} a_j^{n+m-1}/D_j,</mrow>
+<mrow>D_j=(a_j-a_1)\dots(a_j-a_{j-1})(a_j-a_{j+1})\dots(a_j-a_n), \qquad 0=\sum_{j=1}^{n} a_j^k/D_j \ (k\lt n-1).</mrow>
+</md>
+Let <m>n+m-1=k+\beta(p-1)</m>. Then <m>a_j^{n+m-1}\equiv a_j^k \pmod{p}</m>. Hence if <m>k\lt n-1</m>,
+<md>
+<mrow>D_1\dots D_nP_{nm}\equiv D_1\dots D_n\Sigma a_j^k/D_j, \qquad P_{nm}\equiv 0 \pmod{p}.</mrow>
+</md>
+The theorem follows by taking <m>\beta=1</m> and <m>k=0, 1, \dots, n-2</m> in turn.
+</p>
+
+<p>
+H. F. Scherk<!-- Original: footnote 202 --><fn xml:id="ch3-fn-202"><pubtitle>Bericht über die 24. Versammlung Deutscher Naturforscher und Aerzte in 1846</pubtitle>, Kiel, 1847, 204<ndash/>208.</fn> gave two generalizations of Wilson's theorem. Let <m>p</m> be a prime. By use of Wilson's theorem it is easily proved that
+<md>
+<mrow>(p-n-1)!\equiv (-1)^n\frac{px-1}{n!} \pmod{p},</mrow>
+</md>
+where <m>x</m> is an integer such that <m>px\equiv 1 \pmod{n!}</m>. Next, let <m>C_k{}^r</m> denote the sum of the products of <m>1, 2, \dots, k</m> taken <m>r</m> at a time with repetitions. By use of partial fractions it is proved that
+<md>
+<mrow>(p-r-1)!C_{p-r-1}^r+(-1)^r\equiv 0 \pmod{p} \qquad (r\lt p-1).</mrow>
+</md>
+It is stated that
+<!-- page 91 (PDF 109) -->
+<md>
+<mrow>C_{p-r-1}^rC_r^{p-r-1}+(-1)^r\equiv 0, \qquad C_m^m-m!\equiv 0 \pmod{p}, \qquad m=\frac{p-1}{2}.</mrow>
+</md>
+</p>
+
+<p>
+H. F. Scherk<!-- Original: footnote 203 --><fn xml:id="ch3-fn-203"><pubtitle>Ueber die Theilbarkeit der Combinationssummen aus den natürlichen Zahlen durch Primzahlen</pubtitle>, Progr., Bremen, 1864, 20 pp.</fn> proved Jacobi's theorem and the following: Form the sum <m>P_{nh}</m> of the multiplicative combinations with repetitions of the <m>h</m>th class of any <m>n</m> numbers less than the prime <m>p</m>, and the sum of the combinations without repetitions out of the remaining <m>p-n-1</m> numbers <m>\lt p</m>; then the sum or the difference of the two is divisible by <m>p</m> according as <m>h</m> is odd or even.
+</p>
+
+<p>
+Let <m>C_k^h</m> denote the sum of the combinations with repetitions of the <m>h</m>th class of <m>1, 2, \dots, k</m>; <m>A_k^h</m> the sum without repetitions. If <m>0\lt h\lt p-1</m>,
+<md>
+<mrow>C_k^j\equiv 0 \pmod{p}, \qquad j=p-k, \dots, p-2; \qquad C_{np+k}^h\equiv C_k^h.</mrow>
+</md>
+For <m>h=p-1</m>, <m>C_{np+k}^{p-1}\equiv n+1</m> for <m>k=1, \dots, p</m>. For <m>h=m(p-1)+t</m>, <m>C_k^h\equiv C_k^t</m> when <m>k\lt p+1</m>. For <m>1\lt h\lt k</m>, the sum of <m>C_k^h</m> and <m>A_k^h</m> is divisible by <m>k^2(k+1)^2</m>; likewise, each <m>C</m> and <m>A</m> if <m>h</m> is odd. For <m>h\lt 2k</m>, <m>C_k^h-A_k^h</m> is divisible by <m>2k+1</m>. The sum of the <m>2n</m>th powers of <m>1, \dots, k</m> is divisible by <m>2k+1</m>.
+</p>
+
+<p>
+K. Hensel<!-- Original: footnote 204 --><fn xml:id="ch3-fn-204"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 1, 1901, 319; Kronecker's <pubtitle>Zahlentheorie</pubtitle> 1, 1901, 503.</fn> has given the further generalization: If <m>a_1, \dots, a_n, b_1, \dots, b_v</m> are <m>n+v=p-1</m> integers congruent modulo <m>p</m> to <m>1, 2, \dots, p-1</m> in some order, and
+<md>
+<mrow>\psi(x)=(x-b_1)\dots(x-b_v)=x^v-B_1x^{v-1}+\dots\pm B_v,</mrow>
+</md>
+then, for any <m>j</m>, <m>P_{nj}\equiv (-1)^{j_0}B_{j_0} \pmod{p}</m>, where <m>j_0</m> is the least residue of <m>j</m> mod <m>p-1</m> and <m>B_k=0</m> <m>(k\gt v)</m>.
+</p>
+
+<p>
+For Steiner's <m>X_n</m>, <m>X_n\psi(x)\equiv x^{p-1}-1 \pmod{p}</m>. Multiply <xref ref="ch3-eq-wilson-1" text="custom">(1)</xref> by <m>x^n(x^{p-1}-1)</m>. Thus
+<md>
+<mrow>x^n\psi(x) \amp \equiv x^{p-1}+P_{n1}x^{p-2}+\dots+P_{n\,p-2}x+P_{n\,p-1}-1+\frac{P_{np}-P_{n1}}{x}</mrow>
+<mrow>\amp \qquad +\frac{P_{n\,p+1}-P_{n2}}{x^2}+\dots \pmod{p}.</mrow>
+</md>
+Replace <m>\psi(x)</m> by its initial expression and compare coefficients. Hence
+<md>
+<mrow>P_{n\,i+p-1}\equiv P_{ni}, \qquad P_{n\,v+1}\equiv P_{n\,v+2}\equiv \dots\equiv P_{n\,p-2}\equiv 0, \qquad P_{n\,p-1}\equiv 1,</mrow>
+<mrow>P_{nj}\equiv (-1)^jB_j (j=1, \dots, v).</mrow>
+</md>
+Taking <m>v=j=p-2</m> and choosing <m>2, \dots, p-1</m> for <m>b_1, \dots, b_v</m>, we get <m>1\equiv -(p-1)! \pmod{p}</m>.
+</p>
+
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch3-section-converse-fermat">
+<title>Converse of Fermat's Theorem</title>
+
+<p>
+In a Chinese manuscript dating from the time of Confucius it is stated erroneously that <m>2^{n-1}-1</m> is not divisible by <m>n</m> if <m>n</m> is not prime (Jeans<xref ref="ch3-fn-220" text="custom"><m>{}^{220}</m></xref>).
+</p>
+
+<p>
+Leibniz in September 1680 and December 1681 (Mahnke,<xref ref="ch3-fn-7" text="custom"><m>{}^{7}</m></xref> 49<ndash/>51) stated incorrectly that <m>2^n-2</m> is not divisible by <m>n</m> if <m>n</m> is not a prime. If <m>n=rs</m>, where <m>r</m> is the least prime factor of <m>n</m>, the binomial coefficient <m>\binom{n}{r}</m> was shown to be not divisible by <m>n</m>, since <m>n-1, \dots, n-r+1</m> are not divisible by <m>r</m>, whence not all the separate terms in the expansion of <m>(1+1)^n-2</m> are
+<!-- page 92 (PDF 110) -->
+divisible by <m>n</m>. From this fact Leibniz concluded erroneously that the expression itself is not divisible by <m>n</m>.
+</p>
+
+<p>
+Chr. Goldbach<!-- Original: footnote 210 --><fn xml:id="ch3-fn-210"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed. Fuss), I, 1843, 122, letter to Euler, Apr. 12, 1742.</fn> stated that <m>(a+b)^p-a^p-b^p</m> is divisible by <m>p</m> also when <m>p</m> is any composite number. Euler (p. 124) points out the error by noting that <m>2^{35}-2</m> is divisible by neither 5 nor 7.
+</p>
+
+<p>
+In 1769 J. H. Lambert<xref ref="ch3-fn-15" text="custom"><m>{}^{15}</m></xref> (p. 112) proved that, if <m>d^m-1</m> is divisible by <m>a</m>, and <m>d^n-1</m> by <m>b</m>, where <m>a, b</m> are relatively prime, then <m>d^c-1</m> is divisible by <m>ab</m> if <m>c</m> is the l. c. m. of <m>m, n</m> (since divisible by <m>d^m-1</m> and hence by <m>a</m>). This was used to prove that if <m>g</m> is odd [and prime to 5] and if the decimal fraction for <m>1/g</m> has a period of <m>g-1</m> terms, then <m>g</m> is a prime. For, if <m>g=ab</m> [where <m>a, b</m> are relatively prime integers <m>\gt 1</m>], <m>1/a</m> has a period of <m>m</m> terms, <m>m\leqq a-1</m>, and <m>1/b</m> a period of <m>n</m> terms, <m>n\leqq b-1</m>, so that the number of terms in the period for <m>1/g</m> is <m>\leqq (a-1)(b-1)/2\lt g-1</m>. Thus Lambert knew at least the case <m>k=10</m> of the converse of Fermat's theorem (Lucas<!-- Original: footnote 214; the mark is printed "214, 217" --><fn xml:id="ch3-fn-214"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 5, 1876, 61; 6, 1877, 161<ndash/>2; <pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 302.</fn><m>{}^{,}</m><!-- Original: footnote 217 --><fn xml:id="ch3-fn-217"><pubtitle>Théorie des nombres</pubtitle>, 1891, 423, 441.</fn>).
+</p>
+
+<p>
+An anonymous writer<!-- Original: footnote 211 --><fn xml:id="ch3-fn-211"><pubtitle>Annales de Math.</pubtitle> (ed. Gergonne), 9, 1818<ndash/>9, 320.</fn> stated that <m>2n+1</m> is or is not a prime according as one of the numbers <m>2^n\pm 1</m> is or is not divisible by <m>n</m>. F. Sarrus<!-- Original: footnote 212 --><fn xml:id="ch3-fn-212"><em>Ibid.</em>, 10, 1819<ndash/>20, 184<ndash/>7.</fn> noted the falsity of this assertion since <m>2^{170}-1</m> is divisible by the composite number 341.
+</p>
+
+<p>
+In 1830 an anonymous writer<xref ref="ch3-fn-43" text="custom"><m>{}^{43}</m></xref> noted that <m>a^{n-1}-1</m> may be divisible by <m>n</m> when <m>n</m> is composite. In <m>a^{p-1}=kp+1</m>, where <m>p</m> is a prime, set <m>k=\lambda q</m>. Then <m>a^{(p-1)q}\equiv 1 \pmod{pq}</m>. Thus <m>a^{pq-1}\equiv 1</m> if <m>a^{q-1}\equiv 1 \pmod{pq}</m>, and the last will hold if <m>q-1</m> is a multiple of <m>p-1</m>; for example, if <m>p=11</m>, <m>q=31</m>, <m>a=2</m>, whence <m>2^{340}\equiv 1 \pmod{341}</m>.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 213 --><fn xml:id="ch3-fn-213"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle> (math.), (6), 2, 1841 (1839), 447<ndash/>69; extract in <pubtitle>Bulletin</pubtitle>, 6, 97<ndash/>8.</fn> proved that if <m>N</m> is a product of two primes and if <m>N-1</m> is divisible by the least positive integer <m>a</m> for which <m>2^a\equiv 1</m>, whence <m>2^{N-1}\equiv 1 \pmod{N}</m>, then each of the two primes decreased by unity is divisible by <m>a</m>. He noted that <m>3^6\equiv 1 \pmod{91=7\cdot 13}</m>.
+</p>
+
+<p>
+E. Lucas<xref ref="ch3-fn-214" text="custom"><m>{}^{214}</m></xref> noted that <m>2^{n-1}\equiv 1 \pmod{n}</m> for <m>n=37\cdot 73</m> and stated the true converse to Fermat's theorem: If <m>a^x-1</m> is divisible by <m>p</m> for <m>x=p-1</m>, but not for <m>x\lt p-1</m>, then <m>p</m> is a prime.
+</p>
+
+<p>
+F. Proth<!-- Original: footnote 215 --><fn xml:id="ch3-fn-215"><pubtitle>Comptes Rendus Paris</pubtitle>, 87, 1878, 926.</fn> stated that, when <m>a</m> is prime to <m>n</m>, <m>n</m> is a prime if <m>a^x\equiv 1 \pmod{n}</m> for <m>x=(n-1)/2</m>, but for no other divisor of <m>(n-1)/2</m>; also, if <m>a^x\equiv 1 \pmod{n}</m> for <m>x=n-1</m>, but for no divisor <m>\lt\sqrt{n}</m> of <m>n-1</m>. If <m>n=m\cdot 2^k+1</m>, where <m>m</m> is odd and <m>\lt 2^k</m>, and if <m>a</m> is a quadratic non-residue of <m>n</m>, then <m>n</m> is a prime if and only if <m>a^{(n-1)/2}\equiv -1 \pmod{n}</m>. If <m>p</m> is a prime <m>\gt\frac{1}{2}\sqrt{n}</m>, <m>n=mp+1</m> is a prime if <m>a^{n-1}-1</m> is divisible by <m>n</m>, but <m>a^m\pm 1</m> is not.
+</p>
+
+<p>
+*F. Thaarup<!-- Original: footnote 216 --><fn xml:id="ch3-fn-216"><pubtitle>Nyt Tidsskr. for Mat.</pubtitle>, 2A, 1891, 49<ndash/>52.</fn> showed how to use <m>a^{n-1}\equiv 1 \pmod{n}</m> to tell if <m>n</m> is prime.
+</p>
+
+<p>
+E. Lucas<xref ref="ch3-fn-217" text="custom"><m>{}^{217}</m></xref> proved the converse of Fermat's theorem: If <m>a^x\equiv 1 \pmod{n}</m> for <m>x=n-1</m>, but not for <m>x</m> a proper divisor of <m>n-1</m>, then <m>n</m> is a prime.
+</p>
+
+<!-- page 93 (PDF 111) -->
+<p>
+G. Levi<xref ref="ch3-fn-114" text="custom"><m>{}^{114}</m></xref> was of the erroneous opinion that <m>P</m> is prime or composite according as it is or is not a divisor of <m>10^{P-1}-1</m> [criticized by Cipolla,<xref ref="ch3-fn-229" text="custom"><m>{}^{229}</m></xref> p. 142].
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 218 --><fn xml:id="ch3-fn-218"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 4, 1893, 79.</fn> noted that, if <m>q</m> is a prime <m>\equiv 1</m> or <m>3 \pmod{4}</m>, then <m>2q+1</m> is a prime if and only if it divides <m>(2^q+1)/3</m> or <m>2^q-1</m>, respectively; <m>4q+1</m> is a prime if and only if it divides <m>(2^{2q}+1)/5</m>.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 219 --><fn xml:id="ch3-fn-219"><pubtitle>L'intermédiaire des math.</pubtitle>, 4, 1897, 270.</fn> noted that Lucas'<xref ref="ch3-fn-214" text="custom"><m>{}^{214}</m></xref> condition is sufficient but not necessary.
+</p>
+
+<p>
+J. H. Jeans<!-- Original: footnote 220 --><fn xml:id="ch3-fn-220"><pubtitle>Messenger Math.</pubtitle>, 27, 1897<ndash/>8, 174.</fn> noted that if <m>p, q</m> are distinct primes such that <m>2^p\equiv 2 \pmod{q}</m>, <m>2^q\equiv 2 \pmod{p}</m>, then <m>2^{pq}\equiv 2 \pmod{pq}</m>, and found this to be the case for <m>pq=11\cdot 31</m>, <m>19\cdot 73</m>, <m>17\cdot 257</m>, <m>31\cdot 151</m>, <m>31\cdot 331</m>. He ascribed to Kossett the result <m>2^{n-1}\equiv 1 \pmod{n}</m> for <m>n=645</m>.
+</p>
+
+<p>
+A. Korselt<!-- Original: footnote 221 --><fn xml:id="ch3-fn-221"><pubtitle>L'intermédiaire des math.</pubtitle>, 6, 1899, 143.</fn> noted this case 645 and stated that <m>a^p\equiv a \pmod{p}</m> if and only if <m>p</m> has no square factor and <m>p-1</m> is divisible by the l. c. m. of <m>p_1-1, \dots, p_n-1</m>, where <m>p_1, \dots, p_n</m> are the prime factors of <m>p</m>.
+</p>
+
+<p>
+J. Franel<!-- Original: footnote 222 --><fn xml:id="ch3-fn-222"><em>Ibid.</em>, p. 142.</fn> noted that <m>2^{pq}\equiv 2 \pmod{pq}</m>, where <m>p, q</m> are distinct primes, requires that <m>p-1</m> and <m>q-1</m> be divisible by the least integer <m>a</m> for which <m>2^a\equiv 1 \pmod{pq}</m>. [Cf. Bouniakowsky.<xref ref="ch3-fn-213" text="custom"><m>{}^{213}</m></xref>]
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 222a --><fn xml:id="ch3-fn-222a"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 10, 1899, 373.</fn> noted that <m>2^{pq-1}\equiv 1 \pmod{pq}</m> if <m>p=2^\tau-1=\kappa\rho\tau+1</m> and <m>q=\kappa\tau+1</m> are primes, as for <m>p=31</m>, <m>q=11</m>.
+</p>
+
+<p>
+T. Hayashi<!-- Original: footnote 223 --><fn xml:id="ch3-fn-223"><pubtitle>Jour. of the Physics School in Tokio</pubtitle>, 9, 1900, 143<ndash/>4. Reprinted in <pubtitle>Abhand. Geschichte Math. Wiss.</pubtitle>, 28, 1910, 25<ndash/>26.</fn> noted that <m>2^n-2</m> is divisible by <m>n=11\cdot 31</m>. If odd primes <m>p</m> and <m>q</m> can be found such that <m>2^p\equiv 2</m>, <m>2^q\equiv 2 \pmod{pq}</m>, then <m>2^{pq}-2</m> is divisible by <m>pq</m>. This is the case if <m>p-1</m> and <m>q-1</m> have a common factor <m>p'</m> for which <m>2^{p'}\equiv 1 \pmod{pq}</m>, as for <m>p=23</m>, <m>q=89</m>, <m>p'=11</m>.
+</p>
+
+<p>
+Ph. Jolivald<!-- Original: footnote 224 --><fn xml:id="ch3-fn-224"><pubtitle>L'intermédiaire des math.</pubtitle>, 9, 1902, 258.</fn> asked whether <m>2^{N-1}\equiv 1 \pmod{N}</m> if <m>N=2^p-1</m> and <m>p</m> is a prime, noting that this is true if <m>p=11</m>, whence <m>N=2047</m>, not a prime. E. Malo<!-- Original: footnote 225 --><fn xml:id="ch3-fn-225"><em>Ibid.</em>, 10, 1903, 88.</fn> proved this as follows:
+<md>
+<mrow>N-1=2(2^{p-1}-1)=2pm, \qquad 2^{N-1}=(2^p)^{2m}=(N+1)^{2m}\equiv 1 \pmod{N}.</mrow>
+</md>
+</p>
+
+<p>
+G. Ricalde<!-- Original: footnote 226 --><fn xml:id="ch3-fn-226"><em>Ibid.</em>, p. 186.</fn> noted that a similar proof gives <m>a^{N-a+1}\equiv 1 \pmod{N}</m> if <m>N=a^p-1</m>, and <m>a</m> is not divisible by the prime <m>p</m>.
+</p>
+
+<p>
+H. S. Vandiver<!-- Original: footnote 227 --><fn xml:id="ch3-fn-227"><pubtitle>Amer. Math. Monthly</pubtitle>, 9, 1902, 34<ndash/>36.</fn> proved the conditions of J. Franel<xref ref="ch3-fn-222" text="custom"><m>{}^{222}</m></xref> and noted that they are not satisfied if <m>a\lt 10</m>. Solutions for <m>a=10</m> and <m>a=11</m> are <m>pq=11\cdot 31</m> and <m>23\cdot 89</m>, respectively.
+</p>
+
+<p>
+H. Schapira<!-- Original: footnote 228 --><fn xml:id="ch3-fn-228">Tchebychef's <pubtitle>Theorie der Congruenzen</pubtitle>, ed. 2, 1902, 306.</fn> noted that the test for the primality of <m>N</m> that <m>a^q\equiv 1</m>
+<!-- page 94 (PDF 112) -->
+<m>\pmod{N}</m> for <m>q=N-1</m>, but for no smaller <m>q</m>, is practical only if it be known that a small number <m>a</m> is a primitive root of <m>N</m>.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 228a --><fn xml:id="ch3-fn-228a"><pubtitle>Assoc. franç.</pubtitle>, 32, 1903, II, 113<ndash/>4.</fn> gave numerical instances of the converse of Fermat's theorem.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 229 --><fn xml:id="ch3-fn-229"><pubtitle>Annali di Mat.</pubtitle>, (3), 9, 1903<ndash/>4, 138<ndash/>160.</fn> stated that the theorem of Lucas<xref ref="ch3-fn-217" text="custom"><m>{}^{217}</m></xref> implies that, if <m>p</m> is a prime and <m>k=2, 4, 6</m>, or 10, then <m>kp+1</m> is a prime if and only if <m>2^{kp}\equiv 1 \pmod{kp+1}</m>. He treated at length the problem to find <m>a</m> for which <m>a^{P-1}\equiv 1 \pmod{P}</m>, given a composite <m>P</m>; and the problem to find <m>P</m>, given <m>a</m>. In particular, we may take <m>P</m> to be any odd factor of <m>(a^{2p}-1)/(a^2-1)</m> if <m>p</m> is an odd prime not dividing <m>a^2-1</m>. Again, <m>2^{P-1}\equiv 1 \pmod{P}</m> for <m>P=F_mF_n\dots F_s</m>, <m>m\gt n\gt \dots\gt s</m>, if and only if <m>2^s\gt m</m>, where <m>F_v=2^{2^v}+1</m> is a prime. If <m>p</m> and <m>q=2p-1</m> are primes and <m>a</m> is any quadratic residue of <m>q</m>, then <m>a^{pq-1}\equiv 1 \pmod{pq}</m>; we may take <m>a=3</m> if <m>p=4n+3</m>; <m>a=2</m> if <m>p=4n+1</m>; both <m>a=2</m> and <m>a=3</m> if <m>p=12k+1</m>; etc.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 230 --><fn xml:id="ch3-fn-230"><pubtitle>Messenger Math.</pubtitle>, 36, 1907, 175<ndash/>6; French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 1907<ndash/>8, 146<ndash/>8.</fn> noted that <m>e^{n-1}\equiv 1 \pmod{n}</m> if <m>e^a-1</m> contains two or more primes whose product <m>n</m> is <m>\equiv 1 \pmod{a}</m>, and gave a list of 54 such <m>n</m>'s.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 231 --><fn xml:id="ch3-fn-231"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 14, 1908, 22<ndash/>23; 6, 1904, 26<ndash/>7, 55<ndash/>6.</fn> noted the solutions <m>n=F_3F_4F_5F_6F_7</m>, <m>n=F_4\dots F_{15}</m>, etc. [cf. Cipolla], and stated that there exist solutions in which <m>n</m> has more than 12 prime factors. One with 12 factors is here given by Escott.
+</p>
+
+<p>
+T. Banachiewicz<!-- Original: footnote 232 --><fn xml:id="ch3-fn-232"><pubtitle>Spraw. Tow. Nauk</pubtitle>, Warsaw, 2, 1909, 7<ndash/>10.</fn> verified that <m>2^N-2</m> is divisible by <m>N</m> for <m>N</m> composite and <m>\lt 2000</m> only when <m>N</m> is
+<md>
+<mrow>341=11\cdot 31, \quad 561=3\cdot 11\cdot 17, \quad 1387=19\cdot 73, \quad 1729=7\cdot 13\cdot 19, \quad 1905=3\cdot 5\cdot 127.</mrow>
+</md>
+Since <m>2^N-2</m> is evidently divisible by <m>N</m> for every <m>N=F_k=2^{2^k}+1</m>, perhaps Fermat was thus led to his false conjecture that every <m>F_k</m> is a prime.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 233 --><fn xml:id="ch3-fn-233"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 16, 1909<ndash/>10, 237<ndash/>8.</fn> proved that there are composite values of <m>n</m> (a product of three or more distinct odd primes) for which <m>e^{n-1}\equiv 1 \pmod{n}</m> holds for every <m>e</m> prime to <m>n</m>.
+</p>
+
+<p>
+J. C. Morehead<!-- Original: footnote 234 --><fn xml:id="ch3-fn-234"><em>Ibid.</em>, p. 2.</fn> and A. E. Western proved the converse of Fermat's theorem.
+</p>
+
+<p>
+D. Mahnke<xref ref="ch3-fn-7" text="custom"><m>{}^{7}</m></xref> (pp. 51<ndash/>2) discussed Leibniz' converse of Fermat's theorem in the form that <m>n</m> is a prime if <m>x^{n-1}\equiv 1 \pmod{n}</m> for all integers <m>x</m> prime to <m>n</m> and noted that this is false when <m>n</m> is the square or higher power of a prime or the product of two distinct primes, but is true for certain products of three or more primes, as <m>3\cdot 11\cdot 17</m>, <m>5\cdot 13\cdot 17</m>, <m>5\cdot 17\cdot 29</m>, <m>5\cdot 29\cdot 73</m>, <m>7\cdot 13\cdot 19</m>.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 235 --><fn xml:id="ch3-fn-235"><pubtitle>Amer. Math. Monthly</pubtitle>, 19, 1912, 22<ndash/>7.</fn> used the result of Lucas<xref ref="ch3-fn-110" text="custom"><m>{}^{110}</m></xref> to prove that <m>a^{P-1}\equiv 1 \pmod{P}</m> holds for every <m>a</m> prime to <m>P</m> if and only if <m>P-1</m> is divisible by <m>\lambda(P)</m>. The latter condition requires that, if <m>P</m> is composite, it be a product of three or more distinct odd primes. There are found 14 products <m>P</m> of
+<!-- page 95 (PDF 113) -->
+three primes, as well as <m>P=13\cdot 37\cdot 73\cdot 457</m>, for each of which the congruence holds for every <m>a</m> prime to <m>P</m>.
+</p>
+
+<p>
+Welsch<!-- Original: footnote 236 --><fn xml:id="ch3-fn-236"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 94.</fn> stated that if <m>k=4n+1</m> is composite and <m>\lt 1000</m>, <m>2^{k-1}\equiv 1 \pmod{k}</m> only for <m>k=561</m> and 645; hence <m>n^n\equiv 1 \pmod{k}</m> for these two <m>k</m>'s.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 237 --><fn xml:id="ch3-fn-237"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 21, 1913, 185<ndash/>7.</fn> proved that <m>x^{pq-1}\equiv 1 \pmod{pq}</m> is never satisfied by all integers prime to <m>pq</m> if <m>p</m> and <m>q</m> are distinct odd primes [Carmichael<xref ref="ch3-fn-235" text="custom"><m>{}^{235}</m></xref>].
+</p>
+
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch3-section-symmetric-functions">
+<title>Symmetric Functions of <m>1, 2, \dots p-1</m> Modulo <m>p</m></title>
+
+<p>
+Report has been made above of the work on this topic by Lagrange,<xref ref="ch3-fn-18" text="custom"><m>{}^{18}</m></xref> Lionnet,<xref ref="ch3-fn-61" text="custom"><m>{}^{61}</m></xref> Tchebychef,<xref ref="ch3-fn-75" text="custom"><m>{}^{75}</m></xref> Sylvester,<xref ref="ch3-fn-78" text="custom"><m>{}^{78}</m></xref> Ottinger,<xref ref="ch3-fn-92" text="custom"><m>{}^{92}</m></xref> Lucas,<xref ref="ch3-fn-103" text="custom"><m>{}^{103}</m></xref> Cahen,<xref ref="ch3-fn-125" text="custom"><m>{}^{125}</m></xref> Aubry,<xref ref="ch3-fn-137" text="custom"><m>{}^{137}</m></xref> Arévalo,<xref ref="ch3-fn-150" text="custom"><m>{}^{150}</m></xref> Schuh,<xref ref="ch3-fn-152" text="custom"><m>{}^{152}</m></xref> Frattini,<xref ref="ch3-fn-153" text="custom"><m>{}^{153}</m></xref> Steiner,<xref ref="ch3-fn-200" text="custom"><m>{}^{200}</m></xref> Jacobi,<xref ref="ch3-fn-201" text="custom"><m>{}^{201}</m></xref> Hensel.<xref ref="ch3-fn-204" text="custom"><m>{}^{204}</m></xref>
+</p>
+
+<p>
+We shall denote <m>1^n+2^n+\dots+(p-1)^n</m> by <m>s_n</m>, and take <m>p</m> to be a prime.
+</p>
+
+<p>
+E. Waring<!-- Original: footnote 250 --><fn xml:id="ch3-fn-250"><pubtitle>Meditationes algebraicae</pubtitle>, ed. 3, 1782, 382.</fn> wrote <m>\alpha, \beta, \dots</m> for <m>1, 2, \dots, x</m>, and considered
+<md>
+<mrow>s=\alpha^a\beta^b\gamma^c\dots+\alpha^b\beta^a\gamma^c\dots+\alpha^a\beta^b\gamma^d\dots.</mrow>
+</md>
+If <m>t=a+b+c+\dots</m> is odd and <m>\lt x</m>, and <m>x+1</m> is prime, <m>s</m> is divisible by <m>(x+1)^2</m>. If <m>t\lt 2x</m> and <m>a, b, \dots</m> are all even and prime to <m>2x+1</m>, <m>s</m> is divisible by <m>2x+1</m>.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 251 --><fn xml:id="ch3-fn-251"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 4, 1838, 65<ndash/>9.</fn> noted that <m>s_m</m> is divisible by <m>p^2</m>, if <m>p\gt 2</m> and <m>m</m> is odd and not <m>\equiv 1 \pmod{p-1}</m>; also if both <m>m\equiv 1 \pmod{p-1}</m> and <m>m\equiv 0 \pmod{p}</m>.
+</p>
+
+<p>
+C. von Staudt<!-- Original: footnote 252 --><fn xml:id="ch3-fn-252"><pubtitle>Jour. für Math.</pubtitle>, 21, 1840, 372<ndash/>4.</fn> proved that, if <m>S_n(x)=1+2^n+\dots+x^n</m>,
+<md>
+<mrow>S_n(ab)\equiv bS_n(a)+naS_{n-1}(a)S_1(b-1) \quad \pmod{a^2},</mrow>
+<mrow>2S_{2n+1}(a)\equiv (2n+1)aS_{2n}(a) \quad \pmod{a^2}.</mrow>
+</md>
+If <m>a, b, \dots, l</m> are relatively prime in pairs,
+<md>
+<mrow>\frac{S_n(ab\dots l)}{ab\dots l}-\frac{S_n(a)}{a}-\dots-\frac{S_n(l)}{l}=\text{integer}.</mrow>
+</md>
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 253 --><fn xml:id="ch3-fn-253"><pubtitle>Mém. Ac. Sc. de l'Institut de France</pubtitle>, 17, 1840, 340<ndash/>1, footnote; <pubtitle>Oeuvres</pubtitle>, (1), 3, 81<ndash/>2.</fn> proved that <m>1+1/2+\dots+1/(p-1)\equiv 0 \pmod{p}</m>.
+</p>
+
+<p>
+G. Eisenstein<!-- Original: footnote 254 --><fn xml:id="ch3-fn-254"><pubtitle>Jour. für Math.</pubtitle>, 27, 1844, 292<ndash/>3; 28, 1844, 232.</fn> noted that <m>s_m\equiv -1</m> or <m>0 \pmod{p}</m> according as <m>m</m> is or is not divisible by <m>p-1</m>. If <m>m, n</m> are positive integers <m>\lt p-1</m>,
+<md>
+<mrow>\sum_{\sigma=1}^{p-2}\sigma^m(\sigma+1)^n\equiv 0 \text{ or } -\binom{n}{p-1-m}, \quad \pmod{p},</mrow>
+</md>
+<!-- The page shows a small raised mark after the binomial coefficient, read as a comma. -->
+according as <m>m+n\lt</m> or <m>\geqq p-1</m>.
+</p>
+
+<p>
+L. Poinsot<!-- Original: footnote 255 --><fn xml:id="ch3-fn-255"><pubtitle>Jour. de Math.</pubtitle>, 10, 1845, 33<ndash/>4.</fn> noted that, when <m>a</m> takes the values <m>1, \dots, p-1</m>, then <m>(ax)^n</m> has the same residues modulo <m>p</m> as <m>a^n</m>, order apart. By addition, <m>s_nx^n\equiv s_n \pmod{p}</m>. Take <m>x</m> to be one of the numbers not a root of <m>x^n\equiv 1</m>. Hence <m>s_n\equiv 0 \pmod{p}</m> if <m>n</m> is not divisible by <m>p-1</m>.
+</p>
+
+<!-- page 96 (PDF 114) -->
+<p>
+J. A. Serret<!-- Original: footnote 256 --><fn xml:id="ch3-fn-256"><pubtitle>Cours d'algèbre supérieure</pubtitle>, ed. 2, 1854, 324.</fn> concluded by applying Newton's identities to <m>(x-1)\dots(x-p+1)\equiv 0</m> that <m>s_n\equiv 0 \pmod{p}</m> unless <m>n</m> is divisible by <m>p-1</m>.
+</p>
+
+<p>
+J. Wolstenholme<!-- Original: footnote 257 --><fn xml:id="ch3-fn-257"><pubtitle>Quar. Jour. Math.</pubtitle>, 5, 1862, 35<ndash/>39.</fn> proved that the numerators of
+<md>
+<mrow>1+\frac{1}{2}+\frac{1}{3}+\dots+\frac{1}{p-1}, \qquad 1+\frac{1}{2^2}+\dots+\frac{1}{(p-1)^2}</mrow>
+</md>
+are divisible by <m>p^2</m> and <m>p</m> respectively, if <m>p</m> is a prime <m>\gt 3</m>. Proofs have also been given by C. Leudesdorf<!-- Original: footnote 258 --><fn xml:id="ch3-fn-258"><pubtitle>Proc. London Math. Soc.</pubtitle>, 20, 1889, 207.</fn>, A. Rieke,<!-- Original: footnote 259 --><fn xml:id="ch3-fn-259"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 34, 1889, 190<ndash/>1.</fn> E. Allardice,<!-- Original: footnote 260 --><fn xml:id="ch3-fn-260"><pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, 8, 1890, 16<ndash/>19.</fn> G. Osborn,<!-- Original: footnote 261 --><fn xml:id="ch3-fn-261"><pubtitle>Messenger Math.</pubtitle>, 22, 1892<ndash/>3, 51<ndash/>2; 23, 1893<ndash/>4, 58.</fn> L. Birkenmajer,<!-- Original: footnote 262 --><fn xml:id="ch3-fn-262"><pubtitle>Prace Mat. Fiz.</pubtitle>, Warsaw, 7, 1896, 12<ndash/>14 (Polish).</fn> P. Niewenglowski,<!-- Original: footnote 263 --><fn xml:id="ch3-fn-263"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 5, 1905, 103.</fn> N. Nielsen,<!-- Original: footnote 264 --><fn xml:id="ch3-fn-264"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, 21, B, 1909<ndash/>10, 8<ndash/>10.</fn> H. Valentiner,<!-- Original: footnote 265 --><fn xml:id="ch3-fn-265"><em>Ibid.</em>, p. 36<ndash/>7.</fn> and others.<!-- Original: footnote 266 --><fn xml:id="ch3-fn-266"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 48, 1888, 115; (2), 22, 1912, 99; <pubtitle>Amer. Math. Monthly</pubtitle>, 22, 1915, 103, 138, 170.</fn>
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 267 --><fn xml:id="ch3-fn-267"><pubtitle>Introd. à la théorie des nombres</pubtitle>, 1862, 79<ndash/>80, 17.</fn> proved that <m>s_m</m> is divisible by <m>p</m> if <m>m</m> is not divisible by <m>p-1</m> by use of the identities
+<md>
+<mrow>(n+1)\sum_{k=1}^{x} k(k+1)\dots(k+n-1)=x(x+1)\dots(x+n) \qquad (n=1, \dots, p-1).</mrow>
+</md>
+</p>
+
+<p>
+P. Frost<!-- Original: footnote 268 --><fn xml:id="ch3-fn-268"><pubtitle>Quar. Jour. Math.</pubtitle>, 7, 1866, 370<ndash/>2.</fn> proved that, if <m>p</m> is a prime not dividing <m>2^{2r}-1</m>, the numerators of <m>\sigma_{2r}, \sigma_{2r-1}, p(2r-1)\sigma_{2r}+2\sigma_{2r-1}</m> are divisible by <m>p, p^2, p^3</m>, respectively, where
+<md>
+<mrow>\sigma_k=1+\frac{1}{2^k}+\dots+\frac{1}{(p-1)^k}.</mrow>
+</md>
+The numerator of the sum of the first half of the terms of <m>\sigma_{2r}</m> is divisible by <m>p</m>; likewise that of the sum of the odd terms.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 269 --><fn xml:id="ch3-fn-269"><pubtitle>Giornale di Mat.</pubtitle>, 4, 1866, 344. Proof by Sharp, <pubtitle>Math. Ques. Educ. Times</pubtitle>, 47, 1887, 145<ndash/>6; 63, 1895, 38.</fn> stated that the sum <m>S_{n, m}</m> of all products of <m>n</m> distinct numbers chosen from <m>1, \dots, m</m> is the coefficient of <m>t^n</m> in the expansion of <m>(1+t)(1+2t)\dots(1+mt)</m> and is divisible by each prime <m>\gt n+1</m> contained in any term of the set <m>m-n+1, \dots, m, m+1</m>.
+</p>
+
+<p>
+E. Fergola<!-- Original: footnote 270 --><fn xml:id="ch3-fn-270"><em>Ibid.</em>, 318<ndash/>9. Cf. Wronski<m>{}^{151}</m><!-- XREF: ch8, footnote 151 (the superscript is tiny; probably 151) --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.</fn> stated that, if <m>(a, b, \dots, l)^n</m> represents the expression obtained from the expansion of <m>(a+b+\dots+l)^n</m> by replacing each numerical coefficient by unity, then
+<md>
+<mrow>(x, x+1, \dots, x+r)^n=\sum_{j=0}^{n}\binom{r+n}{j}(1, 2, \dots, r)^{n-j}x^j.</mrow>
+</md>
+<!-- page 97 (PDF 115) -->
+The number <m>(1, 2, \dots, r)^n</m> is divisible by every prime <m>\gt r</m> which occurs in the series <m>n+2, n+3, \dots, n+r</m>.
+</p>
+
+<p>
+G. Torelli<!-- Original: footnote 271 --><fn xml:id="ch3-fn-271"><pubtitle>Giornale di Mat.</pubtitle>, 5, 1867, 110<ndash/>120.</fn> proved that
+<md>
+<mrow>(a_1, \dots, a_n)^r=(a_1, \dots, a_{n-1})^r+a_n(a_1, \dots, a_n)^{r-1},</mrow>
+<mrow>(a_1, \dots, a_n, b)^r-(a_1, \dots, a_n, c)^r=(b-c)(a_1, \dots, a_n, b, c)^{r-1},</mrow>
+<mrow>(x+a_0, x+a_1, \dots, x+a_n)^r=\Sigma\binom{n+r}{j}(a_0, \dots, a_n)^{r-j}x^j,</mrow>
+</md>
+which becomes Fergola's for <m>a_i=i</m> <m>(i=0, \dots, n)</m>. Proof is given of Sylvester's<xref ref="ch3-fn-269" text="custom"><m>{}^{269}</m></xref> theorem and the generalization that <m>S_{j, i}</m> is divisible by <m>\binom{i+1}{j+1}</m>.
+</p>
+
+<p>
+Torelli<!-- Original: footnote 272 --><fn xml:id="ch3-fn-272"><em>Ibid.</em>, 250<ndash/>3.</fn> proved that the sum <m>\sigma_{n, m}</m> of all products of <m>n</m> equal or distinct numbers chosen from <m>1, 2, \dots, m</m> is divisible by <m>\binom{n+m}{n+1}</m>, and gave recursion formulas for <m>\sigma_{n, m}</m>.
+</p>
+
+<p>
+C. Sardi<!-- Original: footnote 273 --><fn xml:id="ch3-fn-273"><em>Ibid.</em>, 371<ndash/>6.</fn> deduced Sylvester's theorem from the equations <m>A_1=\binom{p}{2}, \dots</m> used by Lagrange.<xref ref="ch3-fn-18" text="custom"><m>{}^{18}</m></xref> Solving them for <m>A_p=S_{p, n}</m>, we get
+<md>
+<mrow>p!(-1)^{p+1}S_{p, n}=\begin{vmatrix} -1 \amp 0 \amp 0 \amp \dots \amp 0 \amp \binom{n+1}{2}\\ \binom{n}{2} \amp -2 \amp 0 \amp \dots \amp 0 \amp \binom{n+1}{3}\\ \binom{n}{3} \amp \binom{n-1}{2} \amp -3 \amp \dots \amp 0 \amp \binom{n+1}{4}\\ \dots \amp \dots \amp \dots \amp \dots \amp \dots \amp \dots\\ \binom{n}{p} \amp \binom{n-1}{p-1} \amp \binom{n-2}{p-2} \amp \dots \amp \binom{n-p+2}{2} \amp \binom{n+1}{p+1}\end{vmatrix}.</mrow>
+</md>
+If <m>n+1</m> is a prime we see by the last column that <m>S_{n-1, n}</m> is divisible by <m>n+1</m>. When <m>p=n-1</m>, denote the determinant by <m>D</m>. Then if <m>n+1</m> is a prime, <m>D</m> is evidently divisible by <m>n+1</m>. Conversely, if <m>D</m> is divisible by <m>n+1</m> and the quotient by <m>(n-1)!</m>, then <m>n+1</m> is a prime. It is shown that
+<md>
+<mrow>mS_{m, n}=\sum_{p=1}^{m}(-1)^{p+1}r_pS_{m-p, n}, \qquad r_p=1^p+\dots+n^p.</mrow>
+</md>
+Using this for <m>m=1, \dots, n</m>, we see that <m>r_p</m> is divisible by any integer prime to <m>2, 3, \dots, p+1</m> which occurs in <m>n+1</m> or <m>n</m>. Hence if <m>n+1</m> is a prime, it divides <m>r_1, \dots, r_{n-1}</m>, while <m>r_n\equiv n \pmod{n+1}</m>. If <m>n+1</m> divides <m>r_{n-1}</m> it is a prime.
+</p>
+
+<p>
+Sardi<!-- Original: footnote 274 --><fn xml:id="ch3-fn-274"><em>Ibid.</em>, 169<ndash/>174.</fn> proved Sylvester's theorem and the formula
+<md>
+<mrow>\sum_{r=0}^{k}(-1)^rS_{r, n+r-1}\sigma_{k-r, n+r}=0,</mrow>
+</md>
+stated by Fergola.<!-- Original: footnote 275 --><fn xml:id="ch3-fn-275"><em>Ibid.</em>, 4, 1866, 380.</fn>
+</p>
+
+<!-- page 98 (PDF 116) -->
+<p>
+Sylvester<!-- Original: footnote 276 --><fn xml:id="ch3-fn-276"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 6, 1867, 48.</fn> stated that, if <m>p_1, p_2, \dots</m> are the successive primes <m>2, 3, 5, \dots</m>,
+<md>
+<mrow>S_{j, n}=\frac{(n+1)n(n-1)\dots(n-j+1)}{p_1{}^{e_1}p_2{}^{e_2}\dots}F_{j-1}(n),</mrow>
+</md>
+where <m>F_k(n)</m> is a polynomial of degree <m>k</m> with integral coefficients, and the exponent <m>e</m> of the prime <m>p</m> is given by
+<md>
+<mrow>e=\sum_{k=0}^{\infty}\left[\frac{j}{(p-1)p^k}\right].</mrow>
+</md>
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 277 --><fn xml:id="ch3-fn-277"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 401; <pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 240.</fn> stated Sylvester's<xref ref="ch3-fn-269" text="custom"><m>{}^{269}</m></xref> theorem and remarked that <m>S_{n, m}-n!</m> is divisible by <m>m-n</m> if <m>m-n</m> is a prime.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 278 --><fn xml:id="ch3-fn-278"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 368.</fn> stated that the prime <m>p</m> divides <m>S_{m, p-2}-1</m>, <m>S_{p-1, p}+1</m>, and, except when <m>m=p-1</m>, <m>S_{m, p-1}</m>. Also (p. 401), each prime <m>p\gt (n+1)/2</m> divides <m>S_{p-1, n}+1</m>, while a prime <m>p=(n+1)/2</m> or <m>n/2</m> divides <m>S_{p-1, n}+2</m>.
+</p>
+
+<p>
+O. H. Mitchell<!-- Original: footnote 279 --><fn xml:id="ch3-fn-279"><pubtitle>Amer. Jour. Math.</pubtitle>, 4, 1881, 25<ndash/>38.</fn> discussed the residues modulo <m>k</m> (any integer) of the symmetric functions of <m>0, 1, \dots, k-1</m>. To this end he evaluated the residue of <m>(x-\alpha)(x-\beta)\dots</m>, where <m>\alpha, \beta, \dots</m> are the <m>s</m>-totitives of <m>k</m> (numbers <m>\lt k</m> which contain <m>s</m> but no prime factor of <m>k</m> not found in <m>s</m>). The results are extended to the case of moduli <m>p, f(x)</m>, where <m>p</m> is a prime [see <xref ref="ch8" text="custom">Ch. VIII</xref>].
+</p>
+
+<p>
+F. J. E. Lionnet<!-- Original: footnote 280 --><fn xml:id="ch3-fn-280"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 384; 3, 1884, 395<ndash/>6.</fn> stated and Moret-Blanc proved that, if <m>p=2n+1</m> is a prime <m>\gt 3</m>, the sum of the powers with exponent <m>2a</m> (between zero and <m>2n</m>) of <m>1, 2, \dots, n</m>, and the like sum for <m>n+1, n+2, \dots, 2n</m>, are divisible by <m>p</m>.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 281 --><fn xml:id="ch3-fn-281"><em>Ibid.</em>, (3), 2, 1883, 220<ndash/>6. Cf. Cesàro, (3), 4, 1885, 67<ndash/>9.</fn> proved the first relation of Torelli.<xref ref="ch3-fn-271" text="custom"><m>{}^{271}</m></xref>
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 282 --><fn xml:id="ch3-fn-282"><pubtitle>Bull. Ac. Sc. Belgique</pubtitle>, (3), 7, 1884, 448<ndash/>9.</fn> stated and later proved<!-- Original: footnote 283 --><fn xml:id="ch3-fn-283"><pubtitle>Mém. Ac. R. Sc. Belgique</pubtitle>, 46, 1886, No. 1, 16 pp.</fn> that <m>s_k</m> is divisible by the prime <m>p\gt k+1</m>. If <m>p</m> is an odd prime and <m>p-1</m> does not divide <m>k</m>, <m>s_k</m> is divisible by <m>p</m>; while if <m>p-1</m> divides <m>k</m>, <m>s_k\equiv -1 \pmod{p}</m>. Let <m>p=a^\alpha b^\beta\dots</m>; if no one of <m>a-1, b-1, \dots</m> divides <m>k</m>, <m>s_k</m> is divisible by <m>p</m>; in the contrary case, not divisible. If <m>p</m> is a prime <m>\gt 2</m>, and <m>p-1</m> is not a divisor of <m>k+l</m>, then
+<md>
+<mrow>S=1^k(p-1)^l+2^k(p-2)^l+\dots+(p-1)^k1^l</mrow>
+</md>
+is divisible by <m>p</m>; but, if <m>p-1</m> divides <m>k+l</m>, <m>S\equiv -(-1)^l \pmod{p}</m>. If <m>k</m> and <m>l</m> are of contrary parity, <m>p</m> divides <m>S</m>.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 284 --><fn xml:id="ch3-fn-284"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 5, 1886, 257<ndash/>272.</fn> proved for Fergola's<xref ref="ch3-fn-270" text="custom"><m>{}^{270}</m></xref> symbol the relation
+<md>
+<mrow>(a\dots fg\dots l\dots v\dots z)^n=\Sigma(a\dots f)^\lambda(g\dots l)^\mu\dots(v\dots z)^\rho,</mrow>
+</md>
+summed for all combinations such that <m>\lambda+\mu+\dots+\rho=n</m>. Denoting by <m>\alpha^{(p)}</m> the letter <m>\alpha</m> taken <m>p</m> times, we have
+<md>
+<mrow>(\alpha^{(p)}ab\dots l)^n=\sum_{i=0}^{n}\alpha^i(1^{(p)})^i(ab\dots l)^{n-i}.</mrow>
+</md>
+<!-- page 99 (PDF 117) -->
+It is shown that <m>(1^{(p)})^n</m> equals the number of combinations of <m>n+p-1</m> things <m>p-1</m> at a time. Various algebraic relations between binomial coefficients are derived.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 285 --><fn xml:id="ch3-fn-285"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 95 II, 1887, 616<ndash/>7.</fn> considered the polynomial
+<md>
+<mrow>f(x)=\sum_{i=0}^{p-2+k} b_ix^i \qquad (1-p\lt k\leqq p-1)</mrow>
+</md>
+and proved that
+<md>
+<mrow>\sum_{\lambda=1}^{p-1} f(\lambda)/\lambda^{p-2}\equiv -b_{p-2} \pmod{p}, \qquad k\lt p-1,</mrow>
+<mrow>\sum_{\lambda=1}^{p-1} f(\lambda)/\lambda^{p-1}\equiv -b_{p-2}-b_{2p-3} \pmod{p}, \qquad k=p-1,</mrow>
+</md>
+and deduced the theorem on the divisibility of <m>s_n</m> by <m>p</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 286 --><fn xml:id="ch3-fn-286"><pubtitle>Théorie des nombres</pubtitle>, 1891, 437.</fn> proved the theorem on the divisibility of <m>s_n</m> by <m>p</m> by use of the symbolic expression <m>(s+1)^n-s^n</m> for <m>x^n-1</m>.
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 286a --><fn xml:id="ch3-fn-286a"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, 4, B, 1893, 1<ndash/>10.</fn> proved that if <m>p</m> is an odd prime and if <m>k</m> is odd and <m>1\lt k\lt p-1</m>, the sum of the products of <m>1, \dots, p-1</m> taken <m>k</m> at a time is divisible by <m>p^2</m>. For <m>k=p-2</m> this result is due to Wolstenholme.<xref ref="ch3-fn-257" text="custom"><m>{}^{257}</m></xref>
+</p>
+
+<p>
+N. M. Ferrers<!-- Original: footnote 287 --><fn xml:id="ch3-fn-287"><pubtitle>Messenger Math.</pubtitle>, 23, 1893<ndash/>4, 56<ndash/>58.</fn> proved that, if <m>2n+1</m> is a prime, the sum of the products of <m>1, 2, \dots, 2n</m> taken <m>r</m> at a time is divisible by <m>2n+1</m> if <m>r\lt 2n</m> [Lagrange<xref ref="ch3-fn-18" text="custom"><m>{}^{18}</m></xref>], while the sum of the products of the squares of <m>1, \dots, n</m> taken <m>r</m> at a time is divisible by <m>2n+1</m> if <m>r\lt n</m>. [Other proofs by Glaisher.<xref ref="ch3-fn-294" text="custom"><m>{}^{294}</m></xref>]
+</p>
+
+<p>
+J. Perott<!-- Original: footnote 288 --><fn xml:id="ch3-fn-288"><pubtitle>Bull. des sc. math.</pubtitle>, 18, I, 1894, 64. Other proofs, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 58, 1893, 109; 4, 1903, 42.</fn> gave a new proof that <m>s_n</m> is divisible by <m>p</m> if <m>n\lt p-1</m>.
+</p>
+
+<p>
+R. Rawson<!-- Original: footnote 289 --><fn xml:id="ch3-fn-289"><pubtitle>Messenger Math.</pubtitle>, 24, 1894<ndash/>5, 68<ndash/>69.</fn> proved the second theorem of Ferrers.
+</p>
+
+<p>
+G. Osborn<!-- Original: footnote 290 --><fn xml:id="ch3-fn-290"><em>Ibid.</em>, 25, 1895<ndash/>6, 68<ndash/>69.</fn> proved for <m>r\lt p-1</m> that <m>s_r</m> is divisible by <m>p</m> if <m>r</m> is even, by <m>p^2</m> if <m>r</m> is odd; while the sum of the products of <m>1, \dots, p-1</m> taken <m>r</m> at a time is divisible by <m>p^2</m> if <m>r</m> is odd and <m>1\lt r\lt p</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 291 --><fn xml:id="ch3-fn-291"><em>Ibid.</em>, 28, 1898<ndash/>9, 184<ndash/>6. Proofs<xref ref="ch3-fn-294" text="custom"><m>{}^{294}</m></xref>.</fn> stated theorems on the sum <m>S_r(a_1, \dots, a_i)</m> of the products of <m>a_1, \dots, a_i</m> taken <m>r</m> at a time. If <m>r</m> is odd, <m>S_r(1, \dots, n)</m> is divisible by <m>n+1</m> (special case <m>n+1</m> a prime proved by Lagrange and Ferrers). If <m>r</m> is odd and <m>\gt 1</m>, and if <m>n+1</m> is a prime <m>\gt 3</m>, <m>S_r(1, \dots, n)</m> is divisible by <m>(n+1)^2</m> [Nielsen<xref ref="ch3-fn-286a" text="custom"><m>{}^{286a}</m></xref>]. If <m>r</m> is odd and <m>\gt 1</m>, and if <m>n</m> is a prime <m>\gt 2</m>, <m>S_r(1, \dots, n)</m> is divisible by <m>n^2</m>. If <m>n+1</m> is a prime, <m>S_r(1^2, \dots, n^2)</m> is divisible by <m>n+1</m> for <m>r=1, \dots, n-1</m>, except for <m>r=n/2</m>, when it is congruent to <m>(-1)^{1+n/2}</m> modulo <m>n+1</m>. If <m>p</m> is a prime <m>\leqq n</m>, and <m>k</m> is the quotient obtained on dividing <m>n+1</m> by <m>p</m>, then <m>S_{p-1}(1, \dots, n)\equiv -k \pmod{p}</m>; the case <m>n=p-1</m> is Wilson's theorem.
+</p>
+
+<!-- page 100 (PDF 118) -->
+<p>
+S. Monteiro<!-- Original: footnote 292 --><fn xml:id="ch3-fn-292"><pubtitle>Jornal Sc. Mat. Phys. e Nat.</pubtitle>, Lisbon, 5, 1898, 224.</fn> noted that <m>2n+1</m> divides <m>(2n)!\,\Sigma_1^{2n}1/r</m>.
+</p>
+
+<p>
+J. Westlund<!-- Original: footnote 293 --><fn xml:id="ch3-fn-293"><pubtitle>Proc. Indiana Ac. Sc.</pubtitle>, 1900, 103<ndash/>4.</fn> reproduced the discussion by Serret<xref ref="ch3-fn-256" text="custom"><m>{}^{256}</m></xref> and Tchebychef.<xref ref="ch3-fn-75" text="custom"><m>{}^{75}</m></xref>
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 294 --><fn xml:id="ch3-fn-294"><pubtitle>Quar. Jour. Math.</pubtitle>, 31, 1900, 1<ndash/>35.</fn> proved his<xref ref="ch3-fn-291" text="custom"><m>{}^{291}</m></xref> earlier theorems. Also, if <m>p=2m+1</m> is prime,
+<md>
+<mrow>(m-t)pS_{2t}(1, \dots, 2m)\equiv S_{2t+1}(1, \dots, 2m) \pmod{p^3}</mrow>
+</md>
+and, if <m>t\gt 1</m>, modulo <m>p^4</m>. According as <m>n</m> is odd or even,
+<md>
+<mrow>S_{2t}(1, \dots, n)\equiv S_{2t}(1, \dots, n-1) \pmod{n^2 \text{ or } \tfrac{1}{2}n^2}.</mrow>
+</md>
+For <m>m</m> odd and <m>\gt 3</m>, <m>S_{2m-3}(1, \dots, 2m-1)</m> is divisible by <m>m^2</m>, and
+<md>
+<mrow>S_{m-2}(1^2, \dots, \{m-1\}^2), \qquad S_{2m-4}(1, \dots, 2m-1)</mrow>
+</md>
+are divisible by <m>m</m>. He gave the values of <m>S_r(1, \dots, n)</m> and <m>A_r=S_r(1, \dots, n-1)</m> in terms of <m>n</m> for <m>r=1, \dots, 7</m>; the numerical values of <m>S_r(1, \dots, n)</m> for <m>n\leqq 22</m>, and a list of known theorems on the divisors of <m>A_r</m> and <m>S_r</m>. For <m>r</m> odd, <m>3\leqq r\leqq m-2</m>, <m>S_r(1, \dots, 2m-1)</m> is divisible by <m>m</m> and, if <m>m</m> is a prime <m>\gt 3</m>, by <m>m.^2</m><!-- As printed: the period stands before the exponent, "m.²". --> He proved (<em>ibid.</em>, p. 321) that, if <m>1\leqq r\leqq (p-3)/2</m>, and <m>B_r</m> is a Bernoulli number,
+<md>
+<mrow>\frac{2S_{2r+1}(1, \dots, p-1)}{p^2}\equiv \frac{-(2r+1)S_{2r}(1, \dots, p-1)}{p},</mrow>
+<mrow>\frac{S_{2r}(1, \dots, p-1)}{p}\equiv \frac{(-1)^rB_r}{2r} \quad \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 295 --><fn xml:id="ch3-fn-295"><em>Ibid.</em>, 329<ndash/>39; 32, 1901, 271<ndash/>305.</fn> gave the residues of <m>\sigma_k</m> [Frost<xref ref="ch3-fn-268" text="custom"><m>{}^{268}</m></xref>] modulo <m>p^2</m> and <m>p^3</m> and proved that <m>\sigma_2, \sigma_4, \dots, \sigma_{p-3}</m> are divisible by <m>p</m>, and <m>\sigma_3, \sigma_5, \dots, \sigma_{p-2}</m> by <m>p^2</m>, if <m>p</m> is a prime.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 296 --><fn xml:id="ch3-fn-296"><pubtitle>Messenger Math.</pubtitle>, 30, 1900<ndash/>1, 26<ndash/>31.</fn> proved that, if <m>p</m> is an odd prime,
+<md>
+<mrow>1+\frac{1}{3^{2n}}+\frac{1}{5^{2n}}+\dots+\frac{1}{(p-2)^{2n}}\equiv 0 \text{ or } -\tfrac{1}{2} \pmod{p},</mrow>
+</md>
+according as <m>2n</m> is not or is a multiple of <m>p-1</m>. He obtained (pp. 154<ndash/>162) the residue of the sum of the inverses of like powers of numbers in arithmetical progression.
+</p>
+
+<p>
+F. Sibirani<!-- Original: footnote 296a --><fn xml:id="ch3-fn-296a"><pubtitle>Periodico di Mat.</pubtitle>, 16, 1900<ndash/>1, 279<ndash/>284.</fn> proved for the <m>S_{n,m}</m> of Sylvester<xref ref="ch3-fn-269" text="custom"><m>{}^{269}</m></xref> (designated <m>s_{n,m+1}</m>) that
+<md>
+<mrow>S_{i,j}=jS_{i-1,j-1}+S_{i,j-1},</mrow>
+<mrow>\begin{vmatrix} S_{n,n} \amp S_{n-1,n}\dots \amp S_{n-k+1,n}\\ \dots \amp \dots \amp \dots\\ S_{n+k-1,n+k-1} \amp S_{n+k-2,n+k-1}\dots \amp S_{n,n+k-1}\end{vmatrix}=(n!)^k.</mrow>
+</md>
+</p>
+
+<!-- page 101 (PDF 119) -->
+<p>
+K. Hensel<!-- Original: footnote 297 --><fn xml:id="ch3-fn-297"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 1, 1901, 319. Inserted by Hensel in Kronecker's <pubtitle>Vorlesungen über Zahlentheorie</pubtitle> I, 1901, 104<ndash/>5, 504.</fn> proved by the method of Poinsot<xref ref="ch3-fn-255" text="custom"><m>{}^{255}</m></xref> that any integral symmetric function of degree <m>v</m> of <m>1, \dots, p-1</m> with integral coefficients is divisible by the prime <m>p</m> if <m>v</m> is not a multiple of <m>p-1</m>.
+</p>
+
+<p>
+W. F. Meyer<!-- Original: footnote 298 --><fn xml:id="ch3-fn-298"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 2, 1902, 141. Cf. Meissner<m>{}^{39}</m><!-- XREF: ch4, footnote 39 --> of <xref ref="ch4" text="custom">Ch. IV</xref>.</fn> gave the generalization that, if <m>a_1, \dots, a_{p-1}</m> are incongruent modulo <m>p^n</m>, and each <m>a_i^{p-1}-1</m> is divisible by <m>p^n</m>, any integral symmetric function of degree <m>v</m> of <m>a_1, \dots, a_{p-1}</m> is divisible by <m>p^n</m> if <m>v</m> is not a multiple of <m>p-1</m>. Of the <m>\phi(p^n)</m> residues modulo <m>p^n</m>, prime to <m>p</m>, there are <m>p^k(p-1)^2</m> for which <m>a^{p-1}-1</m> is divisible by <m>p^{n-1-k}</m>, but by no higher power of <m>p</m>, where <m>k=1, \dots, n-1</m>; the remaining <m>p-1</m> residues give the above <m>a_1, \dots, a_{p-1}</m>.
+</p>
+
+<p>
+J. W. Nicholson<!-- Original: footnote 299 --><fn xml:id="ch3-fn-299"><pubtitle>Amer. Math. Monthly</pubtitle>, 9, 1902, 212<ndash/>3. Stated, 1, 1894, 188.</fn> noted that, if <m>p</m> is a prime, the sum of the <m>n</m>th powers of <m>p</m> numbers in arithmetical progression is divisible by <m>p</m> if <m>n\lt p-1</m>, and <m>\equiv -1 \pmod{p}</m> if <m>n=p-1</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 300 --><fn xml:id="ch3-fn-300"><pubtitle>Anfangsgründe der Zahlentheorie</pubtitle>, 1902, 265<ndash/>6.</fn> proved the same result by use of a primitive root.
+</p>
+
+<p>
+A. Aubry<!-- Original: footnote 301 --><fn xml:id="ch3-fn-301"><pubtitle>L'enseignement math.</pubtitle>, 9, 1907, 296.</fn> took <m>x=1, 2, \dots, p-1</m> in
+<md>
+<mrow>(x+1)^n-x^n=nx^{n-1}+Ax^{n-2}+\dots+Lx+1</mrow>
+</md>
+and added the results. Thus
+<md>
+<mrow>p^n=ns_{n-1}+As_{n-2}+\dots+Ls_1+p.</mrow>
+</md>
+Hence by induction <m>s_{n-1}</m> is divisible by the prime <m>p</m> if <m>n\lt p</m>. He attributed this theorem to Gauss and Libri without references.
+</p>
+
+<p>
+U. Concina<!-- Original: footnote 302 --><fn xml:id="ch3-fn-302"><pubtitle>Periodico di Mat.</pubtitle>, 27, 1912, 79<ndash/>83.</fn> proved that <m>s_n</m> is divisible by the prime <m>p\gt 2</m> if <m>n</m> is not divisible by <m>p-1</m>. Let <m>\delta</m> be the g. c. d. of <m>n, p-1</m>, and set <m>\mu\delta=p-1</m>. The <m>\mu</m> distinct residues <m>r_i</m> of <m>n</m>th powers modulo <m>p</m> are the roots of <m>x^\mu\equiv 1 \pmod{p}</m>, whence <m>\Sigma r_i\equiv 0 \pmod{p}</m> for <m>n</m> not divisible by <m>p-1</m>. For each <m>r_i</m>, <m>x^n\equiv r_i</m> has <m>\delta</m> incongruent roots. Hence <m>s_n\equiv \delta\Sigma r_i\equiv 0</m>. He proved also that, if <m>p+1</m> is a prime <m>\gt 3</m>, and <m>n</m> is even and not divisible by <m>p</m>, <m>1^n+2^n+\dots+(p/2)^n</m> is divisible by <m>p+1</m>.
+</p>
+
+<p>
+W. H. L. Janssen van Raay<!-- Original: footnote 303 --><fn xml:id="ch3-fn-303"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, (2), 10, 1912, 172<ndash/>7.</fn> considered, for a prime <m>p\gt 3</m>,
+<md>
+<mrow>A_h=\frac{(p-1)!}{h}, \qquad B_h=\frac{(p-1)!}{h(p-h)}</mrow>
+</md>
+and proved that <m>B_1+B_2+\dots+B_{(p-1)/2}</m> is divisible by <m>p</m>, and
+<md>
+<mrow>A_1+\dots+A_{p-1}, \qquad 1+\frac{1}{2}+\frac{1}{3}+\dots+\frac{1}{p-1}</mrow>
+</md>
+are divisible by <m>p^2</m>.
+</p>
+
+<p>
+U. Concina<!-- Original: footnote 304 --><fn xml:id="ch3-fn-304"><pubtitle>Periodico di Mat.</pubtitle>, 28, 1913, 164<ndash/>177, 267<ndash/>270.</fn> proved that <m>S=1+2^n+\dots+k^n</m> is divisible by the odd number <m>k</m> if <m>n</m> is not divisible by <m>p-1</m> for any prime divisor of <m>p</m> of <m>k</m>. Next, let <m>k</m> be even. For <m>n</m> odd <m>\gt 1</m>, <m>S</m> is divisible by <m>k</m> or only by <m>k/2</m> according
+<!-- page 102 (PDF 120) -->
+as <m>k</m> is or is not divisible by 4. For <m>n</m> even, <m>S</m> is divisible only by <m>k/2</m> provided <m>n</m> is not divisible by any prime factor, diminished by unity, of <m>k</m>.
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 305 --><fn xml:id="ch3-fn-305"><pubtitle>K. Danske Vidensk. Selsk. Skrifter</pubtitle>, (7), 10, 1913, 353.</fn> wrote <m>C_p^r</m> for the sum of the products <m>r</m> at a time of <m>1, \dots, p-1</m>, and
+<md>
+<mrow>s_n(p)=\sum_{s=1}^{p}s^n, \qquad \sigma_n(p)=\sum_{s=1}^{p}(-1)^{p-s}s^n.</mrow>
+</md>
+If <m>p</m> is a prime <m>\gt 2n+1</m>,
+<md>
+<mrow>\sigma_{2n}(p-1)\equiv s_{2n}(p-1)\equiv 0 \pmod{p}, \ s_{2n+1}(p-1)\equiv 0 \pmod{p^2}.</mrow>
+</md>
+If <m>p=2n+1</m> is a prime <m>\gt 3</m>, and <m>1\leqq r\leqq n-1</m>, <m>C_p^{2r+1}</m> is divisible by <m>p^2</m>.
+</p>
+
+<p>
+Nielsen<!-- Original: footnote 306 --><fn xml:id="ch3-fn-306"><pubtitle>Annali di Mat.</pubtitle>, (3), 22, 1914, 81<ndash/>94.</fn> proved that <m>2D_n^{2p+1}</m> is divisible by <m>2n</m> for <m>2p+1\leqq n</m>, where <m>D_n^s</m> is the sum of the products of <m>1, 3, 5, \dots, 2n-1</m> taken <m>s</m> at a time; also,
+<md>
+<mrow>2^{2q+1}s_{2q}(n-1)\equiv 2^{2q}s_{2q}(2n-1) \qquad \pmod{4n^2},</mrow>
+</md>
+and analogous congruences between sums of powers of successive even or successive odd integers, also when alternate terms are negative. He proved (pp. 258<ndash/>260) relations between the <m>C</m>'s, including the final formulas by Glaisher.<xref ref="ch3-fn-294" text="custom"><m>{}^{294}</m></xref>
+</p>
+
+<p>
+Nielsen<!-- Original: footnote 307 --><fn xml:id="ch3-fn-307"><pubtitle>Ann. sc. l'école norm. sup.</pubtitle>, (3), 31, 1914, 165, 196<ndash/>7.</fn> proved the results last cited. Let <m>p</m> be an odd prime. If <m>2n</m> is not divisible by <m>p-1</m>, <m>s_{2n}(p-1)\equiv 0 \pmod{p}</m>, <m>s_{2n+1}(p-1)\equiv 0 \pmod{p^2}</m>. But if <m>2n</m> is divisible by <m>p-1</m>,
+<md>
+<mrow>s_{2n}(p-1)\equiv -1, \quad s_{2n+1}(p-1)\equiv 0 \pmod{p}, \quad s_p(p-1)\equiv 0 \pmod{p^2}.</mrow>
+</md>
+</p>
+
+<p>
+T. E. Mason<!-- Original: footnote 308 --><fn xml:id="ch3-fn-308"><pubtitle>Tôhoku Math. Jour.</pubtitle>, 5, 1914, 136<ndash/>141.</fn> proved that, if <m>p</m> is an odd prime and <m>i</m> an odd integer <m>\gt 1</m>, the sum <m>A_i</m> of the products <m>i</m> at a time of <m>1, \dots, p-1</m> is divisible by <m>p^2</m>. If <m>p</m> is a prime <m>\gt 3</m>, <m>s_k</m> is divisible by <m>p^2</m> when <m>k</m> is odd and not of the form <m>m(p-1)+1</m>, by <m>p</m> when <m>k</m> is even and not of the form <m>m(p-1)</m>, and not by <m>p</m> if <m>k</m> is of the latter form. If <m>k=m(p-1)+1</m>, <m>s_k</m> is divisible by <m>p^2</m> or <m>p</m> according as <m>k</m> is or is not divisible by <m>p</m>. Let <m>p</m> be composite and <m>r</m> its least prime factor; then <m>r-1</m> is the least integer <m>t</m> for which <m>A_t</m> is not divisible by <m>p</m> and conversely. Hence <m>p</m> is a prime if and only if <m>p-1</m> is the least <m>t</m> for which <m>A_t</m> is not divisible by <m>p</m>. The last two theorems hold also if we replace <m>A</m>'s by <m>s</m>'s.
+</p>
+
+<p>
+T. M. Putnam<!-- Original: footnote 309 --><fn xml:id="ch3-fn-309"><pubtitle>Amer. Math. Monthly</pubtitle>, 21, 1914, 220<ndash/>2.</fn> proved Glaisher's<xref ref="ch3-fn-295" text="custom"><m>{}^{295}</m></xref> theorem that <m>s_{-n}</m> is divisible by <m>p</m> if <m>n</m> is not a multiple of <m>p-1</m>, and
+<md>
+<mrow>\sum_{j=1}^{(p-1)/2} j^{p-2}\equiv \frac{2-2^p}{p} \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+W. Meissner<!-- Original: footnote 310 --><fn xml:id="ch3-fn-310"><pubtitle>Mitt. Math. Gesell. Hamburg</pubtitle>, 5, 1915, 159<ndash/>182.</fn> arranged the residues modulo <m>p</m>, a prime, of the successive
+<!-- page 103 (PDF 121) -->
+powers of a primitive root <m>h</m> of <m>p</m> in a rectangular table of <m>t</m> rows and <m>\tau</m> columns, where <m>t\tau=p-1</m>. For <m>p=13</m>, <m>h=2</m>, <m>t=4</m>, the table is shown here.
+<!-- The table is set beside the text in print, at the right of the lines from "is shown here" to "13²/120"; it is placed here as a display. -->
+<md>
+<mrow>\begin{array}{rrr} 1 \amp 2 \amp 4\\ 8 \amp 3 \amp 6\\ 12 \amp 11 \amp 9\\ 5 \amp 10 \amp 7\end{array}</mrow>
+</md>
+Let <m>R</m> range over the numbers in any column. Then <m>\Sigma R</m> and <m>\Sigma 1/R</m> are divisible by <m>p</m>. If <m>t</m> is even, <m>\Sigma 1/R</m> is divisible by <m>p^2</m>, as <m>1/1+1/8+1/12+1/5=13^2/120</m>. For <m>t=p-1</m>, the theorem becomes the first one due to Wolstenholme.<xref ref="ch3-fn-257" text="custom"><m>{}^{257}</m></xref> Generalizations are given at the end of the paper.
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 311 --><fn xml:id="ch3-fn-311"><pubtitle>Oversigt Danske Vidensk. Selsk. Forhandlinger</pubtitle>, 1915, 171<ndash/>180, 521.</fn> proved his<xref ref="ch3-fn-286a" text="custom"><m>{}^{286a}</m></xref> theorem and the final results of Glaisher.<xref ref="ch3-fn-294" text="custom"><m>{}^{294}</m></xref>
+</p>
+
+<p>
+Nielsen<!-- Original: footnote 312 --><fn xml:id="ch3-fn-312"><em>Ibid.</em>, 1916, 194<ndash/>5.</fn> proceeded as had Aubry<xref ref="ch3-fn-301" text="custom"><m>{}^{301}</m></xref> and then proved
+<md>
+<mrow>s_{2n+1}\equiv 0 \pmod{p^2}, \qquad \sum_{j=1}^{(p-1)/2} j^{2n}\equiv 0 \pmod{p}, \quad 1\leqq n\leqq \frac{p-3}{2}.</mrow>
+</md>
+Then by Newton's identities we get Wilson's theorem and Nielsen's<xref ref="ch3-fn-305" text="custom"><m>{}^{305}</m></xref> last result.
+</p>
+
+<p>
+E. Cahen<!-- Original: footnote 313 --><fn xml:id="ch3-fn-313"><pubtitle>Comptes Rendus Séances Soc. Math. France</pubtitle>, 1916, 29.</fn> stated Nielsen's<xref ref="ch3-fn-286a" text="custom"><m>{}^{286a}</m></xref> theorem.
+</p>
+
+<p>
+F. Irwin stated and E. B. Escott<!-- Original: footnote 314 --><fn xml:id="ch3-fn-314"><pubtitle>Amer. Math. Monthly</pubtitle>, 24, 1917, 471<ndash/>2.</fn> proved that if <m>S_j</m> is the sum of the products <m>j</m> at a time of <m>1, 1/2, 1/3, .., 1/t</m>, where <m>t=(p-1)/2</m>, then <m>2S_2-S_1{}^2</m>, etc., are divisible by the odd prime <m>p</m>.
+</p>
+
+</section>
 </chapter>

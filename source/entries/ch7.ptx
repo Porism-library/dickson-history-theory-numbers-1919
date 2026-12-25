@@ -581,7 +581,7 @@ A. Cunningham<!-- Original: footnote 95 --><fn xml:id="ch7-fn-95"><pubtitle>A Bi
 </p>
 
 <p>
-E. Cahen<!-- Original: footnote 96 --><fn xml:id="ch7-fn-96"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 335<ndash/>9, 375<ndash/>390.</fn> proved that if <m>p</m> is a prime <m>\gt(3^{2^{m+1}}-1)/2^{m+3}</m> and if <m>q=2^{m+2}p+1</m> <m>(m\gt 0)</m> is a prime, then 3 is a primitive root of <m>q</m>, whereas Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref> had the less advantageous condition <m>p\gt 3^{2^{m+1}}/2^{m+2}</m>. Other related theorems by Tchebychef are proved. There are companion tables of indices for primes <m>\lt 200</m>.
+E. Cahen<!-- Original: footnote 96 --><fn xml:id="ch7-fn-96"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 335<ndash/>9, 375<ndash/>390.</fn> proved that if <m>p</m> is a prime <m>\gt(3^{2^{m+1}}-1)/2^{m+3}</m> and if <m>q=2^{m+2}p+1</m> <m>(m\gt 0)</m> is a prime, then 3 is a primitive root of <m>q</m>, whereas Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref> had the less advantageous condition <m>p\gt 3^{2m+1}/2^{m+2}</m><!-- As printed: the exponent 2m+1 is set level, not 2^{m+1} as in the line above and in Tchebychef's condition (fn 34). -->. Other related theorems by Tchebychef are proved. There are companion tables of indices for primes <m>\lt 200</m>.
 </p>
 
 <p>
@@ -1495,7 +1495,7 @@ where <m>t=(p-1)/\nu</m>, <m>\rho_i\equiv r_i^{p^{m-1}} \pmod{p^m}</m>, <m>r_1, 
 </p>
 
 <p>
-K. A. Posse<!-- Original: footnote 218 --><fn xml:id="ch7-fn-218"><pubtitle>Charikov Soobšč. Mat. Obšč.</pubtitle> (Report Math. Soc. Charkov), (2), 11, 1910, 249<ndash/>268 (Russian).</fn> gave a simplified exposition of Korkine's<xref ref="ch7-fn-118" text="custom"><m>{}^{118}</m></xref> method of solving binomial congruences. Cf. Posse,<xref ref="ch7-fn-129" text="custom"><m>{}^{129}</m></xref> Schuh.<xref ref="ch7-fn-123" text="custom"><m>{}^{123-4}</m></xref><!-- Printed 123-4: footnotes 123 and 124; the link goes to the first. -->
+K. A. Posse<!-- Original: footnote 218 --><fn xml:id="ch7-fn-218"><pubtitle>Charikov Soobšč. Mat. Obšč</pubtitle><!-- The letter before "kov" is a tall stroke hooked at the top (ĭ, ľ or a soft-sign mark?), not a plain dotted i; no full stop after Obšč on the page. --> (Report Math. Soc. Charkov), (2), 11, 1910, 249<ndash/>268 (Russian).</fn> gave a simplified exposition of Korkine's<xref ref="ch7-fn-118" text="custom"><m>{}^{118}</m></xref> method of solving binomial congruences. Cf. Posse,<xref ref="ch7-fn-129" text="custom"><m>{}^{129}</m></xref> Schuh.<xref ref="ch7-fn-123" text="custom"><m>{}^{123-4}</m></xref><!-- Printed 123-4: footnotes 123 and 124; the link goes to the first. -->
 </p>
 
 <p>

@@ -1,0 +1,23 @@
+entry: ch7
+decisions:
+  - pdf_page: 216
+    where: "Cahen (fn 96) paragraph, Tchebychef's 'less advantageous condition'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page prints 3^{2m+1}, with 2, m, +1 all at one height. That is a misprint for 3^{2^{m+1}} (compare the line above and fn 34). It is now kept as printed, with an 'As printed' comment, the way the 2^{2n} misprints are handled elsewhere."
+  - pdf_page: 239
+    where: "footnote 218, full stop after Obšč"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page has no full stop after 'Obšč' before '(Report'. Removed it."
+  - pdf_page: 239
+    where: "footnote 218, first word 'Charikov'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Checked again on the archive's full-size photograph (zooms p239-charkov-word3, p239-charkov-letter2/3/4), next to letters on the same page: plain i in 'Gio' (fn 219) and 'Russian' (fn 218), l in 'Il Boll.' (fn 219), and the háček in 'Soobšč'. It is not a plain i: every plain i on the page has a round dot set clearly apart from the stem, and this letter has no separate dot. It is not clearly an l either. The l in 'Boll' is a straight stem as tall as the k, with a flat wedge serif. This stem stops a little short of the k's ascender and ends in a curved flag or hook that bends left. The mark is joined to the stem and is shaped like neither the háček on š and č nor a dot. The shape fits a dotless i with a breve joined to it (ĭ, the older Slavist rendering of ь, which suits Харьков and the Czech-style š and č of 'Soobšč. Obšč'). An l with a curled serif is also possible. Nothing mathematical depends on it. The photograph alone does not settle it, so the text keeps 'Charikov' with its comment. A person should decide whether to print Charĭkov, Charlkov or Charikov."
+summary: "The Cahen exponent misprint (3^{2m+1}) is now kept as printed, with a comment, and a stray full stop has been removed from footnote 218. One question is left: the unclear letter in 'Charikov' in footnote 218, which does not affect the mathematics. The archive's full-size photograph rules out a plain dotted i, but it does not decide between ĭ and l."

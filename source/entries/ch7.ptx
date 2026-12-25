@@ -1,8 +1,1571 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VII. Primitive roots, binomial congruences -->
+<!-- The heading prints the title in capitals: PRIMITIVE ROOTS, BINOMIAL CONGRUENCES. -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript (as in ch1, ch4, ch10). -->
+<!-- Section titles are printed in small capitals; they are given here in title case, as in ch1. -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Primitive roots, binomial congruences</title>
-    <p>
-        Not yet transcribed (printed pages 181-222).
-    </p>
+
+<!-- page 181 (PDF 199) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch7-section-primitive-roots-exponents-indices">
+<title>Primitive Roots, Exponents, Indices</title>
+
+<p>
+J. H. Lambert<!-- Original: footnote 1 --><fn xml:id="ch7-fn-1"><pubtitle>Nova Acta Eruditorum</pubtitle>, Leipzig, 1769, p. 127.</fn> stated without proof that there exists a primitive root <m>g</m> of any given prime <m>p</m>, so that <m>g^e-1</m> is divisible by <m>p</m> for <m>e=p-1</m>, but not for <m>0\lt e\lt p-1</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 2 --><fn xml:id="ch7-fn-2"><pubtitle>Novi Comm. Acad. Petrop.</pubtitle>, 18, 1773, 85; <pubtitle>Comm. Arith.</pubtitle>, 1, 516<ndash/>537.</fn> gave a proof which is defective. He introduced the term primitive root and proved (art. 28) that at most <m>n</m> integers <m>x\lt p</m> make <m>x^n-1</m> divisible by <m>p</m>, the proof applying equally well to any polynomial of degree <m>n</m> with integral coefficients. He stated (art. 29) that, for <m>n\lt p</m>, <m>x^n-1</m> has all <m>n</m> solutions <q>real</q> if and only if <m>n</m> is a divisor of <m>p-1</m>; in particular, <m>x^{p-1}-1</m> has <m>p-1</m> solutions (referring to arts. 22, 23, where he repeated his earlier proof of Fermat's theorem). Very likely Euler had in mind the algebraic identity <m>x^{p-1}-1=(x^n-1)Q</m>, from which he was in a position to conclude that <m>Q</m> has at most <m>n-p+1</m> solutions, and hence <m>x^n-1</m> exactly <m>n</m>. By an incomplete induction (arts. 32<ndash/>34), he inferred that there are exactly <m>\phi(n)</m> integers <m>x\lt p</m> for which <m>x^n-1</m> is divisible by <m>p</m>, but <m>x^l-1</m> not divisible by <m>p</m> for <m>0\lt l\lt n</m>, <m>n</m> being a divisor of <m>p-1</m> (as the context indicates). In particular, there exist <m>\phi(p-1)</m> primitive roots of <m>p</m> (art. 46). He listed all the primitive roots of each prime <m>\leqq 37</m>.
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 3 --><fn xml:id="ch7-fn-3"><pubtitle>Nouv. Mém. Ac. Roy. Berlin</pubtitle>, année 1775 (1777), p. 339; <pubtitle>Oeuvres</pubtitle> 3, 777.</fn> proved that, if <m>p</m> is an odd prime and
+<md>
+<mrow>x^{p-1}-1=X\xi+pF,</mrow>
+</md>
+where <m>X</m>, <m>\xi</m>, <m>F</m> are polynomials in <m>x</m> with integral coefficients, and if <m>x^m</m> and <m>x^\mu</m> are the highest powers of <m>x</m> in <m>X</m> and <m>\xi</m> with coefficients not divisible by <m>p</m>, there are <m>m</m> integral values, numerically <m>\lt p/2</m>, of <m>x</m> which make <m>X</m> a multiple of <m>p</m>, and <m>\mu</m> values making <m>\xi</m> a multiple of <m>p</m>. For, by Fermat's theorem, the left member is a multiple of <m>p</m> for <m>x=\pm 1, \pm 2, \dots, \pm (p-1)/2</m>, while at most <m>m</m> of these values make <m>X</m> a multiple of <m>p</m> and at most <m>\mu</m> make <m>\xi</m> a multiple of <m>p</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 4 --><fn xml:id="ch7-fn-4"><pubtitle>Opusc. Anal.</pubtitle>, 1, 1783 (1772), 121; <pubtitle>Comm. Arith.</pubtitle>, 1, 506.</fn> stated that he knew no rule for finding a primitive root and gave a table of all the primitive roots of each prime <m>\leqq 41</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 5 --><fn xml:id="ch7-fn-5"><pubtitle>Opusc. Anal.</pubtitle>, 1, 1783 (1773), 242; <pubtitle>Comm. Arith.</pubtitle>, 2, p. 1; <pubtitle>Opera postuma</pubtitle>, I, 172<ndash/>4.</fn> investigated the least exponent <m>x</m> (when it exists) for which <m>fa^x+g</m> is divisible by <m>N</m>. Find <m>\lambda</m> such that <m>-g\mp\lambda N</m> is a multiple, say <m>a^\alpha r</m>, of <m>a</m>. Then <m>fa^{x-\alpha}-r</m> is divisible by <m>N</m>. Set <m>r\mp\lambda' N=a^\beta s</m>, <m>\beta\geqq 1</m>. Then <m>fa^{x-\alpha-\beta}-s</m> is divisible by <m>N</m>; etc. If the problem is possible, we finally get <m>f</m> as the residue of <m>fa^{x-\alpha-\cdots-\zeta}</m>, whence <m>x=\alpha+\dots+\zeta</m>. For example, to find the least <m>x</m> for which <m>2^x-1</m> is divisible by <m>N=23</m>, we have
+<md>
+<mrow>1+23=2^3 3, \qquad 3-23=-2^2 5, \qquad -5-23=-2^2 7, \qquad -7+23=2^4 1,</mrow>
+</md>
+whence <m>x=3+2+2+4=11</m>.
+</p>
+
+<!-- page 182 (PDF 200) -->
+<p>
+A. M. Legendre<!-- Original: footnote 6 --><fn xml:id="ch7-fn-6"><pubtitle>Mém. Ac. R. Sc.</pubtitle>, Paris, 1785, 471<ndash/>3. <pubtitle>Théorie des nombres</pubtitle>, 1798, 413<ndash/>4; ed. 3, 1830, Nos. 341<ndash/>2; German transl. by Maser, 2, pp. 17<ndash/>18.</fn> started with Lagrange's<xref ref="ch7-fn-3" text="custom"><m>{}^{3}</m></xref> result that, if <m>p</m> is a prime and <m>n</m> is a divisor of <m>p-1</m>,
+<md>
+<!-- Original: (1) -->
+<mrow xml:id="ch7-eq-legendre-1" number="yes">x^n\equiv 1 \pmod{p}</mrow>
+</md>
+has <m>n</m> incongruent integral roots. Let <m>n=\nu^a\nu'^b\dots</m>, where <m>\nu</m>, <m>\nu'</m>, <m>\dots</m> are distinct primes. A root <m>\alpha</m> of <xref ref="ch7-eq-legendre-1" text="custom">(1)</xref> <em>belongs</em><!-- Original: footnote * --><fn xml:id="ch7-fn-star-belongs">This term was introduced later by Gauss.<xref ref="ch7-fn-7" text="custom"><m>{}^{7}</m></xref></fn> to the exponent <m>n</m> if no one of <m>\alpha^{n/\nu}</m>, <m>\alpha^{n/\nu'}</m>, <m>\dots</m> is congruent to unity modulo <m>p</m>. For, if <m>\alpha^\theta\equiv 1</m>, <m>0\lt\theta\lt n</m>, let <m>\sigma</m> be the g. c. d. of <m>\theta</m>, <m>n</m>, so that <m>\sigma=ny-\theta z</m> for integers <m>y</m>, <m>z</m>; then
+<md>
+<mrow>\alpha^{\theta z}\equiv 1, \qquad \alpha^\sigma\equiv\alpha^{\theta z+\sigma}\equiv\alpha^{ny}\equiv 1,</mrow>
+</md>
+contrary to hypothesis. Next, of the <m>n</m> roots of <xref ref="ch7-eq-legendre-1" text="custom">(1)</xref>, <m>n/\nu</m> satisfy <m>x^{n/\nu}\equiv 1 \pmod{p}</m>, and <m>n(1-1/\nu)</m> do not. Likewise, <m>n(1-1/\nu')</m> do not satisfy <m>x^{n/\nu'}\equiv 1</m>; etc. It is said to follow that there are
+<md>
+<mrow>\phi(n)=n\left(1-\frac{1}{\nu}\right)\left(1-\frac{1}{\nu'}\right)\dots</mrow>
+</md>
+numbers belonging to the exponent <m>n</m> modulo <m>p</m>. If
+<md>
+<mrow>\beta^{\nu^a}\equiv 1, \qquad \beta^{\nu^{a-1}}\not\equiv 1 \pmod{p},</mrow>
+</md>
+<m>\beta</m> belongs to the exponent <m>\nu^a</m>. If <m>\beta'</m> belongs to the exponent <m>\nu'^b</m>, etc., the product <m>\beta\beta'\dots</m> is stated to belong to the exponent <m>n</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 7 --><fn xml:id="ch7-fn-7"><pubtitle>Disquisitiones Arith.</pubtitle>, 1801, arts. 52<ndash/>55.</fn> gave two proofs of the existence of primitive roots of a prime <m>p</m>. If <m>d</m> is a divisor of <m>p-1</m>, and <m>a^d</m> is the lowest power of <m>a</m> congruent to unity modulo <m>p</m>, <m>a</m> is said to belong to the exponent <m>d</m> modulo <m>p</m>. Let <m>\psi(d)</m> of the integers <m>1, 2, \dots, p-1</m> belong to the exponent <m>d</m>, a given divisor of <m>p-1</m>. Gauss showed that <m>\psi(d)=0</m> or <m>\phi(d)</m>, <m>\Sigma\psi(d)=p-1=\Sigma\phi(d)</m>, whence <m>\psi(d)=\phi(d)</m>. In his second proof, Gauss set <m>p-1=a^\alpha b^\beta\dots</m>, where <m>a</m>, <m>b</m>, <m>\dots</m> are distinct primes, proved the existence of numbers <m>A</m>, <m>B</m>, <m>\dots</m> belonging to the respective exponents <m>a^\alpha</m>, <m>b^\beta</m>, <m>\dots</m>, and showed that <m>AB\dots</m> belongs to the exponent <m>p-1</m> and hence is a primitive root of <m>p</m>.
+</p>
+
+<p>
+Let <m>a</m> be a primitive root of <m>p</m>, <m>b</m> any integer not divisible by <m>p</m>, and <m>e</m> the integer, uniquely determined modulo <m>p-1</m>, for which <m>a^e\equiv b \pmod{p}</m>. Gauss (arts. 57<ndash/>59) called <m>e</m> the index of <m>b</m> for the modulus <m>p</m> relative to the base <m>a</m>, and wrote <m>e=\operatorname{ind} b</m>. Thus
+<md>
+<mrow>a^{\operatorname{ind} b}\equiv b \pmod{p}, \qquad \operatorname{ind} bb'\equiv\operatorname{ind} b+\operatorname{ind} b' \pmod{p-1}.</mrow>
+</md>
+Gauss (arts. 69<ndash/>72) discussed the relations between indices for different bases and the choice of the most convenient base.
+</p>
+
+<p>
+In articles 73<ndash/>74, he gave a convenient tentative method for finding a primitive root of <m>p</m>. Form the period of 2 (the distinct least positive residues of the successive powers of 2); if 2 belongs to an exponent <m>t\lt p-1</m>, select a number <m>b\lt p</m> not in the period of 2, and form the period of <m>b</m>; etc.
+</p>
+
+<p>
+If <m>a</m> belongs to the exponent <m>t</m> modulo <m>p</m>, the product of the terms in the period of <m>a</m> is <m>\equiv(-1)^{t+1} \pmod{p}</m>, while the sum of the terms is <m>\equiv 0</m> unless <m>a\equiv 1</m> (arts. 75, 79).
+</p>
+
+<!-- page 183 (PDF 201) -->
+<p>
+The product of all the primitive roots of a prime <m>p\neq 3</m> is <m>\equiv 1 \pmod{p}</m>; the sum of the primitive roots of <m>p</m> is <m>\equiv 0</m> if <m>p-1</m> is divisible by a square, but is <m>\equiv(-1)^n</m> if <m>p-1</m> is the product of <m>n</m> distinct primes (arts. 80, 81).
+</p>
+
+<p>
+If <m>p</m> is an odd prime and <m>e</m> is the g. c. d. of <m>\phi(p^n)=p^{n-1}(p-1)</m> and <m>t</m>, then <m>x^t\equiv 1 \pmod{p^n}</m> has exactly <m>e</m> incongruent roots. It follows that there exist primitive roots of <m>p^n</m>, i. e., numbers belonging to the exponent <m>\phi(p^n)</m> (arts. 85<ndash/>89).
+</p>
+
+<p>
+For <m>n\gt 2</m>, every odd number belongs modulo <m>2^n</m> to an exponent which divides <m>2^{n-2}</m>, so that primitive roots of <m>2^n</m> are lacking; however, a modified method of employing indices to the base 5 may be used (arts. 90, 91).
+</p>
+
+<p>
+If <m>m=A^aB^b\dots</m>, where <m>A</m>, <m>B</m>, <m>\dots</m> are distinct primes, and <m>\alpha=\phi(A^a)</m>, <m>\beta=\phi(B^b)</m>, <m>\dots</m>, and if <m>\mu</m> is the l. c. m. of <m>\alpha</m>, <m>\beta</m>, <m>\dots</m>, then <m>z^\mu\equiv 1 \pmod{m}</m> for <m>z</m> prime to <m>m</m>. Now <m>\mu\lt\alpha\cdot\beta\dots=\phi(m)</m> except when <m>m=2^n</m>, <m>p^n</m> or <m>2p^n</m>, where <m>p</m> is an odd prime. Thus there exist primitive roots of <m>m</m> only when <m>m=2</m>, 4, <m>p^n</m> or <m>2p^n</m> (art. 92).
+</p>
+
+<p>
+Table I, at the end of Disq. Arith., gives on one page the indices of each prime <m>\lt p</m> for each prime and power of prime modulus <m>\lt 100</m>. Gauss gave no direct table to determine the number corresponding to a given index, but indicated (end of art. 316) how his Table III for the conversion of ordinary into decimal fractions leads to the number having a given index (cf. Gauss,<m>{}^{15, 17}</m><!-- XREF: ch6, footnotes 15, 17 --> <xref ref="ch6" text="custom">Ch. VI</xref>).
+</p>
+
+<p>
+S. F. Lacroix<!-- Original: footnote 8 --><fn xml:id="ch7-fn-8"><pubtitle>Complément des élémens d'algèbre</pubtitle>, Paris, ed. 3, 1804, 303<ndash/>7; ed. 4, 1817, 317<ndash/>321.</fn> reproduced Gauss' second proof of the existence of primitive roots of a prime, without a reference.
+</p>
+
+<p>
+L. Poinsot<!-- Original: footnote 9 --><fn xml:id="ch7-fn-9"><pubtitle>Mém. Sc. Math. et Phys. de l'Institut de France</pubtitle>, 14, 1813<ndash/>5, 381<ndash/>392.</fn> argued that the primitive roots of a prime <m>p</m> may be obtained from the algebraic expressions for the imaginary <m>(p-1)</m>th roots of unity by increasing the numbers under the radical signs by such multiples of <m>p</m> that the radicals become integral. The <m>\phi(p-1)</m> primitive roots of <m>p</m> may be obtained by excluding from <m>1, \dots, p-1</m> the residues of the powers whose exponents are the distinct prime factors of <m>p-1</m>; while symmetrical, this method is unpractical for large <m>p</m>.
+</p>
+
+<p>
+Frégier<!-- Original: footnote 10 --><fn xml:id="ch7-fn-10"><pubtitle>Annales de Math.</pubtitle> (ed., Gergonne), 9, 1818<ndash/>9, 285<ndash/>8.</fn> proved that the <m>2^n</m>th power of any odd number has the remainder unity when divided by <m>2^{n+2}</m>, if <m>n\gt 0</m>.
+</p>
+
+<p>
+Poinsot<!-- Original: footnote 11 --><fn xml:id="ch7-fn-11"><pubtitle>Mém. Ac. Sc. de l'Institut de France</pubtitle>, 4, 1819<ndash/>20, 99<ndash/>183.</fn> developed the first point of his preceding paper. The equation for the primitive 18th roots of unity is <m>x^6-x^3+1=0</m>. The roots are
+<md>
+<mrow>x=\alpha^i\sqrt[3]{\tfrac{1}{2}(1+\sqrt{-3})}, \qquad (\alpha^3=1).</mrow>
+</md>
+But <m>\sqrt{-3}\equiv\pm 4</m>, <m>\sqrt[3]{-7}\equiv 4</m>, <m>\sqrt[3]{-11}\equiv 2 \pmod{19}</m>. Thus the six primitive roots of 19 are <m>x=-4, 2, -9, -5, -6, 3</m>. In general, the algebraic expressions for the <m>n</m>th roots of unity represent the different integral roots of <m>x^n\equiv 1 \pmod{p}</m>, where <m>p</m> is a prime <m>kn+1</m>, after suitable integers are added to the numbers under the radical signs. Since unity is the only (integral)
+<!-- page 184 (PDF 202) -->
+root of <m>x^p\equiv 1 \pmod{p}</m>, if <m>p</m> is a prime <m>\gt 2</m>, he concluded (p. 165) that <m>p</m> is a factor of the numbers under the radical signs in the formula for a primitive <m>p</m>th root of unity. Cf. Smith<m>{}^{159}</m><!-- XREF: ch8, footnote 159 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
+</p>
+
+<p>
+Poinsot<!-- Original: footnote 11a --><fn xml:id="ch7-fn-11a"><pubtitle>Jour. de l'école polytechnique</pubtitle>, cah. 18, t. 11, 1820, 345<ndash/>410.</fn> again treated the same subject.
+</p>
+
+<p>
+J. Ivory<!-- Original: footnote 12 --><fn xml:id="ch7-fn-12"><pubtitle>Supplement to Encyclopædia Britannica</pubtitle>, 4, 1824, 698.</fn> stated that a primitive root of a prime <m>p</m> satisfies <m>x^{(p-1)/2}\equiv -1</m>, but no one of the congruences <m>x^t\equiv -1 \pmod{p}</m>, <m>t=(p-1)/(2\alpha)</m>, where <m>\alpha</m> ranges over the odd prime factors of <m>p-1</m>; while a number not a primitive root satisfies at least one of the <m>x^t\equiv -1</m>. Hence if each <m>a^t\not\equiv -1</m> and <m>a^{(p-1)/2}\equiv -1</m>, then <m>a</m> is a primitive root.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 13 --><fn xml:id="ch7-fn-13"><pubtitle>Jour. de Math.</pubtitle>, 2, 1837, 258.</fn> stated that prior to 1829 he had given in the Bulletin du Nord, Moscow, the congruence <m>X\equiv 0</m> of Cauchy<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref> for the integers belonging to the exponent <m>n</m> modulo <m>p</m>.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 14 --><fn xml:id="ch7-fn-14"><pubtitle>Exercices de Math.</pubtitle>, 1829, 231; <pubtitle>Oeuvres</pubtitle>, (2), 9, 266, 278<ndash/>90.</fn> proved the existence of primitive roots of a prime <m>p</m>, essentially as in Gauss' second proof. If <m>p-1</m> is divisible by <m>n=a^\alpha b^\beta c^\gamma\dots</m>, where <m>a</m>, <m>b</m>, <m>c</m>, <m>\dots</m> are distinct primes, he proved that the integers belonging to the exponent <m>n</m> modulo <m>p</m> coincide with the roots of
+<md>
+<mrow>X=\frac{(x^n-1)(x^{n/ab}-1)(x^{n/ac}-1)\dots}{(x^{n/a}-1)(x^{n/b}-1)\dots(x^{n/abc}-1)\dots}\equiv 0 \pmod{p}.</mrow>
+</md>
+The roots of the equation <m>X=0</m> are the primitive <m>n</m>th roots of unity. For the above divisor <m>n</m> of <m>p-1</m>, the sum of the <m>l</m>th powers of the primitive roots of <m>x^n\equiv 1 \pmod{p}</m> is divisible by <m>p</m> if <m>l</m> is divisible by no one of the numbers
+<md>
+<mrow>n, n/a, n/b, \dots, n/ab, \dots, n/abc, \dots.</mrow>
+</md>
+But if several of these are divisors of <m>l</m>, and if we replace <m>n</m>, <m>a</m>, <m>b</m>, <m>\dots</m> by <m>\phi(n)</m>, <m>1-a</m>, <m>1-b</m>, <m>\dots</m> in the largest of these divisors in fractional form, we get a fraction congruent to the sum of the <m>l</m>th powers. In case <m>x^m\equiv 1 \pmod{p}</m> has <m>m</m> distinct integral roots, the sum of the <m>l</m>th powers of all the roots is congruent modulo <m>p</m> to <m>m</m> or 0, according as <m>l</m> is or is not a multiple of <m>m</m>.
+</p>
+
+<p>
+M. A. Stern<!-- Original: footnote 15 --><fn xml:id="ch7-fn-15"><pubtitle>Jour. für Math.</pubtitle>, 6, 1830, 147<ndash/>153.</fn> proved that the product of all the numbers belonging to an exponent <m>d</m> is <m>\equiv 1 \pmod{p}</m>, while their sum is divisible by <m>p</m> if <m>d</m> is divisible by a square, but is <m>\equiv(-1)^n</m> if <m>d</m> is a product of <m>n</m> distinct primes (generalizations of Gauss, D. A., arts. 80, 81). If <m>p=2n+1</m> and <m>a</m> belongs to the exponent <m>n</m>, the product of two numbers, which do not occur in the period of <m>a</m>, occurs in the period of <m>a</m>. To find a primitive root of <m>p</m> when <m>p-1=2ab\dots</m>, where <m>a</m>, <m>b</m>, <m>\dots</m> are distinct odd primes, raise any number as 2 to the powers <m>(p-1)/a</m>, <m>(p-1)/b</m>, <m>\dots</m>; if no one of the residues modulo <m>p</m> is 1, the negative of the product of these residues is a primitive root of <m>p</m>; in case one of the residues is 1, use 3 or 5 in place of 2. If <m>p=2q+1</m> and <m>q</m> are odd primes, 2 or <m>-2</m> is a primitive root of <m>p</m> according as <m>p=8n+3</m> or <m>8n+7</m>. If <m>p=4q+1</m>
+<!-- page 185 (PDF 203) -->
+and <m>q</m> are primes, 2 and <m>-2</m> are primitive roots of <m>p</m>. If <m>p=4q+1</m> and <m>q=3n+1</m> are primes, 3 and <m>-3</m> are primitive roots of <m>p</m>.
+</p>
+
+<p>
+F. Minding<!-- Original: footnote 16 --><fn xml:id="ch7-fn-16"><pubtitle>Anfangsgründe der höheren Arith.</pubtitle>, 1832, 36<ndash/>37.</fn> gave without reference Gauss' second proof of the existence of primitive roots of a prime.
+</p>
+
+<p>
+F. J. Richelot<!-- Original: footnote 17 --><fn xml:id="ch7-fn-17"><pubtitle>Jour. für Math.</pubtitle>, 9, 1832, p. 5.</fn> proved that, if <m>p=2^m+1</m> is a prime, every quadratic non-residue (in particular, 3) is a primitive root of <m>p</m>.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 18 --><fn xml:id="ch7-fn-18"><em>Ibid.</em>, 27<ndash/>53.</fn> gave a table showing all prime numbers <m>\leqq 101</m> having a given primitive root; also a table of the residues of the powers of the natural numbers when divided by the primes <m>3, \dots, 101</m>. His device<!-- Original: footnote 19 --><fn xml:id="ch7-fn-19">Also, <em>ibid.</em>, 28, 1844, 166.</fn> for finding the residues modulo <m>p</m> of the powers of <m>a</m> will be clear from the example <m>p=7</m>, <m>a=3</m>. Write under the natural numbers <m>\lt 7</m> the residues of the successive multiples of 3 formed by successive additions of 3; we get
+<md>
+<mrow>1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6</mrow>
+<mrow>3 \quad 6 \quad 2 \quad 5 \quad 1 \quad 4.</mrow>
+</md>
+Then the residues <m>3, 2, 6, \dots</m> of <m>3, 3^2, 3^3, \dots</m> modulo 7 are found as follows: after 3 comes the number 2 below 3 in the above table; after 2 comes the number 6 below 2 in the table; etc.
+</p>
+
+<p>
+Crelle<!-- Original: footnote 20 --><fn xml:id="ch7-fn-20"><pubtitle>Abh. Ak. Wiss. Berlin</pubtitle>, 1832, Math., p. 57, p. 65.</fn> proved that, if <m>p</m> is a prime and <m>\lambda</m> is prime to <m>p-1</m> and <m>\lt p-1</m>, the residues modulo <m>p</m> of <m>z^\lambda</m> range with <m>z</m> over the integers <m>1, 2, \dots, p-1</m>. His proof that there exist <m>\phi(n)</m> numbers belonging to the exponent <m>n</m> modulo <m>p</m>, if <m>n</m> divides <m>p-1</m>, is like that by Legendre.<xref ref="ch7-fn-6" text="custom"><m>{}^{6}</m></xref>
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 21 --><fn xml:id="ch7-fn-21"><em>Ibid.</em>, 1837, Math., 45; <pubtitle>Werke</pubtitle>, 1, 1889, 333.</fn> employed <m>\phi(k)</m> systems of indices for a modulus <m>k=2^\lambda p^\pi p'^{\pi'}\dots</m>, where <m>p</m>, <m>p'</m>, <m>\dots</m> are distinct primes, and <m>\lambda\geqq 3</m>. Given any integer <m>n</m> prime to <m>k</m>, and primitive roots <m>c</m>, <m>c'</m>, <m>\dots</m> of <m>p^\pi</m>, <m>p'^{\pi'}</m>, <m>\dots</m>, we can determine indices <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\gamma'</m>, <m>\dots</m> such that
+<md>
+<mrow>n\equiv(-1)^\alpha 5^\beta \pmod{2^\lambda}, \qquad n\equiv c^\gamma \pmod{p^\pi}, \qquad n\equiv c'^{\gamma'} \pmod{p'^{\pi'}}, \dots.</mrow>
+</md>
+</p>
+
+<p>
+Michel Ostrogradsky<!-- Original: footnote 22 --><fn xml:id="ch7-fn-22"><pubtitle>Lectures on alg. and transc. analysis</pubtitle>, I<ndash/>II, St. Pétersbourg, 1837; <pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle>, sér. 6, sc. math. et phys., 1, 1838, 359<ndash/>85.</fn> gave for each prime <m>p\lt 200</m> all the primitive roots of <m>p</m> and companion tables of the indices and corresponding numbers. (See Jacobi<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref> and Tchebychef.<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref>)
+</p>
+
+<p>
+C. G. J. Jacobi<!-- Original: footnote 23 --><fn xml:id="ch7-fn-23"><pubtitle>Canon Arithmeticus</pubtitle>, Berlin, 1839, xl<m>+</m>248 pp. Errata, Cunningham.<xref ref="ch7-fn-110" text="custom"><m>{}^{110}</m></xref><m>{}^{,}</m><xref ref="ch7-fn-135" text="custom"><m>{}^{135}</m></xref></fn> gave for each prime and power of a prime <m>\lt 1000</m> two companion tables showing the numbers with given indices and the index of each given number. In the introduction, he reproduced the table by Burckhardt, 1817, of the length of the period of the decimal fraction for <m>1/p</m>, for each prime <m>p\leqq 2543</m>, and 22 higher primes. Of the 365 primes <m>\lt 2500</m>, we therefore have 148 having 10 as a primitive root, and 73 of the form <m>4m+3</m> having <m>-10</m> as a primitive root. Use is made also of the primes for which 10 or <m>-10</m> is the square or cube of a primitive root.
+</p>
+
+<!-- page 186 (PDF 204) -->
+<p>
+To find a primitive root <m>g</m> of <m>p</m>, select any convenient integer <m>a</m> and form the residues of <m>a, a^2, a^3, \dots</m> [as by Crelle<xref ref="ch7-fn-18" text="custom"><m>{}^{18}</m></xref>]. Let <m>n</m> be the exponent to which <m>a</m> belongs. Set <m>nn'=p-1</m>. If <m>n\lt p-1</m>, select an integer <m>b</m> not in the period <m>a, \dots, a^n</m>. The residue of <m>b^{n'}</m> is in this period of <m>a</m>. If <m>b^f</m> is the least power of <m>b</m> whose residue is in the period of <m>a</m>, then <m>f</m> divides <m>n'</m>, say <m>n'=ff'</m> (p. xxiii). Since <m>a\equiv g^{n'}</m>, <m>b^f\equiv a^i</m>, we have
+<md>
+<mrow>b^f\equiv g^{ff'i}\equiv g^{ff'i+nff'k}, \qquad b\equiv g^{f'(i+nk)} \pmod{p},</mrow>
+</md>
+for some value <m>0, 1, \dots, f-1</m> of <m>k</m>. But <m>k</m> must be chosen so that <m>i+nk</m> is prime to <m>f</m>. For, if <m>i+nk=du</m>, where <m>d</m> is a divisor of <m>f</m>, we would have <m>b^{f/d}\equiv a^u</m><!-- The stroke of f/d is faint and broken on the page. -->. The <m>nf</m> residues of <m>a^rb^s</m> <m>(r=0, \dots, n-1;\ s=0, \dots, f-1)</m> are distinct; their indices to base <m>g</m> are <m>f', 2f', \dots, nff'</m> in some order and are known. If <m>nf'\lt p-1</m>, we employ an integer not in the set <m>a^rb^s</m> and proceed similarly. Ultimately we obtain a primitive root and at the same time the index of every number. This method was used for the primes between 200 and 1000.
+</p>
+
+<p>
+For primes <m>\lt 200</m>, the tables by Ostrogradsky<xref ref="ch7-fn-22" text="custom"><m>{}^{22}</m></xref> were reprinted with the same errors (noted at the end of the Canon).
+</p>
+
+<p>
+Jacobi proved that, if <m>n</m> is an odd prime, any primitive root of <m>n^2</m> is a primitive root of any higher power of <m>n</m> (p. xxxv).
+</p>
+
+<p>
+For the modulus <m>2^\mu</m>, <m>4\leqq\mu\leqq 9</m>, the final tables give the index <m>I</m> of any positive odd number to base 3, where
+<md>
+<mrow>(-1)^{(N-1)(N-3)/8}N\equiv 3^I \pmod{2^\mu}.</mrow>
+</md>
+</p>
+
+<p>
+Robert Murphy<!-- Original: footnote 24 --><fn xml:id="ch7-fn-24"><pubtitle>Phil. Mag.</pubtitle>, (3), 19, 1841, 369.</fn> stated the empirical theorem that every prime <m>an^2+p</m> has <m>a</m> as a primitive root if <m>p\gt a/2</m>, <m>p</m> is a prime <m>\lt a</m>, and if <m>a</m> is a primitive root of <m>p</m>. For example, a prime <m>10n^2+7</m> has 10 as a primitive root.
+</p>
+
+<p>
+H. G. Erlerus<!-- Original: footnote 25 --><fn xml:id="ch7-fn-25"><pubtitle>Elementa Doctrinæ Numerorum</pubtitle>, Diss., Halis, 1841, 18<ndash/>43.</fn> considered two odd primes <m>p</m> and <m>p'</m> and a number <m>m</m> such that <m>m\equiv a \pmod{p}</m>, <m>m\equiv a' \pmod{p'}</m>. Let <m>a</m> belong to the exponent <m>e</m> modulo <m>p</m>, and <m>a'</m> to the exponent <m>e'</m> modulo <m>p'</m>. If <m>\delta</m> is the g. c. d. of <m>e</m> and <m>e'</m>, then <m>m</m> belongs to the exponent <m>ee'/\delta</m> modulo <m>pp'</m>. He discussed at length the number of integers belonging to the exponent <m>n</m> for a composite modulus.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 26 --><fn xml:id="ch7-fn-26"><pubtitle>Comptes Rendus Paris</pubtitle>, 12, 1841, 824<ndash/>845; <pubtitle>Oeuvres</pubtitle>, (1), 6, 124<ndash/>146.</fn> called the least positive integer <m>i</m> for which <m>m^i\equiv 1 \pmod{n}</m> the indicator relative (or corresponding) to the base <m>m</m> and modulus <m>n</m>, which are assumed relatively prime. If the base <m>m</m> is constant, and <m>i_1</m>, <m>i_2</m> are the indicators corresponding to moduli <m>n_1</m>, <m>n_2</m>, and if <m>n=n_1n_2</m> is prime to <m>m</m>, then the l. c. m. of <m>i_1</m> and <m>i_2</m> is the indicator corresponding to modulus <m>n</m>. If the modulus <m>n</m> is constant, and <m>i_1</m>, <m>i_2</m> are the indicators corresponding to bases <m>m_1</m>, <m>m_2</m>, and if <m>i_1</m>, <m>i_2</m> are relatively prime, then <m>i_1i_2</m> is the indicator corresponding to the base <m>m_1m_2</m>.
+</p>
+
+<p>
+Let <m>i_1</m>, <m>i_2</m> be the indicators corresponding to the bases <m>m_1</m>, <m>m_2</m> and same modulus <m>n</m>. The g. c. d. <m>\omega</m> of <m>i_1</m>, <m>i_2</m> can be expressed (often in several ways) as a product <m>uv</m> such that <m>i_1/u</m>, <m>i_2/v</m> are relatively prime. For, if <m>\omega=\alpha\beta\dots</m>,
+<!-- page 187 (PDF 205) -->
+where <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> are powers of distinct primes, use <m>\alpha</m> as a factor in forming <m>u</m> in case <m>\alpha</m> is prime to <m>i_1/\alpha</m>, but as a factor of <m>v</m> in case <m>\alpha</m> is prime to <m>i_2/\alpha</m>, and as a factor of either <m>u</m> or <m>v</m> indifferently in case <m>\alpha</m> is prime to both <m>i_1/\alpha</m> and <m>i_2/\alpha</m>. Since <m>i_1/u</m> and <m>i_2/v</m> are relatively prime indicators corresponding to bases <m>m_1{}^u</m> and <m>m_2{}^v</m>, it follows from the preceding theorem that the indicator corresponding to base <m>m_1{}^u\cdot m_2{}^v</m> and modulus <m>n</m> is
+<md>
+<mrow>\frac{i_1}{u}\cdot\frac{i_2}{v}=\frac{i_1i_2}{\omega}=\text{l. c. m. of } i_1, i_2.</mrow>
+</md>
+</p>
+
+<p>
+Hence, given several bases <m>m_1</m>, <m>m_2</m>, <m>\dots</m> and a single modulus <m>n</m>, we can find a new base relative to which the indicator is the l. c. m. of the indicators corresponding to <m>m_1, m_2, \dots</m>. If the latter bases include all the integers <m>\lt n</m> and prime to <m>n</m>, the corresponding indicators give all indicators which can correspond to modulus <m>n</m>, so that all of them divide a certain maximum indicator <m>I</m>. Then for every integer <m>m</m> relatively prime to <m>n</m>, <m>m^I\equiv 1 \pmod{n}</m>. If <m>n=\nu^a</m>, where <m>\nu</m> is an odd prime, or if <m>n=2</m> or 4, <m>I=\phi(n)</m>. If <m>n=2^k</m>, <m>k\gt 2</m>, <m>I=\phi(n)/2</m>. If <m>I_j</m> is the maximum indicator corresponding to a power <m>n_j</m> of a prime, and if <m>n=\Pi n_j</m>, then <m>I</m> is the l. c. m. of <m>I_1, I_2, \dots</m>. The equation <m>mx-ny=1</m> has the solution <m>x\equiv m^{I-1} \pmod{n}</m>.
+</p>
+
+<p>
+Cauchy<!-- Original: footnote 27 --><fn xml:id="ch7-fn-27"><pubtitle>Exercices d'Analyse et de Phys. Math.</pubtitle>, 2, 1841, 1<ndash/>40; <pubtitle>Oeuvres</pubtitle>, (2), 12.</fn> republished the preceding paper, but with an extension from the limit <m>n=100</m> to the limit <m>n=1000</m> for his table of the maximum indicator <m>I</m>.
+</p>
+
+<p>
+C. F. Arndt<!-- Original: footnote 28 --><fn xml:id="ch7-fn-28"><pubtitle>Archiv Math. Phys.</pubtitle>, 2, 1842, 9, 15<ndash/>16.</fn> gave (without reference) Gauss' second proof of the existence of a primitive root of an odd prime <m>p</m>, and proved the existence of the <m>\phi(p^n)</m> primitive roots of <m>p^n</m> or <m>2p^n</m>, and that there are no primitive roots for moduli other than these and 4. If <m>t</m> is a divisor of <m>2^{n-2}</m>, <m>n\gt 2</m>, exactly <m>t</m> numbers belong to the exponent <m>t</m> modulo <m>2^n</m> (p. 18). If, for a modulus <m>p^n</m>, <m>2p^n</m>, <m>a</m> belongs to the exponent <m>t</m>, then <m>a\cdot a^2\dots a^t</m> is congruent to <m>(-1)^{t+1}</m> (pp. 26<ndash/>27), while the product of the numbers belonging to the exponent <m>t</m> is congruent to <m>+1</m> if <m>t\neq 2</m> (pp. 37<ndash/>38). He proved also Stern's<xref ref="ch7-fn-15" text="custom"><m>{}^{15}</m></xref> theorem on the sum of these numbers. He gave the same two theorems also in a later paper.<!-- Original: footnote 29 --><fn xml:id="ch7-fn-29"><pubtitle>Jour. für Math.</pubtitle>, 31, 1846, 326<ndash/>8.</fn>
+</p>
+
+<p>
+L. Poinsot<!-- Original: footnote 30 --><fn xml:id="ch7-fn-30"><pubtitle>Jour. de Mathématiques</pubtitle>, (1), 10, 1845, 65<ndash/>70, 72.</fn> used the method of Legendre<xref ref="ch7-fn-6" text="custom"><m>{}^{6}</m></xref> to prove the existence of <m>\phi(n)</m> integers belonging to the exponent <m>n</m>, a divisor of <m>p-1</m>, where <m>p</m> is a prime. He gave (pp. 71<ndash/>75) essentially Gauss' first proof, and gave his own<xref ref="ch7-fn-9" text="custom"><m>{}^{9}</m></xref> method of finding primitive roots of a prime. The existence of primitive roots of <m>p^n</m>, <m>2p^n</m>, 4, but of no further moduli, is established by use of the number of roots of binomial congruences (pp. 87<ndash/>101).
+</p>
+
+<p>
+C. F. Arndt<!-- Original: footnote 31 --><fn xml:id="ch7-fn-31"><pubtitle>Archiv Math. Phys.</pubtitle>, 6, 1845, 395, 399.</fn> noted that if <m>a</m> belongs to an even exponent <m>t</m> modulo <m>2^n</m>, then <m>\pm a, \pm a^3, \dots, \pm a^{t-1}</m> give the <m>t</m> incongruent numbers belonging to the exponent <m>t</m>, and are congruent to <m>k\cdot 2^m\mp 1 (k=1, 3, 5, \dots)</m>. The product of the numbers belonging to the exponent <m>t</m> modulo <m>2^n</m>, <m>n\gt 2</m>, is <m>\equiv +1</m>.
+</p>
+
+<!-- page 188 (PDF 206) -->
+<p>
+E. Prouhet<!-- Original: footnote 32 --><fn xml:id="ch7-fn-32"><pubtitle>Nouv. Ann. Math.</pubtitle>, 5, 1846, 175<ndash/>87, 659<ndash/>62, 675<ndash/>83.</fn> gave, without reference, Crelle's<xref ref="ch7-fn-18" text="custom"><m>{}^{18}</m></xref> method of forming the residues of the powers of a number. The object of the paper is to give a uniform method of proof of theorems, given in various places in Legendre's text, relating to the residues of the first <m>n</m> powers of an integer belonging to the exponent <m>n</m> modulo <m>P</m>, especially when <m>P</m> is a prime or a power of a prime, and the existence of primitive roots. He gave (p. 658) the usual proof that <m>\pm 2</m> is a primitive root of a prime <m>2q+1</m> if <m>q</m> is a prime <m>4k\pm 1</m> (with a misprint).
+</p>
+
+<p>
+C. F. Arndt<!-- Original: footnote 33 --><fn xml:id="ch7-fn-33"><pubtitle>Jour. für Math.</pubtitle>, 31, 1846, 259<ndash/>68.</fn> proved that if <m>g</m> is a primitive root of the odd prime <m>p</m> and if <m>p^\lambda</m> <m>(\lambda\lt n)</m> is the highest power of <m>p</m> dividing <m>G=g^{p-1}-1</m>, then <m>g</m> belongs to the exponent <m>p^{n-\lambda}(p-1)</m><!-- The minus sign in the exponent is broken on the page. --> modulo <m>p^n</m>. Conversely, if the last is true of a primitive root <m>g</m> of <m>p</m>, then <m>G</m> is divisible by <m>p^\lambda</m> and not by <m>p^{\lambda+1}</m>. The first result with <m>\lambda=1</m> shows that any primitive root of <m>p^2</m> is a primitive root of <m>p^n</m>, <m>n\gt 2</m>. Let <m>g</m> be a primitive root of <m>p</m>; if <m>G</m> is not divisible by <m>p^2</m>, <m>g</m> is a primitive root of <m>p^2</m>; but if <m>G</m> is divisible by <m>p^2</m>, and <m>h</m> is not divisible by <m>p</m>, then <m>g+hp</m> is a primitive root of <m>p^2</m>. Any odd primitive root of <m>p^n</m> is a primitive root of <m>2p^n</m>. If <m>g</m> is a primitive root of <m>p^n</m> or <m>2p^n</m>, and <m>t</m> is a divisor of <m>p^{n-1}(p-1)</m>, then if <m>\alpha</m> ranges over the integers <m>\lt t</m> and prime to <m>t</m>, the <m>\phi(t)</m> integers belonging to the exponent <m>t</m> modulo <m>p^n</m> or <m>2p^n</m> are <m>g^e</m>, where <m>e=p^{n-1}(p-1)\alpha/t</m>. The numbers belonging to the exponent <m>2^{n-m}</m> modulo <m>2^n</m> are found more simply than by Gauss<xref ref="ch7-fn-7" text="custom"><m>{}^{7}</m></xref> and Jacobi<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref> (p. 37).
+</p>
+
+<p>
+P. L. Tchebychef<!-- Original: footnote 34 --><fn xml:id="ch7-fn-34"><pubtitle>Theory of Congruences</pubtitle> (in Russian), 1849. German translation by Schapira, Berlin, 1889, p. 192. Italian translation by Mlle. Massarini, Rome, 1895, with an extension of the tables of indices to 353.</fn> proved that if <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> are the distinct prime factors of <m>p-1</m>, where <m>p</m> is a prime, then <m>a</m> is a primitive root of <m>p</m> if and only if no one of the congruences <m>x^\alpha\equiv a</m>, <m>x^\beta\equiv a</m>, <m>\dots \pmod{p}</m> has an integral root. This furnishes a method (usually impracticable) of finding all primitive roots of <m>p</m>. A second method uses a number <m>a</m> belonging to the exponent <m>n</m>, and a number <m>b</m> not congruent to a power of <m>a</m>, and deduces a number belonging to an exponent <m>\gt n</m>. In the second supplement, he proved that 3 is a primitive root of any prime <m>2^{2n}+1</m><!-- As printed: the n of the exponent stands level with the 2 (at 800 dpi), not raised above it. -->; that <m>\pm 2</m> is a primitive root of any prime <m>2a+1</m> such that <m>a</m> is a prime <m>4k\pm 1</m>; 3 is a primitive root of <m>4N2^m+1</m> if <m>m\gt 0</m> and <m>N</m> is a prime <m>\gt 9^{2^m}/(4\cdot 2^m)</m>; 2 is a primitive root of any prime <m>4N+1</m> such that <m>N</m> is an odd prime. The last result was later proposed<!-- Original: footnote 35 --><fn xml:id="ch7-fn-35"><pubtitle>Nouv. Ann. Math.</pubtitle>, 15, 1856, 353. Solved by use of Euler's criterion by P. H. Rochette, <em>ibid.</em>, 16, 1857, 159. Also proved by Desmarest,<xref ref="ch7-fn-37" text="custom"><m>{}^{37}</m></xref> p. 278.</fn> as a question for solution (with reference to this text). There is given the table of primitive roots and indices for primes <m>\lt 200</m>, due to Ostrogradsky<xref ref="ch7-fn-22" text="custom"><m>{}^{22}</m></xref>. Schapira (p. 314) noted that in the list of errata in Jacobi's<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref> Canon (p. 222) there is omitted the error 8 for 6 in ind 14 for <m>p=25</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 36 --><fn xml:id="ch7-fn-36"><pubtitle>Nouv. Ann. Math.</pubtitle>, 8, 1849, 352; 11, 1852, 420.</fn> remarked that Cauchy's<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref> congruence <m>X\equiv 0</m> shows the existence of <m>\phi(n)</m> integers belonging to the exponent <m>n</m> modulo <m>p</m>, a prime.
+</p>
+
+<!-- page 189 (PDF 207) -->
+<p>
+E. Desmarest<!-- Original: footnote 37 --><fn xml:id="ch7-fn-37"><pubtitle>Théorie des nombres. Traité de l'analyse indéterminée du second degré à deux inconnues suivi de l'application de cette analyse à la recherche des racines primitives avec une table de ces racines pour tous les nombres premiers compris entre 1 et 10000</pubtitle>, Paris, 1852, 308 pp. For errata, see Cunningham, <pubtitle>Mess. Math.</pubtitle>, 33, 1903, 145.</fn> devoted the last 86 pages of his book to primitive roots; the 70 pages claimed to be new might well have been reduced to five by the omission of trivial matters and the use of standard notations. To find (pp. 267<ndash/>8) a primitive root of the prime <m>P=6q+1</m>, where <m>q</m> is an odd prime, seek an odd solution of <m>u^2+3\equiv 0 \pmod{P}</m> and set <m>u=2R-1</m>; then <m>R^3\equiv -1</m> and <m>R</m> belongs to the exponent 6; thus we know the solutions of <m>x^6\equiv 1</m>; let <m>a</m> be any integer prime to <m>P</m> and not such a solution; if <m>a^q\equiv\pm 1</m>, then <m>\pm a</m> belongs to the exponent <m>q</m>, and <m>\pm aR</m> is a primitive root of <m>P</m>; but, if <m>a^{2q}\not\equiv 1</m>, then <m>a^{3q}\equiv\mp 1 \pmod{P}</m>, and <m>\pm a</m> is a primitive root of <m>P</m>. If <m>P=8Q+1</m> and <m>Q</m> are primes, then <m>P\equiv 5 \pmod{12}</m> and 3 is a quadratic non-residue and hence a primitive root of <m>P</m>.
+</p>
+
+<p>
+Let <m>P</m> be a prime of the form <m>5q\pm 2</m>. Then <m>u^2\equiv 5 \pmod{P}</m> is not solvable. Thus, if <m>a</m> is a primitive root of <m>P</m>, <m>5\equiv a^e</m>, where <m>e</m> is odd. Thus if <m>e</m> is prime to <m>P-1</m>, 5 is a primitive root of <m>P</m>. It is recommended that 5 be the first number used in seeking by trial a primitive root. And yet he announced the theorem (p. 283) that 5 is in general a primitive root. If <m>P</m> is a prime <m>5q\pm 2</m> also of the form <m>2^nQ+1</m>, where <m>Q</m> is an odd prime including 1, then (pp. 284<ndash/>6) 5 is a primitive root of <m>P</m> provided <m>P</m> is not a factor of <m>5^{2^n}-1</m>. He gave the factors of the latter and of <m>10^{2^n}-1</m> for <m>n=1, \dots, 5</m>.
+</p>
+
+<p>
+Results, corresponding to those just quoted for 5, are stated for <m>\rho=7, -7, 10, 17</m>. What is really given is a list of the linear forms of the primes <m>P</m> for which <m>\rho</m> is a quadratic non-residue. If, in addition, <m>P=2^nQ+1</m>, where <m>Q</m> is an odd prime, then <m>\rho</m> is a primitive root, provided <m>\rho^{2^n}\not\equiv 1 \pmod{P}</m><!-- A speck over the o of "mod" on the page. -->. The last condition is ignored in his statement of his results and again in his collection (pp. 297<ndash/>8) of <q>principles which give primitive roots</q> entered in his table (pp. 298<ndash/>300) giving a primitive root of each prime <m>\lt 10000</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 38 --><fn xml:id="ch7-fn-38"><pubtitle>Nouv. Ann. Math.</pubtitle>, 11, 1852, 422<ndash/>4.</fn> proved that, if <m>a</m> and <m>p=2^ia+1</m> are primes, any quadratic non-residue <m>x</m> of <m>p</m> is a primitive root of <m>p</m> if
+<md>
+<mrow>x^{2^{i-1}}+1\not\equiv 0 \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+J. P. Kulik<!-- Original: footnote 39 --><fn xml:id="ch7-fn-39"><pubtitle>Jour. für Math.</pubtitle>, 45, 1853, 55<ndash/>81.</fn> gave for each prime <m>p</m> between 103 and 353 the indices and all the primitive roots of <m>p</m>. His manuscript extended to 1000. There is an initial table giving the least primitive root of the primes from 103 to 1009.
+</p>
+
+<p>
+G. Oltramare<!-- Original: footnote 40 --><fn xml:id="ch7-fn-40"><em>Ibid.</em>, 303<ndash/>9.</fn> called <m>x</m> a root of order or index <m>m</m> of a prime <m>p</m> if <m>x</m> belongs to the exponent <m>(p-1)/m</m> modulo <m>p</m>. Let <m>X_m(x)\equiv 0 \pmod{p}</m> be the congruence whose roots are exclusively the roots of order <m>m</m> of <m>p</m>. By changing <m>x</m> to <m>x^{1/n}</m>, we obtain <m>X_{mn}=\phi(x)\equiv 0</m>. If <m>n_1, n_2, \dots, n</m> are the divisors <m>\gt 1</m> of <m>n</m>,
+<md>
+<mrow>X_m=\frac{\phi(x^n)}{X_{mn_1}\dots X_{mn}}.</mrow>
+</md>
+</p>
+
+<!-- page 190 (PDF 208) -->
+<p>
+V. A. Lebesgue<!-- Original: footnote 41 --><fn xml:id="ch7-fn-41"><pubtitle>Comptes Rendus Paris</pubtitle>, 39, 1854, 1069<ndash/>71; same in <pubtitle>Jour. de Math.</pubtitle>, 19, 1854, 334<ndash/>6.</fn> noted that, given a primitive root <m>g</m> <m>(g\lt p)</m> of the prime <m>p</m>, we can find at once the primitive roots of <m>p^n</m>. Let <m>g'</m> be the positive residue <m>\lt p^2</m> when <m>g^p</m> is divided by <m>p^2</m> and set <m>h=(g'-g)/p</m>. Then
+<md>
+<mrow>g+px+p^2y \quad (y=0, \dots, p^{n-2}-1;\ x=0, \dots, p-1;\ x\neq h)</mrow>
+</md>
+give <m>p^{n-2}(p-1)</m> primitive roots. Replacing <m>g</m> by <m>g^i</m>, where <m>i</m> is less than and prime to <m>p-1</m>, we obtain <m>\phi\{\phi(p^n)\}</m> primitive roots of <m>p^n</m>. In particular, a primitive root of <m>p^2</m> is a primitive root of <m>p^n</m> (Jacobi<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref>). But, if <m>h=0</m>, <m>g</m> is not a primitive root of <m>p^2</m>. Since
+<md>
+<mrow>g^{\operatorname{ind} a+e}\equiv p-a \pmod{p^n}, \qquad e=\tfrac{1}{2}p^{n-1}(p-1),</mrow>
+</md>
+we can reduce by half the size of Jacobi's Canon.
+</p>
+
+<p>
+D. A. da Silva<!-- Original: footnote 42 --><fn xml:id="ch7-fn-42"><pubtitle>Proprietades geraes et resoluçao directa das Congruencias binomias</pubtitle>, Lisbon, 1854. Report by C. Alasia, <pubtitle>Rivista di Fisica, Mat. e Sc. Nat.</pubtitle>, Pavia, 4, 1903, 25, 27<ndash/>28; and <pubtitle>Annaes Scientificos Acad. Polyt. do Porto</pubtitle>, Coimbra, 4, 1909, 166<ndash/>192.</fn> gave two proofs that <m>x^d\equiv 1 \pmod{p}</m> has <m>\phi(d)</m> primitive roots, if <m>d</m> divides <m>p-1</m>, and perfected the method of Poinsot<xref ref="ch7-fn-9" text="custom"><m>{}^{9}</m></xref><m>{}^{,}</m><xref ref="ch7-fn-30" text="custom"><m>{}^{30}</m></xref> for finding the primitive roots of a prime.
+</p>
+
+<p>
+F. Landry<!-- Original: footnote 42a --><fn xml:id="ch7-fn-42a"><pubtitle>Troisième mémoire sur la théorie des nombres</pubtitle>, Paris, 1854, 24 pp.</fn> was led to the same conclusion as Ivory.<xref ref="ch7-fn-12" text="custom"><m>{}^{12}</m></xref> In particular, if <m>p=2^k+1</m>, or if <m>p=2n+1</m> (<m>n</m> an odd prime) and <m>a\neq p-1</m>, any quadratic non-residue <m>a</m> of <m>p</m> is a primitive root. For each prime <m>p\lt 10000</m>, at least one prime <m>\leqq 19</m> is a quadratic non-residue of <m>p</m>. Cauchy's<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref> congruence for the primitive roots is derived and proved.
+</p>
+
+<p>
+G. Oltramare<!-- Original: footnote 43 --><fn xml:id="ch7-fn-43"><pubtitle>Jour. für Math.</pubtitle>, 49, 1855, 161<ndash/>86.</fn> proved that <m>-3^\alpha 2^{2\beta}</m> is a primitive root of the prime <m>p=2\alpha\beta+1</m>, if <m>\alpha\neq 3</m>, <m>\beta\neq 3</m>, <m>3^{2\alpha}\not\equiv 1</m>, <m>2^{2\beta}\not\equiv 1 \pmod{p}</m>; that, if
+<md>
+<mrow>p=3\cdot 2^m+1=q^2+3r^2, \qquad qx+ry=1,</mrow>
+</md>
+<m>(-1+qy-3rx)5^3/2</m> is a primitive root of <m>p</m>; and analogous theorems. If <m>\alpha</m> and <m>2\alpha+1</m> are primes, 2 or <m>\alpha</m> is a primitive root of <m>2\alpha+1</m>, according as <m>\alpha</m> is of the form <m>4n+1</m> or <m>4n+3</m>. If <m>\alpha</m> is a prime <m>\neq 3</m> and if <m>p=2\alpha+1</m> is a prime and <m>m\gt 1</m>, then 3 is a primitive root of <m>p</m> unless <m>3^{2m-1}+1\equiv 0 \pmod{p}</m>. [Cf. Smith.<xref ref="ch7-fn-47" text="custom"><m>{}^{47}</m></xref>]
+</p>
+
+<p>
+P. Buttel<!-- Original: footnote 44 --><fn xml:id="ch7-fn-44"><pubtitle>Archiv Math. Phys.</pubtitle>, 26, 1856, 247.</fn> attributed to Scheffler (<pubtitle>Die unbestimmte Analytik</pubtitle>, 1854, §142) the method of Crelle<xref ref="ch7-fn-18" text="custom"><m>{}^{18}</m></xref> for finding the residues of powers.
+</p>
+
+<p>
+C. G. Reuschle's<!-- Original: footnote 45 --><fn xml:id="ch7-fn-45"><pubtitle>Math. Abhandlung</pubtitle><ellipsis/><pubtitle>Tabellen</pubtitle>, Prog. Stuttgart, 1856; full title in the chapter on perfect numbers.<xref ref="ch1-fn-108" text="custom"><m>{}^{108}</m></xref></fn> table C gives the Haupt-exponent (<em>i. e.</em>, exponent to which the number belongs) (<em>a</em>) of 10, 2, 3, 5, 6, 7 with respect to all primes <m>p\lt 1000</m>, and the least primitive root of <m>p</m>; (<em>b</em>) of 10 and 2 for <m>1000\lt p\lt 5000</m> and a convenient primitive root; (<em>c</em>) of 10 for <m>5000\lt p\lt 15000</m> (no primitive root given). Numerous errata have been listed by Cunningham.<xref ref="ch7-fn-110" text="custom"><m>{}^{110}</m></xref>
+</p>
+
+<p>
+Allegret<!-- Original: footnote 46 --><fn xml:id="ch7-fn-46"><pubtitle>Nouv. Ann. Math.</pubtitle>, 16, 1857, 309<ndash/>310.</fn> stated that if <m>n</m> is odd, <m>n</m> is not a primitive root of a prime <m>2^{2^\lambda}n+1</m>, <m>\lambda\gt 0</m>; proof can be made as in Lebesgue.<xref ref="ch7-fn-38" text="custom"><m>{}^{38}</m></xref>
+</p>
+
+<!-- page 191 (PDF 209) -->
+<p>
+H. J. S. Smith<!-- Original: footnote 47 --><fn xml:id="ch7-fn-47"><pubtitle>British Assoc. Report</pubtitle>, 1859, 228; 1860, 120, §73; <pubtitle>Coll. Math. Papers</pubtitle>, 1, 50, 158 (Report on theory of numbers).</fn> stated that some of Oltramare's<xref ref="ch7-fn-43" text="custom"><m>{}^{43}</m></xref> general results are erroneous at least in expression, and gave a simple proof that <m>x^d\equiv 1 \pmod{p^n}</m> has exactly <m>d</m> roots if <m>d</m> divides <m>\phi(p^n)</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 48 --><fn xml:id="ch7-fn-48"><pubtitle>Introd. théorie des nombres</pubtitle>, 1862, 94<ndash/>96.</fn> proved that, if <m>p</m> is an odd prime and <m>a</m>, <m>b</m> belong to exponents <m>\alpha</m>, <m>\beta</m>, there exist numbers belonging to the l. c. m. <m>m</m> of <m>\alpha</m>, <m>\beta</m>, as exponent. Hence if neither <m>\alpha</m> nor <m>\beta</m> is a multiple of the other, <m>m</m> exceeds <m>\alpha</m> and <m>\beta</m>. If <m>d\lt p-1</m> is the greatest of the exponents to which <m>1, \dots, p-1</m> belong, the latter do not all belong to exponents dividing <m>d</m>, since otherwise they would give more than <m>d</m> roots of <m>x^d\equiv 1 \pmod{p}</m>. Hence there exist primitive roots of <m>p</m>. If <m>a</m> is odd, <m>\pm 1+2^\alpha a</m> belongs to the exponent <m>2^{m-\alpha}</m> modulo <m>2^m</m> (p. 87). If <m>h</m> belongs to the exponent <m>k</m> modulo <m>p</m>, a prime, then <m>h+Pz</m> belongs modulo <m>p^n</m> to an exponent which divides <m>kp^{n-1}</m> (p. 101). If <m>f</m> is a primitive root of <m>p</m>, and <m>f^{p-1}-1=pz</m>, then <m>f</m> is a primitive root of <m>p^n</m> if and only if <m>z</m> is not divisible by <m>p</m> (p. 102).
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 49 --><fn xml:id="ch7-fn-49"><pubtitle>Zahlentheorie</pubtitle>, §§128<ndash/>131, 1863; ed. 2, 1871; ed. 3, 1879; ed. 4, 1894.</fn> proved the last theorem and explained his<xref ref="ch7-fn-21" text="custom"><m>{}^{21}</m></xref> system of indices for a composite modulus.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 50 --><fn xml:id="ch7-fn-50"><pubtitle>Mém. soc. sc. phys. et nat. de Bordeaux</pubtitle>, 3, cah. 2, 1864<ndash/>5, 231<ndash/>274.</fn> published tables, constructed by J. Hoüel,<!-- Original: footnote 51 --><fn xml:id="ch7-fn-51"><pubtitle>Formules et tables numér.</pubtitle>, Paris, 1866. For moduli <m>\leqq 347</m>.</fn> of indices and corresponding numbers for each prime and power of prime modulus <m>\lt 200</m>, which differ from Jacobi's<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref> only in the choice of the least primitive root. There is an auxiliary table of the indices of <m>x!</m> for prime moduli <m>\lt 200</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 52 --><fn xml:id="ch7-fn-52"><pubtitle>Comptes Rendus Paris</pubtitle>, 64, 1867, 1268<ndash/>9.</fn> stated that, if <m>g\lt p</m> is a primitive root of the prime <m>p</m> and if <m>g'\equiv g^{p-2} \pmod{p}</m>, then <m>g'</m> is a primitive root of <m>p</m>; at least one of <m>g</m> and <m>g'</m> is a primitive root of <m>p^n</m> for <m>n</m> arbitrary.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 53 --><fn xml:id="ch7-fn-53"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 11, 1867, 97<ndash/>123.</fn> proved in a new way the theorems of Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref> that 2 is a primitive root of <m>p=8n+3</m> if <m>p</m> and <m>4n+1</m> are primes, and of <m>p=4n+1</m> if <m>p</m> and <m>n</m> are primes. He gave a method to find the exponent to which 2 or 10 belongs modulo <m>p</m>.
+</p>
+
+<p>
+A. Cayley<!-- Original: footnote 54 --><fn xml:id="ch7-fn-54"><pubtitle>Quart. Jour. Math.</pubtitle>, 9, 1868, 95<ndash/>96.</fn> gave a specimen table showing the indices <m>\alpha</m>, <m>\beta</m>, <m>\dots</m> for every number <m>M\equiv a^\alpha b^\beta\dots \pmod{N}</m>, where <m>M\lt N</m> and prime to <m>N</m>, for <m>N=1, \dots, 50</m>. There is no apparent way of forming another single table for all <m>N</m>'s analogous to Jacobi's tables (one for each <m>N</m>) of numbers corresponding to given indices.
+</p>
+
+<p>
+F. W. A. Heime<!-- Original: footnote 55 --><fn xml:id="ch7-fn-55"><pubtitle>Untersuchungen, besonders in Bezug auf relative Primzahlen, primitive u. secundäre Wurzeln, quadratische Reste u. Nichtreste; nebst Berechnung der kleinsten primitiven Wurzeln von allen Primzahlen zwischen 1 und 1000</pubtitle>. Berlin, 1868; ed. 2, 1869.</fn> gave the least primitive root of each prime <m>\lt 1000</m>. His other results are not new. A secondary root of a prime <m>p</m> is one belonging to an exponent <m>\lt p-1</m> modulo <m>p</m>.
+</p>
+
+<!-- page 192 (PDF 210) -->
+<p>
+C. J. D. Hill<!-- Original: footnote 56 --><fn xml:id="ch7-fn-56"><pubtitle>Jour. für Math.</pubtitle>, 70, 1869, 282<ndash/>8; <pubtitle>Acta Univ. Lundensis</pubtitle>, Lund, 1, 1864 (Math.), No. 6, 18 pp.</fn> noted that his tables of indices for the moduli <m>2^n</m> and <m>5^n</m> <m>(n\leqq 5)</m> give the residues of numbers modulo <m>10^n</m>, i. e., the last <m>n</m> digits. Using also tables for the moduli 9091 and 9901, as well as a table of logarithms, we are able to determine the last 22 digits.
+</p>
+
+<p>
+B. M. Goldberg<!-- Original: footnote 57 --><fn xml:id="ch7-fn-57"><pubtitle>Rest- und Quotient-Rechnung</pubtitle>, Hamburg, 1869, 97<ndash/>138.</fn> gave the least primitive root of each prime <m>\lt 10160</m>.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 58 --><fn xml:id="ch7-fn-58"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 14, 1869, 375<ndash/>81.</fn> proved that 3 is a primitive root of <m>p</m> if <m>p=24n+5</m> and <m>(p-1)/4</m> are primes; <m>-3</m> is a primitive root of <m>p</m> if <m>p=12n+11</m> and <m>(p-1)/2</m> are primes; if <m>\rho</m> is a primitive root of the prime <m>p=4n+1</m>, one (or both) of <m>\rho</m>, <m>p-\rho</m> is a primitive root of <m>p^m</m> and of <m>2p^m</m>; 5 is a primitive root of <m>p=20n+3</m> or <m>20n+7</m> if <m>p</m> and <m>(p-1)/2</m> are primes, and of <m>p=40n+13</m> or <m>40n+37</m> if <m>p</m> and <m>(p-1)/4</m> are primes; 6 is a primitive root of a prime <m>24n+11</m> and <m>-6</m> of <m>24n+23</m> if <m>(p-1)/2</m> is a prime; 10 is a primitive root of <m>p=40n+7</m>, 19, 23, and <m>-10</m> of <m>p=40n+3</m>, 27, 39, if <m>(p-1)/2</m> is a prime; 10 is a primitive root of a prime <m>80n+73</m>, <m>n\gt 0</m>, or <m>80n+57</m>, <m>n\gt 1</m>, if <m>(p-1)/8</m> is a prime. If <m>p=8an+2a-1</m> or <m>8an+a-2</m> and <m>(p-1)/4</m> are primes, and if <m>a^2+1</m> is not divisible by <m>p</m>, <m>a</m> is a primitive root of <m>p</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 59 --><fn xml:id="ch7-fn-59"><pubtitle>Comptes Rendus Paris</pubtitle>, 70, 1870, 1243<ndash/>1251.</fn> proved certain theorems due to Jacobi<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref> and the following theorem which gives a method different from Jacobi's for forming a table of indices for a prime modulus <m>p</m>: If <m>a</m> belongs to the exponent <m>n</m>, and if <m>b</m> is not in the period of <m>a</m>, and if <m>f</m> is the least positive exponent for which <m>b^f\equiv a^i</m>, then <m>x^f\equiv a</m> has the root <m>a^tb^u</m>, where <m>ft+iu-1=nv</m>; the root belongs to the exponent <m>nf</m> if and only if <m>u</m> is prime to <m>f</m>.
+</p>
+
+<p>
+Consider the congruence <m>x^m\equiv a \pmod{p}</m>, where <m>a</m> belongs to the exponent <m>n=(p-1)/n'</m>, and <m>m</m> is a divisor of <m>n'</m>. Every root <m>r</m> has a period of <m>mn</m> terms if no one of the residues of <m>r, r^2, \dots, r^{m-1}</m> is in the period of <m>a</m>. If all the prime divisors of <m>m</m> divide <m>n</m>, the <m>m</m> roots have a period of <m>mn</m> terms; but if <m>m</m> has prime divisors <m>q</m>, <m>r</m>, <m>\dots</m>, not dividing <m>n</m>, there are only
+<md>
+<mrow>m\left(\frac{q-1}{q}\right)\left(\frac{r-1}{r}\right)\dots</mrow>
+</md>
+roots having a period of <m>mn</m> terms. The existence of primitive roots follows; this is already the case if <m>m=n'</m>.
+</p>
+
+<p>
+Mention is made of companion tables in manuscript giving indices of numbers, and numbers corresponding to indices, constructed by J. Ch. Dupain in full for <m>p\lt 200</m>, but from 200 to 1500 with reduction to one-half in view of <m>\operatorname{ind} p-a\equiv\operatorname{ind} a\pm(p-1)/2</m> modulo <m>p-1</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 60 --><fn xml:id="ch7-fn-60"><pubtitle>Monatsber. Ak. Berlin</pubtitle>, 1870, 881. Cf. Traub, <pubtitle>Archiv Math. Phys.</pubtitle>, 37, 1861, 278<ndash/>94.</fn> proved the existence of two series of positive integers <m>g_j</m>, <m>m_j</m> <m>(j=1, \dots, \rho)</m> such that the least positive residues modulo <m>k\gt 2</m> of <m>g_1{}^{i_1}g_2{}^{i_2}\dots g_\rho{}^{i_\rho}</m> give all the <m>\phi(k)</m> positive integers <m>\lt k</m> and prime to <m>k</m>, if <m>i_1=0, 1, \dots, m_1-1</m>; <m>i_2=0, 1, \dots, m_2-1</m>; etc. [cf. Mertens<xref ref="ch7-fn-92" text="custom"><m>{}^{92}</m></xref>].
+</p>
+
+<p>
+G. Barillari<!-- Original: footnote 60a --><fn xml:id="ch7-fn-60a"><pubtitle>Giornale di Mat.</pubtitle>, 9, 1871, 125<ndash/>135.</fn> proved that, if <m>a</m> is prime to <m>b</m> and belongs to the exponent
+<!-- page 193 (PDF 211) -->
+<m>m</m> modulo <m>b</m>, and if <m>b^h</m> is the highest power of <m>b</m> which divides <m>a^m-1</m>, and if <m>n\geqq h</m>, then <m>b^n</m> divides <m>a^e-1</m> where <m>e=mb^{n-h}</m>. Further, if <m>b</m> is a prime, <m>a</m> belongs to the exponent <m>e</m> modulo <m>b^n</m>. For a new prime <m>b'</m>, let <m>m'</m>, <m>n'</m>, <m>h'</m> have the corresponding properties. Then the exponent to which <m>a</m> belongs modulo <m>B=b^nb'^{n'}\dots</m> is the l. c. m. <m>L</m> of <m>mb^{n-h}</m>, <m>m'b'^{n'-h'}</m>, <m>\dots</m>. For <m>a=10</m>, we see that <m>L</m> is the length of the period for the irreducible fraction <m>N/B</m>.
+</p>
+
+<p>
+L. Sancery<!-- Original: footnote 61 --><fn xml:id="ch7-fn-61"><pubtitle>Bull. Soc. Math. de France</pubtitle>, 4, 1875<ndash/>6, 23<ndash/>29.</fn> proved that if <m>p</m> is a prime and <m>a\lt p</m> belongs to the exponent <m>\theta</m> modulo <m>p</m>, there exists an infinitude of numbers <m>a+px=A</m> such that <m>A^\theta-1</m> is divisible by <m>p^k</m>, but not by <m>p^{k+1}</m>, where <m>k</m> is any assigned positive integer. If <m>A</m> belongs to the exponent <m>\theta</m> modulo <m>p\gt 2</m>, <m>A</m> will belong to the exponent <m>\theta</m> modulo <m>p^\nu</m> if the highest power of <m>p</m> which divides <m>A^\theta-1</m> is <m>\geqq p^\nu</m>; but if it be <m>p^{\nu-\delta}</m>, <m>A</m> belongs to the exponent <m>\theta p^\delta</m> modulo <m>p^\nu</m> [Barillari<xref ref="ch7-fn-60a" text="custom"><m>{}^{60a}</m></xref>]. Hence <m>A</m> is a primitive root of <m>p^\nu</m> if a primitive root of <m>p</m> and if <m>A^{p-1}-1</m> is not divisible by <m>p^2</m>, and there are <m>\phi\{\phi(p^\nu)\}</m> primitive roots of <m>p^\nu</m> or <m>2p^\nu</m>. [Generalization of Arndt.<xref ref="ch7-fn-33" text="custom"><m>{}^{33}</m></xref>]
+</p>
+
+<p>
+C. A. Laisant<!-- Original: footnote 62 --><fn xml:id="ch7-fn-62"><pubtitle>Mém. Soc. Sc. Phys. et Nat. de Bordeaux</pubtitle>, (2), 1, 1876, 400<ndash/>2.</fn> noted that if <m>a</m> belongs to the exponent 3 modulo <m>p</m>, a prime, then <m>a+1</m> belongs to the exponent 6, and conversely. If <m>a</m> belongs to the exponent 6, <m>a+1</m> will not belong to the exponent 3 unless <m>p=7</m>, <m>a=3</m>. Hence if <m>p</m> is a prime <m>6m+1</m>, there are two numbers <m>a</m>, <m>b</m> belonging to the exponent 3, and two numbers <m>a+1</m>, <m>b+1</m> belonging to the exponent 6; also, <m>a+b=p-1</m>. If (p. 399) <m>p+q</m> is an odd prime and <m>p</m> is even, then <m>p^pq^q\equiv q</m>, <m>p^qq^p\equiv p \pmod{p+q}</m>.
+</p>
+
+<p>
+G. Bellavitis<!-- Original: footnote 62a --><fn xml:id="ch7-fn-62a"><pubtitle>Atti Accad. Lincei, Mem. Sc. Fis. Mat.</pubtitle>, (3), 1, 1876<ndash/>7, 778<ndash/>800.</fn> gave, for each power <m>p^i\leqq 383</m> of a prime <m>p</m>, the periodic fraction for <m>1/p^i</m> to the base 2 and showed how to deduce the indices of numbers for the modulus <m>p^i</m>. Let <m>q=p^{i-1}(p-1)</m> and let 2 belong to the exponent <m>q/r</m> modulo <m>p^i</m>. A root <m>b</m> of <m>b^r\equiv 2 \pmod{p^i}</m> is the base of the system of indices.
+</p>
+
+<p>
+G. Frattini<!-- Original: footnote 63 --><fn xml:id="ch7-fn-63"><pubtitle>Giornale di Mat.</pubtitle>, 18, 1880, 369<ndash/>76.</fn> proved by the theory of roots of unity that, if <m>p</m> is a prime, the number of interchanges necessary to pass from <m>1, 2, \dots, p-2</m> to <m>\operatorname{ind} 2, \operatorname{ind} 3, \dots, \operatorname{ind} (p-1)</m> and to
+<md>
+<mrow>\operatorname{ind} 1-\operatorname{ind} 2, \qquad \operatorname{ind} 2-\operatorname{ind} 3, \dots, \qquad \operatorname{ind} (p-2)-\operatorname{ind} (p-1)</mrow>
+</md>
+are both even or both odd.
+</p>
+
+<p>
+Fritz Hofmann<!-- Original: footnote 64 --><fn xml:id="ch7-fn-64"><pubtitle>Math. Annalen</pubtitle>, 20, 1882, 471<ndash/>86.</fn> used rotations of regular polygons to prove theorems on the sum of the primitive roots of a prime (Gauss<xref ref="ch7-fn-7" text="custom"><m>{}^{7}</m></xref>).
+</p>
+
+<p>
+A. R. Forsyth<!-- Original: footnote 65 --><fn xml:id="ch7-fn-65"><pubtitle>Messenger of Math.</pubtitle>, 13, 1883<ndash/>4, 180<ndash/>5.</fn> found the sum of the <m>c</m>th powers of the primitive roots of a prime <m>p</m>. The sum is divisible by <m>p</m> if <m>p-1</m> contains the square of a prime not dividing <m>c</m> or if it contains a prime dividing <m>c</m> but with an exponent exceeding by at least 2 its exponent in <m>c</m>. If neither of these conditions is satisfied, the result is not so simple.
+</p>
+
+<!-- page 194 (PDF 212) -->
+<p>
+J. Perott<!-- Original: footnote 66 --><fn xml:id="ch7-fn-66"><pubtitle>Bull. des Sc. Math.</pubtitle>, 9, I, 1885, 21<ndash/>24. For <m>k=n-1</m> the theorem is contained implicitly in a posthumous fragment by Gauss, <pubtitle>Werke</pubtitle>, 2, 266.</fn> gave a simple proof that <m>x^{p^k}\equiv 1 \pmod{p^n}</m> has <m>p^k</m> roots. Thus there exists an integer <m>b</m> belonging to the exponent <m>p^{n-1}</m> modulo <m>p^n</m>. Assuming the existence of a primitive root of <m>p</m>, we employ a power of it and obtain a number <m>a</m> belonging to the exponent <m>p-1</m> modulo <m>p^n</m>. Hence <m>ab</m> is a primitive root of <m>p^n</m>.
+</p>
+
+<p>
+Schwartz<!-- Original: footnote 67 --><fn xml:id="ch7-fn-67"><pubtitle>Mathesis</pubtitle>, 6, 1886, 280; 7, 1887, 124<ndash/>5.</fn> stated, and Hacken proved, the final theorem of Cauchy.<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref>
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 68 --><fn xml:id="ch7-fn-68"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 95, II, 1887, 843<ndash/>5.</fn> stated 19 theorems of which a specimen is the following: If <m>p=8\alpha(8\beta+1)+24\beta+5</m> and <m>(p-1)/4</m> are primes and if <m>64\alpha^2+48\alpha+10</m> is relatively prime to <m>p</m>, then <m>8\alpha+3</m> is a primitive root of <m>p</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 69 --><fn xml:id="ch7-fn-69"><pubtitle>Elemente der Zahlentheorie</pubtitle>, 1887, 116, 375<ndash/>381.</fn> gave the least primitive root of each prime <m>\lt 1000</m> and companion tables of indices and numbers for primes <m>\lt 100</m>. He reproduced (pp. 125<ndash/>130) arts. 80<ndash/>81 of Gauss<xref ref="ch7-fn-7" text="custom"><m>{}^{7}</m></xref> and stated the generalization by Stern.<xref ref="ch7-fn-15" text="custom"><m>{}^{15}</m></xref>
+</p>
+
+<p>
+H. Keferstein<!-- Original: footnote 70 --><fn xml:id="ch7-fn-70"><pubtitle>Mitt. Math. Gesell. Hamburg</pubtitle>, 1, 1889, 256.</fn> would obtain all primitive roots of a prime <m>p</m> by excluding all residues of powers with exponents dividing <m>p-1</m> [Poinsot<xref ref="ch7-fn-9" text="custom"><m>{}^{9}</m></xref>].
+</p>
+
+<p>
+M. F. Daniëls<!-- Original: footnote 71 --><fn xml:id="ch7-fn-71"><pubtitle>Lineaire Congruenties</pubtitle>, Diss., Amsterdam, 1890, 92<ndash/>99.</fn> gave a proof like Legendre's<xref ref="ch7-fn-6" text="custom"><m>{}^{6}</m></xref> that there are <m>\phi(n)</m> numbers belonging to the exponent <m>n</m> modulo <m>p</m>, a prime, if <m>n</m> divides <m>p-1</m>.
+</p>
+
+<p>
+*K. Szily<!-- Original: footnote 72 --><fn xml:id="ch7-fn-72"><pubtitle>Math. és termes értesitö</pubtitle> (Memoirs Hungarian Ac. Sc.), 9, 1891, 264; 10, 1892, 19. <pubtitle>Magyar Tudom. Ak. Ertesitoje</pubtitle> (Report of Hungarian Ac. Sc.), 2, 1891, 478.</fn> discussed the <q>comparative number</q> of primitive roots.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 73 --><fn xml:id="ch7-fn-73"><pubtitle>Théorie des nombres</pubtitle>, 1891, 429.</fn> gave the name reduced indicator of <m>n</m> to Cauchy's<xref ref="ch7-fn-26" text="custom"><m>{}^{26}</m></xref> maximum indicator of <m>n</m>, and noted that it is a divisor <m>\lt\phi(n)</m> of <m>\phi(n)</m> except when <m>n=2</m>, 4, <m>p^k</m> or <m>2p^k</m>, where <m>p</m> is an odd prime, and then equals <m>\phi(n)</m>. The exponent to which <m>a</m> belongs modulo <m>m</m> is called the <q>gaussien</q> of <m>a</m> modulo <m>m</m> (preface, xv, and p. 440).
+</p>
+
+<p>
+H. Scheffler<!-- Original: footnote 74 --><fn xml:id="ch7-fn-74"><pubtitle>Beiträge zur Zahlentheorie</pubtitle>, 1891, 135<ndash/>143.</fn> gave, without reference, the theorem due to Richelot<xref ref="ch7-fn-17" text="custom"><m>{}^{17}</m></xref> and the final one by Prouhet.<xref ref="ch7-fn-32" text="custom"><m>{}^{32}</m></xref> To test if a proposed number <m>a</m> is a primitive root of a prime <m>p</m>, note whether <m>p</m> is of one of the linear forms of primes for which <m>a</m> is a quadratic non-residue, and, if so, raise <m>a</m> to the powers whose exponents divide <m>(p-1)/2</m>.
+</p>
+
+<p>
+L. Contejean<!-- Original: footnote 75 --><fn xml:id="ch7-fn-75"><pubtitle>Bull. Soc. Philomathique de Paris</pubtitle>, (8), 4, 1891<ndash/>2, 66<ndash/>70.</fn> noted that the argument in Serret's <pubtitle>Algèbre</pubtitle>, 2, No. 318, leads to the following result [for the case <m>a=10</m>]: If <m>p</m> is an odd prime and <m>a</m> belongs to the exponent <m>e=(p-1)/q</m> modulo <m>p</m>, it belongs to the exponent <m>p^{\nu-1}e</m> modulo <m>p^\nu</m> when <m>(a^e-1)/p</m> is not divisible by <m>p</m>, but to a smaller exponent if it is divisible by <m>p</m> [Sancery<xref ref="ch7-fn-61" text="custom"><m>{}^{61}</m></xref>].
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 76 --><fn xml:id="ch7-fn-76"><pubtitle>Die Elemente der Zahlentheorie</pubtitle>, 1892, 89.</fn> proved the existence of a primitive root of a prime <m>p</m> by use of the group of the residues <m>1, \dots, p-1</m> under multiplication.
+</p>
+
+<!-- page 195 (PDF 213) -->
+<p>
+G. B. Mathews<!-- Original: footnote 77 --><fn xml:id="ch7-fn-77"><pubtitle>Theory of Numbers</pubtitle>, 1892, 23<ndash/>25.</fn> reproduced art. 81 of Gauss<xref ref="ch7-fn-7" text="custom"><m>{}^{7}</m></xref> and gave a second proof by use of Cauchy's<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref> congruence <m>X\equiv 0</m> for <m>n=p-1</m>.
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 78 --><fn xml:id="ch7-fn-78"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 3, 1892, 265<ndash/>284.</fn> treated the problem to find all integers <m>K</m>, relatively prime to given integers <m>a</m> and <m>b</m>, such that <m>a^\sigma\equiv b^\sigma \pmod{K}</m> holds for the given integral value <m>\sigma=\gamma</m>, but for no smaller value. For <m>b=1</m>, it is a question of the moduli <m>K</m> with respect to which <m>a</m> belongs to the exponent <m>\gamma</m>. Set <m>\gamma=\Pi q_i^{\kappa_i}</m>, where the <m>q</m>'s are distinct primes and <m>q_1</m> the greatest. Then all the primes <m>K</m> for which <m>a^\sigma\equiv b^\sigma \pmod{K}</m> holds for <m>\sigma=\gamma</m>, but for no smaller <m>\sigma</m>, coincide with the prime factors of
+<md>
+<mrow>\Delta=\frac{(a^\gamma-b^\gamma)\Pi(a^{\frac{\gamma}{qq'}}-b^{\frac{\gamma}{qq'}})\dots}{\Pi(a^{\gamma/q}-b^{\gamma/q})\dots},</mrow>
+</md>
+in which the products extend over the combinations of <m>q_1, q_2, \dots</m> one, two, <m>\dots</m> at a time, provided that, if <m>a^\sigma\equiv b^\sigma \pmod{q_1}</m> for <m>\sigma=\gamma/q_1{}^{\kappa_1}</m>, but for no smaller <m>\sigma</m>, we do not include among the <m>K</m>'s the prime <m>q_1</m>, which then occurs in <m>\Delta</m> to the first power only. If the prime <m>p</m> is a <m>K</m> and if <m>p^e</m> is the highest power of <m>p</m> dividing <m>\Delta</m>, then <m>p^e</m> is the highest power of <m>p</m> giving a <m>K</m>. The composite <m>K</m>'s are now easily found. If <m>a</m> and <m>b</m> are not both numerically equal to unity, it is shown that there is at least one prime <m>K</m> except in the following cases: <m>\gamma=1</m>, <m>a-b=1</m>; <m>\gamma=2</m>, <m>a+b=\pm 2^\mu</m> <m>(\mu\geqq 1)</m>; <m>\gamma=3</m>, <m>a=\pm 2</m>, <m>b=\mp 1</m>; <m>\gamma=6</m>, <m>a=\pm 2</m>, <m>b=\pm 1</m>. The case <m>b=1</m> shows that, apart from the corresponding exceptions, there exists a prime with respect to which the given integer <m>a\neq\pm 1</m> belongs to the given exponent <m>\gamma</m>. As a corollary, every arithmetical progression of the type <m>\mu\gamma+1</m> <m>(\mu=1, 2, \dots)</m> contains an infinitude of primes.
+</p>
+
+<p>
+Zsigmondy<!-- Original: footnote 79 --><fn xml:id="ch7-fn-79"><em>Ibid.</em>, 4, 1893, 79<ndash/>80.</fn> considered the function <m>\Delta_\gamma(a)</m> obtained from the above <m>\Delta</m> by setting <m>b=1</m>. If <m>a</m> is a primitive root of the prime <m>p=1+\gamma</m>, the main theorem of the last paper shows that <m>p</m> divides <m>\Delta_\gamma(a)</m>. Conversely, <m>1+\gamma</m> is a prime if it divides <m>\Delta</m>. Thus, if all the primes of a set of integers possess the same primitive root <m>a</m>, any integer <m>p</m> of the set is a prime if and only if <m>\Delta_{p-1}(a)</m> is divisible by <m>p</m>. Hence theorems due to Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref> imply criteria for primes. For example, a prime <m>2^{2n}+1</m> has the primitive root 3 implies that <m>2^{2n}+1</m> is a prime if and only if it divides <m>3^k+1</m>, where <m>k=2^{2n}</m>.<!-- As printed: in each 2^{2n} on this page the n stands level with the 2 (at 800 dpi). --> Since <m>\pm 2</m> is a primitive root of any prime <m>2q+1</m> such that <m>q</m> is a prime <m>4k\pm 1</m>, we infer that, if <m>q</m> is a prime <m>4k\pm 1</m>, then <m>2q+1</m> is a prime if and only if it divides <m>(2^q\pm 1)/(2\pm 1)</m>. Since 2 is a primitive root of a prime <m>4N+1</m> such that <m>N</m> is an odd prime, we infer that, if <m>N</m> is an odd prime, <m>4N+1</m> is a prime if and only if it divides <m>(2^{2N}+1)/5</m>.
+</p>
+
+<p>
+G. F. Bennett<!-- Original: footnote 80 --><fn xml:id="ch7-fn-80"><pubtitle>Phil. Trans. R. Soc. London</pubtitle>, 184 A, 1893, 189<ndash/>245.</fn> proved (pp. 196<ndash/>7) the first theorem of Cauchy,<xref ref="ch7-fn-26" text="custom"><m>{}^{26}</m></xref> and (pp. 199<ndash/>201) the results of Sancery.<xref ref="ch7-fn-61" text="custom"><m>{}^{61}</m></xref> If <m>a</m> and <m>a'</m> belong to exponents <m>t</m> and <m>t'</m> which contain no prime factor raised to the same power in each, then the exponent to which <m>aa'</m> belongs is the l. c. m. of <m>t</m> and <m>t'</m> (p. 194).
+<!-- page 196 (PDF 214) -->
+If <m>2^{s+1}</m> is the highest power of 2 dividing <m>a^2-1</m>, where <m>a</m> is odd, the exponent to which <m>a</m> belongs modulo <m>2^\lambda</m> is <m>2^{\lambda-s}</m> if <m>\lambda\gt s</m>, but, if <m>\lambda\leqq s</m>, is 1 if <m>a\equiv 1</m>, 2 if <m>a^2\equiv 1</m>, <m>a\not\equiv 1 \pmod{2^\lambda}</m>; the result of Lebesgue<xref ref="ch7-fn-48" text="custom"><m>{}^{48}</m></xref> (p. 87) now follows (pp. 202<ndash/>6). In case <m>a</m> is not prime to the modulus, there is an evident theorem on the earliest power of <m>a</m> congruent to a higher power (p. 209). If <m>e</m> is a given divisor of <m>\phi(m)</m>, there is determined the number of integers belonging to exponent <m>e</m> modulo <m>m</m> [cf. Erlerus<xref ref="ch7-fn-25" text="custom"><m>{}^{25}</m></xref>]. If <m>a</m>, <m>a'</m>, <m>\dots</m> belong to the exponents <m>t</m>, <m>t'</m>, <m>\dots</m> and if no two of the <m>tt'\dots</m> numbers <m>a^ra'^{r'}\dots</m> <m>(0\leqq r\lt t, 0\leqq r'\lt t', \dots)</m> are congruent modulo <m>m</m>, then <m>a</m>, <m>a'</m>, <m>\dots</m> are called independent generators of the <m>\phi(m)</m> integers <m>\lt m</m> and prime to <m>m</m> (p. 195); a particular set of generators is given and the most general set is investigated (pp. 220<ndash/>241) [a special problem on abelian groups].
+</p>
+
+<p>
+J. Perott<!-- Original: footnote 81 --><fn xml:id="ch7-fn-81"><pubtitle>Bull. des Sc. Math.</pubtitle>, (2), 17, I, 1893, 66<ndash/>83.</fn> found a number belonging to an exponent which is the l. c. m. of the exponents to which given numbers belong. If, for a prime modulus <m>p</m>, <m>a</m> belongs to an exponent <m>t\gt 1</m>, and <m>b</m> to an exponent which divides <m>t</m>, then <m>b</m> is congruent to a power of <m>a</m> (proof by use of Newton's relations between the sums of like powers of <m>a, \dots, a^t</m> and their elementary symmetric functions). Hence there exists a primitive root of <m>p</m>.
+</p>
+
+<p>
+M. Frolov<!-- The final v of the name is broken on the page, leaving a faint mark. --><!-- Original: footnote 82 --><fn xml:id="ch7-fn-82"><pubtitle>Bull. Soc. Math. de France</pubtitle>, 21, 1893, 113<ndash/>128; 22, 1894, 241<ndash/>5.</fn> noted that all the quadratic non-residues of a prime modulus <m>m</m> are primitive roots of <m>m</m> if <m>m=2^{2^c}+1</m>, <m>m=2n+1</m> or <m>4n+1</m> with <m>n</m> an odd prime [Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref>]. To find primitive roots of <m>m</m> <q>without any trial,</q> separate the <m>m-1</m> integers <m>\lt m</m> into sets of fours <m>a</m>, <m>b</m>, <m>-a</m>, <m>-b</m>, where <m>ab\equiv 1 \pmod{m}</m>: Begin with one such set, say 1, 1, <m>-1</m>, <m>-1</m>. Either <m>a</m> or <m>m-a</m> is even; divide the even one by 2 and multiply the corresponding <m>\pm b</m> by 2; we get another set of four. Repeat the process. If the resulting series of sets contains all <m>m-1</m> integers <m>\lt m</m>, 2 and <m>-2</m> are primitive roots if <m>m=4h+1</m>, and one of them is a primitive root if <m>m=4h-1</m>. If the sets just obtained do not include all <m>m-1</m> integers <m>\lt m</m>, further theorems are proved.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 83 --><fn xml:id="ch7-fn-83"><pubtitle>Acta Mathematica</pubtitle>, 17, 1893, 315<ndash/>20; correction, 22, 1899, 200 (10 for <m>p=1021</m>).</fn> gave the least primitive root of each prime <m>p\lt 3000</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 83a --><fn xml:id="ch7-fn-83a"><pubtitle>Denkschr. Ak. Wiss. Wien</pubtitle> (Math.), 60, 1893, 48<ndash/>60.</fn> gave two expressions for the sum <m>s_k</m> of those terms of a complete set of residues modulo <m>p</m> which belong to the exponent <m>k</m>, and evaluated <m>\Sigma s_{k/t}f(t)</m> with <m>t</m> ranging over the divisors of <m>k</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 84 --><fn xml:id="ch7-fn-84"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 25, 1894, 81<ndash/>97.</fn> proved that any prime <m>2^{4n}+1</m> has the primitive root 7. If <m>p=2^nq+1</m> is a prime and <m>q</m> is a prime <m>\gt 2</m>, any quadratic non-residue <m>m</m> of <m>p</m> is a primitive root of <m>p</m> if <m>m^{2^n}-1</m> is not divisible by <m>p</m>. As corollaries, we get primes <m>q</m> of certain linear forms for which 2, 5, 7 are primitive roots of a prime <m>2q+1</m> or <m>4q+1</m>; also, 3 is a primitive root of all primes <m>8q+1</m> or <m>16q+1</m> except 41; and cases when 5 or 7 is a primitive root of primes <m>8q+1</m>, <m>16q+1</m>. There is given a table showing the least primitive root of each prime between 3000 and 3500.
+</p>
+
+<!-- page 197 (PDF 215) -->
+<p>
+J. Perott<!-- Original: footnote 85 --><fn xml:id="ch7-fn-85"><pubtitle>Bull. des Sc. Mathématiques</pubtitle>, 18, I, 1894, 64<ndash/>66.</fn> employed the sum <m>s_k</m> of the <m>k</m>th powers of <m>1, 2, \dots, p-1</m>, and gave a new proof that <m>s_1\equiv 0, \dots, s_{p-2}\equiv 0</m>, <m>s_{p-1}\equiv -1 \pmod{p}</m>. If <m>m</m> is the l. c. m. of the exponents to which <m>1, 2, \dots, p-1</m> belong, evidently <m>s_m\equiv p-1</m>, whence <m>m\gt p-2</m>. If <m>A</m> belongs to the exponent <m>m</m>, then <m>A, A^2, \dots, A^m</m> are incongruent, whence <m>m\leqq p-1</m>. Thus <m>A</m> is a primitive root.
+</p>
+
+<p>
+N. Amici<!-- Original: footnote 86 --><fn xml:id="ch7-fn-86"><pubtitle>Rendiconti Circolo Mat. di Palermo</pubtitle>, 8, 1894, 187<ndash/>201.</fn> proved that, if <m>\nu\gt 2</m>, a number belongs to the exponent <m>2^{\nu-2}</m> modulo <m>2^\nu</m> if and only if it is of the form <m>8h\pm 3</m>, and called such numbers quasi primitive roots of <m>2^\nu</m>. For a base <m>8h\pm 3</m>, numbers of the two forms <m>8k+1</m> or <m>8k\pm 3</m>, and no others, have indices. The product of two numbers having indices has an index which is congruent modulo <m>2^{\nu-2}</m> to the sum of the indices of the factors. The product of two numbers <m>b_1</m> and <m>b_2</m>, neither with an index, has an index congruent modulo <m>2^{\nu-2}</m> to the sum of the indices of <m>-b_1</m> and <m>-b_2</m>. The product of a number with an index by one without an index has no index.
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 87 --><fn xml:id="ch7-fn-87"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 271<ndash/>2.</fn> proved by use of abelian groups that, if <m>\delta=q_1{}^{k_1}\dots q_r{}^{k_r}</m>, <m>m=p_1{}^{\pi_1}\dots p_s{}^{\pi_s}</m>, where <m>q_1, \dots, q_r</m> are distinct primes, and <m>p_1, \dots, p_s</m> are distinct primes, the number of incongruent integers belonging to the exponent <m>\delta</m> modulo <m>m</m> is
+<md>
+<mrow>\delta_1\dots\delta_s\prod_{i=1}^{r}(1-1/q_i^{l_i}),</mrow>
+</md>
+where <m>\delta_j</m> is the g. c. d. of <m>\delta</m> and <m>t_j=\phi(p_j{}^{\pi_j})</m>, while <m>l_i</m> is the number of the integers <m>t_1, \dots, t_s</m> which contain the factor <m>q_i^{k_i}</m>.
+</p>
+
+<p>
+E. de Jonquières<!-- Original: footnote 88 --><fn xml:id="ch7-fn-88"><pubtitle>Comptes Rendus Paris</pubtitle>, 122, 1896, p. 1451, p. 1513; 124, 1897, p. 334, p. 428.</fn> proved that the product of an even number of primitive roots of a prime <m>p</m> is never a primitive root, while the product of an odd number of them is either a primitive root or belongs to an exponent not dividing <m>(p-1)/2</m>. Similar results hold for products of numbers belonging to like exponents. Certain of the <m>n</m> integers <m>r</m>, for which <m>r^n</m> is a given number belonging to the exponent <m>e=(p-1)/n</m>, belong to the exponent <m>ne</m>, while the others (if any are left) belong to an exponent <m>ke</m>, where <m>k</m> divides <m>n</m>. He conjectured that 2 is not a primitive root of a prime <m>p\equiv 1</m>, 7, 17 or 23 (mod 24); 3 not of <m>p\equiv 1</m>, 11, 13 or 23 (mod 24); 5 not of <m>p\equiv 1</m>, 11, 19, or 29 (mod 30). These results and analogous ones for 7 and 11 were shown by him and T. Pepin<!-- Original: footnote 89 --><fn xml:id="ch7-fn-89"><pubtitle>Comptes Rendus Paris</pubtitle>, 123, 1896, pp. 374, 405, 683, 737.</fn> to follow from the quadratic reciprocity law and Gauss' theorems on the divisors of <m>x^2\pm A</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 90 --><fn xml:id="ch7-fn-90"><pubtitle>Acta Math.</pubtitle>, 20, 1896, 143<ndash/>152.</fn> added to his<xref ref="ch7-fn-84" text="custom"><m>{}^{84}</m></xref> corollaries cases when 6, 10, 11, 13 are primitive roots of primes <m>2q+1</m>, <m>4q+1</m>; also, 10 is a primitive root of all primes <m>8q+1\neq 137</m> for which <m>q</m> is a prime <m>10k+7</m> or <m>10k+9</m>, and of primes <m>16q+1</m> for which <m>q</m> is a prime <m>10k+1</m> or <m>10k+7</m>.
+</p>
+
+<p>
+Wertheim<!-- Original: footnote 91 --><fn xml:id="ch7-fn-91"><em>Ibid.</em>, 153<ndash/>7; corrections, 22, 1899, 200.</fn> gave the least primitive root of each prime between 3000 and 5000 and of certain higher primes. He noted errata in his<xref ref="ch7-fn-83" text="custom"><m>{}^{83}</m></xref> table to 3000.
+</p>
+
+<!-- page 198 (PDF 216) -->
+<p>
+F. Mertens<!-- Original: footnote 92 --><fn xml:id="ch7-fn-92"><pubtitle>Sitzungsber. Ak. Wien</pubtitle> (Math.), 106, II a, 1897, 259.</fn> called <m>i_1, \dots, i_\rho</m> the system of indices of <m>n</m> modulo <m>k</m> if <m>n\equiv g_1{}^{i_1}\dots q_\rho{}^{i_\rho} \pmod{k}</m><!-- As printed: the last base is q (straight tail), not g. --> for the <m>g</m>'s of Kronecker.<xref ref="ch7-fn-60" text="custom"><m>{}^{60}</m></xref> Such systems of indices differ from Dirichlet's.
+</p>
+
+<p>
+C. Moreau<!-- Original: footnote 93 --><fn xml:id="ch7-fn-93"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 17, 1898, 303.</fn> set <m>N=p^kq^h\dots</m>, <m>\nu=p^{k-1}q^{h-1}\dots</m>, where <m>p</m>, <m>q</m>, <m>\dots</m> are distinct primes. Take <m>\epsilon=1</m> if <m>N</m> is not divisible by 4 or if <m>N=4</m>, but <m>\epsilon=2</m> if <m>N</m> is divisible by 4 and <m>N\gt 4</m>. Let <m>\psi(N)</m> denote the l. c. m. of <m>\nu/\epsilon</m>, <m>p-1</m>, <m>q-1</m>, <m>\dots</m> [equivalent to Cauchy's<xref ref="ch7-fn-26" text="custom"><m>{}^{26}</m></xref> maximum indicator for modulus <m>N</m>]. For <m>A</m> prime to <m>N</m>, <m>A^{\psi(N)}\equiv 1 \pmod{N}</m>. If <m>N=p^k</m>, <m>2p^k</m> or 4 (so that <m>N</m> has primitive roots), <m>\psi(N)=\phi(N)</m> [Lucas<xref ref="ch7-fn-73" text="custom"><m>{}^{73}</m></xref>]. There is a table of values of <m>N\lt 1000</m> and certain higher values for which <m>\psi(N)</m> has a given value <m>\lt 100</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 94 --><fn xml:id="ch7-fn-94"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 73, 1900, 45, 47.</fn> noted that we may often abbreviate Gauss' method of finding a primitive root of a prime <m>p</m> by testing whether or not the trial root <m>a</m> is a primitive root before computing the residues of all powers of <m>a</m>. The tests are the simple rules to decide whether or not <m>a</m> is a quadratic or cubic residue of <m>p</m>. If <m>a</m> is both a quadratic non-residue and a cubic non-residue of <m>p=3\omega+1</m>, and if <m>a^f\not\equiv 1</m> for every <m>f</m> dividing <m>p-1</m> except <m>f=p-1</m>, then <m>a</m> is a primitive root.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 95 --><fn xml:id="ch7-fn-95"><pubtitle>A Binary Canon, showing residues of powers of 2 for divisors under 1000, and indices to residues</pubtitle>, London, 1900, 172 pp. Manuscript was described by author, <pubtitle>Report British Assoc.</pubtitle>, 1895, 613. Errata, Cunningham.<xref ref="ch7-fn-135" text="custom"><m>{}^{135}</m></xref></fn> gave tables showing the residues of the successive powers of 2 when divided by each prime or power of prime <m>\lt 1000</m>, also companion tables showing the indices <m>x</m> of <m>2^x</m> whose residues modulo <m>p^k</m> are <m>1, 2, 3, \dots</m>. The tables are more convenient than Jacobi's Canon<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref> (errata given here) for the problem to find the residue of a given number with respect to a given power of a prime, but less convenient for finding all roots of a given order of a given prime. There are given (p. 172) for each power <m>p^k\lt 1000</m> of a prime <m>p</m> the factors of <m>\phi(p^k)</m>, the exponent <m>\xi</m> to which 2 belongs modulo <m>p^k</m>, and the quotient <m>\phi/\xi</m>.
+</p>
+
+<p>
+E. Cahen<!-- Original: footnote 96 --><fn xml:id="ch7-fn-96"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 335<ndash/>9, 375<ndash/>390.</fn> proved that if <m>p</m> is a prime <m>\gt(3^{2^{m+1}}-1)/2^{m+3}</m> and if <m>q=2^{m+2}p+1</m> <m>(m\gt 0)</m> is a prime, then 3 is a primitive root of <m>q</m>, whereas Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref> had the less advantageous condition <m>p\gt 3^{2m+1}/2^{m+2}</m><!-- As printed: the exponent 2m+1 is set level, not 2^{m+1} as in the line above and in Tchebychef's condition (fn 34). -->. Other related theorems by Tchebychef are proved. There are companion tables of indices for primes <m>\lt 200</m>.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 97 --><fn xml:id="ch7-fn-97"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 7, 1901, 350.</fn> applied the theory of groups to prove the existence of primitive roots of <m>p^n</m>, to show that the primitive roots of <m>p^2</m> are primitive roots of <m>p^n</m>, and to determine primitive roots of the prime <m>p</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 98 --><fn xml:id="ch7-fn-98"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 416<ndash/>428.</fn> discussed the existence of primitive roots, defined systems of indices and applied them to the decomposition of fractions into partial fractions. He developed (pp. 375<ndash/>388) the theory of exponents to which numbers belong modulo <m>p</m>, a prime, by use of the primitive factor
+<!-- page 199 (PDF 217) -->
+<m>F_d(x)</m> of <m>x^d-1</m> (dividing the last but not <m>x^t-1</m> for <m>t\lt d</m>). To every divisor <m>d</m> of <m>p-1</m> belong exactly <m>\phi(d)</m> numbers which are the roots of <m>F_d(x)\equiv 0 \pmod{p}</m>.
+</p>
+
+<p>
+P. G. Foglini<!-- Original: footnote 99 --><fn xml:id="ch7-fn-99"><pubtitle>Memorie Pont. Ac. Nuovi Lincei</pubtitle>, 18, 1901, 261<ndash/>348.</fn> gave an exposition of known results on primitive roots, indices, linear congruences, etc. In applying (p. 322) Poinsot's<xref ref="ch7-fn-9" text="custom"><m>{}^{9}</m></xref> method of finding the primitive roots of a prime <m>p</m> to the case <m>p=13</m>, it suffices to exclude the residues of the cubes of the numbers which remain after excluding the residues of squares; for, if <m>x</m> is a residue of a square, <m>(x^3)^6\equiv 1</m> and <m>x^3</m> is the residue of a square.
+</p>
+
+<p>
+R. W. D. Christie<!-- Original: footnote 100 --><fn xml:id="ch7-fn-100"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 1, 1902, 90.</fn> noted that, if <m>\gamma</m> is a primitive root of a prime <m>p=4k-1</m>, the remaining primitive roots are congruent to <m>p-\gamma^{2^n}</m> <m>(n=1, 2, \dots)</m>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 101 --><fn xml:id="ch7-fn-101"><em>Ibid.</em>, pp. 108, 116.</fn> noted that 3, 5, 6, 7, 10 and 12 are primitive roots of any prime <m>F_n=2^{2^n}+1\gt 5</m>. Also <m>F_n{}^{2^{n+2}}+1\equiv 0 \pmod{F_{n+1}\gt 5}</m>.
+</p>
+
+<p>
+E. I. Grigoriev<!-- Original: footnote 102 --><fn xml:id="ch7-fn-102"><pubtitle>Kazani Izv. fiz. mat. obsc.</pubtitle>, <pubtitle>Bull. Phys. Math. Soc. Kasan</pubtitle>, (2), 12, 1902, No. 1, 7<ndash/>10.</fn> noted that a primitive root of a prime <m>p</m> can not equal a product of an even number of primitive roots [evident].
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 103 --><fn xml:id="ch7-fn-103"><pubtitle>Anfangsgründe der Zahlenlehre</pubtitle>, 1902, 236<ndash/>7, 259<ndash/>262.</fn> treated the problem to find the numbers belonging to the exponent equal to the l. c. m. of <m>m</m>, <m>n</m>, given the numbers belonging to the exponents <m>m</m> and <m>n</m>, and proved the first theorem of Stern.<xref ref="ch7-fn-15" text="custom"><m>{}^{15}</m></xref> He discussed (pp. 251<ndash/>3) the relation between indices to two bases and proved (pp. 258, 402<ndash/>3) that the sum of the indices of a number for the various primitive roots of <m>m=p^n</m> or <m>2p^n</m> equals <m>\tfrac{1}{2}\phi(m)\phi\{\phi(m)\}</m>. If <m>a</m> belongs to the exponent <m>4\delta</m> modulo <m>p</m>, the same is true of <m>p-a</m> (p. 266). He gave a table showing the least primitive root of each prime <m>\lt 6200</m> and for certain larger primes; also tables of indices for primes <m>\lt 100</m>.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 104 --><fn xml:id="ch7-fn-104"><pubtitle>Niedere Zahlentheorie</pubtitle>, 1, 1902, 333<ndash/>6.</fn> gave a generalization (corrected on p. 402) of Stern's<xref ref="ch7-fn-15" text="custom"><m>{}^{15}</m></xref> first theorem.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 105 --><fn xml:id="ch7-fn-105"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 32, 1903, II, 65<ndash/>114.</fn> constructed tables of residues of powers and tables of indices for low composite moduli.
+</p>
+
+<p>
+A. Bindoni<!-- Original: footnote 106 --><fn xml:id="ch7-fn-106"><pubtitle>Il Boll. di Matematica Giorn. Sc. Didat.</pubtitle>, Bologna, 4, 1905, 88<ndash/>92.</fn> noted that a table showing the exponent to which <m>a</m> belongs modulo <m>p</m>, a prime, can be extended to a table modulo <m>N</m> by means of the following theorems. Let <m>a</m>, <m>b_1</m>, <m>\dots</m>, <m>b_n</m> be relatively prime by twos. A number belonging to the exponent <m>t_i</m> modulo <m>b_i</m> belongs modulo <m>b_1b_2\dots b_n</m> to the l. c. m. of <m>t_1, \dots, t_n</m> as exponent. If <m>t_i</m> is the least exponent for which <m>a^{t_i}+1\equiv 0 \pmod{b_i}</m> and if the <m>t_i</m> are all odd, the least <m>t</m> for which <m>a^t+1</m> is divisible by <m>b_1, \dots, b_n</m> is the l. c. m. of <m>t_1, \dots, t_n</m>. If <m>p</m> is an odd prime not dividing <m>a</m> and if <m>a</m> belongs to the exponent <m>t</m> modulo <m>p</m>, and <m>a^t=pq+1</m>, and if <m>p^u</m> is the highest power of <m>p</m> dividing <m>q</m>, then <m>a</m> belongs to the exponent <m>tp^{n-1-u}</m> modulo <m>p^n</m>. Hence if <m>a</m> is a primitive root of <m>p</m>, it is one of <m>p^n</m> if
+<!-- page 200 (PDF 218) -->
+and only if <m>a^{p-1}-1</m> is not divisible by <m>p^2</m>. If <m>t</m> is even, the least <m>x</m> for which <m>a^x+1\equiv 0 \pmod{p^n}</m> is <m>\tfrac{1}{2}tp^{n-1-u}</m>.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 107 --><fn xml:id="ch7-fn-107"><pubtitle>Revue de Math.</pubtitle> (Peano), Turin, 8, 1905, 89<ndash/>117.</fn> gave a historical report on congruences (especially binomial), primitive roots, exponents, indices (in Peano's symbolism).
+</p>
+
+<p>
+K. P. Nordlund<!-- Original: footnote 108 --><fn xml:id="ch7-fn-108"><pubtitle>Göteborgs Kungl. Vetenskaps-Handlingar</pubtitle>, (4), 7<ndash/>8, 1905, 12<ndash/>14.</fn> proved by use of Fermat's theorem that, if <m>n_1, \dots, n_r</m> are distinct odd primes, no one dividing <m>a</m>, then <m>N=n_1{}^{m_1}\dots n_r{}^{m_r}</m> divides <m>a^k-1</m>, where <m>k=\phi(N)/2^{r-1}</m>.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 109 --><fn xml:id="ch7-fn-109"><pubtitle>Amer. Math. Monthly</pubtitle>, 13, 1906, 110.</fn> proved that the maximum indicator of any odd number is even; that of a number, whose least prime factor is of the form <m>4l+1</m>, is a multiple of 4; that of <m>p(2p-1)</m> is a multiple of 4 if <m>p</m> and <m>2p-1</m> are odd primes.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 110 --><fn xml:id="ch7-fn-110"><pubtitle>Quar. Jour. Math.</pubtitle>, 37, 1906, 122<ndash/>145. Manuscript announced in <pubtitle>Mess. Math.</pubtitle>, 33, 1903<ndash/>4, 145<ndash/>155 (with list of errata in earlier tables); <pubtitle>British Assoc. Report</pubtitle>, 1904, 443; <pubtitle>l'intermédiaire des math.</pubtitle>, 16, 1909, 240; 17, 1910, 71. Cf. Cunningham.<xref ref="ch7-fn-133" text="custom"><m>{}^{133}</m></xref></fn> gave a table of the values of <m>\nu</m>, where <m>(p-1)/\nu</m> is the exponent to which 2 belongs modulo <m>p^n\lt 10000</m>, the omitted values of <m>p</m> being those for which <m>\nu=1</m> or 2 and hence are immediately distinguished by the quadratic character of 2 (extension of his Binary Canon<xref ref="ch7-fn-95" text="custom"><m>{}^{95}</m></xref>). A list is given of errata in the table by Reuschle.<xref ref="ch7-fn-45" text="custom"><m>{}^{45}</m></xref> An announcement is made of the manuscript of tables of the exponents to which 3, 5, 6, 7, 10, 11, 12 belong modulo <m>p^n\lt 10000</m>, and the least positive and negative primitive roots of each prime <m>\lt 10000</m> [now in type and extended in manuscript to <m>p^n\lt 22000</m>].
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 111 --><fn xml:id="ch7-fn-111"><pubtitle>Proc. London Math. Soc.</pubtitle>, 5, 1907, 237<ndash/>274.</fn> defined the sub-Haupt-exponent <m>\xi_1</m> of a base <m>q</m> to modulus <m>m=q^{\alpha_0}\eta_0</m> (where <m>\eta_0</m> is prime to <m>q</m>, and <m>\alpha_0\geqq 0</m>) to be the exponent to which <m>q</m> belongs modulo <m>\eta_0</m>. Similarly, let <m>\xi_2</m> be the exponent to which <m>q</m> belongs modulo <m>\eta_1</m>, where <m>\xi_1=q^{\alpha_1}\eta_1</m>; etc. Then the <m>\xi</m>'s are the successive sub-Haupt-exponents, and the train ends with <m>\xi_{r+1}=1</m>, corresponding to <m>\eta_r=1</m>. His table I gives these <m>\xi_k</m> for bases <m>q=2, 3, 5</m> and for various moduli including the primes <m>\lt 100</m>.
+</p>
+
+<p>
+Paul Epstein<!-- Original: footnote 112 --><fn xml:id="ch7-fn-112"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 12, 1907, 134<ndash/>150.</fn> desired a function <m>\psi(m)</m>, called the Haupt-exponent for modulus <m>m</m>, such that <m>a^{\psi(m)}\equiv 1 \pmod{m}</m> for every integer <m>a</m> prime to <m>m</m> and such that this will not hold for an exponent <m>\lt\psi(m)</m>. Thus <m>\psi(m)</m> is merely Cauchy's<xref ref="ch7-fn-26" text="custom"><m>{}^{26}</m></xref> maximum indicator. Although reference is made to Lucas,<xref ref="ch7-fn-73" text="custom"><m>{}^{73}</m></xref> who gave the correct value of <m>\psi(m)</m>, Epstein's formula requires modification when <m>m=4</m> or 8 since it then gives <m>\psi=1</m>, whereas <m>\psi=2</m>. The number <m>\chi(m, \mu)</m> of roots of <m>x^\mu\equiv 1 \pmod{m}</m> is <m>2d_0d_1\dots d_n</m> if <m>m</m> is divisible by 4 and if <m>\mu</m> is odd, but is <m>d_1\dots d_n</m> in the remaining cases, where, for <m>m=2^{\alpha_0}p_1{}^{\alpha_1}\dots p_n{}^{\alpha_n}</m>, <m>d_i</m> is the g. c. d. of <m>\mu</m> and <m>\phi(p_i{}^{\alpha_i})</m>, and <m>d_0</m> the g. c. d. of <m>\mu</m> and <m>2^{\alpha_0-2}</m>, when <m>\alpha_0\gt 1</m>. The number of integers belonging to the exponent <m>\mu=p^\alpha q^\beta\dots</m> modulo <m>m</m> is
+<md>
+<mrow>\{\chi(m, p^\alpha)-\chi(m, p^{\alpha-1})\}\{\chi(m, q^\beta)-\chi(m, q^{\beta-1})\}\dots.</mrow>
+</md>
+<!-- page 201 (PDF 219) -->
+This formula is simplified in the case <m>\mu=\psi(m)</m> and the numbers belonging to this Haupt-exponent are called primitive roots of <m>m</m>. The primitive roots of <m>m</m> divide into families of <m>\phi(\psi(m))</m> each, such that any two of one family are powers of each other modulo <m>m</m>, while no two of different families are powers of each other. Each family is subdivided. In general, not every integer prime to <m>m</m> occurs among the residues modulo <m>m</m> of the powers of the various primitive roots of <m>m</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 113 --><fn xml:id="ch7-fn-113"><pubtitle>Messenger of Math.</pubtitle>, 37, 1907<ndash/>8, 162<ndash/>4.</fn> considered the exponent <m>\xi</m> to which an odd number <m>q</m> belongs modulo <m>2^m</m>; and gave the values of <m>\xi</m> when <m>m\leqq 3</m>, and when <m>q=2^x\Omega\pm 1</m> (<m>\Omega</m> odd), <m>m\gt 3</m>. When <m>q=2^x\mp 1</m> and <m>m\gt x+1</m>, the residue of <m>q^{\xi/2^j}</m> can usually be expressed in one of the forms <m>1\mp 2^\alpha</m>, <m>1\mp 2^\alpha\mp 2^\beta</m>.
+</p>
+
+<p>
+G. Fontené<!-- Original: footnote 114 --><fn xml:id="ch7-fn-114"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 8, 1908, 193<ndash/>216.</fn> determined the numbers <m>N</m> which belong to a given exponent <m>p^{m-h}\delta</m> modulo <m>p^m</m>, where <m>\delta</m> is a given divisor of <m>p-1</m>, and <m>h\geqq 1</m>, without employing a primitive root of <m>p^m</m>. If <m>p\gt 2</m>, the conditions are that <m>N</m> shall belong to the exponent <m>\delta</m> modulo <m>p</m> and that the highest power of <m>p</m> dividing <m>N^\delta-1</m> shall be <m>p^h</m>, <m>1\leqq h\leqq m</m>.
+</p>
+
+<p>
+*M. Demeczky<!-- Original: footnote 115 --><fn xml:id="ch7-fn-115"><pubtitle>Math. és Phys. Lapok</pubtitle>, Budapest, 17, 1908, 79<ndash/>86.</fn> discussed primitive roots.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 116 --><fn xml:id="ch7-fn-116"><pubtitle>Handbuch</pubtitle><ellipsis/><pubtitle>Verteilung der Primzahlen</pubtitle>, I, 1909, 391<ndash/>414, 478<ndash/>486.</fn> proved the existence of primitive roots of powers of odd primes, discussed systems of indices for any modulus <m>n</m>, and treated the characters of <m>n</m>.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 117 --><fn xml:id="ch7-fn-117"><pubtitle>Amer. Jour. Math.</pubtitle>, 31, 1909, 42<ndash/>4.</fn> noted that the determination of primitive roots of <m>g</m> corresponds to the problem of finding operators of highest order in the cyclic group <m>G</m> of order <m>g</m>. By use of the group of isomorphisms of <m>G</m> it is shown that the primitive roots of <m>g</m> which belong to an exponent <m>2q</m>, where <m>q</m> is an odd prime, are given by <m>-\alpha^2</m>, when <m>\alpha</m> ranges over those integers between 1 and <m>g/2</m> which are prime to <m>g</m>. As a corollary, the primitive roots of a prime <m>2q+1</m>, where <m>q</m> is an odd prime, are <m>-\alpha^2</m>, <m>1\lt\alpha\lt q+1</m>.
+</p>
+
+<p>
+A. N. Korkine<!-- Original: footnote 118 --><fn xml:id="ch7-fn-118"><pubtitle>Matem. Sborn. Moskva</pubtitle> (Math. Soc. Moscow), 27, 1909, 28<ndash/>115, 120<ndash/>137 (in Russian). Cf. D. A. Grave, 29, 1913, 7<ndash/>11. The table was reprinted by Posse.<xref ref="ch7-fn-128" text="custom"><m>{}^{128}</m></xref></fn> gave a table showing for each prime <m>p\lt 4000</m> a primitive root <m>g</m> and certain characters which serve to solve any solvable congruence <m>x^q\equiv a \pmod{p}</m>, where <m>q</m> is a prime dividing <m>p-1</m>. Let <m>q^\alpha</m> be the highest power of <m>q</m> dividing <m>p-1</m>. The characters of degree <m>q</m> are the solutions of
+<md>
+<mrow>u^q\equiv 1, \qquad u'^q\equiv u, \qquad u''^q\equiv u', \dots, \qquad (u^{(\alpha-1)})^q\equiv u^{(\alpha-2)} \pmod{p}</mrow>
+</md>
+and hence are the residues of the powers of <m>g^{(p-1)/q^k}</m> for <m>k=1, \dots, \alpha</m>. There are noted some errors in the Canon of Jacobi<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref> and the table of Burckhardt. Korkine stated that if <m>p</m> is a prime and <m>a</m> belongs to the exponent <m>e=(p-1)/\delta</m>, exactly <m>\phi(p-1)/\phi(e)</m> of the roots of <m>x^\delta\equiv a \pmod{p}</m> are primitive roots of <m>p</m>.
+</p>
+
+<p>
+K. A. Posse<!-- Original: footnote 119 --><fn xml:id="ch7-fn-119"><em>Ibid.</em>, 116<ndash/>120, 175<ndash/>9, 238<ndash/>257. Reprinted by Posse.<xref ref="ch7-fn-129" text="custom"><m>{}^{129}</m></xref></fn> remarked that Korkine constructed his table without knowing of the table by Wertheim,<xref ref="ch7-fn-91" text="custom"><m>{}^{91}</m></xref> and extended Korkine's tables to 10000.
+</p>
+
+<!-- page 202 (PDF 220) -->
+<p>
+R. D. Carmichael<!-- Original: footnote 120 --><fn xml:id="ch7-fn-120"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 16, 1909<ndash/>10, 232<ndash/>7. Also, <pubtitle>Theory of Numbers</pubtitle>, pp. 71<ndash/>4.</fn> called a number a primitive <m>\lambda</m>-root modulo <m>n</m> if it belongs to the exponent <m>\lambda(n)</m>, defined in <xref ref="ch3" text="custom">Ch. III</xref>, Lucas.<m>{}^{110}</m><!-- XREF: ch3, footnote 110 --> The existence of primitive <m>\lambda</m>-roots <m>g</m> is proved. The product of those powers of <m>g</m> which are primitive <m>\lambda</m>-roots is <m>\equiv 1 \pmod{n}</m> if <m>\lambda(n)\gt 2</m>. A method is given to solve <m>\lambda(x)=a</m>, and the solutions tabulated for <m>a\leqq 24</m>.
+</p>
+
+<p>
+C. Posse<!-- Original: footnote 121 --><fn xml:id="ch7-fn-121"><pubtitle>Acta Math.</pubtitle>, 33, 1910, 405<ndash/>6.</fn> noted that in Wertheim's<xref ref="ch7-fn-83" text="custom"><m>{}^{83}</m></xref><m>{}^{,}</m><xref ref="ch7-fn-91" text="custom"><m>{}^{91}</m></xref> table, the primitive root 14 of 2161 should be replaced by 23, while 10 is not a primitive root of 3851.
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 122 --><fn xml:id="ch7-fn-122"><pubtitle>L'intermédiaire des math.</pubtitle>, 17, 1910, 19<ndash/>20.</fn> described the manuscript table by Chabanel, deposited in the library of the University of Paris, giving the indices for primes under 10000 and data to determine the number having a given index.
+</p>
+
+<p>
+F. Schuh<!-- Original: footnote 123 --><fn xml:id="ch7-fn-123"><pubtitle>Supplement de Vriend der Wiskunde</pubtitle>, Culemborg, 22, 1910, 34<ndash/>114, 166<ndash/>199, 252<ndash/>9; 25, 1913, 33<ndash/>59, 143<ndash/>159, 228<ndash/>259.</fn> showed how to form the congruence for the primitive roots of a prime and gave two further proofs of the existence of primitive roots. He treated binomial congruences, quadratic residues and made applications to periodic fractions to any base. For any modulus <m>n</m>, he found the least <m>m</m> for which <m>x^m\equiv 1 \pmod{n}</m> holds for every <m>x</m> prime to <m>n</m>, and derived the solutions <m>n</m> of <m>\phi(n)=m</m>, i. e., <m>n</m>'s having primitive roots.
+</p>
+
+<p>
+F. Schuh<!-- Original: footnote 124 --><fn xml:id="ch7-fn-124"><em>Ibid.</em>, 23, 1911, 39<ndash/>70, 130<ndash/>159, 230<ndash/>247.</fn> discussed the solution of <m>x^q\equiv 1 \pmod{p^a}</m> with the least computation. If <m>x</m> belongs to the exponent <m>q</m> modulo <m>n</m>, the powers of <m>x</m> give a cycle of <m>\phi(q)</m> numbers each with the <q>period</q> <m>q</m>. The numbers prime to <m>n</m> and having the period <m>q</m> may form several such cycles<mdash/>more than one if <m>n</m> has no primitive root and <m>q</m> is the maximum period. If <m>n=2^a</m> <m>(a\gt 2)</m>, then <m>q=2^s</m> <m>(s\leqq a-2)</m> and the number of cycles is 1, 3 or 2 according as <m>s=0</m>, <m>s=1</m> or <m>s\gt 1</m>. In the last case, the cycles are formed by <m>2^{a-s}(2k+1)\mp 1</m>.
+</p>
+
+<p>
+When <m>q</m> is even, <m>x</m> is said to be of the first or second kind according as <m>x^{q/2}\equiv -1 \pmod{n}</m> or not. If the numbers of a cycle are of the second kind, we get a new cycle of the second kind by changing the signs of the numbers of the first cycle. While for moduli <m>n</m> having primitive roots there exist no numbers of the second kind, when <m>n</m> has no primitive roots and <m>q</m> is a possible even period, there exist at least two cycles of the second kind and of period <m>q</m>. Finally, there is given a table showing the number of cycles of each kind for moduli <m>\leqq 150</m>.
+</p>
+
+<p>
+M. Kraitchik<!-- Original: footnote 125 --><fn xml:id="ch7-fn-125"><pubtitle>Sphinx-Oedipe</pubtitle>, May, 1911, Numéro Spécial, pp. 1<ndash/>10; errata listed p. 122 by Cunningham and Woodall. Extension to 25000, 1912, 25<ndash/>9, 39<ndash/>42, 52<ndash/>5; errata, 93<ndash/>4, by Cunningham.</fn> gave a table showing for each prime <m>p\lt 10000</m> a primitive root of <m>p</m> and the least solutions of <m>2^x\equiv 1</m>, <m>10^y\equiv 1 \pmod{p}</m>.
+</p>
+
+<p>
+*J. Schumacher<!-- Original: footnote 126 --><fn xml:id="ch7-fn-126"><pubtitle>Blätter Gymnasial-Schulwesen</pubtitle>, München, 47, 1911, 217<ndash/>9.</fn> discussed indices.
+</p>
+
+<p>
+L. von Schrutka<!-- Original: footnote 127 --><fn xml:id="ch7-fn-127"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 22, 1911, 177<ndash/>186.</fn> noted that, if <m>q</m>, <m>r</m>, <m>\dots</m> are the distinct primes dividing <m>p-1</m>, where <m>p</m> is a prime, all non-primitive roots of <m>p</m> satisfy
+<md>
+<mrow>\left(x^{\frac{p-1}{q}}-1\right)\left(x^{\frac{p-1}{r}}-1\right)\dots\equiv 0 \pmod{p}.</mrow>
+</md>
+<!-- page 203 (PDF 221) -->
+To this congruence he applied Hurwitz's<m>{}^{42}</m><!-- XREF: ch8, footnote 42 --> method (<xref ref="ch8" text="custom">Ch. VIII</xref>) of finding the number of roots and concluded that there are <m>p-1-\phi(p-1)</m> roots. Hence there exist <m>\phi(p-1)</m> primitive roots of <m>p</m>.
+</p>
+
+<p>
+A. Cunningham and H. J. Woodall<!-- Original: footnote 128 --><fn xml:id="ch7-fn-128"><pubtitle>Quar. Jour. Math.</pubtitle>, 42, 1911, 241<ndash/>250; 44, 1913, 41<ndash/>48, 237<ndash/>242; 45, 1914, 114<ndash/>125.</fn> continued to <m>p\lt 100000</m> the table of Cunningham<xref ref="ch7-fn-110" text="custom"><m>{}^{110}</m></xref> of the maximum residue indices <m>\nu</m> of 2 modulo <m>p</m>.
+</p>
+
+<p>
+C. Posse<!-- Original: footnote 129 --><fn xml:id="ch7-fn-129"><pubtitle>Acta Math.</pubtitle>, 35, 1912, 193<ndash/>231, 233<ndash/>252.</fn> reproduced Korkine's<xref ref="ch7-fn-118" text="custom"><m>{}^{118}</m></xref> and his own<xref ref="ch7-fn-119" text="custom"><m>{}^{119}</m></xref> tables and explained their use in the solution of binomial congruences.
+</p>
+
+<p>
+C. Krediet<!-- Original: footnote 130 --><fn xml:id="ch7-fn-130"><pubtitle>Wiskundig Tijdskrift</pubtitle>, Haarlem, 8, 1912, 177<ndash/>188; 9, 1912, 14<ndash/>38; 10, 1913, 40<ndash/>46, 87<ndash/>97. (Dutch.)</fn> treated <m>x^\varphi\equiv 1 \pmod{n}</m><!-- The letter here is the open phi, unlike the closed phi of Euler's function. --> of Lucas,<m>{}^{110}</m><!-- XREF: ch3, footnote 110 --> <xref ref="ch3" text="custom">Ch. III</xref>, and called <m>x</m> a primitive root if it belongs to the exponent <m>\varphi</m>. The powers of such a root are placed at equal intervals on a circle for various <m>n</m>'s.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 131 --><fn xml:id="ch7-fn-131"><pubtitle>Amer. Math. Monthly</pubtitle>, 19, 1912, 41<ndash/>6.</fn> proved by use of group theory that, if <m>m</m> is arbitrary, the sum of those integers <m>\lt m</m> and prime to <m>m</m> which belong to an exponent divisible by 4 is <m>\equiv 0 \pmod{m}</m>, and the sum of those belonging to the exponent 2 is <m>\equiv -1 \pmod{m}</m>, and proved the corresponding theorem by Stern<xref ref="ch7-fn-15" text="custom"><m>{}^{15}</m></xref> for a prime modulus.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 132 --><fn xml:id="ch7-fn-132"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 13, 1914, 258<ndash/>272.</fn> tabulated the number of primes <m>p\lt 10^4</m> for which <m>y</m> belongs to the same exponent modulo <m>p</m>, for <m>y=2, 3, 5, 6, 7, 10, 11, 12</m>; and the number of primes <m>p</m> in each 10000 to <m>10^5</m> for which <m>y</m> <m>(y=2</m> or <m>10)</m> belongs to the same exponent modulo <m>p</m>. Also, for the same ranges on <m>p</m> and <m>y</m>, the number of primes <m>p</m> for which <m>y^k\equiv 1 \pmod{p}</m> is solvable, where <m>k</m> is a given divisor of <m>p-1</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 133 --><fn xml:id="ch7-fn-133"><pubtitle>Messenger Math.</pubtitle>, 45, 1915, 69. Cf. Cunningham.<xref ref="ch7-fn-110" text="custom"><m>{}^{110}</m></xref></fn> stated that he had finished the manuscript of a table of Haupt-exponents to bases 3, 5, 6, 7, 11, 12 for all prime powers <m>\lt 15000</m>; also canons giving at sight the residues of <m>z^r</m> modulo <m>p^k\lt 10000</m> for <m>z=2</m>, <m>r\leqq 100</m>; <m>z=3, 5, 7, 10, 11</m>, <m>r\leqq 30</m>.
+</p>
+
+<p>
+J. Barinaga<!-- Original: footnote 134 --><fn xml:id="ch7-fn-134"><pubtitle>Annaes Sc. Acad. Polyt. do Porto</pubtitle>, 10, 1915, 74<ndash/>6.</fn> considered a number <m>a</m> belonging to the exponent <m>g</m> modulo <m>p</m>, a prime. If <m>\alpha</m> is not divisible by <m>g</m>, the sum of the <m>\alpha</m>th powers of the numbers forming the period of <m>a</m> modulo <m>p</m> is divisible by <m>p</m>. The sum of their products <m>n</m> at a time is congruent to zero modulo <m>p</m> if <m>n\lt g</m>, but to <m>\mp 1</m> if <m>n=g</m>, according as <m>g</m> is even or odd.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 135 --><fn xml:id="ch7-fn-135"><pubtitle>Messenger Math.</pubtitle>, 46, 1916, 57<ndash/>9, 67<ndash/>8.</fn> listed errata in his Binary Canon<xref ref="ch7-fn-95" text="custom"><m>{}^{95}</m></xref> and Jacobi's Canon.<xref ref="ch7-fn-23" text="custom"><m>{}^{23}</m></xref>
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 136 --><fn xml:id="ch7-fn-136"><em>Ibid.</em>, 101<ndash/>3.</fn> employed the group formed by the integers <m>\lt m</m> and prime to <m>m</m>, combined by multiplication modulo <m>m</m>, to show that, if a number is <m>\equiv\pm 1 \pmod{2^\gamma}</m>, but not modulo <m>2^{\gamma+1}</m>, where <m>1\lt\gamma\lt\beta</m>, it belongs to the exponent <m>2^{\beta-\gamma}</m> modulo <m>2^\beta</m>. Also, if <m>p</m> is an odd prime, and <m>N\equiv 1 \pmod{p}</m>, <m>N</m> belongs to the exponent <m>p^{\beta-\gamma}</m> modulo <m>p^\beta</m> if and only if <m>N-1</m> is divisible by <m>p^\gamma</m>, but not by <m>p^{\gamma+1}</m>, where <m>\beta\gt\gamma\geqq 1</m>.
+</p>
+
+<!-- page 204 (PDF 222) -->
+<p>
+A. Cunningham<!-- Original: footnote 137 --><fn xml:id="ch7-fn-137"><pubtitle>Math. Quest. and Solutions</pubtitle> (Ed. Times), 3, 1917, 61<ndash/>2; corrections, p. 65.</fn> gave five primes <m>p</m> for which there is a maximum number of exponents to which the various numbers belong modulo <m>p</m>.
+</p>
+
+<p>
+On exponents and indices, see Lebesgue<xref ref="ch7-fn-174" text="custom"><m>{}^{174-6}</m></xref><!-- Printed 174-6: footnotes 174 to 176; the link goes to the first. --> and Bouniakowsky<xref ref="ch7-fn-179" text="custom"><m>{}^{179}</m></xref>; also Reuschle<m>{}^{69}</m><!-- XREF: ch6, footnote 69 --> of <xref ref="ch6" text="custom">Ch. VI</xref>, Bouniakowsky<xref ref="ch14-fn-111" text="custom"><m>{}^{111}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref>, and Calvitti<xref ref="ch20-fn-48" text="custom"><m>{}^{48}</m></xref> of <xref ref="ch20" text="custom">Ch. XX</xref>.
+</p>
+
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch7-section-binomial-congruences">
+<title>Binomial Congruences</title>
+
+<p>
+Bháscara Achárya<!-- Original: footnote 149 --><fn xml:id="ch7-fn-149"><pubtitle>Víja-gańita</pubtitle>, §§ 204<ndash/>5; <pubtitle>Algebra, with arith. and mensuration, from the Sanscrit of Brahmegupta and Bháscara</pubtitle>, transl. by H. T. Colebrooke, London, 1817, pp. 263<ndash/>4.</fn> (1150 A. D.) found <m>y</m> such that <m>y^2-30</m> is divisible by 7 by solving <m>y^2=7c+30</m>. Changing 30 by multiples of 7, we reach a perfect square 16 with the root 4. Hence set
+<md>
+<mrow>7c+30=(7n+4)^2, \qquad c=7n^2+8n-2, \qquad y=7n+4.</mrow>
+</md>
+Taking <m>n=1</m>, we get <m>y=11</m>. Such a problem is impossible if, after abrading the absolute term (30 above) by the divisor (7 above) and the addition of multiples of the divisor, we do not reach a square.
+</p>
+
+<p>
+Similarly for the case of a cube, with corresponding conditions for impossibility (§206, p. 265). For <m>y^3=5e+6</m>, abrade 6 by the divisor 5 to get the cube 1; adding <m>43\cdot 5</m>, we get <m>216=6^3</m>. Hence set <m>y=5n+6</m>.
+</p>
+
+<p>
+An anonymous Japanese manuscript<!-- Original: footnote 150 --><fn xml:id="ch7-fn-150"><pubtitle>Abhand. Geschichte Math. Wiss.</pubtitle>, 30, 1912, 237.</fn> of the first part of the eighteenth century gave a solution of <m>x^n-ky=a</m> by trial. The residues <m>a_1, \dots, a_{k-1}</m> of <m>1^n, \dots, (k-1)^n</m> modulo <m>k</m> are formed; if <m>a_r=a</m>, then <m>x=r</m>. It was noted that <m>a_{k-r}=a_r</m> or <m>k-a_r</m> according as <m>k</m> is even or odd, and that the residue of <m>r^n</m> is <m>r</m> times that of <m>r^{n-1}</m>.
+</p>
+
+<p>
+Matsunaga,<!-- Original: footnote 150a --><fn xml:id="ch7-fn-150a"><em>Ibid.</em>, 234<ndash/>5.</fn> in the first half of the eighteenth century, solved <m>a^2+bx=y^2</m> by expressing <m>b</m> as a product <m>mn</m> and finding <m>p</m>, <m>q</m> and <m>A</m> so that <m>mp-nq=1</m>, <m>2pa\equiv A \pmod{n}</m>. Then <m>x=(Am-2a)A/n</m> [and <m>y=a-mb</m>]. But if <m>Am=2a</m>, write <m>A+n</m> in place of <m>A</m> and proceed as before. Or write <m>2a+b</m> in the form <m>bQ+R</m>, whence <m>x=2a+b-(Q+1)R</m>. To solve <m>69+11x=y^2</m>, consider the successive squares until we reach <m>5^2\equiv 3 \pmod{11}</m>. Write <m>2\cdot 5+11</m> in the form <m>1\cdot 11+10</m>. Then for <m>a=5</m>, <m>b=11</m>, <m>Q=1</m>, <m>R=10</m>, the preceding expression for <m>x</m> becomes 1, whence <m>5^2+11\cdot 1=6^2</m>. Then write <m>2\cdot 6+11</m> in the form <m>2\cdot 11+1</m>. Then <m>23-(2+1)\cdot 1=20</m> gives <m>6^2+20\cdot 11=16^2</m>, and <m>x=(256-69)/11=17</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 151 --><fn xml:id="ch7-fn-151"><pubtitle>Novi Comm. Acad. Petrop.</pubtitle>, 7, 1758-9 (1755), p. 49, seq., §64, §72, §77; <pubtitle>Comm. Arith.</pubtitle>, 1, 270<ndash/>1, 273. In <pubtitle>Novi Comm.</pubtitle>, 1, 1747<ndash/>8, p. 20; <pubtitle>Comm. Arith.</pubtitle>, 1, p. 60, he proved the first statement and stated the converse</fn> proved that, if <m>n</m> divides <m>p-1</m>, where <m>p</m> is a prime, and if <m>a=c^n+kp</m>, then (by powering and using Fermat's theorem), <m>a^{(p-1)/n}-1</m> is divisible by <m>p</m>. Conversely, if <m>a^m-1</m> is divisible by the prime <m>p=mn+1</m>, we can find an integer <m>y</m> such that <m>a-y^n</m> is divisible by <m>p</m>. For,
+<md>
+<mrow>a^m-y^{mn}=(a-y^n)Q(y),</mrow>
+</md>
+and the differences of order <m>mn-n</m> of <m>Q(1), Q(2), \dots, Q(mn)</m> are the same
+<!-- page 205 (PDF 223) -->
+as those of the term <m>y^{mn-n}</m> for <m>y=1, \dots, mn</m>, and hence equal <m>(mn-n)!</m>, so that <m>Q(y)</m> is not divisible by <m>p</m> for some values <m>1, \dots, mn</m> of <m>y</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 152 --><fn xml:id="ch7-fn-152"><pubtitle>Novi Comm. Petrop.</pubtitle>, 8, 1760<ndash/>1, 74; <pubtitle>Opusc. Anal.</pubtitle> 1, 1772, 121; <pubtitle>Comm. Arith.</pubtitle>, 1, 274, 487.</fn> recurred to the subject. The main conclusion here and from his former paper is the criterion that, if <m>p=mn+1</m> is a prime, <m>x^n\equiv a \pmod{p}</m> has exactly <m>n</m> roots or no root, according as <m>a^m\equiv 1 \pmod{p}</m> or not. In particular, there are just <m>m</m> roots of <m>a^m\equiv 1</m>, and each root <m>a</m> is a residue of an <m>n</m>th power.
+</p>
+
+<p>
+Euler<!-- Original: footnote 152a --><fn xml:id="ch7-fn-152a"><pubtitle>Opera postuma</pubtitle>, I, 1862, 213<ndash/>4 (about 1771).</fn> stated that, if <m>aq+b=p^2</m>, all the values of <m>x</m> making <m>ax+b</m> a square are given by <m>x=ay^2\pm 2py+q</m>.
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 153 --><fn xml:id="ch7-fn-153"><pubtitle>Mém. Acad. R. Sc. Berlin</pubtitle>, 23, année 1767, 1769; <pubtitle>Oeuvres</pubtitle>, 2, 497<ndash/>504.</fn> gave the criterion of Euler, and noted that if <m>p</m> is a prime <m>4n+3</m>, <m>B^{(p-1)/2}-1</m> is divisible by <m>p</m>, so that <m>x\equiv B^{n+1}</m> is a root of <m>x^2\equiv B \pmod{p}</m>. Given a root <m>\xi</m> of the latter, where now <m>p</m> is any odd prime not dividing <m>B</m>, we can find a root of <m>x^2\equiv B \pmod{p^2}</m> by setting <m>x=\xi+\lambda p</m>, <m>\xi^2-B=p\omega</m>. Then <m>x^2-B=(\lambda^2+\mu)p^2</m> if <m>2\xi\lambda+\omega=\mu p</m>. The latter can be satisfied by integers <m>\lambda</m>, <m>\mu</m> since <m>2\xi</m> and <m>p</m> are relatively prime. We can proceed similarly and solve <m>x^2\equiv B \pmod{p^n}</m>.
+</p>
+
+<p>
+Next, consider <m>\xi^2\equiv B \pmod{2^n}</m>, for <m>n\gt 2</m> and <m>B</m> odd (since the case <m>B</m> even reduces to the former). Then <m>\xi=2z+1</m>, <m>\xi^2-B=Z+1-B</m>, where <m>Z=4z(z+1)</m> is a multiple of 8. Thus <m>1-B</m> must be a multiple of 8. Let <m>n\gt 3</m> and <m>1-B=2^r\beta</m>, <m>r\gt 3</m>. If <m>r\geqq n</m>, it suffices to take <m>z=2^{n-2}\zeta</m>, where <m>\zeta</m> is arbitrary. If <m>r\lt n</m>, <m>Z</m> must be divisible by <m>2^r</m>, whence <m>z=2^{r-2}\zeta</m> or <m>2^{r-2}\zeta-1</m>. Hence <m>w\equiv\zeta(2^{r-2}\zeta\pm 1)+\beta</m> must be divisible by <m>2^{n-r}</m>. If <m>n-r\leqq r-2</m>, it suffices to take <m>\zeta\pm\beta</m> divisible by <m>2^{n-r}</m>. The latter is a necessary condition if <m>n-r\gt r-2</m>. Thus <m>\zeta=2^{r-2}\rho\mp\beta</m>, <m>w=2^{r-2}(\zeta^2\pm\rho)</m>. Hence <m>\zeta^2\pm\rho</m> must be divisible by <m>2^{n-2r+2}</m>. We have two sub-cases according as the exponent of 2 is <m>\leqq</m> or <m>\gt r-1</m>; etc.
+</p>
+
+<p>
+Finally, the solution of <m>x^2\equiv B \pmod{m}</m> reduces to the case of the powers of primes dividing <m>m</m>. For, if <m>f</m> and <m>g</m> are relatively prime and <m>\xi^2-B</m> is divisible by <m>f</m>, and <m>\psi^2-B</m> by <m>g</m>, then <m>x^2-B</m> is divisible by <m>fg</m> if <m>x=\mu f\pm\xi=\nu g\pm\psi</m>. But the final equality can be satisfied by integers <m>\mu</m>, <m>\nu</m> since <m>f</m> is prime to <m>g</m>.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 154 --><fn xml:id="ch7-fn-154"><pubtitle>Mém. Ac. R. Sc. Paris</pubtitle>, 1785, 468, 476<ndash/>481. (Cf. Legendre.<xref ref="ch7-fn-155" text="custom"><m>{}^{155}</m></xref>)</fn> proved that if <m>p</m> is a prime and <m>\omega</m> is the g. c. d. of <m>n</m> and <m>p-1=\omega p'</m>, there is no integral root of
+<md>
+<!-- Original: (1) -->
+<mrow xml:id="ch7-eq-binomial-legendre-1" number="yes">x^n\equiv B \pmod{p}</mrow>
+</md>
+unless <m>B^{p'}\equiv 1 \pmod{p}</m>; if the last condition is satisfied, there are <m>\omega</m> roots of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> and they satisfy
+<md>
+<!-- Original: (2) -->
+<mrow xml:id="ch7-eq-binomial-legendre-2" number="yes">x^\omega\equiv B^l \pmod{p},</mrow>
+</md>
+where <m>l</m> is the least positive integer for which
+<md>
+<!-- Original: (3) -->
+<mrow xml:id="ch7-eq-binomial-legendre-3" number="yes">ln-q(p-1)=\omega.</mrow>
+</md>
+For, from <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> and <m>x^{p-1}\equiv 1</m>, we get <m>x^{ln}\equiv B^l</m>, <m>x^{q(p-1)}\equiv 1</m>, and hence <xref ref="ch7-eq-binomial-legendre-2" text="custom">(2)</xref>, by use of <xref ref="ch7-eq-binomial-legendre-3" text="custom">(3)</xref>. Set <m>n=\omega n'</m>. Then, by <xref ref="ch7-eq-binomial-legendre-2" text="custom">(2)</xref> and <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref>,
+<md>
+<mrow>B^{n'l}\equiv x^n\equiv B, \qquad B^{p'l}\equiv x^{p'\omega}\equiv x^{p-1}\equiv 1 \pmod{p}.</mrow>
+</md>
+<!-- page 206 (PDF 224) -->
+Since <m>ln'-qp'=1</m>, the first gives <m>B^{qp'}\equiv 1</m>. Hence
+<md>
+<mrow>B^{p'}=B^{p'(ln'-qp')}=(B^{p'l})^{n'}/(B^{qp'})^{p'}\equiv 1 \pmod{p}.</mrow>
+</md>
+Conversely, if <m>B^{p'}\equiv 1</m>,
+<md>
+<mrow>x^{p-1}-1\equiv x^{p'\omega}-B^{p'l} \pmod{p}</mrow>
+</md>
+has the factor <m>x^\omega-B^l</m>, so that (Lagrange<xref ref="ch7-fn-3" text="custom"><m>{}^{3}</m></xref>) congruence <xref ref="ch7-eq-binomial-legendre-2" text="custom">(2)</xref> has <m>\omega</m> roots.
+</p>
+
+<p>
+If <m>4n</m> divides <m>p-1</m>, the roots of <m>x^{2n}\equiv -1 \pmod{p}</m> are the odd powers of an integer belonging to the exponent <m>4n</m> modulo <m>p</m>.
+</p>
+
+<p>
+Let <m>n</m> divide <m>p-1</m>, and <m>m</m> divide <m>(p-1)/n</m>. Let <m>\omega</m> be the g. c. d. of <m>m</m>, <m>n</m> and set <m>n=\omega\nu</m>. Determine positive integers <m>l</m> and <m>q</m> such that <m>l\nu-qm=1</m>. If <m>B^m\equiv\pm 1 \pmod{p}</m>, <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> is satisfied by the roots of <m>x^\omega\equiv B^ly \pmod{p}</m>, where <m>y</m> ranges over the roots of <m>y^\nu\equiv(\pm 1)^q \pmod{p}</m>. For, the last two congruences give
+<md>
+<mrow>x^n=x^{\nu\omega}\equiv B^{\nu l}y^\nu\equiv B^{qm+1}(\pm 1)^q\equiv B \pmod{p}.</mrow>
+</md>
+Hence by means of the roots of <m>y^\nu\equiv\pm 1</m>, we reduce the solution of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> to binomial congruences of lower degrees. In particular, let <m>n=2</m>, <m>m=(p-1)/2</m>, and let 2 be prime to <m>m</m>, so that <m>p=4a-1</m>, <m>l=a</m>, <m>q=1</m>. Then <m>x^2\equiv B \pmod{p}</m> requires that <m>B^m\equiv 1</m>, so that we have the solutions <m>x\equiv\pm B^a</m> without trial (Lagrange<xref ref="ch7-fn-153" text="custom"><m>{}^{153}</m></xref>). Next, if <m>n=2</m> and <m>B^{2k+1}\equiv -1</m>, the theorem gives <m>x\equiv B^{k+1}y</m>, where <m>y^2\equiv -1</m>. But we may generalize the last result. Consider <m>x^2+c^2\equiv 0 \pmod{p}</m>. Since <m>p</m> must have the form <m>4a+1</m>, we have <m>p=f^2+g^2</m>. Determine <m>u</m> and <m>z</m> so that <m>c=gu-pz</m>. Then <m>x\equiv fu \pmod{p}</m>.
+</p>
+
+<p>
+Let <m>\alpha</m> belong to the exponent <m>nw</m> modulo <m>p</m>, where <m>w</m> divides <m>(p-1)/n</m>. Then the roots of <m>B^w\equiv 1 \pmod{p}</m> are <m>B\equiv\alpha^{n\mu}</m> <m>(\mu=1, \dots, w-1)</m>, and, for a fixed <m>B</m>, the roots of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> are <m>x=\alpha^{mw+\mu}</m> <m>(m=0, 1, \dots, n-1)</m>. For, <m>\alpha^n</m> belongs to the exponent <m>w</m>, whence <m>B\equiv\alpha^{n\mu}</m>.
+</p>
+
+<p>
+Legendre<!-- Original: footnote 155 --><fn xml:id="ch7-fn-155"><pubtitle>Théorie des nombres</pubtitle>, 1798, 411<ndash/>8; ed. 2, 1808, 349<ndash/>357; ed. 3, 1830, Nos. 339<ndash/>351; German transl. by Maser, 1893, 2, pp. 15<ndash/>22.</fn> gave the same theorems in his text. He added that, knowing a root <m>\theta</m> of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref>, it is easy to find a root of <m>x^n\equiv B \pmod{p^a}</m>, with the possible exception of the case in which <m>n</m> is divisible by <m>p</m>. Let <m>\theta^n-B=Mp</m> and set <m>x=\theta+Ap</m>. Then <m>x^n-B</m> is divisible by <m>p^2</m> if
+<md>
+<mrow>M+n\theta^{n-1}A=pM',</mrow>
+</md>
+which can be satisfied by integers <m>A</m>, <m>M'</m> if <m>n</m> is not divisible by <m>p</m>. To solve <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> when <m>p</m> is composite, <m>p=a^\alpha b^\beta\dots</m>, where <m>a</m>, <m>b</m>, <m>\dots</m> are distinct primes, determine all the roots <m>\lambda</m> of <m>\lambda^n\equiv B \pmod{a^\alpha}</m>, all the roots <m>\mu</m> of <m>\mu^n\equiv B \pmod{b^\beta}</m>, <m>\dots</m>. Then if <m>x\equiv\lambda \pmod{a^\alpha}</m>, <m>x\equiv\mu \pmod{b^\beta}</m>, <m>\dots</m>, <m>x</m> will range over all the roots of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref>.
+</p>
+
+<p>
+Legendre<!-- Original: footnote 156 --><fn xml:id="ch7-fn-156"><em>Ibid.</em>, 231<ndash/>8; ed. 2, 1808, pp. 211<ndash/>219; Maser, I, pp. 246<ndash/>7.</fn> noted that if <m>p</m> is a prime <m>8n+5</m> we can give explicitly the solutions of <m>x^2+a\equiv 0 \pmod{p}</m> when it is solvable, viz., when <m>a^{4n+2}\equiv 1</m>. For, either <m>a^{2n+1}+1\equiv 0</m> and <m>x=a^{n+1}</m> is a solution, or <m>a^{2n+1}-1\equiv 0</m> and <m>\theta=a^{n+1}</m> satisfies <m>\theta^2-a\equiv 0 \pmod{p}</m>, so that it remains only to solve <m>x^2+\theta^2\equiv 0</m>, which was done at the end of his<xref ref="ch7-fn-154" text="custom"><m>{}^{154}</m></xref> memoir. For <m>p=8n+1</m>, let <m>n=\alpha\beta</m>, where <m>\alpha</m> is a power of 2 and <m>\beta</m> is odd; if <m>a^\beta\equiv\pm 1</m>, <m>x^2+a\equiv 0</m> can be solved as in the
+<!-- page 207 (PDF 225) -->
+case <m>p=8n+5</m>; but in general no such direct solution is known, and it is best to represent some multiple of <m>p</m> by the form <m>y^2+az^2</m>.
+</p>
+
+<p>
+If we have found <m>\theta</m> such that <m>\theta^2+a</m> is divisible by the prime <m>p</m>, not dividing <m>a</m>, we readily solve <m>x^2+a\equiv 0 \pmod{p^n}</m>. For, from
+<md>
+<mrow>(\theta\pm\sqrt{-a})^n=r\pm s\sqrt{-a}, \qquad (\theta^2+a)^n=r^2+as^2,</mrow>
+</md>
+<m>r^2+as^2</m> is divisible by <m>p^n</m>. Now <m>s</m> is not divisible by <m>p</m>. Thus we may take <m>r=sx+p^ny</m>, whence <m>x^2+a</m> is divisible by <m>p^n</m>. [Cf. Tchebychef, <pubtitle>Theorie der Congruenzen</pubtitle>, §30.]
+</p>
+
+<p>
+The case of any composite modulus <m>N</m> is easily reduced to the preceding (end of Lagrange's<xref ref="ch7-fn-153" text="custom"><m>{}^{153}</m></xref> paper). Legendre proved that, if <m>N</m> is odd and prime to <m>a</m>, the number of solutions of <m>x^2+a\equiv 0 \pmod{N}</m> is <m>2^{i-1}</m> where <m>i</m> is the number of distinct prime factors of <m>N</m>; the same is true for modulus <m>2N</m>. Henceforth let <m>N</m> be odd or the double of an odd number and let <m>d</m> be the g. c. d. of <m>N</m> and <m>a</m>. If <m>d</m> has no square factor, the congruence has <m>2^{i-1}</m> roots, where <m>i</m> is the number of distinct odd prime factors of <m>N</m> not dividing <m>a</m>. But if <m>d=\omega\psi^2</m>, where <m>\omega</m> has no square factor, the congruence has <m>2^{i-1}\psi</m> roots where <m>i</m> is the number of distinct odd prime factors of <m>N/d</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 157 --><fn xml:id="ch7-fn-157"><pubtitle>Disquis. Arith.</pubtitle>, 1801, Arts. 60<ndash/>65.</fn> treated congruence <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> by the use of indices. However, we can give a direct solution (arts. 66<ndash/>68) when a root is known to be congruent to a power of <m>B</m>. For, by <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> and <m>x\equiv B^k</m>, <m>B\equiv B^{kn}</m>. If therefore a relation of the last type is known, a root of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref> is <m>B^k</m>. The condition for the relation is <m>1\equiv kn \pmod{t}</m>, where <m>t</m> is the exponent to which <m>B</m> belongs modulo <m>p</m>. It is shown that <m>t</m> must divide <m>m=(p-1)/n</m>. We may discard from <m>m</m> any factor of <m>n</m>; if the resulting number is <m>m/q</m>, the unique solution <m>k</m> of <m>1\equiv kn \pmod{m/q}</m> is the desired <m>k</m>. [Cf. Poinsot<xref ref="ch7-fn-165" text="custom"><m>{}^{165}</m></xref>.]
+</p>
+
+<p>
+Gauss (arts. 101<ndash/>5) gave the usual method of reducing the solution of <m>x^2\equiv A \pmod{m}</m> for any composite modulus to the case of a prime modulus and gave the number of roots modulo <m>p^n</m> in the various possible subcases. His well-known and practical <q>method of exclusion</q> (arts. 319<ndash/>322) employs successive small powers of primes as moduli. Another method (arts. 327<ndash/>8) is based on the theory of binary quadratic forms [cf. Smith<xref ref="ch7-fn-170" text="custom"><m>{}^{170}</m></xref>].
+</p>
+
+<p>
+The congruence <m>ax^2+bx+c\equiv 0 \pmod{m}</m> is reduced (art. 152) to <m>y^2\equiv b^2-4ac \pmod{4am}</m>. For each root <m>y</m>, it remains to solve <m>2ax+b\equiv y \pmod{4am}</m>.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 158 --><fn xml:id="ch7-fn-158"><pubtitle>Werke</pubtitle>, 2, 1863, 199<ndash/>211. Maser's German transl. of Gauss' <pubtitle>Disq. Arith.</pubtitle>, etc., 1889, 589<ndash/>601 (comments, p. 683).</fn> showed in a somewhat incomplete posthumous paper that, if <m>t</m> is a prime and <m>t^{\nu-1}(t-1)=a^\alpha b^\beta\dots</m>, where <m>a</m>, <m>b</m>, <m>\dots</m> are distinct primes, the solution of <m>x^n\equiv 1 \pmod{t^\nu}</m> may be made to depend upon the solution of <m>\alpha</m> congruences of degree <m>a</m>, <m>\beta</m> congruences of degree <m>b</m>, etc. Use is made of the periods formed of the primitive roots of the congruence, as in Gauss' theory of roots of unity.
+</p>
+
+<p>
+Legendre<!-- Original: footnote 159 --><fn xml:id="ch7-fn-159"><pubtitle>Théorie des nombres</pubtitle>, ed. 2, 1808, pp. 358<ndash/>60 (Nos. 350<ndash/>2). Maser, 2, 1893, 25<ndash/>7.</fn> solved <m>x^2+a\equiv 0 \pmod{2^m}</m> when <m>a</m> is of the form <m>-1\mp 8\alpha</m><!-- A speck over the 1 on the page. --> by
+<!-- page 208 (PDF 226) -->
+use of the expansion of <m>(1+z)^{1/2}</m>:
+<md>
+<mrow>\sqrt{1\pm 8\alpha}=1\pm\tfrac{1}{2}2^3\alpha-\frac{1\cdot 1}{2\cdot 4}2^6\alpha^2\pm\frac{1\cdot 1\cdot 3}{2\cdot 4\cdot 6}2^9\alpha^3-\dots\pm N2^{3n}\alpha^n+\dots,</mrow>
+<mrow>N=\frac{1\cdot 1\cdot 3\cdot 5\dots(2n-3)}{2\cdot 4\cdot 6\cdot 8\dots 2n}.</mrow>
+</md>
+The coefficient of <m>\alpha^n</m> is an integer divisible by <m>2^{n+1}</m>. Retain only the terms whose coefficients are not divisible by <m>2^{m-1}</m> and call their sum <m>\theta</m>. Hence every term of <m>\theta^2+a</m> is divisible by <m>2^m</m>. Thus the general solution of the proposed congruence is <m>x\equiv 2^{m-1}x'\pm\theta</m>.
+</p>
+
+<p>
+P. S. Laplace<!-- Original: footnote 160 --><fn xml:id="ch7-fn-160">Communication to Lacroix,<!-- The label is printed 160 at the foot of PDF 226. --> <pubtitle>Traité Calcul Diff. Int.</pubtitle>, ed. 2, vol. III<!-- Printed in small capitals. -->, 1818, 723.</fn> attempted to prove that, if <m>p</m> is a prime and <m>p-1=ae</m>, there exists an integer <m>x\lt e</m> such that <m>x^e-1</m> is not divisible by <m>p</m>. For, if <m>x=e</m> and all earlier values of <m>x</m> make <m>x^e-1</m> divisible by <m>p</m>,
+<md>
+<mrow>f\equiv(e^e-1)-e\{(e-1)^e-1\}+\binom{e}{2}\{(e-2)^e-1\}-\dots</mrow>
+</md>
+would be divisible by <m>p</m>. The sum of the second terms of the binomials is
+<md>
+<mrow>-1+e-\binom{e}{2}+\dots=-(1-1)^e=0,</mrow>
+</md>
+while the sum of the first terms of the binomials is <m>e!</m> by the theory of differences, and is not divisible by <m>p</m> since <m>e\lt p</m>. [But the former equality implies that the last term of <m>f</m> is <m>(-1)^e(0-1)</m>, whereas the theorem is trivial if <m>x</m> is allowed to take the value 0. Again, nothing in the proof given prevents <m>a</m> from being unity; then the statement that there is a positive integer <m>x\lt p-1</m> such that <m>x^{p-1}-1</m> is not divisible by <m>p</m> contradicts Fermat's theorem.]
+</p>
+
+<p>
+L. Poinsot<xref ref="ch7-fn-11" text="custom"><m>{}^{11}</m></xref> deduced roots of <m>x^n\equiv 1 \pmod{p}</m> from roots of unity.
+</p>
+
+<p>
+M. A. Stern<xref ref="ch7-fn-15" text="custom"><m>{}^{15}</m></xref> (p. 152) proved that if <m>n</m> is odd and <m>p</m> is a prime, <m>x^n\equiv -1 \pmod{p}</m> is solvable and the number of roots is the g. c. d. of <m>n</m> and <m>p-1</m>; while, if <m>n</m> is even, it is solvable if and only if the factor 2 occurs in <m>p-1</m> to a higher power than in <m>n</m>.
+</p>
+
+<p>
+G. Libri<!-- Original: footnote 161 --><fn xml:id="ch7-fn-161"><pubtitle>Jour. für Math.</pubtitle>, 9, 1832, 175<ndash/>7. See Libri,<m>{}^{18}</m><!-- XREF: ch8, footnote 18 --> <xref ref="ch8" text="custom">Ch. VIII</xref>.</fn> gave a long formula, involving sums of trigonometric functions, for the number of roots of <m>x^2+c\equiv 0 \pmod{p}</m>.
+</p>
+
+<p>
+V. A. Lebesgue<xref ref="ch7-fn-13" text="custom"><m>{}^{13}</m></xref> applied a theorem on <m>f(x_1, \dots, x_k)\equiv 0</m> to derive Legendre's<xref ref="ch7-fn-154" text="custom"><m>{}^{154}</m></xref> condition <m>B^{p'}\equiv 1</m> for the existence of roots of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref>, and the number of roots. Cf. Lebesgue<m>{}^{17}</m><!-- XREF: ch8, footnote 17 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
+</p>
+
+<p>
+Erlerus<xref ref="ch7-fn-25" text="custom"><m>{}^{25}</m></xref> (pp. 9<ndash/>13) proved that, if <m>p_1, \dots, p_\mu</m> are distinct odd primes,
+<md>
+<mrow>x^2\equiv 1 \pmod{2^\nu p_1{}^{e_1}\dots p_\mu{}^{e}}</mrow>
+</md>
+<!-- As printed: the last exponent is e with no subscript. -->
+has <m>2^\mu</m>, <m>2^\mu</m>, <m>2^{\mu+1}</m> or <m>2^{\mu+2}</m> roots according as <m>\nu=0, 1, 2</m> or <m>\gt 2</m>.
+</p>
+
+<p>
+For the last result and the like number of roots of <m>x^2\equiv a</m>, see the reports, in <xref ref="ch3" text="custom">Ch. III</xref> on Fermat's theorem, of the papers by Brennecke<m>{}^{57}</m><!-- XREF: ch3, footnote 57 --> and Crelle<m>{}^{58}</m><!-- XREF: ch3, footnote 58 --> of 1839, Crelle,<m>{}^{66}</m><!-- XREF: ch3, footnote 66 --> Poinsot<m>{}^{67}</m><!-- XREF: ch3, footnote 67 --> (erroneous) and Prouhet<m>{}^{69}</m><!-- XREF: ch3, footnote 69 --> of 1845, and Schering<m>{}^{102}</m><!-- XREF: ch3, footnote 102 --> of 1882.
+</p>
+
+<p>
+C. F. Arndt<!-- Original: footnote 162 --><fn xml:id="ch7-fn-162"><pubtitle>Archiv Math. Phys.</pubtitle>, 2, 1842, 10<ndash/>14, 21<ndash/>22.</fn> proved that the number of roots of <m>x^t\equiv 1 \pmod{p^n}</m> for
+<!-- page 209 (PDF 227) -->
+<m>p</m> an odd prime is the g. c. d. of <m>t</m> and <m>\phi(p^n)</m>; the same holds for modulus <m>2p^n</m>. He found the number of roots of <m>x^2\equiv r \pmod{m}</m>, <m>m</m> arbitrary. By using <m>\Sigma\phi(t)=\delta</m>, if <m>t</m> ranges over the divisors of <m>\delta</m>, he proved (pp. 25<ndash/>26) the known result that the number of roots of <m>x^n\equiv 1 \pmod{p}</m> is the g. c. d. <m>\delta</m> of <m>n</m> and <m>p-1</m>. The product of the roots of the latter is congruent to <m>(-1)^{\delta+1}</m>; the sum of the roots is divisible by <m>p</m>; the sum of the squares of the roots is divisible by <m>p</m> if <m>\delta\gt 2</m>.
+</p>
+
+<p>
+P. F. Arndt<!-- Original: footnote 163 --><fn xml:id="ch7-fn-163"><pubtitle>Von den Kubischen Resten</pubtitle>, Torgau, 1842, 12 pp.</fn> used indices to find the number of roots of <m>x^3\equiv a</m>.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 164 --><fn xml:id="ch7-fn-164"><pubtitle>Jour. für Math.</pubtitle>, 28, 1844, 111<ndash/>154.</fn> gave an exposition of known results on binomial congruences.
+</p>
+
+<p>
+L. Poinsot<!-- Original: footnote 165 --><fn xml:id="ch7-fn-165"><pubtitle>Jour. de Mathématiques</pubtitle>, (1), 10, 1845, 77<ndash/>87.</fn> considered the direct solution of <m>x^n\equiv A \pmod{p}</m>, where <m>p</m> is a prime and <m>n</m> is a divisor of <m>p-1=nm</m> (to which the contrary case reduces). Let the necessary condition <m>A^m\equiv 1</m> be satisfied. Hence we may replace <m>A</m> by <m>A^{1+mk}</m> and obtain the root <m>x\equiv A^e</m> if <m>1+mk=ne</m> is solvable for integers <m>k</m>, <m>e</m>, which is the case if <m>m</m> and <m>n</m> are relatively prime [cf. Gauss<xref ref="ch7-fn-157" text="custom"><m>{}^{157}</m></xref>]. The fact that we obtain a single root <m>x\equiv A^e</m> is explained by the remark that it is a root common to <m>x^n\equiv A</m> and <m>x^m\equiv 1</m>, which have a single common root when <m>n</m> is prime to <m>m</m>. Next, let <m>n</m> and <m>m</m> be not relatively prime. Then there is no root <m>A^e</m> if <m>A</m> belongs to the exponent <m>m</m> modulo <m>p</m>. But if <m>A</m> belongs to a smaller exponent <m>m'</m> and if <m>m'</m> is prime to <m>n</m>, there exists as before a root <m>A^{e'}</m>, where <m>1+m'k=ne'</m>. The number of roots of <m>x^n\equiv 1 \pmod{N}</m> is found (pp. 87<ndash/>101).
+</p>
+
+<p>
+C. F. Arndt<!-- Original: footnote 166 --><fn xml:id="ch7-fn-166"><pubtitle>Archiv Math. Phys.</pubtitle>, 6, 1845, 380, 396<ndash/>9.</fn> proved that <m>x^t\equiv 1 \pmod{2^n}</m>, <m>n\gt 2</m>, has the single root 1 if <m>t</m> is odd; while for <m>t</m> even the number of roots is double the g. c. d. of <m>t</m> and <m>2^{n-2}</m>. The sum of the <m>k</m>th powers of the roots of <m>x^t\equiv 1 \pmod{p}</m> is divisible by the prime <m>p</m> if <m>k</m> is not a multiple of <m>t</m>. By means of Newton's identities it is shown that the sum, sum of products by twos, threes, etc., of the roots of <m>x^t\equiv 1 \pmod{p}</m> is divisible by the prime <m>p</m>, while their product is <m>\equiv +1</m> or <m>-1</m> according as the number of roots is odd or even. If the sum, sum of products by twos, threes, etc., of <m>m</m> integers is divisible by the prime <m>p</m>, while their product is <m>\equiv -(-1)^m</m>, the <m>m</m> integers are the roots of <m>x^m\equiv 1 \pmod{p}</m>.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 167 --><fn xml:id="ch7-fn-167"><pubtitle>Comptes Rendus Paris</pubtitle>, 24, 1847, 996; <pubtitle>Oeuvres</pubtitle>, (1), 10, 299.</fn> stated that if <m>I=p^\lambda q^\mu\dots</m>, where <m>p</m>, <m>q</m>, <m>\dots</m> are <m>m</m> distinct primes, and if <m>n</m> is an odd prime, <m>x^n\equiv 1 \pmod{I}</m> has <m>n^m</m> distinct roots, including primitive roots, i. e., numbers belonging to the exponent <m>n</m>. [But <m>x^3\equiv 1 \pmod{5}</m> has a single root.]
+</p>
+
+<p>
+Cauchy<!-- Original: footnote 168 --><fn xml:id="ch7-fn-168"><pubtitle>Comptes Rendus Paris</pubtitle>, 25, 1847, 37; <pubtitle>Oeuvres</pubtitle>, (1), 10, 331.</fn> later restricted <m>p</m>, <m>q</m>, <m>\dots</m> to be primes <m>\equiv 1 \pmod{n}</m>. Then <m>x^n\equiv 1 \pmod{p^\lambda}</m> has a primitive root <m>r_1</m>, and <m>x^n\equiv 1 \pmod{q^\mu}</m> has a primitive root <m>r_2</m>, so that <m>x^n\equiv 1 \pmod{I}</m> has a primitive root, viz., an integer <m>\equiv r_1 \pmod{p^\lambda}</m> and <m>\equiv r_2 \pmod{q^\mu}</m>, etc.; but no primitive root if <m>p</m>, <m>q</m>, <m>\dots</m> are not all <m>\equiv 1 \pmod{n}</m>.
+</p>
+
+<!-- page 210 (PDF 228) -->
+<p>
+Hoëné Wronski<!-- Original: footnote 169 --><fn xml:id="ch7-fn-169"><pubtitle>Réforme des Mathématiques</pubtitle>, being Vol. I<!-- Printed in small capitals. --> of <pubtitle>Réforme du savoir humain</pubtitle>, 1847. Wronski's mathematical discoveries have been discussed by S. Dickstein, <pubtitle>Bibliotheca Math.</pubtitle>, (2), 6, 1892, 48<ndash/>52, 85<ndash/>90; 7, 1893, 9<ndash/>14 [on analysis, (2), 8, 1894, 49, 85; (2), 10, 1896, 5]. <pubtitle>Bull. Int. Ac. Sc. Cracovie</pubtitle>, 1896; <pubtitle>Rozprawy</pubtitle>, Krakow, 4, 1913, 73, 396. Cf. <pubtitle>l'intermédiaire des math.</pubtitle>, 22, 1915, 68; 23, 1916, 113, 164<ndash/>7, 181<ndash/>3, 199, 231<ndash/>4; 25, 1918, 55<ndash/>7.</fn> stated without proof that, if <m>x^m\equiv a \pmod{M}</m>,
+<md>
+<mrow>a=(-1)^{\omega+1}\{hK+(-1)^{k+1}\}^mA[M/K, \omega]^{\omega-2}+Mi,</mrow>
+<mrow>x=h+(-1)^{\pi+k}A[M/K, \pi]^{\pi-1}+Mj,</mrow>
+</md>
+and that <m>M</m> must be a factor of <m>aK^m-\{hK-(-1)^{k+1}\}^m</m>. Here the <q>alephs</q> <m>A[M/K, \omega]^r</m>, for <m>r=0, 1, \dots</m>, are the numerators of the reduced fractions obtained in the development of <m>M/K</m> as a continued fraction. In place of <m>K</m>, Wronski wrote the square of <m>1^{k/1}=k!</m>. Concerning these formulas, see Hanegraeff,<xref ref="ch7-fn-171" text="custom"><m>{}^{171}</m></xref> Bukaty,<xref ref="ch7-fn-180" text="custom"><m>{}^{180}</m></xref> Dickstein.<xref ref="ch7-fn-194" text="custom"><m>{}^{194}</m></xref> Cf. Wronski<m>{}^{151}</m><!-- XREF: ch8, footnote 151 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
+</p>
+
+<p>
+E. Desmarest<xref ref="ch7-fn-37" text="custom"><m>{}^{37}</m></xref> noted that, if <m>x^2+D\equiv 0 \pmod{p}</m> is solvable, <m>x^2+Dy^2=mp</m> can be satisfied by a value of <m>m\lt 3+p/16</m> and a value of <m>y\leqq 3</m>. His proof is not satisfactory.
+</p>
+
+<p>
+D. A. da Silva<xref ref="ch7-fn-42" text="custom"><m>{}^{42}</m></xref> (Alasia, p. 31) noted that <m>x^D\equiv 1 \pmod{m}</m>, where <m>m=p_1{}^{e_1}p_2{}^{e_2}\dots</m>, has the roots <m>\Sigma x_iq_im/p_i{}^{e_i}</m> where <m>x_i</m> is a root of <m>x^{D_i}\equiv 1 \pmod{p_i{}^{e_i}}</m>, <m>D_i</m> being the g. c. d. of <m>D</m> and <m>\phi(p_i{}^{e_i})</m>, while the <m>q</m>'s are integers such that <m>\Sigma q_im/p_i{}^{e_i}\equiv 1 \pmod{m}</m>.
+</p>
+
+<p>
+Da Silva<!-- Original: footnote 169a --><fn xml:id="ch7-fn-169a">C. Alasia, <pubtitle>Annaes Sc. Acad. Polyt. do Porto</pubtitle>, 9, 1914, 65<ndash/>95. There are many confusing misprints; for example, five at the top of p. 76.</fn> proved that a solvable congruence <m>x^n\equiv r \pmod{m}</m> can be reduced to the case <m>r</m> prime to <m>m</m> and then to the case <m>m=p^a</m>, <m>p</m> a prime <m>\gt 2</m>. Then, if <m>\delta</m> is the g. c. d. of <m>n</m> and <m>\phi(p^a)=\delta\delta_1</m>, there is a root if and only if <m>r^{\delta_1}\equiv 1 \pmod{p^a}</m> and hence if and only if <m>r^d\equiv 1 \pmod{p^{a'+1}}</m>, where <m>p^{a'}</m> is the g. c. d. of <m>n</m> and <m>p^{a-1}</m>, while <m>d</m> is the quotient of <m>p-1</m> by its g. c. d. with <m>n</m>.
+</p>
+
+<p>
+H. J. S. Smith<!-- Original: footnote 170 --><fn xml:id="ch7-fn-170"><pubtitle>British Assoc. Report</pubtitle>, 1860, 120<ndash/>, §68; <pubtitle>Coll. M. Papers</pubtitle>, 1, 148<ndash/>9.</fn> indicated a simplification in Gauss'<xref ref="ch7-fn-157" text="custom"><m>{}^{157}</m></xref> second method of solving <m>x^2\equiv A</m>. If <m>r^2+D\equiv 0 \pmod{P}</m> is solvable, <m>mP=x^2+Dy^2</m> is solvable for some value of <m>m\lt 2\sqrt{D/3}</m>. Employing all values of <m>m</m> under that limit for which also
+<md>
+<mrow>\left(\frac{m}{D}\right)=\left(\frac{P}{D}\right),</mrow>
+</md>
+and finding with Gauss all prime representations of the resulting products by the form <m>x^2+Dy^2</m>, we get <m>\pm r\equiv x'/y', x''/y'', \dots \pmod{P}</m>, where <m>x'</m>, <m>y'</m>; <m>x''</m>, <m>y''</m>; <m>\dots</m> denote the sets of solutions of <m>mP=x^2+Dy^2</m>.
+</p>
+
+<p>
+Eg. Hanegraeff<!-- Original: footnote 171 --><fn xml:id="ch7-fn-171"><pubtitle>Note sur l'équation de congruence <m>x^m\equiv r \pmod{p}</m></pubtitle>, Paris, 1860.</fn> reduced <m>x^m\equiv r</m> to <m>\theta^mr\equiv 1 \pmod{p}</m> by use of <m>\theta x\equiv 1</m>. When <m>p/\theta</m> is developed into a continued fraction, let <m>\mu</m> and <m>P_{\mu-1}</m> be the number of quotients and number of convergents preceding the last. Let <m>\nu</m>, <m>P_{\nu-1}</m> be the corresponding numbers for <m>p/\theta^m</m>. Then
+<md>
+<mrow>x\equiv(-1)^{\mu-1}P_{\mu-1}, \qquad r\equiv(-1)^{\nu-1}P_{\nu-1} \pmod{p}.</mrow>
+</md>
+For <m>p</m> a prime, we get all roots by taking <m>\theta=1, \dots, (p-1)/2</m>. By starting with <m>\theta(x-h)\equiv 1</m> in place of <m>\theta x\equiv 1</m>, we get
+<!-- page 211 (PDF 229) -->
+<md>
+<mrow>x-h\equiv(-1)^{\mu-1}P_{\mu-1}, \qquad r\equiv(-1)^{\nu-1}(\theta h+1)^mP_{\nu-1} \pmod{p}.</mrow>
+</md>
+By taking <m>\theta=(1^{k/1})^2</m> and replacing 1 by <m>(-1)^{k+1}</m> in <m>\theta(x-h)\equiv 1</m>, the last results become the fundamental formula given without proof by Wronski<xref ref="ch7-fn-169" text="custom"><m>{}^{169}</m></xref> in his <pubtitle>Réforme des Mathématiques</pubtitle>.
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 172 --><fn xml:id="ch7-fn-172"><pubtitle>Zahlentheorie</pubtitle>, 1863, §§32<ndash/>7; ed. 2, 1871; ed. 3, 1879; ed. 4, 1894.</fn> discussed the solution of <m>x^2\equiv D</m> for any modulus.
+</p>
+
+<p>
+G. F. Meyer<!-- Original: footnote 173 --><fn xml:id="ch7-fn-173"><pubtitle>Archiv Math. Phys.</pubtitle>, 43, 1865, 413<ndash/>36.</fn> gave an elementary discussion of the solution of <m>x^3\equiv b \pmod{k}</m>, for <m>k</m> a prime, power of prime, or any integer.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 174 --><fn xml:id="ch7-fn-174"><pubtitle>Comptes Rendus Paris</pubtitle>, 61, 1865, 1041<ndash/>4.</fn> employed a prime <m>p</m>, a divisor <m>n</m> of <m>p-1=nn'</m>, and a number <m>a</m> belonging to the exponent <m>n'</m> modulo <m>p</m>. Then the roots of <m>x^n\equiv a \pmod{p}</m> are <m>a^\alpha b^\beta</m>, where <m>b</m> is not in the period of <m>a</m>, and <m>b</m> is a quadratic non-residue of <m>p</m> if <m>a</m> is a quadratic residue, and <m>b^n</m> is the least power of <m>b</m> congruent to a term of the period of <m>a</m>. If we set <m>b^n\equiv a^\nu \pmod{p}</m>, then must <m>n\alpha+\nu\beta\equiv 1 \pmod{n'}</m>. The roots <m>x</m> are primitive roots of <m>p</m>. In the construction of a table of indices, his method is to seek a primitive root giving to <m>\pm 2</m> the minimum index (rather than to <m>\pm 10</m>, used by Jacobi); thus we use the theorem for <m>a=\pm 2</m>.
+</p>
+
+<p>
+Lebesgue<!-- Original: footnote 175 --><fn xml:id="ch7-fn-175"><em>Ibid.</em>, 62, 1866, 20<ndash/>23.</fn> gave reasons why the conditions imposed on <m>b</m> in his preceding paper are necessary. He added that when we have found that <m>x^n\equiv a \pmod{p}</m> leads to a primitive root <m>x=g</m> of <m>p</m>, it is easy to solve <m>x^m\equiv r \pmod{p}</m> when <m>m</m> divides <m>p-1</m>, by expressing <m>r</m> as a power of <m>g</m> by the equivalent of an abridged table of indices.
+</p>
+
+<p>
+Lebesgue<!-- Original: footnote 176 --><fn xml:id="ch7-fn-176"><em>Ibid.</em>, 63, 1866, 1100<ndash/>3.</fn> noted that the usual method of solution by indices leads to the theorem: If <m>a</m> belongs to the exponent <m>e</m> modulo <m>p</m>, and if <m>n</m> divides <m>p-1</m>, and we set <m>n=e'm</m>, where <m>e'</m> has only prime factors which divide <m>e</m>, while <m>m</m> is prime to <m>e</m>, then, for every divisor <m>M</m> of <m>m</m>, <m>x^n\equiv a \pmod{p}</m> has <m>e'\phi(M)</m> roots belonging to the exponent <m>M</m>.
+</p>
+
+<p>
+If <m>a</m> belongs to the exponent <m>e</m> modulo <m>p</m>, there are <m>e\phi(n)</m> numbers <m>b</m>, not in the period of <m>a</m>, for which <m>b^n\equiv a^i \pmod{p}</m>, with <m>n</m> a minimum. A common divisor of <m>n</m> and <m>i</m> does not divide <m>e</m>. Then the <m>n</m> roots of <m>x^n\equiv a \pmod{p}</m> are <m>a^tb^u</m>, where <m>nt-iu-1=ev</m>, <m>t\lt e</m>, <m>u\lt n</m>. This generalization of his<xref ref="ch7-fn-174" text="custom"><m>{}^{174}</m></xref> earlier theorem is used to find the period of a primitive root of <m>p</m> from the period of 2.
+</p>
+
+<p>
+R. Gorgas<!-- Original: footnote 177 --><fn xml:id="ch7-fn-177"><pubtitle>Ueber Lösung dioph. Gl. 2. Gr.</pubtitle>, Progr., Magdeburg, 1867.</fn> stated that, if <m>\rho</m> is the residue modulo <m>M</m> of the <m>p</m>th term of <m>\{(M-1)/2\}^2, \dots, 2^2, 1^2</m>, then <m>p(p-1)=\rho\pm m+Ma</m>, according as <m>M=4m\pm 1</m>. Take the lower signs and solve for <m>p</m>; we get
+<md>
+<mrow>2p=1\pm b, \qquad b^2=M(4a-1)+4\rho.</mrow>
+</md>
+Set <m>4\rho=Mc+\rho'</m>. Hence the initial equation <m>x^2=My+\rho</m> has been replaced by <m>b^2=M(4a+c-1)+\rho'</m> of like form. Let <m>\rho'</m> be the <m>p'</m>th place from the end. The process may be repeated until we reach an equation <m>P(P-1)=MA+\rho_m-m</m> solvable by inspection.
+</p>
+
+<!-- page 212 (PDF 230) -->
+<p>
+Ladrasch<!-- Original: footnote 178 --><fn xml:id="ch7-fn-178"><pubtitle>Von den Kubischen Resten u. Nichtresten</pubtitle>, Progr., Dortmund, 1870.</fn> obtained known results on <m>x^3\equiv a</m> for any modulus.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 179 --><fn xml:id="ch7-fn-179"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 14, 1870, 356<ndash/>375.</fn> gave a method of solving <m>q\cdot 3^x\equiv\pm r \pmod{P}</m>, where <m>P</m> is odd. His first illustration is <m>3^x\equiv\pm 1 \pmod{25}</m>. Write the integers <m>\leqq(25-1)/2</m> in a line. Under the first four write in order the integers <m>\equiv 0 \pmod{3}</m>; under the next four write in reverse order those <m>\equiv 1</m>; under the last four write in order those <m>\equiv 2</m>.
+<md>
+<mrow>\begin{array}{cccc|cccc|cccc} 1^* \amp 2^* \amp 3^* \amp 4^* \amp 5 \amp 6^* \amp 7^* \amp 8^* \amp 9^* \amp 10 \amp 11^* \amp 12^* \\ 3 \amp 6 \amp 9 \amp 12 \amp 10 \amp 7 \amp 4 \amp 1 \amp 2 \amp 5 \amp 8 \amp 11 \end{array}</mrow>
+</md>
+Mark with an asterisk 1 in the first line; below it lies 3; mark with an asterisk 3 in the first line; etc. The number 10 of the integers marked with an asterisk is the least solution <m>x</m> of <m>3^x\equiv -1 \pmod{25}</m>. The sign is determined by the number of integers in the second set marked by an asterisk. The method applies to any <m>P=6n+1</m>. But for <m>P=6n+5</m>, we use for the second set of numbers in the second line those <m>\equiv 2 \pmod{3}</m> in reverse order, and for the third set those <m>\equiv 1</m> in order. If <m>P=23</m>, we see that each of the 11 numbers in the first line are marked with an asterisk, whence <m>3^{11}\equiv -1 \pmod{23}</m>. A like marking occurs for <m>P=5, 11, 17, 29</m>. For <m>P=35</m>, 12 numbers are marked, whence 12 is the least <m>x</m> for which <m>3^x\equiv 1 \pmod{35}</m>. Starting with the unmarked number 5, we get the cycle 5, 15, 10, whence <m>3^3\equiv -1 \pmod{7}</m>; similarly, the cycle 7, 14 gives <m>3^2\equiv -1 \pmod{5}</m>.
+</p>
+
+<p>
+For <m>q\cdot 3^x\equiv\pm 4 \pmod{25}</m>, we begin with 4 in the second row. Since it lies below 7, we mark 7 with an asterisk in the second row; etc. We use an affix <m>n</m> on the number which is the <m>n</m>th marked by an asterisk.
+<md>
+<mrow>\begin{array}{cccc|cccc|cccc} 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \amp 9 \amp 10 \amp 11 \amp 12 \\ 3^{*6} \amp 6^{*3} \amp 9^{*5} \amp 12^{*10} \amp 10 \amp 7^{*2} \amp 4^{*1} \amp 1^{*7} \amp 2^{*4} \amp 5 \amp 8^{*8} \amp 11^{*9} \end{array}</mrow>
+</md>
+For <m>q=11</m>, we have the entry <m>8^{*8}</m> below 11; hence <m>11\cdot 3^8\equiv -4</m>, the sign following from the number of entries <m>\leqq 8</m> in the second set which are marked with an asterisk. Similarly for any <m>q\leqq 12</m>, except <m>q=5, 10</m>.
+</p>
+
+<p>
+Bukaty<!-- Original: footnote 180 --><fn xml:id="ch7-fn-180"><pubtitle>Déduction et démonstration de trois lois primordiales de la congruence des nombres</pubtitle>, Paris, 1873.</fn> discussed the formula of Wronski.<xref ref="ch7-fn-169" text="custom"><m>{}^{169}</m></xref>
+</p>
+
+<p>
+T. N. Thiele<!-- Original: footnote 181 --><fn xml:id="ch7-fn-181"><articletitle>Om Talmonstre</articletitle>, <pubtitle>Forhandl. Skandinaviske Naturforskeres</pubtitle>, Kjobenhavn, 11, 1873, 192<ndash/>5.</fn> used a mosaic (empty and filled squares on cross-section paper) to test <m>y^2\equiv d \pmod{c}</m>, where <m>c</m> is an integer or Gauss complex integer <m>a+b\sqrt{-1}</m>, employing the graph of <m>y^2-cx=d</m>.
+</p>
+
+<p>
+Dittmar<!-- Original: footnote 182 --><fn xml:id="ch7-fn-182"><pubtitle>Die Theorie der Reste, insbesondere derer vom 3. Grade, nebst einer Tafel der Kubischen Reste aller Primzahlen der Form <m>6n+1</m> zwischen den Grenzen 1 und 100</pubtitle>. Progr. Köln Gym., Berlin, 1873.</fn> discussed <m>x^3\equiv r \pmod{p}</m>. Using Cauchy's<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref> explicit congruence for the numbers belonging to a given exponent, he gave the expanded form of the congruence with the roots belonging to the successive exponents <m>1, \dots, 21</m>.
+</p>
+
+<!-- page 213 (PDF 231) -->
+<p>
+L. Sancery<xref ref="ch7-fn-61" text="custom"><m>{}^{61}</m></xref> (pp. 17<ndash/>23) employed the modulus <m>M=p^\nu</m> or <m>2p^\nu</m>, where <m>p</m> is an odd prime. Let <m>a</m> belong to the exponent <m>n</m> modulo <m>M</m>. Let <m>\Delta</m> be the g. c. d. of <m>m</m> and <m>\phi(M)/n</m>. Set <m>\Delta=\Delta_1\Delta_2</m> where <m>\Delta_1=p_1{}^{e_1}p_2{}^{e_2}\dots</m>, and <m>p_i</m> is a prime dividing both <m>\Delta</m> and <m>n</m>, and <m>p_i{}^{e_i}</m> is the power of <m>p_i</m> dividing <m>\Delta</m>. Let <m>\delta</m> be any divisor of <m>\Delta_2</m>. Then <m>x^m\equiv a \pmod{M}</m> has <m>\phi(n\Delta_1\delta)/\phi(n)</m> roots belonging to the exponent <m>n\Delta_1\delta</m>; the power <m>\alpha\Delta_1\delta</m> of such a root is congruent to <m>a</m>, where <m>\alpha</m> can be found by means of a linear congruence. Given a number belonging to the exponent <m>n\Delta_1\delta</m>, we can find <m>\Delta_1\delta</m> roots of the congruence.
+</p>
+
+<p>
+C. G. Reuschle<!-- Original: footnote 182a --><fn xml:id="ch7-fn-182a"><pubtitle>Tafeln Complexer Primzahlen</pubtitle><ellipsis/>, Berlin, 1875. Errata, Cunningham.<xref ref="ch7-fn-135" text="custom"><m>{}^{135}</m></xref></fn> tabulated the roots of <m>f\equiv 0 \pmod{p}</m>, where <m>p=m\lambda+1</m> and <m>\lambda</m> are primes and <m>f</m> is the maximum irreducible algebraic prime factor of <m>a^\lambda-1</m>; also the roots of
+<md>
+<mrow>\eta^2+c\equiv 0, \quad \eta^4+c^2\equiv 0, \quad \eta^8+c^4\equiv 0, \quad \eta^2\pm\eta+d\equiv 0,</mrow>
+</md>
+for <m>c\lt 13</m>, <m>d=-1</m> to <m>-26</m>, <m>d=+2</m> to <m>+21</m>, and for various cubic and quartic congruences.
+</p>
+
+<p>
+A. Kunerth's method for <m>y^2\equiv c \pmod{b}</m> will be given in Vol. 2, Ch. XII.<!-- XREF: Volume II, Ch. XII, not in this book -->
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 182b --><fn xml:id="ch7-fn-182b"><pubtitle>Géométrie des tissus</pubtitle>, <pubtitle>Assoc. franç.</pubtitle>, 40, 1911, 83<ndash/>6; French transl. of his Italian paper in <pubtitle>l'Ingegnere Civile</pubtitle>, 1880, Turin.</fn> treated <m>x^2+1\equiv 0 \pmod{p^m}</m>, where <m>p</m> is a prime <m>\gt 2</m>, for use in the question of the number of satins. Given <m>a^2+1\equiv 0 \pmod{p}</m>, set
+<md>
+<mrow>(a+i)^m=A+Bi, \qquad \beta B\equiv 1 \pmod{p^m}.</mrow>
+</md>
+Then <m>A\beta</m> is a root <m>x</m> of the proposed congruence.
+</p>
+
+<p>
+B. Stankewitsch<!-- Original: footnote 183 --><fn xml:id="ch7-fn-183"><pubtitle>Moscow Math. Soc.</pubtitle>, 10, 1882<ndash/>3, I, 112 (in Russian).</fn> proved that if <m>x^2\equiv q \pmod{p}</m> is solvable, <m>p</m> being an odd prime, the positive root <m>\lt p/2</m> is <m>\equiv B/A \pmod{p}</m>, where
+<md>
+<mrow>A=S_{i-1}+qS_{i-3}+q^2S_{i-5}+\dots+q^{\frac{i-2}{2}}S_1, \qquad B=S_i+qS_{i-2}+\dots+q^{\frac{i}{2}},</mrow>
+</md>
+where <m>i=(p-1)/2</m> and <m>S_k</m> denotes the sum of the products of <m>1, 2, \dots, i</m> taken <m>k</m> at a time. Let <m>n</m> be a divisor of <m>p-1</m>. Let <m>F(x)</m> be the g. c. d. modulo <m>p</m> of <m>x^n-1</m> and <m>\Pi(x^{n/a}-1)</m>, where <m>a</m> ranges over the distinct prime factors of <m>n</m>. Call <m>f(x)</m> the quotient of <m>x^n-1</m> by <m>F(x)</m>. Then the roots of <m>f(x)\equiv 0 \pmod{p}</m> are the primitive roots of <m>x^n\equiv 1 \pmod{p}</m>. [Cf. Cauchy.<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref>]
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 184 --><fn xml:id="ch7-fn-184"><em>Ibid.</em>, p. 103.</fn> noted that if <m>p=8n+5</m> is a prime and if <m>x^2\equiv q \pmod{p}</m> is solvable, it has the root <m>q^{(p+3)/8}</m> or <m>(\frac{p-1}{2})!\,q^{(p+3)/8}</m> according as <m>q^{2n+1}\equiv 1</m> or <m>-1</m>. If <m>p=2^\lambda l+1</m>, <m>l</m> odd, and <m>q^l\equiv 1</m>, it has the root <m>x\equiv q^{(l+1)/2}</m>. [Legendre.<xref ref="ch7-fn-156" text="custom"><m>{}^{156}</m></xref>]
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 185 --><fn xml:id="ch7-fn-185"><pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 38, 1884<ndash/>5, 201.</fn> treated <m>x^3\equiv 2</m> by tables of indices.
+</p>
+
+<p>
+P. Gazzaniga<!-- Original: footnote 186 --><fn xml:id="ch7-fn-186"><pubtitle>Atti Reale Istituto Veneto</pubtitle>, (6), 4, 1885<ndash/>6, 1271<ndash/>9.</fn> gave a generalization of Gauss' lemma (the case <m>n=\delta=2</m>,
+<!-- page 214 (PDF 232) -->
+<m>\nu=0</m>). Separate the residues modulo <m>p</m> of <m>kq</m>, for <m>k=1, 2, \dots, (p-1)/\delta</m>, into three sets:
+<md>
+<mrow>0\lt r_1, \dots, r_\rho\lt\frac{p}{\delta}\lt s_1, \dots, s_\nu\lt\frac{\delta-1}{\delta}p\lt t_1, \dots, t_\mu\lt p</mrow>
+</md>
+and form the differences <m>m_i=p-t_i</m>. From the set <m>1, \dots, (p-1)/\delta</m>, delete the <m>r_i</m> and <m>m_i</m>; there remain <m>\nu</m> numbers <m>v_i</m>. If <m>y_i</m> is a root of <m>s_iy_i\equiv v_i \pmod{p}</m>, then <m>x^n\equiv q \pmod{p}</m> is solvable if and only if <m>(-1)^\mu y_1\dots y_\nu\equiv 1 \pmod{p}</m>, where <m>\delta</m> is the g. c. d. of <m>n</m> and <m>p-1</m>.
+</p>
+
+<p>
+P. Seelhoff<!-- Original: footnote 187 --><fn xml:id="ch7-fn-187"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 31, 1886, 378<ndash/>80.</fn> gave the known cases in which <m>x^2\equiv r \pmod{p}</m> can be solved explicitly [Lagrange,<xref ref="ch7-fn-153" text="custom"><m>{}^{153}</m></xref> Legendre<xref ref="ch7-fn-156" text="custom"><m>{}^{156}</m></xref>]. In the remaining cases, one uses Gauss' method of exclusion, the process of Desmarest,<xref ref="ch7-fn-37" text="custom"><m>{}^{37}</m></xref> or, with Seelhoff, use various quadratic residues of <m>p</m> (<em>ibid.</em>, p. 306). Here <m>x^2\equiv 41 \pmod{120097}</m> is treated.
+</p>
+
+<p>
+A. Berger<!-- Original: footnote 188 --><fn xml:id="ch7-fn-188"><pubtitle>Öfversigt K. Vetenskaps-Ak. Förhandlingar</pubtitle>, Stockholm, 44, 1887, 127<ndash/>153. <pubtitle>Nova Acta regiæ soc. sc. Upsalensis</pubtitle>, (3), 12, 1884.</fn> considered a quadratic congruence reducible to <m>x^2\equiv D \pmod{4n}</m>, where <m>D\equiv 0</m> or <m>1 \pmod{4}</m>. If <m>D</m> is prime to <m>n</m>, the number of roots is
+<md>
+<mrow>\psi(D, 4n)=2\Pi\left\{1+\left(\frac{D}{p}\right)\right\}=2\Sigma\left(\frac{D}{d}\right)\zeta_d=2\Sigma\left(\frac{D}{d}\right)\zeta_{d_1},</mrow>
+</md>
+where <m>p</m> ranges over the distinct prime factors of <m>n</m>, while <m>d</m> and <m>d_1</m> range over the pairs of complementary divisors of <m>n</m>, and <m>\zeta_d=0</m> or 1 according as <m>d</m> has a square factor or not. If <m>g(nm)=g(n)g(m)</m> for all integers <m>n</m>, <m>m</m>, and <m>g(1)=1</m>,
+<md>
+<mrow>\Sigma\left(\frac{D^2}{n}\right)\psi(D, 4n)g(n)=2\Sigma\left(\frac{D^2}{n}\right)g(n)\cdot\Sigma\left(\frac{D}{n}\right)g(n)\div\Sigma\left(\frac{D^2}{n}\right)g(n)^2,</mrow>
+</md>
+<!-- The division sign is as printed. -->
+where <m>n</m> ranges over all positive integers. Mean values are found:
+<md>
+<mrow>\sum_{k=1}^{n}\left(\frac{D^2}{k}\right)\psi(D, 4k)=\frac{12n}{\pi^2\Pi(1+1/p)}\sum_{h=1}^{\infty}\left(\frac{D}{h}\right)\frac{1}{h}+\lambda n^{2/3},</mrow>
+<mrow>\sum_{k=1}^{n}\psi(\Delta, 4k)=\frac{12n}{\pi^2}\sum_{h=1}^{\infty}\left(\frac{\Delta}{h}\right)\frac{1}{h}+\lambda_1n^{2/3},</mrow>
+</md>
+where <m>\Delta</m> is a fundamental discriminant according to Kronecker, <m>\lambda</m>, <m>\lambda_1</m> are finite for all <m>n</m>'s, and <m>p</m> ranges over all primes.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 189 --><fn xml:id="ch7-fn-189"><pubtitle>Elemente der Zahlentheorie</pubtitle>, 1887, 182<ndash/>3, 207<ndash/>217.</fn> presented the theory of <m>x^2\equiv a \pmod{m}</m>.
+</p>
+
+<p>
+R. Marcolongo<!-- Original: footnote 190 --><fn xml:id="ch7-fn-190"><pubtitle>Giornale di Mat.</pubtitle>, 25, 1887, 161<ndash/>173.</fn> treated <m>x^2+P\equiv 0 \pmod{p}</m> in the usual manner when explicit solutions are known. Next, from a particular set of solutions <m>x</m>, <m>y</m> of <m>x^2+p^my+P=0</m>, where <m>p</m> is a prime <m>\gt 2</m>, we get the solution
+<md>
+<mrow>\pm x_1\equiv x-p^my[a_1\dots a_{n-1}] \pmod{p^{m+1}}</mrow>
+</md>
+of <m>x_1{}^2+p^{m+1}y_1+P=0</m>, where <m>[a_1\dots a_{n-1}]</m> is the numerator of next to the last convergent to the continued fraction for <m>p^m/(2x)</m>. The method is Serret's, <pubtitle>Alg. Supér.</pubtitle>, II. For <m>p=2</m> the results obtained are the same as in Dirichlet's <pubtitle>Zahlentheorie</pubtitle>, §36.
+</p>
+
+<!-- page 215 (PDF 233) -->
+<p>
+F. J. Studnička<!-- Original: footnote 191 --><fn xml:id="ch7-fn-191"><pubtitle>Casopis</pubtitle>, Prag, 18, 1889, 97; cf. <pubtitle>Fortschritte Math.</pubtitle>, 1889, 30.</fn> treated at length the solution in integers <m>x</m>, <m>y</m> <m>(y\lt b)</m> of <m>bx+1=y^2</m>, discussed by Leibniz in 1716.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 192 --><fn xml:id="ch7-fn-192"><pubtitle>Denkschriften Ak. Wiss. Wien</pubtitle> (Math.), 57, 1890, 520.</fn> gave a new derivation of the equations of Berger<xref ref="ch7-fn-188" text="custom"><m>{}^{188}</m></xref> leading to asymptotic expressions for the number of solutions of <m>x^2\equiv D</m>.
+</p>
+
+<p>
+A. Tonelli<!-- Original: footnote 193 --><fn xml:id="ch7-fn-193"><pubtitle>Göttingen Nachrichten</pubtitle>, 1891, 344<ndash/>6.</fn> gave a method of solving <m>x^2\equiv c \pmod{p}</m>, when <m>p</m> is a prime <m>4h+1</m> and some quadratic non-residue <m>g</m> of <m>p</m> is known. Set <m>p=2^s\gamma+1</m>, where <m>\gamma</m> is odd. By Euler's criterion, the power <m>\gamma 2^{s-1}</m> of <m>c</m> and <m>g</m> are congruent to <m>+1</m>, <m>-1</m>. Set <m>\epsilon_0=0</m> or 1, according as the power <m>\gamma 2^{s-2}</m> of <m>c</m> is congruent to <m>+1</m> or <m>-1</m>. Then
+<md>
+<mrow>g^{\epsilon_0\gamma 2^{s-1}}c^{\gamma 2^{s-2}}\equiv +1 \pmod{p}.</mrow>
+</md>
+For <m>s\geqq 3</m>, set <m>\epsilon_1=0</m> or 1 according as the square root of the left member is <m>\equiv +1</m> or <m>-1</m>. Then
+<md>
+<mrow>g^{\epsilon_1\gamma 2^{s-1}+\epsilon_0\gamma 2^{s-2}}c^{\gamma 2^{s-3}}\equiv +1 \pmod{p}.</mrow>
+</md>
+Proceeding similarly, we ultimately get
+<md>
+<mrow>g^{2e\gamma}c^\gamma\equiv +1 \pmod{p}, \qquad e=\epsilon_0+2\epsilon_1+\dots+2^{s-2}\epsilon_{s-2}.</mrow>
+</md>
+Thus <m>x\equiv\pm g^{e\gamma}c^{(\gamma+1)/2} \pmod{p}</m>. Then <m>X^2\equiv c \pmod{p^\lambda}</m> has the root
+<md>
+<mrow>X\equiv x^{p^{\lambda-1}}c^{(p^\lambda-2p^{\lambda-1}+1)/2} \pmod{p^\lambda}.</mrow>
+</md>
+</p>
+
+<p>
+G. B. Mathews<xref ref="ch7-fn-77" text="custom"><m>{}^{77}</m></xref> (p. 53) treated the cases in which <m>x^2\equiv a \pmod{p}</m> is solvable by formulas. Cf. Legendre.<xref ref="ch7-fn-156" text="custom"><m>{}^{156}</m></xref>
+</p>
+
+<p>
+S. Dickstein<!-- Original: footnote 194 --><fn xml:id="ch7-fn-194"><pubtitle>Bull. Internat. de l'Acad. Sc. de Cracovie</pubtitle>, 1892, 372 (64<ndash/>65); <pubtitle>Berichte Krakauer Ak. Wiss.</pubtitle>, 26, 1893, 155<ndash/>9.</fn> noted that H. Wronski<xref ref="ch7-fn-169" text="custom"><m>{}^{169}</m></xref> gave the solution
+<md>
+<mrow>y=hK+(-1)^{k+1}+Mi, \qquad z=h+(-1)^{\pi+k}A\left[\frac{M}{K}, \pi\right]^{(\pi-1)}+Mj</mrow>
+</md>
+of <m>z^n-ay^n\equiv 0 \pmod{M}</m> with <m>(1^{k/1})^2</m> in place of <m>K</m>, and gave, as the condition for solvability,
+<md>
+<mrow>a(1^{k/1})^{2n}-1\equiv 0 \pmod{M}.</mrow>
+</md>
+But there may be solutions when the last condition is satisfied by no integer <m>k</m>. This is due to the fact that the value assigned to <m>y</m> imposes a limitation, which may be avoided by using the same expressions for <m>y</m>, <m>z</m> in a parameter <m>K</m>, subject to the condition <m>aK^n-1\equiv 0 \pmod{M}</m>.
+</p>
+
+<p>
+M. F. J. Mann<!-- Original: footnote 194a --><fn xml:id="ch7-fn-194a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 56, 1892, 24<ndash/>7.</fn> proved that, if <m>n=2^k\lambda^a\mu^b\dots</m>, where <m>\lambda</m>, <m>\mu</m>, <m>\dots</m> are distinct odd primes, the number of solutions of <m>x^p\equiv 1 \pmod{n}</m> is <m>GG_1G_2\dots g_1g_2\dots</m>, where <m>G=1</m> if <m>n</m> or <m>p</m> is odd, otherwise <m>G</m> is the g. c. d. of <m>2p</m> and <m>2^{k-1}</m>, and where <m>G_1</m>, <m>G_2</m>, <m>\dots</m>, <m>g_1</m>, <m>g_2</m>, <m>\dots</m> are the g. c. d.'s of <m>p</m> with <m>\lambda^{a-1}</m>, <m>\mu^{b-1}</m>, <m>\dots</m>, <m>\lambda-1</m>, <m>\mu-1</m>, <m>\dots</m>, respectively.
+</p>
+
+<p>
+A. Tonelli<!-- Original: footnote 195 --><fn xml:id="ch7-fn-195"><pubtitle>Atti R. Accad. Lincei, Rendiconti</pubtitle>, (5), 1, 1892, 116<ndash/>120.</fn> gave an explicit formula for the roots of <m>x^2\equiv c \pmod{p^\lambda}</m>,
+<!-- page 216 (PDF 234) -->
+when <m>p</m> is an odd prime, and a quadratic non-residue <m>g</m> of <m>p</m> is known. Set <m>p=2^s\alpha+1</m>, where <m>s\geqq 1</m> and <m>\alpha</m> is odd. Then <m>\gamma=\alpha p^{\lambda-1}</m> is odd, and <m>\phi(p^\lambda)=2^s\gamma</m>. Tonelli's earlier work for modulus <m>p</m> now holds for modulus <m>p^\lambda</m> and we get <m>x\equiv\pm g^{e\gamma}c^{(\gamma+1)/2}</m>. If <m>s=1</m>, then <m>e=0</m> and the root is that given by Lagrange if <m>\lambda=1</m>. If <m>s=2</m>, whence <m>p=4\alpha+1=8l+5</m>, the expression for <m>x</m> is given a form free of <m>e=\epsilon_0</m>:
+<md>
+<mrow>x\equiv\pm(c^\alpha+3)^\gamma c^{(\gamma+1)/2}, \qquad \gamma=\alpha p^{\lambda-1}.</mrow>
+</md>
+</p>
+
+<p>
+A. Tonelli<!-- Original: footnote 196 --><fn xml:id="ch7-fn-196"><pubtitle>Atti R. Accad. Lincei, Rendiconti</pubtitle>, (5), 2, 1893, 259<ndash/>265.</fn> expressed the root <m>x</m> in a form free of <m>e</m> for every <m>s</m>:
+<md>
+<mrow>x\equiv\pm v_0{}^{\gamma 2^{s-2}}v_1{}^{\gamma 2^{s-3}}\dots v_{s-3}^{2\gamma}v_{s-2}^{\gamma}c^{\frac{\gamma+1}{2}},</mrow>
+</md>
+where the <m>v</m>'s are given by the recursion formula
+<md>
+<mrow>v_{s-h}=c^{2^{s-h}\alpha}v_{s-2}^{2^{s-h+1}\alpha}\dots v_{s-h+1}^{2^{s-2}\alpha}+k \qquad (h=2, 3, \dots).</mrow>
+</md>
+Here <m>k</m> is an existing integer such that <m>k+1</m> is a quadratic residue of <m>p</m>, and <m>k-1</m> a non-residue. Thus, if <m>s=3</m>,
+<md>
+<mrow>x\equiv\pm(c^{2\alpha}+k)^\gamma\{(c^{2\alpha}+k)^{2\alpha}c^\alpha+k\}^{2\gamma}c^{\frac{\gamma+1}{2}},</mrow>
+</md>
+where we may take <m>k=-2</m> if <m>\alpha</m> is not divisible by 3, but <m>k=-4</m> if <m>\alpha</m> is divisible by 3, while neither <m>\alpha</m> nor <m>4\alpha+1</m> are divisible by 5.
+</p>
+
+<p>
+N. Amici<xref ref="ch7-fn-86" text="custom"><m>{}^{86}</m></xref> proved that <m>x^{2^k}\equiv b \pmod{2^\nu}</m>, <m>b</m> odd, <m>k\leqq\nu-2</m>, is solvable only when <m>b</m> is of the form <m>2^{k+2}h+1</m> and then has <m>2^{k+1}</m> roots, as shown by use of indices. For <m>(x^m)^{2^k}\equiv b</m>, the same condition on <m>b</m> is necessary; thus it remains to solve <m>x^m\equiv\beta \pmod{2^\nu}</m> when <m>m</m> is odd. If <m>\beta=8k+1</m> or <m>8k+3</m>, it has an index to the base <m>8h+3</m> and we get an unique root. If <m>\beta=8k-3</m> or <m>8k-1</m>, then <m>x^m\equiv -\beta</m> has a root <m>\alpha</m> by the preceding case, and <m>-\alpha</m> is a root of the proposed congruence.
+</p>
+
+<p>
+Jos. Mayer<!-- Original: footnote 197 --><fn xml:id="ch7-fn-197"><pubtitle>Ueber <m>n</m>te Potenzreste und binomische Congruenzen dritten Grades</pubtitle>, Progr., Freising, 1895.</fn> found the number of roots of <m>x^3\equiv a \pmod{p^n}</m>, for the primes 2, 3, <m>p=6m\pm 1</m>. If <m>a_1</m>, <m>a_2</m>, <m>\dots</m> are residues of <m>n</m>th powers modulo <m>p</m>, and if <m>q</m> is the g. c. d. of <m>n</m> and <m>p-1</m>, then <m>a_1a_2\dots\equiv +1</m> or <m>-1 \pmod{p}</m>, according as <m>p'=(p-1)/q</m> is odd or even. If <m>p'</m> is even, we can pair the numbers belonging to the exponent <m>p'</m> so that the sum of a pair is 0 or <m>p</m>; hence there exists a residue of an <m>n</m>th power <m>\equiv -1 \pmod{p}</m>; but none if <m>p'</m> is odd.
+</p>
+
+<p>
+K. Zsigmondy<xref ref="ch7-fn-87" text="custom"><m>{}^{87}</m></xref> obtained by the use of abelian groups known theorems on the number, product and sum of the roots of <m>x^\delta\equiv 1 \pmod{m}</m>.
+</p>
+
+<p>
+G. Speckmann<!-- Original: footnote 198 --><fn xml:id="ch7-fn-198"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 14, 1896, 445<ndash/>8; 15, 1897, 335<ndash/>6.</fn> considered <m>x^2\equiv a \pmod{p}</m>, where <m>p</m> is an odd prime. Set <m>P=(p-1)/2</m>. When they exist, the roots may be designated <m>P-k</m>, <m>P+1+k</m>, whose sum is <m>p</m>. The successive differences of <m>P^2</m>, <m>(P+1)^2</m>, <m>(P+2)^2</m>, <m>\dots</m> are <m>p, p+2, p+4, \dots</m>. The sum of <m>z=s+1</m> terms of <m>2, 4, 6, \dots</m> is <m>s^2+3s+2=z^2+z</m>. Adding to the latter the remainder <m>r</m> obtained by dividing <m>P^2</m> by <m>p</m>, we must get <m>pn+a</m>. Hence in <m>pn+a-r</m> we give to <m>n</m> the values
+<!-- page 217 (PDF 235) -->
+<m>0, 1, 2, \dots</m> until we reach a number of the form <m>z^2+z</m> (found by extracting the square root). Then <m>k=z</m>, so that the roots <m>P-k</m>, <m>P+1+k</m> are found.
+</p>
+
+<p>
+N. Amici<!-- Original: footnote 199 --><fn xml:id="ch7-fn-199"><pubtitle>Rendiconti Circolo Mat. di Palermo</pubtitle>, 11, 1897, 43<ndash/>57.</fn> proved that if neither <m>m</m> nor <m>b</m> is divisible by the prime <m>p</m>, and if <m>\alpha</m> is a given root of <m>x^m\equiv b \pmod{p}</m>, and if <m>\beta</m>, <m>q</m> are (existing) integers such that
+<md>
+<mrow>\beta\phi(p^\lambda)-p^{\lambda-1}+1=mq,</mrow>
+</md>
+then <m>\alpha^{p^{\lambda-1}}b^q</m> is a root of <m>x^m\equiv b \pmod{p^\lambda}</m>. Hence we limit attention to the case <m>\lambda=1</m>. Consider henceforth <m>x^{2^k}\equiv b \pmod{p}</m>, where <m>p=2^sh+1</m> is an odd prime, <m>h</m> being odd, and <m>b</m> not divisible by <m>p</m>. First, let <m>k\geqq s</m>. Then <m>b^h\equiv 1 \pmod{p}</m> is a necessary and sufficient condition for solvability and <m>x\equiv\pm b^q</m> are roots, where <m>q</m> is such that <m>2^kq-1</m> is divisible by <m>h</m>. If <m>g</m> is a quadratic non-residue of <m>p</m>, all <m>2^s</m> roots are given by <m>\pm b^qg^{he}</m>, where <m>e=\epsilon_1+2\epsilon_2+\dots+2^{s-2}\epsilon_{s-1}</m>, the <m>\epsilon_i</m> taking the values 0 and 1 independently. Finally, let <m>k\lt s</m>. Then two roots <m>\pm\beta</m> are determined by the method of Tonelli, while all the roots are given by
+<md>
+<mrow>x\equiv\pm\beta g^{ht}, \qquad t=\epsilon_1+2\epsilon_2+\dots+2^{k-2}\epsilon_{k-1}, \qquad \epsilon_i=0 \text{ or } 1.</mrow>
+</md>
+</p>
+
+<p>
+R. Alagna<!-- Original: footnote 200 --><fn xml:id="ch7-fn-200"><pubtitle>Rendiconti Circolo Mat. di Palermo</pubtitle>, 13, 1899, 99<ndash/>129.</fn> considered a prime <m>p=4k+1</m> for which <m>k</m> is a prime. Since 2 is known to be a primitive root of <m>p</m>, it is easy to write down those powers of 2 which give all the roots of <m>x^d\equiv 1 \pmod{p}</m>, where <m>d</m> is one of the six divisors <m>2^i</m> or <m>2^ik</m> of <m>p-1</m>, likewise of <m>x^d\equiv N</m>, since <m>N</m> must be congruent to an even power of 2. For the modulus <m>p^\lambda</m>, we may apply the first theorem of Amici or proceed directly. The same questions are treated for a prime <m>4k+3</m> for which <m>2k+1</m> is a prime.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 201 --><fn xml:id="ch7-fn-201"><pubtitle>Messenger of Math.</pubtitle>, 29, 1899<ndash/>1900, 145<ndash/>179. Errata, Cunningham<xref ref="ch7-fn-226" text="custom"><m>{}^{226}</m></xref>, p. 155. See <xref ref="ch4-fn-13a" text="custom">13a</xref> of <xref ref="ch4" text="custom">Ch. IV</xref>.</fn> treated at length the solution of <m>x^l\equiv 1 \pmod{N^t}</m>, where <m>N</m> is a prime, and gave tables showing all incongruent roots when <m>t=1, 2</m>, <m>N\leqq 101</m>, <m>l</m> any admissible divisor of <m>N-1</m>; also for a few additional <m>t</m>'s when <m>N</m> is small.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 201a --><fn xml:id="ch7-fn-201a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 71, 1899, 43<ndash/>4; 75, 1901, 52<ndash/>4.</fn> treated <m>a^p\equiv 1 \pmod{q^2}</m> and <m>3.2^x\equiv\pm 1 \pmod{p}</m><!-- As printed: 3.2 with the dot on the line. -->. He<!-- Original: footnote 201b --><fn xml:id="ch7-fn-201b"><em>Ibid.</em>, (2), 1, 1902, 70<ndash/>2.</fn> treated the problem to find <m>b^\eta\equiv +1</m> or <m>\pm a</m>, given <m>a^\xi\equiv 1</m>, <m>a^x\equiv\pm b \pmod{p}</m>, where <m>\xi</m> is odd and <m>\xi</m>, <m>x</m>, <m>\eta</m> are the least values of their kind; also given <m>a^\xi\equiv 1</m>, <m>a^x\equiv\pm b</m>, <m>a^z\equiv\pm c</m>, to find the least <m>\beta</m> and <m>\gamma</m> such that <m>b^\beta\equiv c</m>, <m>c^\gamma\equiv b \pmod{p}</m>.
+</p>
+
+<p>
+W. H. Besant<!-- Original: footnote 202 --><fn xml:id="ch7-fn-202"><pubtitle>Math. Gazette</pubtitle>, 1, 1900, 130.</fn> would solve <m>y^2=ax+b</m> by finding the roots <m>s</m> of <m>s^2\equiv b \pmod{a}</m>. Then <m>y=ar+s</m>, <m>x=ar^2+2rs+(s^2-b)/a</m>.
+</p>
+
+<p>
+G. Speckmann<!-- Original: footnote 203 --><fn xml:id="ch7-fn-203"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 17, 1900, 110<ndash/>2, 120<ndash/>1.</fn> replaced <m>x^n\equiv k \pmod{p}</m> by the pair of congruences <m>x^{n-1}\equiv r</m>, <m>xr\equiv k \pmod{p}</m>. In <m>np+k</m> give to <m>n</m> the values <m>0, 1, 2, \dots</m> until we find one for which <m>np+k=rx</m> such that, by trial, <m>x^{n-1}\equiv r</m>. The method is, of course, impractical.
+</p>
+
+<!-- page 218 (PDF 236) -->
+<p>
+G. Picou<!-- Original: footnote 204 --><fn xml:id="ch7-fn-204"><pubtitle>L'intermédiaire des math.</pubtitle>, 8, 1901, 162.</fn> applied to the case <m>n=2</m> Wronski's<xref ref="ch7-fn-169" text="custom"><m>{}^{169}</m></xref> formula for the residues of <m>n</m>th powers modulo <m>M</m>, <m>M</m> arbitrary. For example, if <m>M=16\alpha\pm 1</m>,
+<md>
+<mrow>(h\pm 8\alpha)^2\equiv\mp\alpha(4h-1)^2 \pmod{M}.</mrow>
+</md>
+[If <m>8\alpha</m> were replaced by <m>4\alpha</m>, we would have an identity in <m>h</m>.]
+</p>
+
+<p>
+P. Bachmann<xref ref="ch7-fn-104" text="custom"><m>{}^{104}</m></xref> (pp. 344<ndash/>351) discussed <m>x^m\equiv a \pmod{p^\alpha}</m>, <m>p\gt 2</m>, <m>p=2</m>.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 205 --><fn xml:id="ch7-fn-205"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 31, 1902, II, 185<ndash/>201.</fn> solved <m>x^{14}\equiv 79 \pmod{3\cdot 5\cdot 7}</m> by getting the residue 2 of 79 modulo 7 and that of 14 modulo <m>\phi(7)=6</m> and solving <m>x^2\equiv 2 \pmod{7}</m> by use of a table of residues of powers modulo 7. Similarly for moduli 3, 5. Take the product of the roots as usual.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 206 --><fn xml:id="ch7-fn-206"><pubtitle>Periodico di Mat.</pubtitle>, 18, 1903, 330<ndash/>5.</fn> generalized the results of Alagna<xref ref="ch7-fn-200" text="custom"><m>{}^{200}</m></xref> to the case of a prime <m>p=2^mq+1</m>, <m>m\gt 0</m>, <m>q</m> an odd prime, including unity. For any divisor <m>d</m> of <m>p-1</m>, the roots of <m>x^d\equiv N \pmod{p}</m> are expressed as given powers of a primitive root <m>a</m> of <m>p</m>. If 2 belongs to the exponent <m>2^\rho\omega</m> modulo <m>p</m>, where <m>\omega</m> is odd, then <m>q^q\equiv 1 \pmod{p}</m> if and only if <m>2^{\rho-1}</m> is the highest power of 2 dividing <m>m</m>.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 206a --><fn xml:id="ch7-fn-206a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 4, 1903, 115<ndash/>6; 5, 1904, 80<ndash/>1.</fn> found the sum of the roots of <m>(y^n\pm 1)/(y\pm 1)\equiv 0 \pmod{p}</m>.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 207 --><fn xml:id="ch7-fn-207"><pubtitle>Rendiconto Accad. Sc. Fis. e Mat. Napoli</pubtitle>, (3), 9, 1903, 154<ndash/>163.</fn> proved the existence of an integer <m>k</m> such that <m>k^2-q</m> is a quadratic non-residue of the prime <m>p</m> not dividing the given integer <m>q</m>. Let
+<md>
+<mrow>u_n=\tfrac{1}{2}\sqrt{q}\{(k+\sqrt{q})^n-(k-\sqrt{q})^n\},</mrow>
+<mrow>v_n=\tfrac{1}{2}\{(k+\sqrt{k^2-q})^n+(k-\sqrt{k^2-q})^n\}.</mrow>
+</md>
+By expansion of the binomials it is shown that the roots of <m>x^2\equiv q \pmod{p}</m> are given by <m>\pm u_{(p-1)/2}</m> and by <m>\pm v_{(p+1)/2}</m>. These may be computed by use of
+<md>
+<mrow>w_n\equiv 2kw_{n-1}-qw_{n-2} \pmod{p} \qquad (w=u \text{ or } v),</mrow>
+</md>
+with the initial values <m>u_0=1</m>, <m>u_1=p</m>; <m>v_0=1</m>, <m>v_1=k</m>. Although <m>u_n</m>, <m>v_n</m> are the functions of Lucas, the exposition is here simple and independent of the theory of Lucas (<xref ref="ch17" text="custom">Ch. XVII</xref>).
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 208 --><fn xml:id="ch7-fn-208"><em>Ibid.</em>, (3), 10, 1904, 144<ndash/>150.</fn> proved that if <m>q</m> is a quadratic residue and <m>k^2-q</m> is a quadratic non-residue of an odd prime <m>p</m>, <m>z^2\equiv q \pmod{p^\lambda}</m> has the roots
+<md>
+<mrow>\pm\tfrac{1}{2}\sqrt{q}\{(k+\sqrt{q})^r-(k-\sqrt{q})^r\},</mrow>
+</md>
+where <m>r=p^{\lambda-1}(p-1)/2</m>. Other expressions for the roots are
+<md>
+<mrow>\pm\tfrac{1}{2}q^t\{(k+\sqrt{k^2-q})^s+(k-\sqrt{k^2-q})^s\},</mrow>
+<mrow>t=(p^\lambda-2p^{\lambda-1}+1)/2, \qquad s=p^{\lambda-1}(p+1)/2.</mrow>
+</md>
+Thus if <m>z_1{}^2\equiv q \pmod{p}</m>, the roots modulo <m>p^\lambda</m> are <m>\pm q^tz_1{}^{p^{\lambda-1}}</m> (Tonelli<xref ref="ch7-fn-193" text="custom"><m>{}^{193}</m></xref>). Finally, let <m>n=\Pi p_i{}^{\lambda_i}</m>, where the <m>p</m>'s are primes <m>\gt 3</m>; take <m>\epsilon_i=\pm 1</m> when <m>p_i\equiv\mp 1 \pmod{4}</m>. There exists a number <m>\Delta</m> of the form <m>k^2-q</m> such that
+<!-- page 219 (PDF 237) -->
+<m>(\Delta/p_1)=\epsilon_1, \dots, (\Delta/p_\nu)=\epsilon_\nu</m>, where the symbols are Legendre's. Call <m>M</m> the l. c. m. of <m>p_i{}^{\lambda_i-1}(p_i-\epsilon_i)/2</m> for <m>i=1, \dots, \nu</m>. Then <m>z^2\equiv q \pmod{n}</m> has the root
+<md>
+<mrow>\tfrac{1}{2}q^{\{\varphi(n)-M+1\}/2}\{(k+\sqrt{\Delta})^M+(k-\sqrt{\Delta})^M\}.</mrow>
+</md>
+<!-- The letter in the exponent is the open phi, unlike the closed phi used elsewhere for Euler's function. -->
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 209 --><fn xml:id="ch7-fn-209"><pubtitle>Quadratic Partitions</pubtitle>, 1904, Introd., xvi<ndash/>xvii. <pubtitle>Math. Quest. Educ. Times</pubtitle>, 6, 1904, 84<ndash/>5; 7, 1905, 38<ndash/>9; 8, 1905, 18<ndash/>9.</fn> indicated how his tables may be used to solve directly <m>x^n\equiv -1 \pmod{p}</m> for <m>n=2, 3, 4, 6, 12</m>. From <m>p=a^2+b^2</m>, we get the roots <m>x\equiv\pm a/b</m> of <m>x^2\equiv -1 \pmod{p}</m>. Also <m>p=a^2+b^2=c^2+2d^2</m> gives the roots <m>\pm d(a+b)/(ce)</m> and <m>\pm c(a\pm b)/(2de)</m> of <m>x^4\equiv -1 \pmod{p}</m>, where <m>e=a</m> or <m>b</m>. Again, <m>p=A^2+3B^2</m> gives the roots <m>(A-B)/(2B)</m>, <m>(B+A)/(B-A)</m>, and their reciprocals, of <m>x^3\equiv 1 \pmod{p}</m>.
+</p>
+
+<p>
+M. Cipolla<xref ref="ch7-fn-107" text="custom"><m>{}^{107}</m></xref> gave a report (in Peano's symbolism) on binomial congruences.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 210 --><fn xml:id="ch7-fn-210"><pubtitle>Rendiconto Accad. Sc. Fis. e Mat. Napoli</pubtitle>, (3), 11, 1905, 13<ndash/>19.</fn> proved that if <m>p</m> is an odd prime not dividing <m>q</m> and if <m>z^2\equiv q \pmod{p}</m> is solvable, the roots are
+<md>
+<mrow>z\equiv\pm 2(qs_1+q^2s_3+q^3s_5+\dots+q^{(p-3)/2}s_{p-4}+s_{p-2})</mrow>
+</md>
+where
+<md>
+<mrow>s_r=1^r+2^r+\dots+\left(\frac{p-1}{2}\right)^r.</mrow>
+</md>
+Then <m>x^2\equiv q \pmod{p^\lambda}</m> has the root <m>z^{p^{\lambda-1}}q^e</m>, <m>e=(p^\lambda-2p^{\lambda-1}+1)/2</m>. For <m>p\equiv 1 \pmod{4}</m>, <m>x^4\equiv q \pmod{p}</m> has the root
+<md>
+<mrow>4\sum_{i=1}^{2l}q^is_{2i-1}\cdot\sum_{j=1}^{l}q^{j-1}s_{4j-3}+2\sum_{i=1}^{l}q^is_{4i-1} \qquad \left(l=\frac{p-1}{4}\right).</mrow>
+</md>
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 211 --><fn xml:id="ch7-fn-211"><em>Ibid.</em>, 304<ndash/>9.</fn> extended the method of Legendre<xref ref="ch7-fn-159" text="custom"><m>{}^{159}</m></xref> and proved that
+<md>
+<mrow>x^{2^m}\equiv 1+2^sA \pmod{2^k},</mrow>
+</md>
+for <m>A</m> odd and <m>s\geqq m+2</m>, has a root
+<md>
+<mrow>x=1+2^sAc_1-2^{2s}A^2c_2+\dots+(-1)^{n-1}2^{ns}A^nc_n, \qquad n=\left[\frac{k-2}{s-m-1}\right],</mrow>
+</md>
+where
+<md>
+<mrow>c_1=\frac{1}{2^m}, \qquad c_n=\frac{(2^m-1)(2\cdot 2^m-1)\dots(\overline{n-1}\cdot 2^m-1)}{2^{mn}n!}</mrow>
+</md>
+are the coefficients in
+<md>
+<mrow>(1+z)^{1/2^m}=1+c_1z-c_2z^2+c_3z^3-\dots-(-1)^nc_nz^n+\dots.</mrow>
+</md>
+</p>
+
+<p>
+O. Meissner<!-- Original: footnote 212 --><fn xml:id="ch7-fn-212"><pubtitle>Archiv Math. Phys.</pubtitle> (3), 9, 1905, 96.</fn> gave for a prime <m>p=8n+5</m> the known root
+<md>
+<mrow>\xi=D^{\frac{p+3}{8}} \text{ of } x^2\equiv D \pmod{p}, \qquad D^{\frac{p-1}{4}}\equiv 1 \pmod{p}.</mrow>
+</md>
+But if <m>D^{(p-1)/4}\equiv -1 \pmod{p}</m>, a root is <m>\xi\{(p-1)/2\}!</m>, since the square of the last factor is congruent to <m>(-1)^{(p+1)/2}</m> by Wilson's theorem.
+</p>
+
+<p>
+Tamarkine and Friedmann<!-- Original: footnote 213 --><fn xml:id="ch7-fn-213"><pubtitle>Math. Annalen</pubtitle>, 62, 1906, 409.</fn> expressed the roots of <m>z^2\equiv q \pmod{p}</m> by a formula, equivalent to Cipolla's,<xref ref="ch7-fn-210" text="custom"><m>{}^{210}</m></xref>
+<!-- page 220 (PDF 238) -->
+<md>
+<mrow>z\equiv\pm 2\sum_{m=0}^{(p-3)/2}q^{\frac{1}{2}(p-1)-m}s_{2m+1}.</mrow>
+</md>
+For, according as <m>y^2</m> is or is not <m>\equiv q \pmod{p}</m>, we have
+<md>
+<mrow>y\{1-(y^2-q)^{p-1}\}\equiv y \text{ or } 0 \pmod{p}.</mrow>
+</md>
+We can express <m>s_{2m+1}</m> in terms of Bernoullian numbers.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 214 --><fn xml:id="ch7-fn-214"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 13, 1908, 19<ndash/>20.</fn> gave a tentative method of solving <m>x^2\equiv a \pmod{p}</m>. He<!-- Original: footnote 214a --><fn xml:id="ch7-fn-214a"><em>Ibid.</em>, 10, 1906, 52<ndash/>3.</fn> noted that a root <m>Y=2\eta^2</m> of <m>Y^4\equiv -1</m> leads to the roots of <m>y^8\equiv -1 \pmod{p}</m>.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 215 --><fn xml:id="ch7-fn-215"><pubtitle>Math. Annalen</pubtitle>, 63, 1907, 54<ndash/>61.</fn> employed an odd prime <m>p</m> and a divisor <m>n</m> of <m>p-1=n\nu</m>. If <m>r_1, \dots, r_\nu</m> form a set of residues of <m>p</m> whose <m>n</m>th powers are incongruent, and if <m>q^\nu\equiv 1 \pmod{p}</m>, then <m>x^n\equiv q \pmod{p}</m> has the root
+<md>
+<mrow>x\equiv\sum_{k=0}^{\nu-1}A_kq^k, \qquad A_k=-n\sum_{j=1}^{\nu}r_j{}^{nk-1}.</mrow>
+</md>
+For <m>n=2</m>, this becomes his<xref ref="ch7-fn-210" text="custom"><m>{}^{210}</m></xref> earlier formula by taking <m>1, 2, \dots, (p-1)/2</m> as the <m>r</m>'s. Next, let <m>p-1=m\mu</m>, where <m>m</m> and <m>\mu</m> are relatively prime and <m>m</m> is a multiple of <m>n</m>. If <m>\gamma</m> and <m>\delta</m> belong to the exponents <m>m</m> and <m>\mu</m> modulo <m>p</m>, the products <m>\gamma^r\delta^s</m> <m>(r\lt m/n, s\lt\mu)</m> may be taken as <m>r_1, \dots, r_\nu</m>. According as <m>nk\equiv 1</m> or not <m>\pmod{\mu}</m>, we have
+<md>
+<mrow>A_k\equiv -n\mu\frac{\gamma^{(nk-1)m/n}-1}{\gamma^{nk-1}-1} \text{ or } A_k\equiv 0 \pmod{p}.</mrow>
+</md>
+If <m>n</m> is a prime and <m>n^r</m> is its highest power dividing <m>p-1</m>, there exists a number <m>\omega</m> not an <m>n</m>th power modulo <m>p</m> and we may set <m>m=n^r</m>, <m>\gamma\equiv\omega^\mu \pmod{p}</m>. In particular, if <m>n=2</m>, <m>x^2\equiv q</m> has the root
+<md>
+<mrow>x\equiv\frac{-1}{2^{r-2}}q^{\frac{p+2^r-1}{2^{r+1}}}\sum_{s=0}^{2^{r-1}-1}q^{s(p-1)/2^r}/(\omega^{(2s+1)(p-1)/2^r}-1),</mrow>
+</md>
+where <m>\omega</m> is a quadratic non-residue of <m>p</m>. If <m>p\equiv 5 \pmod{8}</m>, we may take <m>\omega=2</m> and get
+<md>
+<mrow>\tfrac{1}{2}q^{\frac{p+3}{8}}\{2^t+1-(2^t-1)q^t\}, \qquad t=\frac{p-1}{4}.</mrow>
+</md>
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 216 --><fn xml:id="ch7-fn-216"><pubtitle>Atti R. Accad. Lincei, Rendiconti</pubtitle>, (5), 16, I, 1907, 603<ndash/>8.</fn> considered the congruence, with <m>p</m> an odd prime,
+<md>
+<mrow>x^{p^r}\equiv a \pmod{p^m}, \qquad r\lt m,</mrow>
+</md>
+a necessary condition for which is that <m>h=(a^{p^r}-a)/p^{r+1}</m> be an integer. Determine <m>A</m> by <m>a^{p^r}A\equiv h \pmod{p^m}</m>. Then the given congruence has the root <m>ax_0</m> if <m>x_0</m> is a root of
+<md>
+<mrow>x^{p^r}\equiv 1-Ap^{r+1} \pmod{p^m}.</mrow>
+</md>
+This is proved to have the root
+<!-- page 221 (PDF 239) -->
+<md>
+<mrow>x_0=1-\sum_{i=1}^{k}c_iA^ip^{i(r+1)}, \qquad k=m+1+\left[\frac{m-2}{p-2}\right],</mrow>
+</md>
+where <m>c_1=1/p^r, \dots</m> are given by the expansion
+<md>
+<mrow>\sqrt[p^r]{1-z}=1-c_1z-c_2z^2-\dots.</mrow>
+</md>
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 217 --><fn xml:id="ch7-fn-217"><pubtitle>Atti R. Accad. Lincei, Rendiconti</pubtitle>, (5), 16, I, 1907, 732<ndash/>741.</fn> treated <m>x^n\equiv a \pmod{p^m}</m> where <m>n</m> divides <m>\phi(p^m)</m>. We may set <m>n=p^r\nu</m>, where <m>\nu</m> divides <m>p-1</m>. Determine integers <m>\alpha</m>, <m>\beta</m> such that
+<md>
+<mrow>\alpha p^r+\nu\beta\equiv 1 \ \{\text{mod } p^{m-r-1}(p-1)\}.</mrow>
+</md>
+Then the initial congruence has the root <m>yx_1{}^\alpha</m> if <m>y^{p^r}\equiv a^\beta \pmod{p^m}</m>, solved as in his preceding paper, and if <m>x_1</m> is a root of <m>x^\nu\equiv a \pmod{p^m}</m>. The latter has the root
+<md>
+<mrow>\frac{1}{t}a^{(p^m-2p^{m-1}+1)/\nu}\sum_{k=0}^{t-1}a^{kp^{m-1}}\sum_{i=1}^{t}\rho_i{}^{\nu k-1},</mrow>
+</md>
+where <m>t=(p-1)/\nu</m>, <m>\rho_i\equiv r_i^{p^{m-1}} \pmod{p^m}</m>, <m>r_1, \dots, r_t</m> being integers prime to <m>p</m> such that their <m>\nu</m>th powers are incongruent and form a group modulo <m>p^m</m>.
+</p>
+
+<p>
+K. A. Posse<!-- Original: footnote 218 --><fn xml:id="ch7-fn-218"><pubtitle>Charikov Soobšč. Mat. Obšč</pubtitle><!-- The letter before "kov" is a tall stroke hooked at the top (ĭ, ľ or a soft-sign mark?), not a plain dotted i; no full stop after Obšč on the page. --> (Report Math. Soc. Charkov), (2), 11, 1910, 249<ndash/>268 (Russian).</fn> gave a simplified exposition of Korkine's<xref ref="ch7-fn-118" text="custom"><m>{}^{118}</m></xref> method of solving binomial congruences. Cf. Posse,<xref ref="ch7-fn-129" text="custom"><m>{}^{129}</m></xref> Schuh.<xref ref="ch7-fn-123" text="custom"><m>{}^{123-4}</m></xref><!-- Printed 123-4: footnotes 123 and 124; the link goes to the first. -->
+</p>
+
+<p>
+F. Stasi<!-- Original: footnote 219 --><fn xml:id="ch7-fn-219"><pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, 9, 1910, 296<ndash/>300.</fn> proved that we obtain all solutions of <m>x^2\equiv\alpha^2 \pmod{n}</m>, where <m>n</m> is odd and prime to <m>\alpha</m>, by expressing <m>n</m> as a product of two relatively prime factors <m>P</m> and <m>Q</m> in all ways, setting <m>x-\alpha=Pz</m> and finding <m>z</m> from <m>Pz+2\alpha\equiv 0 \pmod{Q}</m>. [Instead of his very long proof, it may be shown at once that we may take <m>x-\alpha</m>, <m>x+\alpha</m> divisible by <m>P</m>, <m>Q</m>, respectively.]
+</p>
+
+<p>
+L. Grosschmid<!-- Original: footnote 220 --><fn xml:id="ch7-fn-220"><pubtitle>Jour. für Math.</pubtitle>, 139, 1911, 101<ndash/>5.</fn> gave for the incongruent roots of <m>x^2\equiv r \pmod{M}</m> an explicit formula obtained by means of the ideal factors of <m>M</m> in a quadratic number-field.
+</p>
+
+<p>
+L. Grosschmid<!-- Original: footnote 221 --><fn xml:id="ch7-fn-221"><pubtitle>Math. és Phys. Lapok</pubtitle>, Budapest, 20, 1911, 47<ndash/>72 (Hungarian).</fn> treated the roots of quadratic binomial congruences.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 222 --><fn xml:id="ch7-fn-222"><pubtitle>Math. Questions Educat. Times</pubtitle>, (2), 20, 1911, 33<ndash/>4 (76).</fn> solved <m>x^2\equiv -1 \pmod{p}</m>, where <m>p=616318177</m> is a prime factor of <m>2^{37}-1</m>; by using various small moduli, he obtained <m>p=24561^2+3616^2</m>.
+</p>
+
+<p>
+L. von Schrutka<!-- Original: footnote 222a --><fn xml:id="ch7-fn-222a"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 23, 1912, 92<ndash/>105.</fn> used a correspondence between the integers and certain rational numbers to treat quadratic congruences without novelty as to results. The method will be given under the topic Fields in a later volume of this History.<!-- XREF: a later volume, not in this book -->
+</p>
+
+<p>
+Grosschmid<!-- Original: footnote 223 --><fn xml:id="ch7-fn-223"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 21, 1913, 363; 23, 1914<ndash/>5, 187<ndash/>8.</fn> employed the products <m>R</m> and <m>N</m> of all the quadratic residues and non-residues, respectively, <m>\leqq 2n</m> of a prime <m>p=4n+1</m>. Then
+<md>
+<mrow>R^2\equiv(-1)^{n+1}, \qquad N^2\equiv(-1)^n \pmod{p}.</mrow>
+</md>
+<!-- page 222 (PDF 240) -->
+Hence <m>\pm R</m> and <m>\pm N</m> are the roots of <m>x^2\equiv -1 \pmod{p}</m> according as <m>p=8m+1</m> or <m>8m+5</m>.
+</p>
+
+<p>
+U. Concina<!-- Original: footnote 224 --><fn xml:id="ch7-fn-224"><pubtitle>Periodico di Mat.</pubtitle>, 28, 1913, 212<ndash/>6.</fn> proved the first result by Legendre.<xref ref="ch7-fn-154" text="custom"><m>{}^{154}</m></xref>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 225 --><fn xml:id="ch7-fn-225"><pubtitle>Messenger Math.</pubtitle>, 43, 1913<ndash/>4, 52<ndash/>3.</fn> tabulated the roots of <m>y^4\equiv\pm 2</m>, <m>2y^4\equiv\pm 1 \pmod{p}</m>, for each prime <m>p\lt 1000</m>.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 226 --><fn xml:id="ch7-fn-226"><em>Ibid.</em>, 148<ndash/>163. Cf. Cunningham.<xref ref="ch7-fn-201" text="custom"><m>{}^{201}</m></xref></fn> listed the roots of <m>y^l\equiv\pm 1 \pmod{p^\kappa}</m>, where <m>l=qp^\alpha</m>, <m>p</m> being an odd prime <m>\leqq 19</m>, <m>p^\kappa\lt 10^4</m>, <m>\alpha=1</m> and often also <m>\alpha=2</m>, <m>q</m> a factor of <m>p-1</m>.
+</p>
+
+<p>
+A. Gérardin and L. Valroff<!-- Original: footnote 227 --><fn xml:id="ch7-fn-227"><pubtitle>Sphinx-Oedipe</pubtitle>, 1913, 34; 1914, 18<ndash/>37, 73.</fn> solved <m>2y^4\equiv 1 \pmod{p}</m>, <m>1000\lt p\lt 5300</m>.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 228 --><fn xml:id="ch7-fn-228"><pubtitle>Messenger Math.</pubtitle>, 45, 1915<ndash/>6, 69.</fn> announced the completion of tables giving all proper roots of <m>y^m\equiv 1 \pmod{p^k}</m> for <m>m</m> odd <m>\leqq 15</m>, and of <m>y^m\equiv -1 \pmod{p^k}</m> for <m>m</m> even <m>\leqq 14</m>. These tables have since been completed up to <m>p^k\lt 100000</m> and are now nearly all in type.
+</p>
+
+<p>
+T. G. Creak<xref ref="ch7-fn-228" text="custom"><m>{}^{228}</m></xref> announced the completion of like tables for <m>m=16</m> to 50; 52, 54, 56, 63, 64, 72, 75, and <m>10^3\lt p^k\lt 10^4</m>.
+</p>
+
+<p>
+H. C. Pocklington<!-- Original: footnote 229 --><fn xml:id="ch7-fn-229"><pubtitle>Proc. Cambridge Phil. Soc.</pubtitle>, 19, 1917, 57<ndash/>9.</fn> noted that if <m>p</m> is a prime <m>8m+5</m> and <m>a^{2m+1}\equiv -1</m>, <m>x^2\equiv a \pmod{p}</m> has the roots <m>\pm\tfrac{1}{2}(4a)^{m+1}</m>. He showed how to use <m>(t+u\sqrt{D})^n</m> to solve <m>x^2\equiv -D \pmod{p=4k+1}</m>, and treated <m>x^3\equiv a</m>.
+</p>
+
+<p>
+*J. Maximoff<!-- Original: footnote 230 --><fn xml:id="ch7-fn-230"><pubtitle>Bull. Soc. Phys.<ndash/>Math. Kasan</pubtitle>, (2), XXI.</fn> treated binomial congruences and primitive roots.
+</p>
+
+<p>
+*G. Rados<!-- Original: footnote 231 --><fn xml:id="ch7-fn-231"><pubtitle>Math. és Termés Értesitö</pubtitle>, 33, 1915, 758<ndash/>62.</fn> gave a new proof of known criteria for the solvability of <m>x^2\equiv D \pmod{p}</m>. He<!-- Original: footnote 232 --><fn xml:id="ch7-fn-232"><em>Ibid.</em>, 34, 1916, 641<ndash/>55.</fn> gave a new exposition of the theory of binomial congruences without using indices.
+</p>
+
+<p>
+Congruences <m>x^{p-1}\equiv 1 \pmod{p^n}</m> are treated in <xref ref="ch4" text="custom">Chapter IV</xref>. Euler<xref ref="ch16-fn-4" text="custom"><m>{}^{4}</m></xref><m>{}^{,}</m><xref ref="ch16-fn-7" text="custom"><m>{}^{7}</m></xref> of <xref ref="ch16" text="custom">Ch. XVI</xref> solved <m>x^2\equiv -1 \pmod{p}</m>. Lazzarini<xref ref="ch1-fn-172" text="custom"><m>{}^{172}</m></xref> of <xref ref="ch1" text="custom">Ch. I</xref> erred on the number of roots of <m>z^2\equiv -3 \pmod{n}</m>. Many papers in <xref ref="ch20" text="custom">Ch. XX</xref> treat <m>x^k\equiv x \pmod{10^n}</m>. The following papers from the first part of <xref ref="ch7" text="custom">Ch. VII</xref> treat also binomial congruences: Euler,<xref ref="ch7-fn-2" text="custom"><m>{}^{2}</m></xref> Lagrange,<xref ref="ch7-fn-3" text="custom"><m>{}^{3}</m></xref> Poinsot,<xref ref="ch7-fn-11" text="custom"><m>{}^{11}</m></xref> Cauchy,<xref ref="ch7-fn-14" text="custom"><m>{}^{14}</m></xref> Lebesgue,<xref ref="ch7-fn-59" text="custom"><m>{}^{59}</m></xref> Epstein,<xref ref="ch7-fn-112" text="custom"><m>{}^{112}</m></xref> Korkine.<xref ref="ch7-fn-118" text="custom"><m>{}^{118}</m></xref>
+</p>
+
+</section>
 </chapter>

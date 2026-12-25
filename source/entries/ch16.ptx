@@ -1,8 +1,636 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XVI. Factors of a^n ± b^n -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  Any other mention of the same reference number (earlier or -->
+<!-- later) is an xref to that fn showing the printed number as a superscript (as in ch1, ch10, ch12, ch13). -->
+<!-- The chapter has no section heading at its start; the small-capital heading near its end -->
+<!-- ("Factors of Trinomials") is a titled paragraphs block, as in ch12. -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Factors of a^n ± b^n</title>
-    <p>
-        Not yet transcribed (printed pages 381-391).
-    </p>
+    <title>Factors of <m>a^n\pm b^n</m></title>
+    <!-- Short title in plain text (running heads, table of contents fallbacks), as the survey writes the title. -->
+    <shorttitle>Factors of a^n ± b^n</shorttitle>
+
+<!-- page 381 (PDF 399) -->
+<p>
+Fermat<!-- Original: footnote 1 --><fn xml:id="ch16-fn-1"><pubtitle>Oeuvres</pubtitle>, 2, 205, letter to Frenicle, Aug. (?), 1640. <pubtitle>Bull. Bibl. St. Sc. Mat. e Fis.</pubtitle>, 12, 1879, 716.</fn> stated that <m>(2^p+1)/3</m> has no factors other than <m>2kp+1</m> if <m>p</m> is an odd prime.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 2 --><fn xml:id="ch16-fn-2"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed., Fuss), I, 1843, p. 145; letter to Goldbach, 1742.</fn> noted that <m>a^4+4b^4</m> has the factors <m>a^2\pm 2ab+2b^2</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 3 --><fn xml:id="ch16-fn-3"><em>Ibid.</em>, 242<ndash/>3; letter to Goldbach, July 9, 1743.</fn> discussed the numbers <m>a</m> for which <m>a^2+1</m> is divisible by a prime <m>4n+1=r^2+s^2</m>. Let <m>p/q</m> be the convergent preceding <m>r/s</m> in the continued fraction for <m>r/s</m>; then <m>ps-qr=\pm 1</m>. Thus every <m>a</m> is of the form <m>(4n+1)m\pm k</m>, where <m>k=pr+qs</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 4 --><fn xml:id="ch16-fn-4"><em>Ibid.</em>, 588<ndash/>9, Oct. 28, 1752. Published, Euler.<xref ref="ch16-fn-7" text="custom"><m>{}^{7}</m></xref></fn> gave the 161 integers <m>a\lt 1500</m> for which <m>a^2+1</m> is a prime, and the cases <m>a=1, 2, 4, 6, 16, 20, 24, 34</m> for which <m>a^4+1</m> is a prime.
+</p>
+
+<p>
+Euler<!-- Original: footnote 5 --><fn xml:id="ch16-fn-5"><pubtitle>Novi Comm. Petrop.</pubtitle>, 1, 1747<ndash/>8, 20; <pubtitle>Comm. Arith. Coll.</pubtitle>, 1, 57<ndash/>61, and posthumous paper, <em>ibid.</em>, 2, 530<ndash/>5; <pubtitle>Opera postuma</pubtitle>, I, 1862, 33<ndash/>35. Cf. Euler<m>{}^{152}</m><!-- XREF: ch7, footnote 152 --> of <xref ref="ch7" text="custom">Ch. VII</xref> and the topic Quadratic Residues in Vol. III.<!-- XREF: Volume III, not in this book --></fn> proved that, if <m>m</m> is a prime and <m>a</m>, <m>b</m> are relatively prime, a factor of <m>a^m-b^m</m>, not a divisor of <m>a-b</m>, is of the form <m>kn+1</m>. If <m>p=kn+1</m> is a prime and <m>a=f^n\pm p\alpha</m>, then <m>a^k-1</m> is divisible by <m>p</m>. If <m>af^n-bg^n</m> is divisible by a prime <m>p=mn+1</m>, while <m>f</m> and <m>g</m> are not both divisible by <m>p</m>, then <m>a^m-b^m</m> is divisible by <m>p</m>; the converse is true if <m>m</m> and <m>n</m> are relatively prime.
+</p>
+
+<p>
+Euler<!-- Original: footnote 6 --><fn xml:id="ch16-fn-6"><pubtitle>Novi Comm. Petrop.</pubtitle>, 7, 1758<ndash/>9 (1755), 49; <pubtitle>Comm. Arith.</pubtitle>, 1, 269.</fn> proved the related theorems: For <m>q</m> an odd prime, any prime divisor of <m>a^q-1</m>, not a divisor of <m>a-1</m>, is of the form <m>2nq+1</m>. If <m>a^m-1</m> is divisible by the prime <m>p=mn+1</m>, we can find integers <m>x</m>, <m>y</m> not divisible by <m>p</m> such that <m>A=ax^n-y^n</m> is divisible by <m>p</m> (since the quotient of <m>a^mx^{mn}-y^{mn}</m> by <m>A</m> is not divisible by <m>p</m> if <m>x</m>, <m>y</m> are suitably chosen).
+</p>
+
+<p>
+Euler<!-- Original: footnote 7 --><fn xml:id="ch16-fn-7"><pubtitle>Novi Comm. Petrop.</pubtitle>, 9, 1762<ndash/>3, 99; <pubtitle>Comm. Arith.</pubtitle>, 1, 358<ndash/>369. French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 8, 1913, 1<ndash/>12, 21<ndash/>26, 64.</fn> treated the problem to find all integers <m>a</m> for which <m>a^2+1</m> is divisible by a given prime <m>4n+1=p^2+q^2</m>. If <m>a^2+b^2</m> is divisible by <m>p^2+q^2</m>, there exist integers <m>r</m>, <m>s</m> such that <m>a=pr+qs</m>, <m>b=ps-qr</m>. We wish <m>b=\pm 1</m>. Hence we take the convergent <m>r/s</m> preceding <m>p/q</m> in the continued fraction for <m>p/q</m>. Thus <m>ps-qr=\pm 1</m>, and our answer is <m>a=\pm(pr+qs)</m>. He listed all primes <m>P=4n+1\lt 2000</m> expressed as <m>p^2+q^2</m>, and listed all the <m>a</m>'s for which <m>a^2+1</m> is divisible by <m>P</m>. The table may be used to find all the divisors <m>\lt a</m> of a given number <m>a^2+1</m>. He gave his<xref ref="ch16-fn-4" text="custom"><m>{}^{4}</m></xref> table and tabulated the values <m>a\lt 1500</m> for which <m>(a^2+1)/k</m> is a prime, for <m>k=2, 5, 10</m>. He tabulated all the divisors of <m>a^2+1</m> for <m>a\leqq 1500</m>.
+</p>
+
+<p>
+N. Beguelin<!-- Original: footnote 8 --><fn xml:id="ch16-fn-8"><pubtitle>Mém. Ac. Berlin</pubtitle>, année 1777, 1779, 255. Cf. <xref ref="ch15" text="custom">Ch. XV</xref> and Henry.<m>{}^{14}</m><!-- XREF: ch15, footnote 14 (probably Henry in Ch. XV) --></fn> stated that <m>2^n+1</m> has a trinary divisor <m>1+2^p+2^q</m> only when <m>n=10, 24, 32</m>, although his examples (p. 249) contradict this statement.
+</p>
+
+<p>
+Euler<!-- Original: footnote 9 --><fn xml:id="ch16-fn-9">Posthumous paper, <pubtitle>Comm. Arith.</pubtitle>, 2, 551; <pubtitle>Opera postuma</pubtitle>, I, 1862, 51.</fn> gave a factor of <m>2^n\pm 1</m> for various composite <m>n</m>'s.
+</p>
+
+<!-- page 382 (PDF 400) -->
+<p>
+Euler<!-- Original: footnote 9a --><fn xml:id="ch16-fn-9a"><pubtitle>Opera postuma</pubtitle>, I, 1862, 161<ndash/>7 (about 1773).</fn> discussed the divisors of numbers of the form <m>fa^4+gb^4</m>.
+</p>
+
+<p>
+Anton Felkel<!-- Original: footnote 10 --><fn xml:id="ch16-fn-10"><pubtitle>Abhandl. d. Böhmischen Gesell. Wiss.</pubtitle>, Prag, 1, 1785, 165<ndash/>170.</fn> gave a table, incomplete as to a few entries, of the factors of <m>a^n-1</m>, <m>n=1, \dots, 11</m>; <m>a=2, 3, \dots, 12</m>.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 11 --><fn xml:id="ch16-fn-11"><pubtitle>Théorie des nombres</pubtitle>, 1798, pp. 207<ndash/>213, 313<ndash/>5; ed. 2, 1808, pp. 191<ndash/>7, 286<ndash/>8. German transl. by Maser, p. 222.</fn> proved that every prime divisor of <m>a^n+1</m> is either of the form <m>2nx+1</m> or divides <m>a^\omega+1</m> where <m>\omega</m> is the quotient of <m>n</m> by an odd factor; every prime divisor of <m>a^n-1</m> is either of the form <m>nx+1</m> or divides <m>a^\omega-1</m> where <m>\omega</m> is a factor of <m>n</m>. For <m>n</m> odd, the divisors must occur in <m>a(a^n\pm 1)=y^2\pm a</m> and are thus further limited by his tables III<ndash/>XI of the linear forms of the divisors of <m>t^2\pm au^2</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 12 --><fn xml:id="ch16-fn-12"><pubtitle>Disq. Arith.</pubtitle>, 1801, Arts. 147<ndash/>150.</fn> obtained by use of the quadratic reciprocity law the linear forms of the divisors of <m>x^2-A</m>.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 13 --><fn xml:id="ch16-fn-13"><pubtitle>Werke</pubtitle>, 2, 1863, 477<ndash/>495. Schering, pp. 499<ndash/>502, described the table and its formation by the composition of binary forms, <em>e. g.</em>, <m>(a^2+1)\{(a+1)^2+1\}=\{a(a+1)+1\}^2+1</m>.</fn> gave a table of 2452 numbers of the forms <m>a^2+1</m>, <m>a^2+4, \dots, a^2+81</m> and their odd prime factors <m>p</m>, for certain <m>a</m>'s for which the <m>p</m>'s are all <m>\lt 200</m>.
+</p>
+
+<p>
+Sophie Germain<!-- Original: footnote 14 --><fn xml:id="ch16-fn-14">Manuscript 9118 fonds français Bibl. Nat. Paris, p. 84. Cf. C. Henry, <pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 1880, 205; <pubtitle>Oeuvres de Fermat</pubtitle>, 4, 1912, 208.</fn> noted that <m>p^4+4q^4</m> has the factors <m>p^2\pm 2pq+2q^2</m> [Euler<xref ref="ch16-fn-2" text="custom"><m>{}^{2}</m></xref>]. Taking <m>p=1</m>, <m>q=2^i</m>, we see that <m>2^{4i+2}+1</m> has the two factors <m>2^{2i+1}\pm 2^{i+1}+1</m>.
+</p>
+
+<p>
+F. Minding<!-- Original: footnote 15 --><fn xml:id="ch16-fn-15"><pubtitle>Anfangsgründe der Höheren Arith.</pubtitle>, 1832, 59<ndash/>70.</fn> gave a detailed discussion of the linear forms of the divisors of <m>x^2-c</m>, using the reciprocity law for the case of primes. He reproduced (pp. 188<ndash/>190) the discussion by Legendre.<xref ref="ch16-fn-11" text="custom"><m>{}^{11}</m></xref>
+</p>
+
+<p>
+P. L. Tchebychef<!-- Original: footnote 16 --><fn xml:id="ch16-fn-16"><pubtitle>Theorie der Congruenzen</pubtitle>, in Russian, 1849; in German, 1889; §49.</fn> noted that, if <m>p</m> is an odd prime, every odd prime factor of <m>a^p-1</m> is either of the form <m>2pz+1</m> or is a factor of <m>a-1</m>, and moreover is a divisor of <m>x^2-ay^2</m>. Hence, for <m>a=2</m>, it is of the form <m>2pz+1</m> and also of one of the forms <m>8m\pm 1</m>. Every odd prime factor of <m>a^{2n+1}+1</m> is either of the form <m>2(2n+1)z+1</m> or a divisor of <m>a+1</m> [cf. Legendre<xref ref="ch16-fn-11" text="custom"><m>{}^{11}</m></xref>].
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 17 --><fn xml:id="ch16-fn-17"><pubtitle>Jour. de Math.</pubtitle>, 15, 1850, 222<ndash/>7.</fn> noted that the discussion of the linear forms of the divisors of <m>z^2-D</m>, where <m>D</m> is composite, is simplified by use of Jacobi's generalization <m>(a/b)</m> of Legendre's symbol.
+</p>
+
+<p>
+C. G. Reuschle<!-- Original: footnote 18 --><fn xml:id="ch16-fn-18"><pubtitle>Math. Abhandlung</pubtitle>, Stuttgart, 1853, II, pp. 6<ndash/>13.</fn> denoted <m>(x^{ab}-1)/(x^a-1)</m> by <m>F_a(b)</m>. Set <m>a=\alpha b+b_1</m>, <m>b=\alpha_1b_1+b_2</m>, <m>b_1=\alpha_2b_2+b_3, \dots</m>. If <m>a</m>, <m>b</m> are relatively prime,
+<!-- The exponent x^{Ab_{n-2}} in the second line is printed with n-2 set low after b, read as the subscript of b, by the pattern x^{Aa}, x^{Ab}. -->
+<md>
+<mrow>\frac{1-x^{ab}}{(x^a-1)(x^b-1)}=\sum_{A=0}^{b-2}x^{Aa}F_b\{\alpha(b-1-A)\}+x^\beta\sum_{A=0}^{b_1-2}x^{Ab}F_{b_1}\{\alpha_1(b_1-1-A)\}</mrow>
+<mrow>+\dots+x^{\beta+\beta_1+\dots+\beta_{n-2}}\sum_{A=0}^{b_{n-1}-2}x^{Ab_{n-2}}F_{b_{n-1}}\{\alpha_{n-1}(b_{n-1}-1-A)\}+x^{\beta+\dots+\beta_{n-1}}.</mrow>
+</md>
+</p>
+
+<!-- page 383 (PDF 401) -->
+<p>
+Reuschle's<!-- Original: footnote 19 --><fn xml:id="ch16-fn-19"><pubtitle>Math. Abhandlung<ellipsis/>Tabellen</pubtitle>, Stuttgart, 1856. Full title in <xref ref="ch1" text="custom">Ch. I</xref>.</fn> table A gives many factors of <m>a^3\pm 1</m>, <m>a^4\pm 1</m>, <m>a^5\pm 1</m>, <m>a^{12}-1</m> for <m>a\leqq 100</m>, and of <m>a^n-1</m> for <m>n\leqq 42</m>, <m>a=2, 3, 5, 6, 7, 10</m>.
+</p>
+
+<p>
+Lebesgue<!-- Original: footnote 19a --><fn xml:id="ch16-fn-19a"><pubtitle>Comptes Rendus Paris</pubtitle>, 51, 1860, 11.</fn> proved that <m>x^{p-1}+\dots+x+1</m> has no prime divisor other than the prime <m>p</m> and numbers of the form <m>kp+1</m>.
+</p>
+
+<p>
+Jean Plana<!-- Original: footnote 20 --><fn xml:id="ch16-fn-20"><pubtitle>Mem. Accad. Sc. Torino</pubtitle>, (2), 20, 1863, 139<ndash/>141.</fn> gave <m>3^{29}+1=4\cdot 6091q</m>, <m>3^{29}-1=2\cdot 59r</m>, and stated that <m>q</m> is a prime and that <m>r</m> has no factor <m>\lt 52259</m>. But Lucas<xref ref="ch16-fn-25" text="custom"><m>{}^{25}</m></xref> noted that
+<md>
+<mrow>q=523\cdot 5385997,\qquad r=28537\cdot 20381027.</mrow>
+</md>
+</p>
+
+<p>
+E. Kummer<!-- Original: footnote 21 --><fn xml:id="ch16-fn-21">Cf. Bachmann, <pubtitle>Kreistheilung</pubtitle>, Leipzig, 1872.</fn> proved that there is no prime factor, other than <m>t</m> and numbers <m>2mt\pm 1</m>, of the cyclotomic function
+<md>
+<mrow>x^e+x^{e-1}-(e-1)x^{e-2}-(e-2)x^{e-3}+\tfrac{1}{2}(e-2)(e-3)x^{e-4}+\dots</mrow>
+</md>
+obtained from <m>(a^t-1)/(a-1)</m> by setting <m>a+a^{-1}=x</m>, <m>t</m> being a prime <m>2e+1</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 22 --><fn xml:id="ch16-fn-22"><pubtitle>Revue de l'Instruct. publique en Belgique</pubtitle>, 17, 1870, 137; <pubtitle>Mélanges Math.</pubtitle>, ed. 1, p. 40.</fn> stated that, if <m>n=a\mp 1</m> is odd, <m>a^n\mp 1</m> is divisible by <m>n^2</m>, but not by <m>n^3</m>. Proof by Soons, <pubtitle>Mathesis</pubtitle>, (3), 2, 1902, 109.
+</p>
+
+<p>
+H. LeLasseur and A. Aurifeuille<!-- Original: footnote 23 --><fn xml:id="ch16-fn-23"><pubtitle>Atti R. Ac. Sc. Torino</pubtitle>, 8, 1871; 13, 1877<ndash/>8, 279. <pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 86, 98. Cf. Lucas,<xref ref="ch16-fn-25" text="custom"><m>{}^{25}</m></xref> p. 238; Lucas,<xref ref="ch16-fn-26" text="custom"><m>{}^{26}</m></xref> 784.</fn> noted that <m>2^{4n+2}+1</m> has the factors <m>2^{2n+1}\pm 2^{n+1}+1</m> [cf. Euler,<xref ref="ch16-fn-2" text="custom"><m>{}^{2}</m></xref> S. Germain<xref ref="ch16-fn-14" text="custom"><m>{}^{14}</m></xref>].
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 24 --><fn xml:id="ch16-fn-24"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 14, 1875, 523<ndash/>5.</fn> proved that <m>(2^{40}+1)/(2^8+1)</m> is a prime and gave the factors of <m>30^{15}\pm 1</m>, <m>2^{41}+1</m>.
+</p>
+
+<p>
+Theorems by Lucas on the factors of <m>a^n\pm b^n</m>, given in various papers in 1876<ndash/>8, are cited in <xref ref="ch17" text="custom">Ch. XVII</xref>.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 25 --><fn xml:id="ch16-fn-25"><pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 293.</fn> factored <m>(2m)^m\pm 1</m> for <m>m=7, 10, 11, 12, 14, 15</m>, and corrected Plana.<xref ref="ch16-fn-20" text="custom"><m>{}^{20}</m></xref>
+</p>
+
+<p>
+Lucas<!-- Original: footnote 26 --><fn xml:id="ch16-fn-26"><pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 11, 1878, 783<ndash/>798.</fn> gave tables due to LeLasseur and Aurifeuille of functions
+<md>
+<mrow>\frac{x^n\pm y^n}{x\pm y}\quad (n\text{ odd}),\qquad \frac{x^{2m}+y^{2m}}{x^2+y^2},</mrow>
+</md>
+expressed in the form <m>Y^2\pm pxyZ^2</m>, which is factorable if <m>xy=pv^2</m>. Factors of <m>x^{10}+y^{10}</m> are given for various <m>x</m>'s, <m>y</m>'s. He gave LeLasseur's table of the proper divisors of <m>2^n-1</m> for all odd values of <m>n\lt 100</m> except <m>n=61</m>, 67, 71, 77, 79, 83, 85, 89, 93, 97; the proper divisors of <m>2^n+1</m> for <m>n</m> odd and <m>\lt 71</m> (except <m>n=61</m>, 67) and for <m>n=73</m>, 75, 81, 83, 99, 135; the proper divisors of <m>2^{2k}+1</m> for <m>2k\leqq 74</m> (except 64, 68) and for <m>2k=78</m>, 82, 84, 86, 90, 94, 102, 126, etc. Lucas proved (pp. 790<ndash/>4) that the proper divisors of <m>2^{4n}+1</m> are of the form <m>16nq+1</m>, those of <m>a^{2abn}+b^{2abn}</m> are of the form <m>8abnq+1</m>; for <m>n</m> odd, those of <m>a^{abn}+b^{abn}</m> are of the form <m>4abnq+1</m> if <m>ab=4h+1</m>, those of <m>a^{abn}-b^{abn}</m> are of the form <m>4abnq+1</m> if <m>ab=4h+3</m>.
+</p>
+
+<!-- page 384 (PDF 402) -->
+<p>
+Lucas<!-- Original: footnote 27 --><fn xml:id="ch16-fn-27"><pubtitle>Sur la série récurrente de Fermat</pubtitle>, Rome, 1879, 9<ndash/>10. Report by Cunningham.<xref ref="ch16-fn-68" text="custom"><m>{}^{68}</m></xref></fn> gave the factors of <m>2^m+1</m> for <m>m=4n\leqq 60</m> and for 72, 84; also for <m>m=4n+2\leqq 102</m> and for 110, 114, 126, 130, 138, 150, 210.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 28 --><fn xml:id="ch16-fn-28"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 9, 1880, 228.</fn> noted that <m>x^4+2(q-r)x^2+q^2</m> for <m>x^2=(2r)^{2k+1}</m> has the rational factors <m>(2r)^{2k+1}\pm(2r)^{k+1}+q</m>. The case <m>r=q=1</m> gives LeLasseur's<xref ref="ch16-fn-23" text="custom"><m>{}^{23}</m></xref> formula. Again, <m>3^{6k+3}+1</m> has the factors <m>3^{2k+1}+1</m>, <m>3^{2k+1}\pm 3^{k+1}+1</m>.
+</p>
+
+<p>
+S. Réalis<!-- Original: footnote 28a --><fn xml:id="ch16-fn-28a"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 18, 1879, 500<ndash/>9.</fn> deduced LeLasseur's<xref ref="ch16-fn-23" text="custom"><m>{}^{23}</m></xref> formula and <m>2^{4n}+2^{2n}+1=\Pi(2^{2n}\pm 2^n+1)</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 29 --><fn xml:id="ch16-fn-29"><pubtitle>Comptes Rendus Paris</pubtitle>, 90, 1880, 287, 345; <pubtitle>Coll. Math. Papers</pubtitle>, 3, 428. Incomplete in <pubtitle>Math. Quest. Educ. Times</pubtitle>, 40, 1884, 21.</fn> considered the cyclotomic function <m>\psi_t(x)</m> obtained by setting <m>a+a^{-1}=x</m> in the quotient by <m>a^{\phi(t)/2}</m> of
+<!-- Original: (1) -->
+<md xml:id="ch16-eq-1" number="yes">F_t(a)=\frac{(a^t-1)\Pi(a^{t/p_1p_2}-1)\dots}{\Pi(a^{t/p_1}-1)\dots}\qquad (t=p_1^{e_1}\dots p_n^{e_n}),</md>
+where <m>p_1, \dots, p_n</m> are distinct primes. He stated that every divisor of <m>\psi_t(x)</m> is of the form <m>kt\pm 1</m>, with the exception that, if <m>t=p^j(p\mp 1)/m</m>, <m>p</m> is a divisor (but not <m>p^2</m>). Conversely, every product of powers of primes of the form <m>kt\pm 1</m> is a divisor of <m>\psi_t(x)</m>. Proofs were given by T. Pepin, <em>ibid.</em>, 526; E. Lucas, p. 855; Dedekind, p. 1205 (by use of ideals). Lucas added that <m>p=2^{4h+3}-1</m> and <m>p=2^{12h+5}-1</m> are primes if and only if they divide <m>\psi_{p+1}(x)</m> for <m>x=\sqrt{-1}</m> and <m>x=3\sqrt{-1}</m>, respectively.
+</p>
+
+<p>
+A. Lefébure<!-- Original: footnote 30 --><fn xml:id="ch16-fn-30"><pubtitle>Ann. sc. école norm. sup.</pubtitle>, (3), 1, 1884, 389<ndash/>404; <pubtitle>Comptes Rendus Paris</pubtitle>, 98, 1884, 293, 413, 567, 613.</fn> determined polynomials<!-- The a of "polynomials" is a damaged letter on the page (it looks like a reversed e). --> having no prime factor other than those of the form <m>HT+1</m>, where <m>H</m> is given. First, let <m>T=n^t</m>, where <m>n</m> is a prime. For <m>A</m>, <m>B</m> relatively prime integers,
+<md>
+<mrow>F_n(A, B)=\frac{A^n-B^n}{A-B}</mrow>
+</md>
+has, besides <m>n</m>, no prime factor except those of the form <m>Hn^t+1</m>, when <m>A</m> and <m>B</m> are exact <m>n^{t-1}</m>th powers of integers. Second, let <m>T=n^tm^h</m>, where <m>n</m>, <m>m</m> are distinct primes. The integral quotient of <m>F_n(u^m, v^m)</m> by <m>F_n(u, v)</m> has only prime factors of the form <m>Hn^tm^h+1</m> if <m>u</m>, <m>v</m> are powers of relatively prime integers with the exponent <m>m^{h-1}n^{t-1}</m>. Similarly, if <m>T</m> is a product of powers of several primes.
+</p>
+
+<p>
+Lefébure<!-- Original: footnote 31 --><fn xml:id="ch16-fn-31"><pubtitle>Ann. sc. école norm. sup.</pubtitle>, (3), 2, 1885, 113.</fn> discussed the decomposition into primes of <m>U^R-V^R</m>, where <m>U</m>, <m>V</m> are powers whose exponents involve factors of <m>R</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 32 --><fn xml:id="ch16-fn-32"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 15, 1886, II, 101<ndash/>2.</fn> stated that if <m>n</m> and <m>2n+1</m> are primes, then <m>2n+1</m> is a factor of <m>2^n-1</m> or <m>2^n+1</m> according as <m>n\equiv 3</m> or <m>n\equiv 1\pmod{4}</m>. If <m>n</m> and <m>4n+1</m> are primes, <m>4n+1</m> is a factor of <m>2^{2n}+1</m>. If <m>n</m> and <m>8n+1=A^2+16B^2</m> are primes, then <m>8n+1</m> is a factor of <m>2^{2n}+1</m> if <m>B</m> is odd, of <m>2^{2n}\pm 1</m> if <m>B</m> is even. Also ten theorems stating when <m>6n+1=4L^2+3M^2</m>, <m>12n+1=L^2+12M^2</m> or <m>24n+1=L^2+48M^2</m> are prime factors of <m>2^{kn}\pm 1</m> for certain <m>k</m>'s.
+</p>
+
+<!-- page 385 (PDF 403) -->
+<p>
+A. S. Bang<!-- Original: footnote 33 --><fn xml:id="ch16-fn-33"><pubtitle>Tidsskrift for Mat.</pubtitle>, (5), 4, 1886, 70<ndash/>80.</fn> discussed <m>F_t(a)</m> defined by <xref ref="ch16-eq-1" text="custom">(1)</xref>. If <m>p</m> is a prime, <m>F_{p^k}(a)</m> has only prime factors <m>\alpha p^k+1</m> if <m>d=a^{p^{k-1}}-1</m> is prime to <m>p</m>, but has the factor <m>p</m> (and not <m>p^2</m>) if <m>d</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+Bang<!-- Original: footnote 34 --><fn xml:id="ch16-fn-34"><em>Ibid.</em>, 130<ndash/>137.</fn> proved that, if <m>a\gt 1</m>, <m>t\gt 2</m>, <m>F_t(a)</m> has a prime factor <m>\alpha t+1</m> except for <m>F_6(2)</m>.
+</p>
+
+<p>
+L. Gianni<!-- Original: footnote 35 --><fn xml:id="ch16-fn-35"><pubtitle>Periodico di Mat.</pubtitle>, 2, 1887, 114.</fn> noted that if <m>p</m> is an odd prime dividing <m>a-1</m> and <m>p^\nu</m> divides <m>a^p-1</m>, then <m>p^{\nu-1}</m> divides <m>a-1</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 36 --><fn xml:id="ch16-fn-36"><pubtitle>Berlin Berichte</pubtitle>, 1888, 417; <pubtitle>Werke</pubtitle>, 3, I, 281<ndash/>292.</fn> noted that, if <m>F_n(z)</m> is the function whose roots are the <m>\phi(n)</m> primitive <m>n</m>th roots of unity,
+<md>
+<mrow>(x-y)^{\phi(n)}F_n\left(\frac{x+y}{x-y}\right)=G_n(x, y^2)</mrow>
+</md>
+is an integral function involving only even powers of <m>y</m>. He investigated the prime factors <m>q</m> of <m>G_n(x, s)</m> for <m>s</m> given. If <m>q</m> is prime to <m>n</m> and <m>s</m>, then <m>q</m> is congruent modulo <m>n</m> to Jacobi's symbol <m>(s/q)</m>. The same result was stated by Bauer.<!-- Original: footnote 37 --><fn xml:id="ch16-fn-37"><pubtitle>Jour. für Math.</pubtitle>, 131, 1906, 265<ndash/>7.</fn>
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 38 --><fn xml:id="ch16-fn-38"><pubtitle>Nature</pubtitle>, 37, 1888, 152.</fn> called <m>\theta^m-1</m> the <m>m</m>th Fermatian function of <m>\theta</m>.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 39 --><fn xml:id="ch16-fn-39"><em>Ibid.</em>, p. 418; <pubtitle>Coll. Papers</pubtitle>, 4, 1912, 628.</fn> stated that, for <m>\theta</m> an integer <m>\neq 1</m> or <m>-1</m>,
+<md>
+<mrow>\theta_m\equiv\frac{\theta^m-1}{\theta-1}</mrow>
+</md>
+contains at least as many distinct prime divisors as <m>m</m> contains divisors <m>\gt 1</m>, except when <m>\theta=-2</m>, <m>m</m> even, and <m>\theta=2</m>, <m>m</m> a multiple of 6, in which two cases the number of prime divisors may be one less than in the general case.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 40 --><fn xml:id="ch16-fn-40"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 446; <pubtitle>Coll. Papers</pubtitle>, 4, 607.</fn> called the above <m>\theta_m</m> a reduced Fermatian of index <m>m</m>. If <m>m=np^\alpha</m>, <m>n</m> not divisible by the odd prime <m>p</m>, <m>\theta_m</m> is divisible by <m>p^\alpha</m>, but not by <m>p^{\alpha+1}</m>, if <m>\theta-1</m> is divisible by <m>p</m>. If <m>m</m> is odd and <m>\theta-1</m> is divisible by each prime factor of <m>m</m>, then <m>\theta_m</m> is divisible by <m>m</m> and the quotient is prime to <m>m</m>.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 40a --><fn xml:id="ch16-fn-40a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 49, 1888, 54, 69.</fn> stated that if <m>P=1+p+\dots+p^{r-1}</m> is divisible by <m>q</m>, and <m>p</m>, <m>r</m> are primes, either <m>r</m> divides <m>q-1</m> or <m>r=q</m> divides <m>p-1</m>. If <m>P=q^j</m> and <m>p</m>, <m>r</m>, <m>j</m> are primes, <m>j</m> is a divisor of <m>q-r</m>. R. W. Genese easily proved the first statement and W. S. Foster the second.
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 41 --><fn xml:id="ch16-fn-41"><pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 49, 1890, 163. Cf. Escott, <pubtitle>Messenger Math.</pubtitle>, 33, 1903<ndash/>4, 49.</fn> factored various <m>a^n-1</m>, including <m>a=79</m>, 67, 43, <m>n=5</m>; <m>a=7</m>, <m>n=11</m>; <m>a=3</m>, <m>n=23</m>; <m>a=5</m> or 7, <m>n=13</m> (certain ones not in the tables by Bickmore<xref ref="ch16-fn-49" text="custom"><m>{}^{49}</m></xref>).
+</p>
+
+<p>
+H. Scheffler<!-- Original: footnote 42 --><fn xml:id="ch16-fn-42"><pubtitle>Beiträge zur Zahlentheorie</pubtitle>, 1891, 147<ndash/>178.</fn> discussed the factorization of <m>2^r+1</m> by writing possible factors to the base 2, as had Beguelin.<xref ref="ch16-fn-8" text="custom"><m>{}^{8}</m></xref> He noted (p. 151) that, if <m>m=2^{n-1}</m>,
+<md>
+<mrow>1+2^{(2m+1)n}=(1+2^n)^2\{1-2m+(2m-1)2^n-(2m-2)2^{2n}</mrow>
+<mrow>+\dots-2\cdot 2^{(2m-2)n}+2^{(2m-1)n}\}.</mrow>
+</md>
+His formula (top p. 156), in which <m>2^{n-1}</m> is a misprint for <m>2^{2n-1}</m>, is equivalent to that of LeLasseur.<xref ref="ch16-fn-23" text="custom"><m>{}^{23}</m></xref>
+</p>
+
+<!-- page 386 (PDF 404) -->
+<p>
+E. Lucas<!-- Original: footnote 43 --><fn xml:id="ch16-fn-43"><pubtitle>Théorie des nombres</pubtitle>, 1891, 132, exs. 2<ndash/>4.</fn> gave algebraic factors of
+<md>
+<mrow>x^6+27y^6,\qquad x^{10}-5^5y^{10},\qquad x^{12}+6^6y^{12}.</mrow>
+</md>
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 44 --><fn xml:id="ch16-fn-44"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 3, 1892, 283. Details in <xref ref="ch7" text="custom">Ch. VII</xref>, Zsigmondy.<m>{}^{78}</m><!-- XREF: ch7, footnote 78 --></fn> proved the existence of a prime dividing <m>a^\gamma-b^\gamma</m>, but no similar binomial with a lower exponent, exceptions apart (cf. Bang,<xref ref="ch16-fn-33" text="custom"><m>{}^{33,}</m></xref><xref ref="ch16-fn-34" text="custom"><m>{}^{\,34}</m></xref> Birkhoff<xref ref="ch16-fn-62" text="custom"><m>{}^{62}</m></xref>).
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 45 --><fn xml:id="ch16-fn-45"><pubtitle>Quar. Jour. Math.</pubtitle>, 26, 1893, 47.</fn> gave the prime factors of <m>p^6-(-1)^{(p-1)/2}</m> for each prime <m>p\lt 100</m>.
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 46 --><fn xml:id="ch16-fn-46"><pubtitle>Memorie Accad. Pont. Nuovi Lincei</pubtitle>, 9, I, 1893, 47<ndash/>76.</fn> proved that <m>(31^7-1)/30</m>, <m>(83^5-1)/82</m>, <m>(2^{41}+1)/(3\cdot 83)</m> are primes.
+</p>
+
+<p>
+A. A. Markoff<!-- Original: footnote 47 --><fn xml:id="ch16-fn-47"><pubtitle>Comptes Rendus Paris</pubtitle>, 120, 1895, 1032.</fn> investigated the greatest prime factor of <m>n^2+1</m>.
+</p>
+
+<p>
+W. P. Workman<!-- Original: footnote 48 --><fn xml:id="ch16-fn-48"><pubtitle>Messenger Math.</pubtitle>, 24, 1895, 67.</fn> noted the factors of <m>3^{6k+3}+1</m> [due to Catalan<xref ref="ch16-fn-28" text="custom"><m>{}^{28}</m></xref>] and <m>2^{54}+1</m>, and stated that Lucas<xref ref="ch16-fn-43" text="custom"><m>{}^{43}</m></xref> (p. 326) gave erroneous factors of <m>2^{58}+1</m>.
+</p>
+
+<p>
+C. E. Bickmore<!-- Original: footnote 49 --><fn xml:id="ch16-fn-49"><em>Ibid.</em>, 25, 1896, 1<ndash/>44; 26, 1897, 1<ndash/>38; French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 129<ndash/>44, 155<ndash/>9.</fn> gave factors of <m>a^n-1</m> for <m>n\leqq 50</m>, <m>a=2</m>, 3, 5, 6, 7, 10, 11, 12.
+</p>
+
+<p>
+Several<!-- Original: footnote 49a --><fn xml:id="ch16-fn-49a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 65, 1896, 78; (2), 8, 1905, 97.</fn> proved that <m>n^n-1</m> is divisible by <m>4n+1</m> if <m>4n+1</m> is prime.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 50 --><fn xml:id="ch16-fn-50"><pubtitle>Proc. London Math. Soc.</pubtitle>, 28, 1897, 377, 379.</fn> gave 43 primes exceeding 9 million which are factors of <m>(x^5\pm 1)/(x\pm 1)</m>, and factors of <m>3^{30}+1</m>, <m>3^{33}-1</m>, <m>3^{63}+1</m>, <m>3^{105}+1</m>, <m>5^{13}-1</m>, <m>5^{14}+1</m>, <m>5^{17}-1</m>, <m>5^{20}+1</m>, <m>5^{35}-1</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 51 --><fn xml:id="ch16-fn-51"><em>Ibid.</em>, 29, 1898, 381<ndash/>438.</fn> considered at length the factorization of Aurifeuillians, <em>i. e.</em>, the algebraically irreducible factors of
+<md>
+<mrow>(n_1x^2)^{2n}+(2n_2y^2)^{2n},\qquad (n_1x^2)^n+(-1)^{\frac{n+1}{2}}(n_2y^2)^n\qquad (n_1n_2=n),</mrow>
+</md>
+where <m>n_1</m> and <m>x</m> are relatively prime to <m>n_2</m> and <m>y</m>, while <m>n</m> has no square factor, and is odd in the second case. Aurifeuille had found them to be expressible algebraically in the form <m>P^2-Q^2</m>. There are given factors of <m>2^n+1</m> for <m>n</m> even and <m>\leqq 102</m>, and for <m>n=110</m>, 114, 126, 130, 138, 150, 210.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 52 --><fn xml:id="ch16-fn-52"><pubtitle>Messenger Math.</pubtitle>, 29, 1899<ndash/>1900, 145<ndash/>179. The line of <m>N^t=53^2</m>(p. 17) is incorrect.<!-- As printed: no space before "(p. 17)". --></fn> factored numbers <m>a^n\pm 1</m> by use of tables, complete to <m>p=101</m>, giving the lengths <m>l</m> of the periods of primes <m>p</m> and their powers <m>\lt 10000</m> to various bases <m>q</m>, so that <m>q^l\equiv 1</m> (mod <m>p</m> or <m>p^k</m>).
+</p>
+
+<p>
+A. Cunningham and H. J. Woodall<!-- Original: footnote 53 --><fn xml:id="ch16-fn-53"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 73, 1900, 83<ndash/>94. [Some errors.]</fn> gave factors of <m>N=2^x10^\alpha\pm 1</m> for <m>x\leqq 30</m>, <m>\alpha\leqq 10</m>, and for further sets; also, for each prime <m>p\leqq 3001</m>, the least <m>\alpha</m> and the least corresponding <m>x</m> for which <m>p</m> is a divisor of <m>N</m>. Bickmore (p. 95) gave the linear and quadratic forms of factors of <m>N</m>.
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 54 --><fn xml:id="ch16-fn-54"><pubtitle>Mem. Pont. Ac. Nuovi Lincei</pubtitle>, 17, 1900, 321<ndash/>344; errata, 18, 1901. Cf. <pubtitle>Sphinx-Oedipe</pubtitle>, 5, 1910, numéro spécial, 1<ndash/>9. Cf. <pubtitle>Jahrbuch Fortschritte Math.</pubtitle>, on <m>a=37</m>.</fn> factored <m>a^7-1</m> for <m>a=37</m>, 41, 79; also<!-- Original: footnote 55 --><fn xml:id="ch16-fn-55"><pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 44, 1900<ndash/>1, 89.</fn> <m>151^5-1</m>.
+</p>
+
+<!-- page 387 (PDF 405) -->
+<p>
+A. Cunningham<!-- Original: footnote 56 --><fn xml:id="ch16-fn-56"><pubtitle>Proc. London Math. Soc.</pubtitle>, 34, 1901, 49.</fn> factored <m>5^n-1</m> for <m>n=75</m>, 105.
+</p>
+
+<!-- The Vandiver item is printed without indentation, run on from Kronecker's: one paragraph. -->
+<p>
+L. Kronecker<!-- Original: footnote 56a --><fn xml:id="ch16-fn-56a"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 1, 1901, 440<ndash/>1.</fn> proved that every divisor, prime to <m>t</m>, of <xref ref="ch16-eq-1" text="custom">(1)</xref> is <m>\equiv 1\pmod{t}</m>. H. S. Vandiver<!-- Original: footnote 56b --><fn xml:id="ch16-fn-56b"><pubtitle>Amer. Math. Monthly</pubtitle>, 10, 1903, 171.</fn> noted that the proof applies to the homogeneous form <m>F_t(a, b)</m> of <xref ref="ch16-eq-1" text="custom">(1)</xref> if <m>a</m>, <m>b</m> are relatively prime.
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 57 --><fn xml:id="ch16-fn-57"><pubtitle>Messenger Math.</pubtitle>, 31, 1901<ndash/>2, 116 (error); 33, 1903<ndash/>4, 126.</fn> gave a defective proof that <m>3\cdot 2^{41}+1</m> is a prime.
+</p>
+
+<p>
+The <pubtitle>Math. Quest. Educational Times</pubtitle> contains the factorizations of:
+</p>
+
+<!-- The list of volumes that follows is set in small type in the original. -->
+<p>
+Vol. 66 (1897), p. 97, <m>2^{155}-1</m> factor <m>31^2</m>. Vol. 68 (1898), p. 27, p. 112, <m>2^{720}-1</m>; p. 114, <m>10^{12}+4</m>.
+</p>
+
+<p>
+Vol. 69 (1898), p. 61, <m>382^4+1</m>; p. 73, <m>x^5-1</m>, <m>x=500</m>, 2000; p. 117, <m>x^6+y^6</m>; p. 118, <m>10^{18}+3^3</m>, <m>3^3\cdot 10^{18}+1</m>.<!-- The multiplication point in 3^3.10^18 is printed on the line, as a full stop; written \cdot. -->
+</p>
+
+<p>
+Vol. 70 (1899), p. 32, p. 69, <m>242^{10}+1</m>; p. 47, <m>320^{15}-1</m>; p. 64, <m>2^{22}+1</m>, <m>8^{14}+1</m>, <m>200^{18}+1</m>; p. 72, <m>20^{14}-1</m>; p. 107, <m>972^{15}+1</m>. Vol. 71 (1899), p. 63, <m>x^{4n+2}-1</m>; p. 72, <m>x^4+y^4</m>.
+</p>
+
+<p>
+Vol. 72 (1900), p. 61, <m>(3n)^{4n}-1</m> factor <m>24n+1</m> if prime; p. 86, <m>722^{10}+1</m>; p. 117, <m>1440^{10}+1</m>.
+</p>
+
+<p>
+Vol. 73 (1900), p. 51, <m>35^{20}+1</m>; p. 96, <m>7^{11}-1</m>; p. 104, p. 114, <m>x^4+y^4</m>.
+</p>
+
+<p>
+Vol. 74 (1901), p. 27, a prime <m>2^qq+1</m> divides <m>q^k-1</m> if <m>k=2^{q-1}</m>; p. 86, <m>x^{10}-5^5y^{10}</m>.
+</p>
+
+<p>
+Vol. 75 (1901), p. 37, <m>x^4+y^4</m>; p. 90, <m>1792^7+1</m>; p. 111, <m>7^{35}+1</m>. [<pubtitle>Educ. Times</pubtitle>, (2), 54, 1901, 223, 260].
+</p>
+
+<p>
+Ser. 2, Vol. 1 (1902), p. 46, <m>10082^6+1</m>; p. 84, <m>x^4+\mu y^4</m>. Vol. 2 (1902), p. 33, p. 53, <m>N^4+1</m>; p. 118, <m>11^{33}+1</m>.
+</p>
+
+<p>
+Vol. 3 (1903), p. 49, <m>a^4+b^4</m> (cf. 74, 1901, 44); p. 114, <m>a^6+1</m>, <m>a=60000</m>.
+</p>
+
+<p>
+Vol. 6 (1904), p. 62, <m>96^{18}+1</m>.
+</p>
+
+<p>
+Vol. 7 (1905), p. 62, <m>208^{13}-1</m>; pp. 106<ndash/>7, <m>2^{126}+1</m>.
+</p>
+
+<p>
+Vol. 8 (1905), p. 50, <m>96^{18}+1</m>; p. 64, <m>2^{126}+1</m>.
+</p>
+
+<p>
+Vol. 10 (1906), p. 36, <m>54^{18}+1</m>, <m>6^{54}+1</m>.
+</p>
+
+<p>
+Vol. 12 (1907), p. 54, <m>6^{42}+1</m>, <m>24^{30}+1</m>.
+</p>
+
+<p>
+Vol. 13 (1908), p. 63, 106<ndash/>7, <m>3^{54}+2^{54}</m>.
+</p>
+
+<p>
+Vol. 14 (1908), p. 17, <m>150^{18}+1</m>; p. 71, sextics; p. 96, <m>7^{35}+1</m>.
+</p>
+
+<p>
+Vol. 15 (1909), p. 57, <m>3^{54}+2^{54}</m>; p. 33, <m>3^{111}+1</m>, <m>12^{45}+1</m>; p. 103, <m>28^{21}+1</m>, <m>44^{11}+1</m>, <m>6^{30}+1</m>.
+</p>
+
+<p>
+Vol. 16 (1909), p. 21, <m>19^{24}+1</m>.
+</p>
+
+<p>
+Vol. 18 (1910), pp. 53<ndash/>5, 102<ndash/>3, <m>x^4+4y^4</m>; pp. 69<ndash/>71, <m>x^6+27y^6</m>; p. 93, <m>y^{16}-1</m>.
+</p>
+
+<p>
+Vol. 19 (1911), p. 103, <m>x^3+y^3=z^3+w^3</m>. Vol. 23 (1913), p. 92, <m>(x^2-Nx+N)^4+N(x^2-N)^4</m>.
+</p>
+
+<p>
+Vol. 24 (1913), pp. 61<ndash/>2, <m>x^{2y}\pm y^y</m>, <m>y=5</m>, 7, 11, 13; pp. 71<ndash/>2, <m>x^{12}+2^6</m>, <m>x^{18}+3^9</m>, <m>x^{30}+3^{15}</m>.
+</p>
+
+<p>
+Vol. 26 (1914), p. 23, <m>x^{2k}+1</m> for <m>k=6n+3\neq 3^y</m>; p. 39, <m>x^{12}+6^6</m>; p. 42, <m>x^{10}-5^5</m>, <m>x^{14}+7^7</m>, <m>x^{22}+11^{11}</m>, <m>x^{26}-13^{13}</m>. Vol. 27 (1915), pp. 65<ndash/>6, <m>45^{15}-1</m>, <m>20^{25}-1</m>, <m>k^{30}+1</m> for <m>k=6</m>, 8, 10; p. 83, <m>x^4+4y^4</m> (when four factors). Vol. 28 (1915), p. 72, <m>50^{30}+1</m>. Vol. 29 (1916), p. 95, <m>96^{18}+1</m>.
+</p>
+
+<p>
+New series, vol. 1 (1916), p. 86, <m>x^{20}+10^{10}</m>, <m>x^{28}+14^{14}</m>; pp. 94<ndash/>5, <m>x^{30}-5^{15}</m>, <m>x^{30}+15^{15}</m>.
+</p>
+
+<p>
+Vol. 2 (1916), p. 19, <m>x^{30}-5^{15}</m>.
+</p>
+
+<p>
+Vol. 3 (1917), p. 16, <m>x^{15}-y^{15}</m>; p. 52, <m>x^{11}-1</m>.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 58 --><fn xml:id="ch16-fn-58"><pubtitle>L'intermédiaire des math.</pubtitle>, 7, 1900, 170.</fn> gave many cases when <m>1+x^2</m> is a product of two powers of primes or the double of such a product.
+</p>
+
+<!-- page 388 (PDF 406) -->
+<p>
+P. F. Teilhet<!-- Original: footnote 59 --><fn xml:id="ch16-fn-59"><pubtitle>L'intermédiaire des math.</pubtitle>, 9, 1902, 316<ndash/>8.</fn> gave formulas factoring cases of <m>1+x^2</m>, as
+<md>
+<mrow>(b^2+b+1)^2+1\amp =[(b+1)^2+1](b^2+1),</mrow>
+<mrow>4(c+1)^4+1\amp =[(c+2)^2+(c+1)^2][(c+1)^2+c^2],</mrow>
+</md>
+the last being (10, 1903, 170) a case of the known formula for the product of two sums of two squares (cf. 11, 1904, 50).
+</p>
+
+<p>
+Escott<!-- Original: footnote 60 --><fn xml:id="ch16-fn-60"><em>Ibid.</em>, 12, 1905, 38; cf. 11, 1904, 195<ndash/>6.</fn> repeated Euler's<xref ref="ch16-fn-7" text="custom"><m>{}^{7}</m></xref> remarks on the integers <m>x</m> for which <m>1+x^2</m> is divisible by a given prime. He and Teilhet (11, 1904, 10, 203) noted that any common divisor of <m>b</m> and <m>a\pm 1</m> divides <m>(a^b\pm 1)/(a\pm 1)</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 61 --><fn xml:id="ch16-fn-61"><pubtitle>Anfangsgründe der Zahlenlehre</pubtitle>, 1902, 297<ndash/>303, 314.</fn> collected the theorems on the divisors of <m>a^m\pm 1</m>.
+</p>
+
+<p>
+G. D. Birkhoff and H. S. Vandiver<!-- Original: footnote 62 --><fn xml:id="ch16-fn-62"><pubtitle>Annals of Math.</pubtitle>, 5, 1903<ndash/>4, 173. Cf. Zsigmondy,<xref ref="ch16-fn-44" text="custom"><m>{}^{44}</m></xref> Dickson.<xref ref="ch16-fn-66" text="custom"><m>{}^{66}</m></xref></fn> employed relatively prime integers <m>a</m>, <m>b</m> (<m>a\gt b</m>) and defined a primitive divisor of <m>V_n=a^n-b^n</m> to be one relatively prime to <m>V_m</m>, for all divisors <m>m</m> of <m>n</m>. They proved that, if <m>n\neq 2</m>, <m>V_n</m> has a primitive divisor <m>\neq 1</m> except for <m>n=6</m>, <m>a=2</m>, <m>b=1</m>.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 62a --><fn xml:id="ch16-fn-62a"><pubtitle>Amer. Math. Monthly</pubtitle>, 11, 1904, 197, 238; 15, 1908, 90<ndash/>1.</fn> noted that <m>(p^4-1)(p^2-1)</m> has no factor <m>\equiv 1\pmod{p^3}</m> if <m>p</m> is prime.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 63 --><fn xml:id="ch16-fn-63"><pubtitle>Quar. Jour. Math.</pubtitle>, 35, 1904, 10<ndash/>21.</fn> gave high primes <m>y^2+1</m>, <m>(y^2+1)/2</m>, <m>y^2+y+1</m>.
+</p>
+
+<p>
+H. J. Woodall<!-- Original: footnote 64 --><fn xml:id="ch16-fn-64"><em>Ibid.</em>, p. 95.</fn> gave factors of <m>y^2+1</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 65 --><fn xml:id="ch16-fn-65"><em>Ibid.</em>, 36, 1905, 156.</fn> factored <m>2^{2r}\pm 2^r+1</m> for <m>r\leqq 11</m>, in connection with the question of the similarity of the <m>n</m>th pedal triangle to a given triangle.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 66 --><fn xml:id="ch16-fn-66"><pubtitle>Amer. Math. Monthly</pubtitle>, 12, 1905, 86<ndash/>89.</fn> gave a new derivation of <xref ref="ch16-eq-1" text="custom">(1)</xref>, found when <m>F_t(a)</m> is divisible by <m>p_1</m> or <m>p_1^2</m>, where <m>p_1</m> is a prime factor of <m>t</m>, and proved that, if <m>a</m> is an integer <m>\gt 1</m>, <m>F_t(a)</m> has a prime factor not dividing <m>a^m-1</m> (<m>m\lt t</m>) except in the cases <m>t=2</m>, <m>a=2^k-1</m>, and <m>t=6</m>, <m>a=2</m>; whence <m>a^t-1</m> has a prime factor not dividing <m>a^m-1</m><!-- A speck below the line after "1" is not a mark of the text. --> (<m>m\lt t</m>) except in those cases [cf. Birkhoff,<xref ref="ch16-fn-62" text="custom"><m>{}^{62}</m></xref> Carmichael<xref ref="ch16-fn-75" text="custom"><m>{}^{75}</m></xref>].
+</p>
+
+<p>
+Dickson<!-- Original: footnote 67 --><fn xml:id="ch16-fn-67"><pubtitle>Göttingen Nachrichten</pubtitle>, 1905, 17<ndash/>23.</fn> applied the last theorem to the theory of finite algebras and gave material on the factors of <m>p^n-1</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 68 --><fn xml:id="ch16-fn-68"><pubtitle>Messenger Math.</pubtitle>, 35, 1905<ndash/>6, 166<ndash/>185; 36, 1907, 145<ndash/>174; 38, 1908<ndash/>9, 81<ndash/>104, 145<ndash/>175; 39, 1909, 33<ndash/>63, 97<ndash/>128; 40, 1910<ndash/>11, 1<ndash/>36. <pubtitle>Educat. Times</pubtitle>, 60, 1907, 544; <pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 13, 1908, 95<ndash/>98; (2), 14, 1908, 37<ndash/>8, 52<ndash/>3, 73<ndash/>4; (2), 15, 1909, 33<ndash/>4, 103<ndash/>4; (2), 17, 1910, 88, 99. <pubtitle>Proc. London Math. Soc.</pubtitle>, 27, 1896, 98<ndash/>111; (2), 9, 1910, 1<ndash/>14.</fn> treated at length the factorization of <m>y^n+1</m> for <m>n=2</m>, 4, 8, 16, and <m>(y^{3n}+1)/(y^n+1)</m> for <m>n=1</m>, 2, 4, 8, by means of extensive tables of solutions of the corresponding congruences modulo <m>p</m>. He discussed also <m>x^n+y^n</m>, <m>n=4</m>, 6, 8, 12.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 68a --><fn xml:id="ch16-fn-68a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 10, 1906, 58<ndash/>9.</fn> factored <m>\lambda(x^5-y^5)/(x-y)+\mu(x^6+y^6)/(x^2+y^2)</m> by expressing the fractions in the form <m>P^2-kxyQ^2</m>, <m>k=5</m>, 6.
+</p>
+
+<!-- page 389 (PDF 407) -->
+<p>
+L. E. Dickson and E. B. Escott<!-- Original: footnote 69 --><fn xml:id="ch16-fn-69"><pubtitle>L'intermédiaire des math.</pubtitle>, 1906, 87; 1908, 135; 18, 1911, 200. Cf. Dickson.<xref ref="ch16-fn-67" text="custom"><m>{}^{67}</m></xref></fn> discussed the divisibility of <m>p^{n/\delta}-1</m> by <m>d(p^{n/d}-1)</m>, where <m>d</m> is a divisor of <m>n</m>, and <m>\delta</m> of <m>d</m>.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 70 --><fn xml:id="ch16-fn-70"><pubtitle>Amer. Math. Monthly</pubtitle>, 14, 1907, 8<ndash/>9.</fn> proved that if <m>P^{\delta\alpha}-R^{\delta\alpha}</m> is divisible by <m>\delta\alpha</m> and we set <m>Q=(P^\alpha-R^\alpha)/\{\alpha(P-R)\}</m>, then <m>Q/\delta</m> is an integer if and only if <m>\alpha</m> is divisible by the least integer <m>e</m> for which <m>P^e-R^e</m> is divisible by each prime factor of <m>\alpha</m> not dividing <m>P-R</m>, and <m>\delta</m> is a divisor of <m>Q</m>. Proof for the case <m>R=1</m> had been given by E. B. Escott<!-- Original: footnote 71 --><fn xml:id="ch16-fn-71"><em>Ibid.</em>, 13, 1906, 155<ndash/>6.</fn>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 72 --><fn xml:id="ch16-fn-72"><pubtitle>Report British Assoc.</pubtitle>, 78, 1908, 615<ndash/>6.</fn> tabulated the factors of <m>y^{105}\pm 1</m> for <m>y=2</m>, 3, 5, 7, 12.
+</p>
+
+<p>
+K. J. Sanjana<!-- Original: footnote 73 --><fn xml:id="ch16-fn-73"><pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, 26, 1908, 67<ndash/>86; corrections, 28, 1909<ndash/>10, viii.</fn> considered the factors of
+<md>
+<mrow>(x^{(2n+1)k}\pm 1)/(x^k\pm 1).</mrow>
+</md>
+</p>
+
+<p>
+Sanjana<!-- Original: footnote 73a --><fn xml:id="ch16-fn-73a"><pubtitle>Jour. Indian Math. Club</pubtitle>, 1, 1909, 212.</fn> applied his method to prove the statement of M. Kannan that
+<md>
+<mrow>20^{45}-1=11\cdot 19\cdot 31\cdot 61\cdot 251\cdot 421\cdot 3001\cdot 261451\cdot 64008001\cdot 3994611390415801</mrow>
+<mrow>\cdot 4199436993616201.</mrow>
+</md>
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 74 --><fn xml:id="ch16-fn-74"><pubtitle>Messenger Math.</pubtitle>, 38, 1908, 14<ndash/>32, and Dickson<m>{}^{118-9}</m><!-- XREF: ch14, footnotes 118-9 --> of <xref ref="ch14" text="custom">Ch. XIV</xref>.</fn> factored <m>n^n-1</m> for various values of <m>n</m>.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 75 --><fn xml:id="ch16-fn-75"><pubtitle>Amer. Math. Monthly</pubtitle>, 16, 1909, 153<ndash/>9.</fn> employed the methods of Dickson<xref ref="ch16-fn-66" text="custom"><m>{}^{66}</m></xref> to obtain generalizations. Let <m>Q_n(\alpha, \beta)</m> be the homogeneous form of <m>F_n(a)</m>. Let <m>n=\Pi p_i^{a_i}</m>, where the <m>p</m>'s are distinct primes, and let <m>c</m> be a divisor of <m>n</m> and a multiple of <m>p_1^{a_1}</m>.<!-- The exponents a_i, a_1 here are read as Latin a (with a stem), unlike the alpha of alpha, beta beside them. --> If <m>\alpha</m>, <m>\beta</m> are relatively prime, the g. c. d. of <m>\delta=\alpha^{n/p_1}-\beta^{n/p_1}</m> and <m>Q_c(\alpha, \beta)</m> is 1 or <m>p_1</m> and at most one <m>Q_c(\alpha, \beta)</m> contains the factor <m>p_1</m> when <m>\delta</m> contains <m>p_1^2</m>; if <m>p_1\gt 2</m> divides <m>\delta</m>, at most one <m>Q_c(\alpha, \beta)</m> contains <m>p_1</m>, and no one of them contains <m>p_1^2</m>. If <m>\alpha</m>, <m>\beta</m> are relatively prime and <m>c=mp_1^{a_1}</m>, where <m>m\gt 1</m> and <m>m</m> is prime to <m>p_1</m>, then <m>Q_c(\alpha, \beta)</m> is divisible by <m>p_1</m> if and only if <m>\alpha^x\equiv\beta^x\pmod{p_1}</m> holds for <m>x=m</m>, but not for <m>0\lt x\lt m</m>; in all other cases <m>Q\equiv 1\pmod{m}</m>. If <m>\alpha</m>, <m>\beta</m> are relatively prime, <m>Q_c(\alpha, \beta)</m>, and hence also <m>\alpha^c-\beta^c</m>, has a prime factor not dividing <m>\alpha^s-\beta^s</m>(<m>s\lt c</m>),<!-- As printed: no space before "(s<c)". --> except in the cases (i) <m>c=2</m>, <m>\beta=1</m>, <m>\alpha=2^k-1</m>; (ii) <m>Q_c(\alpha, \beta)=p=</m> greatest prime factor of <m>c</m>, and <m>\alpha^{n/p}\equiv\beta^{n/p}\pmod{p}</m>; (iii) <m>Q_c(\alpha, \beta)=1</m>.
+</p>
+
+<p>
+E. Miot<!-- Original: footnote 76 --><fn xml:id="ch16-fn-76"><pubtitle>L'intermédiaire des math.</pubtitle>, 17, 1910, 102.</fn> noted that LeLasseur's<xref ref="ch16-fn-23" text="custom"><m>{}^{23}</m></xref> formula is the case <m>m=n=1</m> of
+<!-- The closing full stop of the display is printed raised, like a centred dot. -->
+<md>
+<mrow>\left(\frac{2^{2k+1}n^2}{m}\right)^2+m^2=\Pi\left(m+\frac{2^{2k+1}n^2}{m}\pm 2^{k+1}n\right).</mrow>
+</md>
+Welsch (p. 213) stated that the latter is no more general than the case <m>k=0</m>, which follows from the known formula for the product of two sums of two squares.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 77 --><fn xml:id="ch16-fn-77"><pubtitle>Report British Assoc.</pubtitle> for 1910, 529; <pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 8, 1910, xiii.</fn> noted the decomposition into primes:
+<md>
+<mrow>2^{77}+1=3\cdot 43\cdot 617\cdot 683\cdot 78233\cdot 35532364099.</mrow>
+</md>
+</p>
+
+<!-- page 390 (PDF 408) -->
+<p>
+A. Cunningham<!-- Original: footnote 78 --><fn xml:id="ch16-fn-78"><pubtitle>Messenger Math.</pubtitle>, 41, 1911<ndash/>12, 119<ndash/>145.</fn> discussed quasi-Mersenne numbers <m>N_q=x^q-y^q</m>, with <m>x-y=1</m>, <m>q</m> a prime, tabulating every prime factor <m>\lt 1000</m> for <m>q\lt 50</m>, <m>x\lt 20</m> if <m>q\gt 5</m>, <m>x\lt 50</m> if <m>q=5</m>, and treated Aurifeuillians
+<md>
+<mrow>(X^q\pm Y^q)/(X\pm Y),\qquad X=\xi^2,\qquad Y=q\eta^2.</mrow>
+</md>
+</p>
+
+<p>
+H. C. Pocklington<!-- Original: footnote 79 --><fn xml:id="ch16-fn-79"><pubtitle>Proc. Cambr. Phil. Soc.</pubtitle>, 16, 1911, 8.</fn> proved that, if <m>n</m> is prime, <m>(x^n-y^n)/(x-y)</m> is divisible only by numbers of the form <m>mn+1</m> unless <m>x-y</m> is divisible by <m>n</m> [Euler], and then is divisible only by <m>n</m> and numbers of the forms <m>mn+1</m>, <m>n(mn+1)</m>.
+</p>
+
+<p>
+G. Fontené<!-- Original: footnote 80 --><fn xml:id="ch16-fn-80"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 9, 1909, 384; proof, (4), 10, 1910, 475; 13, 1913, 383<ndash/>4.</fn> stated that, if <m>p</m> is a prime and <m>x</m>, <m>y</m> are relatively prime, each prime factor of <m>(x^p-y^p)/(x-y)</m> is of the form <m>kp+1</m>, except for a factor <m>p</m>, occurring if <m>x\equiv y\pmod{p}</m> and then only to the first power if <m>p\gt 2</m>.
+</p>
+
+<p>
+G. Fontené<!-- Original: footnote 81 --><fn xml:id="ch16-fn-81"><em>Ibid.</em>, (4), 12, 1912, 241<ndash/>260.</fn> considered the homogeneous form <m>f_t(x, y)</m> derived from <xref ref="ch16-eq-1" text="custom">(1)</xref> by setting <m>a=x/y</m>. If <m>p^a</m> is the highest power of a prime <m>p</m> dividing <m>n</m>,<!-- The exponent a of p in this paragraph is read as Latin a (it has a stem). -->
+<md>
+<mrow>f_n\equiv(f_{n/p^a})^{\phi(p^a)},\qquad x^n-y^n\equiv(x^{n/p^a}-y^{n/p^a})^{p^a}\pmod{p}.</mrow>
+</md>
+The main theorem proved is the following: If <m>x</m>, <m>y</m> are relatively prime every prime divisor of <m>f_n(x, y)</m> is of the form <m>kn+1</m>, unless it is divisible by the greatest prime factor (say <m>p</m>) of <m>n</m>. It has this factor <m>p</m> if <m>p-1</m> is divisible by <m>n/p^a</m> and if <m>x</m>, <m>y</m> satisfy <m>f_{n/p^a}\equiv 0\pmod{p}</m>, the latter having for each <m>y</m> prime to <m>p</m> a number of roots <m>x</m> equal to the degree of the congruence. In particular, if <m>n</m> is a power of a prime <m>p</m>, every prime factor of <m>f_n</m> is of the form <m>kn+1</m>, with the exception of a divisor <m>p</m> occurring if <m>x\equiv y\pmod{p}</m>, and then to the first power if <m>n\neq 2</m>.
+</p>
+
+<p>
+J. G. van der Corput<!-- Original: footnote 82 --><fn xml:id="ch16-fn-82"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, (2), 10, 1913, 357<ndash/>361.</fn> considered the properties of the factors of the expression derived from <m>a^t+b^t</m> as <xref ref="ch16-eq-1" text="custom">(1)</xref> is derived from <m>a^t-1</m>.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 83 --><fn xml:id="ch16-fn-83"><pubtitle>Wiskundig Tijdschrift</pubtitle>, 10, 1913, 59.</fn> factored <m>a^8+b^8</m> in four numerical cases and gave
+<md>
+<mrow>(\alpha^2+3\beta^2)^4+(4\alpha\beta)^4=\Pi\{(3\alpha^2\pm 2\alpha\beta+3\beta^2)^2-2(2\alpha^2\pm 2\alpha\beta)^2\}.</mrow>
+</md>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 84 --><fn xml:id="ch16-fn-84"><pubtitle>Messenger Math.</pubtitle>, 43, 1913<ndash/>4, 34<ndash/>57.</fn> tabulated factors of <m>y^4\pm 2</m>, <m>2y^4\pm 1</m>.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 85 --><fn xml:id="ch16-fn-85"><pubtitle>Annals of Math.</pubtitle>, (2), 15, 1913<ndash/>4, 30<ndash/>70.</fn> treated at length the numerical factors of <m>\alpha^n\pm\beta^n</m> and the homogeneous form <m>Q_n(\alpha, \beta)</m> of <xref ref="ch16-eq-1" text="custom">(1)</xref>, when <m>\alpha+\beta</m> and <m>\alpha\beta</m> are relatively prime integers, while <m>\alpha</m>, <m>\beta</m> may be irrational.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 85a --><fn xml:id="ch16-fn-85a"><pubtitle>Sphinx-Oedipe</pubtitle>, 1912, 188<ndash/>9; 1913, 34<ndash/>44; 1914, 20, 23<ndash/>8, 34<ndash/>7, 48.</fn> factored <m>x^4+1</m> for <m>x=373</m>, 404, 447, 508, 804, 929; investigated <m>x^4-2</m> for <m>x\leqq 50</m>, <m>y^4-8</m> for <m>y\leqq 75</m>, <m>8v^4-1</m> for <m>v\leqq 25</m>, <m>2w^4-1</m> for <m>w\leqq 37</m>, and gave ten methods of factoring numbers <m>\lambda a^4-1</m>.
+</p>
+
+<p>
+L. Valroff<!-- Original: footnote 85b --><fn xml:id="ch16-fn-85b"><em>Ibid.</em>, 1914, 5<ndash/>6, 18<ndash/>9, 28<ndash/>30, 33, 37, 73.</fn> factored <m>2x^4-1</m> for <m>101\leqq x\leqq 180</m>, <m>8x^4-1</m> for <m>x\lt 128</m>.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 85c --><fn xml:id="ch16-fn-85c"><em>Ibid.</em>, 39. Stated by E. Fauquembergue, <pubtitle>l'intermédiaire des math.</pubtitle>, 21, 1914, 45.</fn> expressed 622833161 (a factor of <m>20^{10}+1</m>) as a sum of two squares in two ways to get its prime factors 2801 and 222361.
+</p>
+
+<!-- page 391 (PDF 409) -->
+<p>
+A. Cunningham<!-- Original: footnote 86 --><fn xml:id="ch16-fn-86"><pubtitle>Messenger Math.</pubtitle>, 45, 1915, 49<ndash/>75.</fn> tabulated factors of <m>y^y\pm 1</m>, <m>x^{xy}\pm y^{xy}</m>, and gave an account of printed and manuscript tables of solutions of <m>y^m\pm 1\equiv 0\pmod{p^k}</m>.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 87 --><fn xml:id="ch16-fn-87"><em>Ibid.</em>, 185<ndash/>192.</fn> tabulated factors of <m>x^y\pm y^x</m> for <m>x\leqq 16</m> and certain <m>y</m>'s as high as 31 when <m>x=2</m> or 4, where <m>x</m>, <m>y</m> are relatively prime and <m>x\gt 1</m>, <m>y\gt 1</m>.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 88 --><fn xml:id="ch16-fn-88"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 4, 1907, xviii; (2), 15, 1916<ndash/>7, xxix.</fn> noted that <m>x\cdot 2^x+1</m> is composite for <m>1\lt x\lt 233</m>, <m>x\neq 141</m>.
+</p>
+
+<!-- In q.2^q, x.2^x, m.2^k, m.6^k below, the multiplication point is printed on the line, as a full stop; written \cdot (as the raised point of x·2^x just above). -->
+<p>
+A. Cunningham and H. J. Woodall<!-- Original: footnote 89 --><fn xml:id="ch16-fn-89"><pubtitle>Messenger Math.</pubtitle>, 47, 1917, 1<ndash/>38. <pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 10, 1906, 44.</fn> tabulated factors of <m>2^q\pm q</m> and <m>q\cdot 2^q\pm 1</m> for <m>q\leqq 66</m>, and tabulated values of <m>q</m> for which one of these four functions is divisible by a given prime <m>p</m> or power of <m>p</m>. They confirmed that <m>x\cdot 2^x+1</m> is composite when <m>1\lt x\lt 233</m> except perhaps when <m>x=141</m>. Incidentally (p. 15), the factors of <m>2^k\pm k-1</m> for <m>k\leqq 17</m> are given.
+</p>
+
+<p>
+For factors of <m>2^n-1</m> and <m>10^n-1</m>, see <xref ref="ch1" text="custom">Chapters I</xref> and <xref ref="ch6" text="custom">VI</xref>. For factor tables of numbers <m>m\cdot 2^k\pm 1</m>, see Seelhoff<xref ref="ch13-fn-72" text="custom"><m>{}^{72}</m></xref> and Morehead<xref ref="ch13-fn-90" text="custom"><m>{}^{90}</m></xref> of <xref ref="ch13" text="custom">Ch. XIII</xref>; for <m>m\cdot 6^k\pm 1</m>, Dines<xref ref="ch13-fn-91" text="custom"><m>{}^{91}</m></xref>. For factors of several numbers <m>a^n-1</m>, see Lawrence<m>{}^{15}</m><!-- XREF: ch14, footnote 15 -->, Biddle<m>{}^{16}</m><!-- XREF: ch14, footnote 16 -->, and Kraitchik<m>{}^{21}</m><!-- XREF: ch14, footnote 21 --> of <xref ref="ch14" text="custom">Ch. XIV</xref>. For the form of factors of <m>a^k+b^k</m> when <m>k=2^n</m>, see Euler<m>{}^{11}</m><!-- XREF: ch15, footnote 11 --> of <xref ref="ch15" text="custom">Ch. XV</xref>. Various results in <xref ref="ch17" text="custom">Ch. XVII</xref> relate to factors of <m>a^n\pm b^n</m>.
+</p>
+
+<!-- Original: unnumbered heading, small capitals -->
+<paragraphs xml:id="ch16-paragraphs-trinomials">
+<title>Factors of Trinomials</title>
+<!-- Footnote numbers 90-94 do not occur in this chapter; the notes go from 89 to 95. -->
+<p>
+Seven<!-- Original: footnote 95 --><fn xml:id="ch16-fn-95"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 15, 1909, 82<ndash/>3. <pubtitle>Amer. Math. Monthly</pubtitle>, 15, 1908, 67, 138. <pubtitle>L'intermédiaire des math.</pubtitle>, 15, 1908, 121.</fn> primes <m>p</m> such that <m>(p^2-1)^2</m> has 4 or more factors <m>px+1</m>, <m>x\lt p</m>.
+</p>
+
+<p>
+List<!-- Original: footnote 96 --><fn xml:id="ch16-fn-96"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 16, 1909, 39<ndash/>41.</fn> of algebraically factorable trinomials <m>x^5+xy^4+y^5</m>, etc.
+</p>
+
+<p>
+Factors<!-- Original: footnote 97 --><fn xml:id="ch16-fn-97"><em>Ibid.</em>, 65<ndash/>6.</fn> of <m>14^8+14^5+1</m>, <m>7^8+2\cdot 7^5+1</m>, etc.
+</p>
+
+<p>
+Conditions that <m>x^8+Px^4+c^8</m> be a product of 4 rational quadratic factors.<!-- Original: footnote 98 --><fn xml:id="ch16-fn-98"><em>Ibid.</em>, (2), 18, 1910, 64<ndash/>5; (2), 22, 1912, 20<ndash/>1.</fn>
+</p>
+
+<p>
+Two<!-- Original: footnote 99 --><fn xml:id="ch16-fn-99"><pubtitle>Sphinx-Oedipe</pubtitle>, 6, 1911, 8<ndash/>9.</fn> factors of <m>x^8+(4m^4+8m^2+2)x^4y^4+y^8</m>.
+</p>
+
+<p>
+Factors<!-- Original: footnote 100 --><fn xml:id="ch16-fn-100"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 72, 1900, 26<ndash/>8; 74, 1901, 130<ndash/>1; (2), 6, 1904, 97; 19, 1911, 85; 20, 1911, 25<ndash/>6, 76<ndash/>8; 22, 1912, 54<ndash/>61. <pubtitle>Math. Quest. and Solutions</pubtitle>, 3, 1917, 66; 4, 1917, 13, 39; 5, 1918, 38, 50<ndash/>1.</fn> of various trinomial expressions.
+</p>
+
+<p>
+For factors of <m>x^4+6bx^2+b^2</m> see Dirichlet<m>{}^{9}</m><!-- XREF: ch17, footnote 9 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>. See papers <xref ref="ch16-fn-28" text="custom">28</xref>, <xref ref="ch16-fn-28a" text="custom">28<em>a</em></xref>, <xref ref="ch16-fn-65" text="custom">65</xref>, <xref ref="ch16-fn-89" text="custom">89</xref> above.
+</p>
+</paragraphs>
 </chapter>

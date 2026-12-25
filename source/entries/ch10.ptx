@@ -585,7 +585,7 @@ Chr. Zeller<!-- Original: footnote 49 --><fn xml:id="ch10-fn-49"><pubtitle>Gött
 </p>
 
 <p>
-R. Lipschitz<!-- Original: footnote 50 --><fn xml:id="ch10-fn-50"><pubtitle>Comptes Rendus Paris</pubtitle>, 89, 1879, 948<ndash/>50. Cf. Bachmann<m>{}^{20}</m><!-- XREF: footnote 20 of Chapter XIX (ch19) --> of <xref ref="ch19" text="custom">Ch. XIX</xref>.</fn> wrote <m>G(t)</m> for <m>\sigma(1)+\dots+\sigma(t)</m>, <m>D(t)</m> for <m>(t^2+t)/2</m>, and <m>\Phi(t)</m> for <m>\phi(1)+\dots+\phi(t)</m>, using Euler's <m>\phi(t)</m>. Then if <m>2, 3, 5, 6, \dots</m> are the integers not divisible by a square <m>\gt 1</m>,
+R. Lipschitz<!-- Original: footnote 50 --><fn xml:id="ch10-fn-50"><pubtitle>Comptes Rendus Paris</pubtitle>, 89, 1879, 948<ndash/>50. Cf. Bachmann<xref ref="ch19-fn-20" text="custom"><m>{}^{20}</m></xref> of <xref ref="ch19" text="custom">Ch. XIX</xref>.</fn> wrote <m>G(t)</m> for <m>\sigma(1)+\dots+\sigma(t)</m>, <m>D(t)</m> for <m>(t^2+t)/2</m>, and <m>\Phi(t)</m> for <m>\phi(1)+\dots+\phi(t)</m>, using Euler's <m>\phi(t)</m>. Then if <m>2, 3, 5, 6, \dots</m> are the integers not divisible by a square <m>\gt 1</m>,
 <md>
 <mrow>T(n)-T\left[\frac{n}{2}\right]-T\left[\frac{n}{3}\right]-T\left[\frac{n}{5}\right]+\dots=n,</mrow>
 <mrow>G(n)-2G\left[\frac{n}{2}\right]-3G\left[\frac{n}{3}\right]-5G\left[\frac{n}{5}\right]+\dots=n,</mrow>
@@ -2169,7 +2169,7 @@ A. Cunningham<!-- Original: footnote 186 --><fn xml:id="ch10-fn-186"><pubtitle>M
 </p>
 
 <p>
-Hammond<m>{}^{43}</m><!-- XREF: footnote 43 of Chapter XI (ch11) --> of <xref ref="ch11" text="custom">Ch. XI</xref> and Rogel<m>{}^{243}</m><!-- XREF: footnote 243 of Chapter XVIII (ch18) --> of <xref ref="ch18" text="custom">Ch. XVIII</xref> gave formulas involving <m>\sigma</m> and <m>\tau</m>. Bougaief<m>{}^{59, 62}</m><!-- XREF: footnotes 59 and 62 of Chapter XIX (ch19) --> of <xref ref="ch19" text="custom">Ch. XIX</xref> treated the number of divisors <m>\leqq m</m> of <m>n</m>. Gegenbauer<m>{}^{60}</m><!-- XREF: footnote 60 of Chapter XIX (ch19) --> of <xref ref="ch19" text="custom">Ch. XIX</xref> treated the sum of the <m>\rho</m>th powers of the divisors <m>\geqq m</m> of <m>n</m>.
+Hammond<xref ref="ch11-fn-43" text="custom"><m>{}^{43}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref> and Rogel<xref ref="ch18-fn-243" text="custom"><m>{}^{243}</m></xref> of <xref ref="ch18" text="custom">Ch. XVIII</xref> gave formulas involving <m>\sigma</m> and <m>\tau</m>. Bougaief<m>{}^{59, 62}</m><!-- XREF: footnotes 59 and 62 of Chapter XIX (ch19) --> of <xref ref="ch19" text="custom">Ch. XIX</xref> treated the number of divisors <m>\leqq m</m> of <m>n</m>. Gegenbauer<xref ref="ch19-fn-60" text="custom"><m>{}^{60}</m></xref> of <xref ref="ch19" text="custom">Ch. XIX</xref> treated the sum of the <m>\rho</m>th powers of the divisors <m>\geqq m</m> of <m>n</m>.
 </p>
 
 

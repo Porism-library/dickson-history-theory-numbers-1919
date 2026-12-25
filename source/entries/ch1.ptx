@@ -596,7 +596,7 @@ Jules Carvallo<!-- Original: footnote 114 --><fn xml:id="ch1-fn-114"><pubtitle>C
 </p>
 
 <p>
-E. Lucas<!-- Original: footnote 115 --><fn xml:id="ch1-fn-115"><pubtitle>Sur la théorie des nombres premiers</pubtitle>, Turin, 1876, p. 11; <pubtitle>Théorie des nombres</pubtitle>, 1891, 376.</fn> stated that long calculations of his indicated that <m>2^{67}-1</m> and <m>2^{89}-1</m> are composite [cf. Cole,<xref ref="ch1-fn-173" text="custom"><m>{}^{173}</m></xref> Powers<xref ref="ch1-fn-185" text="custom"><m>{}^{185}</m></xref>]. See Lucas<m>{}^{20}</m><!-- XREF: footnote 20 of chapter XVII (ch17) --> of <xref ref="ch17" text="custom">Ch. XVII</xref>.
+E. Lucas<!-- Original: footnote 115 --><fn xml:id="ch1-fn-115"><pubtitle>Sur la théorie des nombres premiers</pubtitle>, Turin, 1876, p. 11; <pubtitle>Théorie des nombres</pubtitle>, 1891, 376.</fn> stated that long calculations of his indicated that <m>2^{67}-1</m> and <m>2^{89}-1</m> are composite [cf. Cole,<xref ref="ch1-fn-173" text="custom"><m>{}^{173}</m></xref> Powers<xref ref="ch1-fn-185" text="custom"><m>{}^{185}</m></xref>]. See Lucas<xref ref="ch17-fn-20" text="custom"><m>{}^{20}</m></xref> of <xref ref="ch17" text="custom">Ch. XVII</xref>.
 </p>
 
 <p>
@@ -1017,7 +1017,7 @@ G. Ricalde<!-- Original: footnote 198 --><fn xml:id="ch1-fn-198"><em>Ibid.</em>,
 </p>
 
 <p>
-R. E. Powers<!-- Original: footnote 199 --><fn xml:id="ch1-fn-199"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 13, 1914, Records of meetings, xxxix. <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 20, 1913<ndash/>4, 531. <pubtitle>Sphinx-Oedipe</pubtitle>, 1914, 103<ndash/>8.</fn> proved that <m>2^{107}-1</m> is a prime by means of Lucas'<m>{}^{31}</m><!-- XREF: footnote 31 of chapter XVII (ch17) --> test in <xref ref="ch17" text="custom">Ch. XVII</xref>.
+R. E. Powers<!-- Original: footnote 199 --><fn xml:id="ch1-fn-199"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 13, 1914, Records of meetings, xxxix. <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 20, 1913<ndash/>4, 531. <pubtitle>Sphinx-Oedipe</pubtitle>, 1914, 103<ndash/>8.</fn> proved that <m>2^{107}-1</m> is a prime by means of Lucas'<xref ref="ch17-fn-31" text="custom"><m>{}^{31}</m></xref> test in <xref ref="ch17" text="custom">Ch. XVII</xref>.
 </p>
 
 <p>
@@ -1240,7 +1240,7 @@ Replying to Mersenne's query as to the ratio of
 <mrow>P_6^{(3)}=2^{36}3^85^511\cdot 13^219\cdot 31^243\cdot 61\cdot 83\cdot 223\cdot 331\cdot 379\cdot 601\cdot 757</mrow>
 <mrow>\times 1201\cdot 7019\cdot 823543\cdot 616318177\cdot 100895598169</mrow>
 </md>
-to the sum of its aliquot parts, Fermat<!-- Original: footnote 317 --><fn xml:id="ch1-fn-317"><pubtitle>Oeuvers de Fermat</pubtitle>, 2, 1894, 255, letter to Mersenne, April 7, 1643. The editors (p. 256, note) explained the method of factoring probably used by Fermat. The sum of the aliquot parts of <m>2^{36}</m> is <m>223N</m>, where <m>N=616318177</m>, and the sum of the aliquot parts of <m>N</m> is <m>2\cdot 7^3 M</m><!-- The page shows a faint mark after 7^3 and no punctuation before the next M. --> <m>M=898423</m>. As <m>M</m> does not occur elsewhere in <m>P_6</m>, it is to be expected as a factor of the final factor of <m>P_6</m>.</fn> stated that it is a <m>P_6</m>, the prime factors of the final factor being 112303 and 898423 [on the finding of these factors, see <xref ref="ch14" text="custom">Ch. XIV</xref>, references 23, 92, 94, 103<!-- XREF: footnotes 23, 92, 94, 103 of chapter XIV (ch14) -->]. Note that <m>823543=7^7</m>.
+to the sum of its aliquot parts, Fermat<!-- Original: footnote 317 --><fn xml:id="ch1-fn-317"><pubtitle>Oeuvers de Fermat</pubtitle>, 2, 1894, 255, letter to Mersenne, April 7, 1643. The editors (p. 256, note) explained the method of factoring probably used by Fermat. The sum of the aliquot parts of <m>2^{36}</m> is <m>223N</m>, where <m>N=616318177</m>, and the sum of the aliquot parts of <m>N</m> is <m>2\cdot 7^3 M</m><!-- The page shows a faint mark after 7^3 and no punctuation before the next M. --> <m>M=898423</m>. As <m>M</m> does not occur elsewhere in <m>P_6</m>, it is to be expected as a factor of the final factor of <m>P_6</m>.</fn> stated that it is a <m>P_6</m>, the prime factors of the final factor being 112303 and 898423 [on the finding of these factors, see <xref ref="ch14" text="custom">Ch. XIV</xref>, references <xref ref="ch14-fn-23" text="custom">23</xref>, <xref ref="ch14-fn-92" text="custom">92</xref>, <xref ref="ch14-fn-94" text="custom">94</xref>, <xref ref="ch14-fn-103" text="custom">103</xref>]. Note that <m>823543=7^7</m>.
 </p>
 
 <p>

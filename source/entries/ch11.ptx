@@ -127,7 +127,7 @@ If <m>f(x)=0</m> or 1 according as <m>x</m> is divisible by an <m>s</m>th power 
 <mrow>\sum_{y=1}^{r}\alpha(y)\left\{R\left(\frac{1}{y}\right)-\frac{1}{r}R\left(\frac{r}{y}\right)\right\}.</mrow>
 </md>
 <!-- page 330 (PDF 348) -->
-If <m>f(x)=\log x</m>, the second function <xref ref="ch11-eq-1" text="custom">(1)</xref> becomes <m>\nu(x)</m>, having the value<!-- Original: footnote * --><fn xml:id="ch11-fn-star-nu">Cf. Bougaief<m>{}^{16}</m><!-- XREF: ch19, footnote 16 --> of <xref ref="ch19" text="custom">Ch. XIX</xref>.</fn> <m>\log p</m> when <m>x</m> is a power of the prime <m>p</m>, otherwise the value 0. Besides the resulting formulas, others are found by taking <m>f(x)=\nu(x)</m>, Jacobi's symbol <m>(\Delta/x)</m> in the theory of quadratic residues, and finally the number of representations of <m>x</m> by the system of quadratic forms of discriminant <m>\Delta</m>.
+If <m>f(x)=\log x</m>, the second function <xref ref="ch11-eq-1" text="custom">(1)</xref> becomes <m>\nu(x)</m>, having the value<!-- Original: footnote * --><fn xml:id="ch11-fn-star-nu">Cf. Bougaief<xref ref="ch19-fn-16" text="custom"><m>{}^{16}</m></xref> of <xref ref="ch19" text="custom">Ch. XIX</xref>.</fn> <m>\log p</m> when <m>x</m> is a power of the prime <m>p</m>, otherwise the value 0. Besides the resulting formulas, others are found by taking <m>f(x)=\nu(x)</m>, Jacobi's symbol <m>(\Delta/x)</m> in the theory of quadratic residues, and finally the number of representations of <m>x</m> by the system of quadratic forms of discriminant <m>\Delta</m>.
 </p>
 
 <p>
@@ -199,7 +199,7 @@ F. Rogel<!-- Original: footnote 22 --><fn xml:id="ch11-fn-22"><pubtitle>Sitzungs
 <md>
 <mrow>Q_{\lambda}(z)=zP_{\lambda, n}+R_{\lambda, n}, \qquad P_{\lambda, n}=\prod_{\nu=2}^{n}\left(1-\frac{1}{p_{\nu}{}^{\lambda}}\right),</mrow>
 </md>
-where <m>p_n</m> is the <m>n</m>th prime and <m>p_n{}^{\lambda}\leqq z\lt p_{n+1}^{\lambda}</m>. He gave relations between the values of <m>Q_{\lambda}(z)</m> for various <m>z</m>'s and treated sums of such values, and tabulated the values of <m>Q_2(z)</m> and <m>R_{2, n}</m> for <m>z\leqq 288</m>. He<!-- Original: footnote 22a --><fn xml:id="ch11-fn-22a"><em>Ibid.</em>, 122, IIa, 1913, 669<ndash/>700. See Rogel<m>{}^{243}</m><!-- XREF: ch18, footnote 243 --> of <xref ref="ch18" text="custom">Ch. XVIII</xref>.</fn> gave many relations
+where <m>p_n</m> is the <m>n</m>th prime and <m>p_n{}^{\lambda}\leqq z\lt p_{n+1}^{\lambda}</m>. He gave relations between the values of <m>Q_{\lambda}(z)</m> for various <m>z</m>'s and treated sums of such values, and tabulated the values of <m>Q_2(z)</m> and <m>R_{2, n}</m> for <m>z\leqq 288</m>. He<!-- Original: footnote 22a --><fn xml:id="ch11-fn-22a"><em>Ibid.</em>, 122, IIa, 1913, 669<ndash/>700. See Rogel<xref ref="ch18-fn-243" text="custom"><m>{}^{243}</m></xref> of <xref ref="ch18" text="custom">Ch. XVIII</xref>.</fn> gave many relations
 <!-- page 332 (PDF 350) -->
 between the <m>Q_r(z)</m>,<!-- The subscript is read as Latin r by its shape at 600 dpi (Q_lambda is used just above). --> relations involving the number <m>A(z)</m> of primes <m>\leqq z</m>, and relations involving both <m>Q</m>'s and <m>A</m>'s.
 </p>
@@ -235,7 +235,7 @@ J. G. van der Corput<!-- Original: footnote 28 --><fn xml:id="ch11-fn-28"><pubti
 <title>Greatest Common Divisor, Least Common Multiple</title>
 
 <p>
-On the number of divisions in finding the g. c. d. of two integers, see Lamé<m>{}^{11}</m><!-- XREF: ch17, footnote 11 --> <em>et seq.</em> in <xref ref="ch17" text="custom">Ch. XVII</xref>; also Binet<!-- Original: footnote 33 --><fn xml:id="ch11-fn-33"><pubtitle>Jour. de Math.</pubtitle>, (1), 6, 1841, 453.</fn> and Dupré<!-- Original: footnote 34 --><fn xml:id="ch11-fn-34"><em>Ibid.</em>, (1), 11, 1846, 41.</fn>.
+On the number of divisions in finding the g. c. d. of two integers, see Lamé<xref ref="ch17-fn-11" text="custom"><m>{}^{11}</m></xref> <em>et seq.</em> in <xref ref="ch17" text="custom">Ch. XVII</xref>; also Binet<!-- Original: footnote 33 --><fn xml:id="ch11-fn-33"><pubtitle>Jour. de Math.</pubtitle>, (1), 6, 1841, 453.</fn> and Dupré<!-- Original: footnote 34 --><fn xml:id="ch11-fn-34"><em>Ibid.</em>, (1), 11, 1846, 41.</fn>.
 </p>
 
 <p>
@@ -428,7 +428,7 @@ Sylvester<!-- Original: footnote 68 --><fn xml:id="ch11-fn-68"><pubtitle>Math. Q
 </p>
 
 <p>
-On the g. c. d., see papers 33<ndash/>88, 215<ndash/>6, 223<!-- XREF: ch5, papers 33-88, 215-6, 223 --> of <xref ref="ch5" text="custom">Ch. V</xref>, Cesàro<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>, Cesàro<xref ref="ch11-fn-8" text="custom"><m>{}^{8,}</m></xref><xref ref="ch11-fn-9" text="custom"><m>{}^{9}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, and Kronecker<m>{}^{30}</m><!-- XREF: ch19, footnote 30 --> of <xref ref="ch19" text="custom">Ch. XIX</xref>.
+On the g. c. d., see papers 33<ndash/>88, 215<ndash/>6, 223<!-- XREF: ch5, papers 33-88, 215-6, 223 --> of <xref ref="ch5" text="custom">Ch. V</xref>, Cesàro<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>, Cesàro<xref ref="ch11-fn-8" text="custom"><m>{}^{8,}</m></xref><xref ref="ch11-fn-9" text="custom"><m>{}^{9}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, and Kronecker<xref ref="ch19-fn-30" text="custom"><m>{}^{30}</m></xref> of <xref ref="ch19" text="custom">Ch. XIX</xref>.
 </p>
 </section>
 

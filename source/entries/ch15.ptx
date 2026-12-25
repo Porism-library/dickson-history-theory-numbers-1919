@@ -77,7 +77,7 @@ where <m>k</m> is any quadratic non-residue of <m>F_n</m>, as 5 or 10. To apply 
 <md>
     <mrow>k^2,\quad k^4,\quad k^8,\dots,\quad k^{2^{2^n-1}}.</mrow>
 </md>
-Proof was indicated by Lucas<m>{}^{29}</m><!-- XREF: ch17, footnote 29 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>, and by Morehead.<xref ref="ch15-fn-58" text="custom"><m>{}^{58}</m></xref>
+Proof was indicated by Lucas<xref ref="ch17-fn-29" text="custom"><m>{}^{29}</m></xref> of <xref ref="ch17" text="custom">Ch. XVII</xref>, and by Morehead.<xref ref="ch15-fn-58" text="custom"><m>{}^{58}</m></xref>
 </p>
 
 <p>
@@ -88,7 +88,7 @@ J. Pervouchine<!-- Original: footnote 20 --><fn xml:id="ch15-fn-20"><pubtitle>Bu
 </p>
 
 <p>
-E. Lucas<!-- Original: footnote 21 --><fn xml:id="ch15-fn-21"><pubtitle>Atti R. Accad. Sc. Torino</pubtitle>, 13, 1877<ndash/>8, 271 (Jan. 27, 1878). Cf. <pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 284; 5, 1879, 88. See Lucas<m>{}^{40}</m><!-- XREF: ch17, footnote 40 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>.</fn> announced the same result two months later and proved that every prime factor of <m>F_n</m> is <m>\equiv 1 \pmod{2^{n+2}}</m>.
+E. Lucas<!-- Original: footnote 21 --><fn xml:id="ch15-fn-21"><pubtitle>Atti R. Accad. Sc. Torino</pubtitle>, 13, 1877<ndash/>8, 271 (Jan. 27, 1878). Cf. <pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 284; 5, 1879, 88. See Lucas<xref ref="ch17-fn-40" text="custom"><m>{}^{40}</m></xref> of <xref ref="ch17" text="custom">Ch. XVII</xref>.</fn> announced the same result two months later and proved that every prime factor of <m>F_n</m> is <m>\equiv 1 \pmod{2^{n+2}}</m>.
 </p>
 
 <p>
@@ -263,7 +263,7 @@ A. Cunningham<!-- Original: footnote 60 --><fn xml:id="ch15-fn-60"><pubtitle>Mat
 </p>
 
 <p>
-Bisman<m>{}^{148}</m><!-- XREF: ch14, footnote 148 --> (of <xref ref="ch14" text="custom">Ch. XIV</xref>) separated 16 cases in finding the factor 641 of <m>F_5</m>.
+Bisman<xref ref="ch14-fn-148" text="custom"><m>{}^{148}</m></xref> (of <xref ref="ch14" text="custom">Ch. XIV</xref>) separated 16 cases in finding the factor 641 of <m>F_5</m>.
 </p>
 
 <!-- page 380 (PDF 398) -->

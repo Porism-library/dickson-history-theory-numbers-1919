@@ -1,8 +1,366 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: II. Formulas for the number and sum of divisors, problems of Fermat and Wallis -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript. -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Formulas for the number and sum of divisors, problems of Fermat and Wallis</title>
-    <p>
-        Not yet transcribed (printed pages 51-58).
-    </p>
+
+<!-- page 51 (PDF 69) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch2-section-number-of-divisors">
+<title>Formula for the Number of the Divisors of a Number</title>
+
+<p>
+Cardan<!-- Original: footnote 1 --><fn xml:id="ch2-fn-1"><pubtitle>Practica Arith. &amp; Mensurandi</pubtitle>, Milan, 1537; <pubtitle>Opera</pubtitle>, IV, 1663.</fn> stated that a product <m>P</m> of <m>k</m> distinct primes has <m>1+2+2^2+\dots+2^{k-1}</m><!-- The page prints two dots, ". .", at the line end. --> aliquot parts (divisors <m>\lt P</m>).
+</p>
+
+<p>
+Michael Stifel<!-- Original: footnote 2 --><fn xml:id="ch2-fn-2"><pubtitle>Arithmetica Integra</pubtitle>, Norimbergae, 1544, lib. 1, fol. 101.</fn> proved this rule and found<!-- Original: footnote 3 --><fn xml:id="ch2-fn-3">Stifel's posthumous manuscript, fol. 12, preceding the printed text of <pubtitle>Arith. Integra</pubtitle>; cf. E. Hoppe, <pubtitle>Mitt. Math. Gesell. Hamburg</pubtitle>, 3, 1900, 413.</fn> the number of divisors of <m>2^4 3^3 5^2 P</m>, where <m>P=7\cdot 11\cdot 13\cdot 17\cdot 19\cdot 23\cdot 29</m>, by first noting that there are <m>1+2+\dots+64</m> divisors <m>\lt P</m> of <m>P</m> according to Cardan's rule and hence 128 divisors of <m>P</m>. The factor <m>5^2</m> gives rise to <m>128+128</m> more divisors, so that we now have 384 divisors. The factor <m>3^3</m> gives <m>3\cdot 384</m><!-- The page prints a period on the baseline: "3.384". --> more, so that we have 1536. Then the factor <m>2^4</m> gives <m>4\cdot 1536</m><!-- The page prints a period on the baseline: "4.1536". --> more.
+</p>
+
+<p>
+Mersenne<!-- Original: footnote 4 --><fn xml:id="ch2-fn-4"><pubtitle>Cogitata Physico Math.</pubtitle>, II, Hydravlica Pnevmatica, Preface, No. 14, Paris, 1644. (Quoted by Winsheim, <pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, II, ad annum 1749, Mem., 68<ndash/>99). Also letter from Mersenne to Torricello, June 24, 1644, <pubtitle>Bull. Bibl. Storia Sc. Mat.</pubtitle>, 8, 1875, 414<ndash/>5.</fn> asked what number has 60 divisors; since <m>60=2\cdot 2\cdot 3\cdot 5</m>, subtract unity from each prime factor and use the remainders 1, 1, 2, 4 as exponents; thus <m>3^2\cdot 2^4\cdot 7\cdot 5=5040</m> (so much lauded by Plato) has 60 divisors. It is no more difficult if a large number of aliquot parts is desired.
+</p>
+
+<p>
+I. Newton<!-- Original: footnote 5 --><fn xml:id="ch2-fn-5"><pubtitle>Arithmetica Universalis</pubtitle>, ed. 1732, p. 37; ed. 1761, I, p. 61. De Inventione Divisorum.</fn> found all the divisors of 60 by dividing it by 2, the quotient 30 by 2, and the new quotient 15 by 3. Thus the prime divisors are 1, 2, 2, 3, 5. Their products by twos give 4, 6, 10, 15. The products by threes give 12, 20, 30. The product of all is 60. The commentator J. Castillionei, of the 1761 edition, noted that the process proves that the number of all divisors of <m>a^m b^n\dots</m> is <m>(m+1)(n+1)\dots</m> if <m>a, b, \dots</m> are distinct primes.
+</p>
+
+<p>
+Frans van Schooten<!-- Original: footnote 6 --><fn xml:id="ch2-fn-6"><pubtitle>Exercitationum Math.</pubtitle>, Lugd. Batav., 1657.</fn> devoted pp. 373<ndash/>6 to proving that a product of <m>k</m> distinct primes has <m>2^k-1</m> aliquot parts and made a long problem (p. 379) of that to find the number of divisors of a given number. To find (pp. 380<ndash/>4) the numbers having 15 aliquot parts, he factored <m>15+1</m> in all ways and subtracted unity from each factor, obtaining <m>abcd</m>, <m>a^3bc</m>, <m>a^3b^3</m>, <m>a^7b</m>, <m>a^{15}</m>. By comparing the arithmetically least numbers of these various types, he found (pp. 387<ndash/>9) the least number having 15 aliquot parts.
+</p>
+
+<p>
+John Kersey<!-- Original: footnote 7 --><fn xml:id="ch2-fn-7"><pubtitle>The Elements of Algebra</pubtitle>, London, vol. 1, 1673, p. 199.</fn> cited the long rule of van Schooten to find the number of aliquot parts of a number and then gave the simple rule that <m>a_1^{e_1}\dots a_n^{e_n}</m> has <m>(e_1+1)\dots(e_n+1)</m> divisors in all if <m>a_1, \dots, a_n</m> are distinct primes.
+</p>
+
+<p>
+John Wallis<!-- Original: footnote 8 --><fn xml:id="ch2-fn-8"><pubtitle>A Treatise of Algebra</pubtitle>, London, 1685, additional treatise, Ch. III.</fn> gave the last rule. To find a number with a prescribed number of divisors, factor the latter number in all possible ways; if the
+<!-- page 52 (PDF 70) -->
+factors are <m>r, s, \dots</m>, the required number is <m>p^{r-1}q^{s-1}\dots</m>, where <m>p, q, \dots</m> are any distinct primes. When the number of divisors is odd, the number itself is a square, and conversely. The number of ways <m>N=a^\alpha b^\beta\dots</m> can be expressed as a product of two factors is <m>k=\frac{1}{2}(\alpha+1)(\beta+1)\dots</m> or <m>\frac{1}{2}+k</m>, according as <m>N</m> is not or is a square.
+</p>
+
+<p>
+Jean Prestet<!-- Original: footnote 9 --><fn xml:id="ch2-fn-9"><pubtitle>Nouv. Elemens des Math.</pubtitle>, Paris, 1689, vol. 1, p. 149.</fn> noted that a product of <m>k</m> distinct primes has <m>2^k</m> divisors, while the <m>n</m>th power of a prime has <m>n+1</m> divisors. The divisors of <m>a^2b^3c^2</m> are the 12 divisors of <m>a^2b^3</m>, their products by <m>c</m> and by <m>c^2</m>, the general rule not being stated explicitly.
+</p>
+
+<p>
+Pierre Rémond de Montmort<!-- Original: footnote 10 --><fn xml:id="ch2-fn-10"><pubtitle>Essay d'analyse sur les jeux de hazard</pubtitle>, ed. 2, Paris, 1713, p. 55. Not in ed. 1, 1708.</fn> stated in words that the number of divisors of <m>a_1^{e_1}\dots a_n^{e_n}</m> is <m>(e_1+1)\dots(e_n+1)</m> if the <m>a</m>'s are distinct primes.
+</p>
+
+<p>
+Abbé Deidier<!-- Original: footnote 11 --><fn xml:id="ch2-fn-11"><pubtitle>Suite de l'arithmétique des géométres</pubtitle>, Paris, 1739, p. 311.</fn> noted that a product of <m>k</m> distinct primes has
+<md>
+<mrow>1+k+\binom{k}{2}+\binom{k}{3}+\dots</mrow>
+</md>
+divisors, treating the problem as one on combinations (but did not sum the series and find <m>2^k</m>). To find the number of divisors of <m>2^4 3^3 5^2</m> he noted that five are powers of 2 (including unity). Since there are three divisors of <m>3^3</m>, multiply 5 by 3 and add 5, obtaining 20. In view of the two divisors of <m>5^2</m>, multiply 20 by 2 and add 20. The answer is 60.
+</p>
+
+<p>
+E. Waring<!-- Original: footnote 12 --><fn xml:id="ch2-fn-12"><pubtitle>Medit. Algebr.</pubtitle>, 1770, 200; ed. 3, 1782, 341.</fn> proved that the number of divisors of <m>a^m b^n\dots</m> is <m>(m+1)(n+1)\dots</m> if <m>a, b, \dots</m> are distinct primes, and that the number is a square if the number of its divisors is odd.
+</p>
+
+<p>
+E. Lionnet<!-- Original: footnote 13 --><fn xml:id="ch2-fn-13"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 7, 1868, 68<ndash/>72.</fn> proved that if <m>a, b, c, \dots</m> are relatively prime in pairs, the number of divisors of <m>abc\dots</m> equals the product of the number of divisors of <m>a</m> by the number for <m>b</m>, etc. According as a number is a square or not, the number of its divisors is odd or even.
+</p>
+
+<p>
+T. L. Pujo<!-- Original: footnote 14 --><fn xml:id="ch2-fn-14"><pubtitle>Les Mondes</pubtitle>, 27, 1872, 653<ndash/>4.</fn> noted the property last mentioned.
+</p>
+
+<p>
+Emil Hain<!-- Original: footnote 15 --><fn xml:id="ch2-fn-15"><pubtitle>Archiv Math. Phys.</pubtitle>, 55, 1873, 290<ndash/>3.</fn> derived the last theorem from <m>a^m=(t_1\dots t_m)^2</m>, where <m>t_1, \dots, t_m</m> denote the divisors of <m>a</m>.
+</p>
+
+<p>
+A. P. Minin<!-- Original: footnote 16 --><fn xml:id="ch2-fn-16"><pubtitle>Math. Soc. Moscow</pubtitle> (in Russian), 11, 1883<ndash/>4, 632.</fn> determined the smallest integer with a given number of divisors.
+</p>
+
+<p>
+G. Fontené<!-- Original: footnote 17 --><fn xml:id="ch2-fn-17"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 2, 1902, 288; proof by Chalde, 3, 1903, 471<ndash/>3.</fn> noted that, if <m>2^\alpha 3^\beta\dots m^\mu n^\nu</m> <m>(\alpha\geqq\beta\geqq\dots\geqq\mu\geqq\nu)</m> is the least number with a given number of divisors, then <m>\nu+1</m> is a prime, and <m>\mu+1</m> is a prime except for the least number <m>2^3 3</m> having eight divisors.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch2-section-sum-of-divisors">
+<title>Formula for the Sum of the Divisors of a Number</title>
+
+<!-- Footnote numbers 18, 19 and 20 are not printed: footnote 17 is followed by 21 (PDF 70). -->
+<p>
+R. Descartes,<!-- Original: footnote 21 --><fn xml:id="ch2-fn-21"><q>De partibus aliquotis numerorum,</q> <pubtitle>Opuscula Posthuma Phys. et Math.</pubtitle>, Amstelodami, 1701, p. 5; <pubtitle>Oeuvres de Descartes</pubtitle> (ed. Tannery and Adams, 1897<ndash/>1909), vol. 10, pp. 300<ndash/>2.</fn> in a manuscript, doubtless of date 1638, noted that, if <m>p</m> is a prime, the sum of the aliquot parts of <m>p^n</m> is <m>(p^n-1)/(p-1)</m>. If <m>b</m> is the
+<!-- page 53 (PDF 71) -->
+sum of the aliquot parts of <m>a</m>, the sum of the aliquot parts of <m>ap</m> is <m>bp+a+b</m>. If <m>b</m> is the sum of the aliquot parts of <m>a</m> and if <m>x</m> is prime to <m>a</m>, the sum of the aliquot parts of <m>ax^n</m> is
+<md>
+<mrow>\frac{bx^{n+1}+ax^n-a-b}{x-1} \qquad \left[=(b+a)\left(\frac{x^{n+1}-1}{x-1}\right)-ax^n\right].</mrow>
+</md>
+</p>
+
+<p xml:id="ch2-p-sigma-definition">
+Descartes<!-- Original: footnote 22 --><fn xml:id="ch2-fn-22"><q>De la façon de trouver le nombres de parties aliquotes in ratione data,</q> manuscript Fonds-français, nouv. acquisitions, No. 3280, ff. 156<ndash/>7, Bibliothèque Nationale, Paris. Published by C. Henry, <pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 12, 1879, 713<ndash/>5.</fn> stated a result which may be expressed by the formula
+<md>
+<!-- Original: (1) -->
+<mrow xml:id="ch2-eq-1" number="yes">\sigma(nm)=\sigma(n)\sigma(m) \qquad (n,\ m \text{ relatively prime}),</mrow>
+</md>
+where <m>\sigma(n)</m> is the sum of the divisors (including 1 and <m>n</m>) of <m>n</m>. Here he solved <m>n:\sigma(n)=5:13</m>. Thus <m>n</m> must be divisible by 5. Enter 5 in column <m>A</m> and <m>\sigma(5)=6</m> in column <m>B</m>. Then enter the factor 2 in column <m>A</m> and <m>\sigma(2)=3</m> in column <m>B</m>. Having two threes in column <m>B</m>, we enter 9 in column <m>A</m> and <m>\sigma(9)=13</m> in <m>B</m>. Every number except 13 in column <m>B</m> is in column <m>A</m>. Hence the product <m>5\cdot 2\cdot 9=90</m> is a solution <m>n</m>.
+<!-- The page sets this table beside the lines from "Then enter the factor" to "is a solution n.". -->
+<md>
+<mrow>\begin{array}{c|l} \text{A} &amp; \text{B} \\ \hline 5 &amp; 2\cdot 3 \\ 2 &amp; 3 \\ 9 &amp; 13 \end{array}</mrow>
+</md>
+Next, to solve <m>n:\sigma(n)=5:14</m>, we enter also 13 in column <m>A</m> and 14 in <m>B</m>, and obtain the solution <m>90\cdot 13</m>. If <m>n</m> is a perfect number, <m>5n:\sigma(5n)=5:12</m> and, if <m>n\neq 6</m>, <m>15n:\sigma(15n)=5:16</m>.
+</p>
+
+<p>
+Descartes<!-- Original: footnote 23 --><fn xml:id="ch2-fn-23"><pubtitle>Oeuvres</pubtitle>, 2, p. 149, letter to Mersenne, May 27, 1638.</fn> stated that he possessed a general rule [illustrated above] for finding numbers having any given ratio to the sum of their aliquot parts.
+</p>
+
+<p>
+Fermat<!-- Original: footnote 24 --><fn xml:id="ch2-fn-24"><pubtitle>Oeuvres de Fermat</pubtitle>, 2, top of p. 73, letter to Roberval, Sept. 22, 1636.</fn> had treated the same problem. Replying to Mersenne's remark that the sum of the aliquot parts of 360 bears to 360 the ratio 9 to 4, Fermat<!-- Original: footnote 25 --><fn xml:id="ch2-fn-25"><pubtitle>Oeuvres</pubtitle>, 2, 179, letter to Mersenne, Feb. 20, 1639.</fn> noted that 2016 has the same property.
+</p>
+
+<p>
+John Wallis<!-- Original: footnote 26 --><fn xml:id="ch2-fn-26"><pubtitle>Commercium Epistolicum</pubtitle>, letter 32, April 13, 1658; French transl. in <pubtitle>Oeuvres de Fermat</pubtitle>, 3, 553.</fn> noted that Frenicle knew formula <xref ref="ch2-eq-1"/>.
+</p>
+
+<p>
+Wallis<!-- Original: footnote 27 --><fn xml:id="ch2-fn-27"><pubtitle>Commercium Epist.</pubtitle>, letter 23, March, 1658; <pubtitle>Oeuvres de Fermat</pubtitle>, 3, 515<ndash/>7.</fn> knew the formula
+<md>
+<!-- Original: (2) -->
+<!-- The page prints four dots inside the parenthesis and four at the end. -->
+<mrow xml:id="ch2-eq-2" number="yes">\sigma(a^\alpha b^\beta\dots.)=\frac{a^{\alpha+1}-1}{a-1}\cdot\frac{b^{\beta+1}-1}{b-1}\dots.</mrow>
+</md>
+Thus these formulæ were known before 1685, the date set by Peano,<!-- Original: footnote 28 --><fn xml:id="ch2-fn-28"><pubtitle>Formulaire Math.</pubtitle>, 3, Turin, 1901, 100<ndash/>1.</fn> who attributed them to Wallis.<xref ref="ch2-fn-52" text="custom"><m>{}^{52}</m></xref>
+</p>
+
+<p>
+G. W. Kraft<!-- Original: footnote 29 --><fn xml:id="ch2-fn-29"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 2, 1751, ad annum 1749, 100<ndash/>109.</fn> noted that the method of Newton<xref ref="ch2-fn-5" text="custom"><m>{}^{5}</m></xref> shows that the sum of the divisors of a product of distinct primes <m>P, \dots, S</m> is <m>(P+1)\dots(S+1)</m>. He gave formula <xref ref="ch2-eq-1"/> and also <xref ref="ch2-eq-2"/>, a formula which Cantor<!-- Original: footnote 30 --><fn xml:id="ch2-fn-30"><pubtitle>Geschichte Math.</pubtitle>, 3, 595; ed. 2, 616.</fn> stated had probably not earlier been in print. To find a number the sum of whose divisors is a square, Kraft took <m>PA</m>, where <m>P</m> is a prime not dividing <m>A</m>. If <m>\sigma(A)=a</m>, then <m>\sigma(PA)=(P+1)a</m> will be the square of <m>(P+1)B</m> if
+<!-- page 54 (PDF 72): the page begins at "a/B^2-1"; "P=" ends PDF 71. -->
+<m>P=a/B^2-1</m>; for <m>A=14</m>, take <m>B=2</m>, whence <m>P=5</m>. Again, the sum of the aliquot parts of <m>3P^2</m> is <m>(2+P)^2</m>. The numbers <m>AP</m> and <m>BPQ</m> have the same sum of divisors if <m>a(P+1)=b(P+1)(Q+1)</m>, <em>i. e.</em>, if <m>Q=a/b-1</m>; taking <m>a=24</m>, <m>b=6</m>, we have <m>Q=3</m>, a prime, <m>A=14</m>, <m>B=5</m> (by his table of the sum of the divisors of <m>1, \dots, 150</m>); this problem had been solved otherwise by Wolff.<!-- Original: footnote 31 --><fn xml:id="ch2-fn-31"><pubtitle>Elementa Analyseos</pubtitle>, Cap. 2, prob. 87.</fn>
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 32 --><fn xml:id="ch2-fn-32"><pubtitle>Opuscula varii argumenti</pubtitle>, 2, Berlin, 1750, p. 23; <pubtitle>Comm. Arith.</pubtitle>, 1, 102 (p. 147 for table to 100). <pubtitle>Opera postuma</pubtitle>, I, 1862, 95<ndash/>100. F. Rudio, <pubtitle>Bibl. Math.</pubtitle>, (3), 14, 1915, 351, stated that there are fully 15 errors.</fn> gave a table of the prime factors of <m>\sigma(p)</m>, <m>\sigma(p^2)</m>, and <m>\sigma(p^3)</m> for each prime <m>p\lt 1000</m>; also those of <m>\sigma(p^\alpha)</m> for various <m>\alpha</m>'s for <m>p\leqq 23</m> (for instance, <m>\alpha\leqq 36</m> when <m>p=2</m>). He proved formulas <xref ref="ch2-eq-1"/> and <xref ref="ch2-eq-2"/> here and in his<!-- Original: footnote 33 --><fn xml:id="ch2-fn-33"><pubtitle>Comm. Arith.</pubtitle>, 2, 512, 629. <pubtitle>Opera postuma</pubtitle>, I, 12<ndash/>13.</fn> posthumous tract, where he noted (p. 514) all the cases in which <m>\sigma(n)=\sigma(m)\leqq 60</m>.
+</p>
+
+<p>
+E. Waring<xref ref="ch2-fn-12" text="custom"><m>{}^{12}</m></xref> proved formula <xref ref="ch2-eq-2"/>. He<!-- Original: footnote 34 --><fn xml:id="ch2-fn-34"><pubtitle>Meditationes Algebr.</pubtitle>, ed. 3, 1782, 343. (Not in ed. of 1770.)</fn> noted that if <m>P=a^m b^n\dots</m> and <m>Q=a^\alpha b^\beta\dots</m>, where <m>m-\alpha, n-\beta, \dots</m> are large, then <m>\sigma(PQ)/\sigma(P)</m> is just greater than <m>Q</m>. If <m>A=(l-1)!</m>, <m>\sigma(lA)/\sigma(A)\leqq l+1</m>. If <m>a^x b^y\dots=A</m> and <m>(x+1)(y+1)\dots</m> is a maximum, then <m>a^{x+1}=b^{y+1}=\dots</m> For <m>a, b, \dots</m> distinct primes, <m>\sigma(A)</m> is not a maximum. He cited numbers with equal sums of divisors: 6 and 11, 10 and 17, 14 and 15 and 23.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 35 --><fn xml:id="ch2-fn-35"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 265<ndash/>6.</fn> derived the formulas for the number and sum of the divisors of an integer by use of infinite series and products.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 36 --><fn xml:id="ch2-fn-36"><pubtitle>Amer. Math. Monthly</pubtitle>, 23, 1916, 394.</fn> listed integers whose sum of divisors is a square.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch2-section-problems-fermat-wallis">
+<title>Problems of Fermat and Wallis on Sums of Divisors</title>
+
+<!-- Footnote numbers 37, 38 and 39 are not printed: footnote 36 and an unnumbered * note are followed by 40 (PDF 72). -->
+<p>
+Fermat<!-- Original: footnote 40 --><fn xml:id="ch2-fn-40"><pubtitle>Oeuvres</pubtitle>, 2, 332, <q>premier défi aux mathématiciens;</q> also, pp. 341<ndash/>2, Fermat to Digby, June 6, 1657, where <m>7^3</m> is said to be not the only solution. These two problems by Fermat were quoted in a letter by the Astronomer Jean Hévélius, Nov. 1, 1657, published by C. Henry, <pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 12, 1879, 683<ndash/>5, along with extracts from the <pubtitle>Commercium Epistolicum</pubtitle>. Cf. G. Wertheim, <pubtitle>Abh. Geschichte Math.</pubtitle>, 9, 1899, 558<ndash/>561, 570<ndash/>2 (=<pubtitle>Zeitschr. Math. Phys.</pubtitle>, 44, Suppl. 14).</fn> proposed January 3, 1657, the two problems: (<em>i</em>) Find a cube which when increased by the sum of its aliquot parts becomes a square;<!-- Original: footnote * --><fn xml:id="ch2-fn-star-cube">Erroneously given as <q>cube</q> in the French tr., <pubtitle>Oeuvres de Fermat</pubtitle>, 3, 311.</fn> for example, <m>7^3+(1+7+7^2)=20^2</m>. (<em>ii</em>) Find a square which when increased by the sum of its aliquot parts becomes a cube.
+</p>
+
+<p>
+John Wallis<!-- Original: footnote 41 --><fn xml:id="ch2-fn-41"><pubtitle>Commercium Epistolicum de Wallis</pubtitle>, Oxford, 1658; Wallis, <pubtitle>Opera</pubtitle>, 2, 1693. Letter II, from Wallis to Brouncker, Mar. 17, 1657; letter XVI, Wallis to Digby, Dec. 1, 1657. <pubtitle>Oeuvres de Fermat</pubtitle>, 3, 404, 414, 427, 482<ndash/>3, 503<ndash/>4, 513<ndash/>5.</fn> replied that unity is a solution of both problems and proposed the new problem: (<em>iii</em>) Find two squares, other than 16 and 25, such that if each is increased by the sum of its aliquot parts the resulting sums are equal.
+</p>
+
+<p>
+Brouncker<!-- Original: footnote 42 --><fn xml:id="ch2-fn-42"><pubtitle>Commercium</pubtitle>, letter IX, Wallis to Digby; Fermat's <pubtitle>Oeuvres</pubtitle>, 3, 419.</fn> gave <m>1/n^6</m> and <m>343/n^6</m> as solutions (!) of problem (<em>i</em>).
+</p>
+
+<!-- page 55 (PDF 73) -->
+<p>
+Frenicle<!-- Original: footnote 43 --><fn xml:id="ch2-fn-43">Letter XXII, to Digby, Feb. 3, 1658. Cf. <pubtitle>Leibnitii et Bernoullii Commercium philos. et math.</pubtitle>, I, 1795, 263, letter from Johann Bernoulli to Leibniz, Apr. 3, 1697.</fn> expressed his astonishment that experienced mathematicians should not hesitate to present, for the third time, unity as a solution.
+</p>
+
+<p>
+Wallis<!-- Original: footnote 44 --><fn xml:id="ch2-fn-44">Letter XXIII, to Digby, Mar. 14, 1658.</fn> tabulated <m>\sigma(x^3)</m> for each prime <m>x\lt 100</m> and for low powers of 2, 3, 5, and then excluded those primes <m>x</m> for which <m>\sigma(x^3)</m> has a prime factor not occurring elsewhere in the table. By similar eliminations and successive trials, he was led to the solutions<!-- Original: footnote 45 --><fn xml:id="ch2-fn-45">The same tentative process for finding this solution <m>a</m> was given by E. Waring, <pubtitle>Meditationes Algebraicae</pubtitle>, 1770, pp. 216<ndash/>7; ed. 3, 1782, 377<ndash/>8. The solution <m>b=751530</m> was quoted by Lucas, <pubtitle>Théorie des nombres</pubtitle>, 1891, 380, ex. 3.</fn> of (<em>i</em>):
+<md>
+<mrow>a=3^3 5\cdot 11\cdot 13\cdot 41\cdot 47,\ b=2\cdot 3\cdot 5\cdot 13\cdot 41\cdot 47; \quad 7a,\ 7b,</mrow>
+</md>
+adding that they are identical with the four numbers given by Frenicle.<!-- Original: footnote 46 --><fn xml:id="ch2-fn-46">Solutio duorum problematum circa numeros cubos<ellipsis/> 1657, dedicated to Digby [lost work]. See <pubtitle>Oeuvres de Fermat</pubtitle>, p. 2. 434, Note; Wallis.<xref ref="ch2-fn-52" text="custom"><m>{}^{52}</m></xref></fn> Note that <m>\sigma(a)</m> is the square of <m>2^8 3^2 5\cdot 7\cdot 11\cdot 13\cdot 17\cdot 29\cdot 61</m>, while <m>\sigma(b)</m> is the square of <m>2^7 3^2 5^2 7\cdot 13\cdot 17\cdot 29</m>. Wallis<!-- Original: footnote 47 --><fn xml:id="ch2-fn-47">Letter XXVIII, March 25, 1658; Wallis, <pubtitle>Opera</pubtitle>, 2, 814; Wallis<xref ref="ch2-fn-52" text="custom"><m>{}^{52}</m></xref>.</fn> gave the further solutions of <m>\sigma(x^3)=y^2</m>:
+<md>
+<mrow>&amp;x=17\cdot 31\cdot 47\cdot 191, &amp;&amp;y=2^{10}3^2 5\cdot 13\cdot 17\cdot 29\cdot 37,</mrow>
+<mrow>&amp;\phantom{x={}}2\cdot 3\cdot 5\cdot 13\cdot 17\cdot 31\cdot 41\cdot 191, &amp;&amp;\phantom{y={}}2^{12}3^3 5^2 7\cdot 13\cdot 17\cdot 29^2 37,</mrow>
+<mrow>&amp;\phantom{x={}}3^3 5\cdot 11\cdot 13\cdot 17\cdot 31\cdot 41\cdot 191, &amp;&amp;\phantom{y={}}2^{13}3^3 5\cdot 7\cdot 11\cdot 13\cdot 17\cdot 29^2 37\cdot 61,</mrow>
+</md>
+and the products of each <m>x</m> by 7.
+</p>
+
+<p>
+Wallis<!-- Original: footnote 48 --><fn xml:id="ch2-fn-48">Letter XXIX, Mar. 29, 1658; Wallis<xref ref="ch2-fn-52" text="custom"><m>{}^{52}</m></xref>.</fn> gave solutions of his problem (<em>iii</em>):
+<md>
+<mrow>&amp;2^3 3\cdot 37,\ 2\cdot 19\cdot 29; &amp;&amp;2^2 3\cdot 11\cdot 19\cdot 37,\ 2^3 7\cdot 29\cdot 67;</mrow>
+<mrow>&amp;29\cdot 67,\ 2\cdot 3\cdot 5\cdot 37; &amp;&amp;2^3 7\cdot 29\cdot 67,\ 3\cdot 5\cdot 11\cdot 19\cdot 37.</mrow>
+</md>
+</p>
+
+<p>
+Frenicle<!-- Original: footnote 49 --><fn xml:id="ch2-fn-49">Letter XXXI, Apr. 11, 1658.</fn> gave 48 solutions of Wallis' problem (<em>iii</em>), including <m>2\cdot 163</m> <m>11\cdot 37</m><!-- No comma between 2·163 (end of line) and 11·37 on the page. -->; <m>3\cdot 11\cdot 19</m>, <m>7\cdot 107</m>; <m>2\cdot 5\cdot 151</m>, <m>3^3\cdot 67</m>; also 83 sets of three squares having the same sum of divisors, for example, the squares of
+<md>
+<mrow>2^2 11\cdot 37\cdot 151, \qquad 3^3 67\cdot 163, \qquad 5\cdot 11\cdot 37\cdot 151, \qquad \sigma=3^2 7^3 19\cdot 31\cdot 67\cdot 1093;</mrow>
+</md>
+also various such sets of <m>n</m> squares (with prime factors <m>\lt 500</m>) for <m>n\leqq 19</m>, for example, the squares of <m>ac</m>, <m>ad</m>, <m>4bd</m>, <m>4bc</m>, <m>5bd</m>, and <m>5bc</m>, where
+<md>
+<mrow>a=2\cdot 5\cdot 29\cdot 47\cdot 67\cdot 139, \qquad b=13\cdot 37\cdot 191\cdot 359, \qquad c=7\cdot 107, \qquad d=3\cdot 11\cdot 19.</mrow>
+</md>
+</p>
+
+<p>
+Frans van Schooten<!-- Original: footnote 50 --><fn xml:id="ch2-fn-50">Letter XXXIII, Feb. 17, 1657 and Mar. 18, 1658.</fn> made ineffective attempts to solve problems (<em>i</em>), (<em>ii</em>).
+</p>
+
+<p>
+Frenicle<!-- Original: footnote 51 --><fn xml:id="ch2-fn-51">Letter XLIII, May 2, 1658.</fn> gave the solution
+<md>
+<mrow>x=2^2 5\cdot 7\cdot 11\cdot 37\cdot 67\cdot 163\cdot 191\cdot 263\cdot 439\cdot 499, \qquad y=3^2 7^3 13\cdot 19\cdot 31^2 67\cdot 109</mrow>
+</md>
+of problem (<em>ii</em>), <m>\sigma(x^2)=y^3</m>; also a new solution of <m>\sigma(x^3)=y^2</m>:
+<md>
+<mrow>x=2^5 5\cdot 7\cdot 31\cdot 73\cdot 241\cdot 243\cdot 467, \qquad y=2^{12}3^2 5^3 11\cdot 13^2 17\cdot 37\cdot 41\cdot 113\cdot 193\cdot 257.</mrow>
+</md>
+</p>
+
+<!-- page 56 (PDF 74) -->
+<p>
+Wallis<!-- Original: footnote 52 --><fn xml:id="ch2-fn-52"><pubtitle>A Treatise of Algebra</pubtitle>, 1685, additional treatises, Ch. IV.</fn> for use in problem (<em>ii</em>) gave a table showing the sum of the divisors of the square of each number <m>\lt 500</m>. Excluding numbers in whose divisor sum occurs a prime entering the table only once or twice, there are left the squares of 2, 4, 8, 3, 5, 7, 11, 19, 29, 37, 67, 107, 163, 191, 263, 439, 499. By a very long process of exclusion he found only two solutions within the limits of the table, viz., Frenicle's<xref ref="ch2-fn-51" text="custom"><m>{}^{51}</m></xref> and
+<md>
+<mrow>\sigma\{(7\cdot 11\cdot 29\cdot 163\cdot 191\cdot 439)^2\}=\{3\cdot 7\cdot 13\cdot 19\cdot 31\cdot 67\}^3.</mrow>
+</md>
+</p>
+
+<p>
+Jacques Ozanam<!-- Original: footnote 53 --><fn xml:id="ch2-fn-53">Letter to De Billy, Nov. 1, 1677, published by C. Henry, <pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 12, 1879, 519. Reprinted in <pubtitle>Oeuvres de Fermat</pubtitle>, 4, 1912, p. 140.</fn> stated that Fermat had proposed the problem to find a square which with its aliquot parts makes a square (giving 81 as the answer) and the problem to find a square whose aliquot parts make a square. For the latter, Ozanam found 9 and 2401, whose aliquot parts make 4 and 400, and remarked that he did not believe that Fermat ever solved these questions, although he proposed them as if he knew how.
+</p>
+
+<p>
+Ozanam<!-- Original: footnote 54 --><fn xml:id="ch2-fn-54"><pubtitle>Récréations Mathématiques et Phys.</pubtitle>, new ed., 1723, 1724, 1735, etc., Paris, I, 41<ndash/>43.</fn> noted that the sum of <m>961=31^2</m> and its aliquot parts 1 and 31 is 993, which equals the sum of the aliquot parts of <m>1156=34^2</m>. As examples of two squares with equal total sums of divisors [Wallis' problem (<em>iii</em>)], he cited 16 and 25, <m>326^2</m> and <m>407^2</m>, while others may be derived by multiplying these by an odd square not divisible by 5. The sum of all the divisors of <m>9^2</m> is <m>11^2</m>, that of <m>20^2</m> is <m>31^2</m>. The numbers 99 and 63 have the property that the sum 57 of the aliquot parts of 99 exceeds the sum 41 of the aliquot parts of 63 by the square 16; similarly for 325 and 175.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 55 --><fn xml:id="ch2-fn-55"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 2, 1876, 87<ndash/>8.</fn> noted that the problem to find all integral solutions of
+<md>
+<!-- Original: (1); the printed numbering restarts here. -->
+<mrow xml:id="ch2-eq-lucas-1" number="yes">1+x+x^2+x^3=y^2</mrow>
+</md>
+is equivalent to the solution of the system
+<md>
+<!-- Original: (2) -->
+<mrow xml:id="ch2-eq-lucas-2" number="yes">1+x=2u^2, \qquad 1+x^2=2v^2, \qquad y=2uv,</mrow>
+</md>
+and stated that the complete solution is given by that of <m>2v^2-x^2=1</m>.
+</p>
+
+<p>
+E. Gerono<!-- Original: footnote 56 --><fn xml:id="ch2-fn-56"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 16, 1877, 230<ndash/>4.</fn> proved that the only solutions of <xref ref="ch2-eq-lucas-1"/> are
+<md>
+<mrow>(x, y)=(-1, 0), \qquad (0, \pm 1), \qquad (1, \pm 2), \qquad (7, \pm 20).</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 57 --><fn xml:id="ch2-fn-57"><pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 10, 1877, 287.</fn> stated that there is an infinitude of solutions of Fermat's problem (<em>i</em>); the least composite solution is the cube of <m>2\cdot 3\cdot 5\cdot 13\cdot 41\cdot 47</m>, the sum of whose divisors is the square of <m>2^7 3^2 5^2 7\cdot 13\cdot 17\cdot 29</m>. [This solution was given by Frenicle.<xref ref="ch2-fn-46" text="custom"><m>{}^{46}</m></xref>] For the case of a prime, the problem becomes <xref ref="ch2-eq-lucas-1"/>.
+</p>
+
+<p>
+A. S. Bang<!-- Original: footnote 58 --><fn xml:id="ch2-fn-58"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, 1878, 107<ndash/>8; on problems in 1877, 180.</fn> gave for problem (<em>i</em>) the first of the three answers by Wallis;<xref ref="ch2-fn-47" text="custom"><m>{}^{47}</m></xref> for (<em>ii</em>), <m>\sigma(43098^2)=1729^3</m>; for (<em>iii</em>), <m>29\cdot 67</m>, <m>2\cdot 3\cdot 5\cdot 37</m> of Wallis<xref ref="ch2-fn-48" text="custom"><m>{}^{48}</m></xref> and the first two by Frenicle;<xref ref="ch2-fn-49" text="custom"><m>{}^{49}</m></xref> all without references.
+</p>
+
+<!-- page 57 (PDF 75) -->
+<p>
+E. Fauquembergue,<!-- Original: footnote 59 --><fn xml:id="ch2-fn-59"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 3, 1884, 538<ndash/>9.</fn> after remarking that <xref ref="ch2-eq-lucas-1"/> is equivalent to the system <xref ref="ch2-eq-lucas-2"/>, cited Fermat's<!-- Original: footnote 60 --><fn xml:id="ch2-fn-60"><pubtitle>Oeuvres</pubtitle>, 2, 434, letter to Carcavi, Aug., 1659.</fn> assertion that the first two equations <xref ref="ch2-eq-lucas-2"/> hold only for <m>x=7</m> [aside from the evident solutions <m>x=\pm 1, 0</m>], which has been proved by Genocchi.<!-- Original: footnote 61 --><fn xml:id="ch2-fn-61"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 306<ndash/>10. Cf. Chapter on Diophantine Equations of order 2.<!-- XREF: Volume II, not in this book --></fn>
+</p>
+
+<p>
+H. Brocard<!-- Original: footnote 62 --><fn xml:id="ch2-fn-62"><pubtitle>L'intermédiaire des math.</pubtitle>, 7, 1900, 31, 84.</fn> thought that Fermat's assertion that <m>7^3</m> is not the only solution of problem (<em>i</em>) implied a contradiction with Genocchi.<xref ref="ch2-fn-61" text="custom"><m>{}^{61}</m></xref> G. Vacca (<em>ibid.</em>, p. 384) noted the absence of contradiction as (<em>i</em>) leads to equation <xref ref="ch2-eq-lucas-1"/> only if <m>x</m> be a prime.
+</p>
+
+<p>
+C. Moreau<!-- Original: footnote 63 --><fn xml:id="ch2-fn-63"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 14, 1875, 335.</fn> treated the equation, of type <xref ref="ch2-eq-lucas-1"/>,
+<md>
+<mrow>x^4+x^3+x^2+x+1=y^2.</mrow>
+</md>
+While he used the language of extracting the square root of <m>X=x^4+\dots</m> written to the base <m>x</m>, he in effect put <m>X=(x^2+a)^2</m>, <m>0\lt a\lt x</m>. Then <m>a^2=x+1</m>, <m>2ax^2=x^3+x^2</m>, whence <m>2a=a^2</m>, <m>a=2</m>, <m>x=3</m>, <m>y=11</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 64 --><fn xml:id="ch2-fn-64"><em>Ibid.</em>, 509.</fn> stated that <m>(x^5+y^5)/(x+y)=z^2</m> has the solutions
+<md>
+<mrow>(3, -1, 11), \quad (8, 11, 101), \quad (123, 35, 13361), \dots</mrow>
+</md>
+</p>
+
+<p>
+Moret-Blanc<!-- Original: footnote 65 --><fn xml:id="ch2-fn-65"><em>Ibid.</em>, (2), 20, 1881, 150.</fn> gave also the solutions <m>(0, 1, 1)</m>, <m>(1, 1, 1)</m>.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 66 --><fn xml:id="ch2-fn-66"><pubtitle>L'intermédiaire des math.</pubtitle>, 8, 1901, 149<ndash/>150.</fn> proved that the equation
+<md>
+<mrow>\frac{x^n-1}{x-1}=y^2</mrow>
+</md>
+is impossible in integers (aside from <m>x=0</m>, <m>y=\pm 1</m>) for an infinitude of values of <m>n</m>, viz., for all <m>n</m>'s divisible by 3 such that the odd prime factors of <m>n/3</m>, if any, are all of the form <m>6v-1</m> (the least such <m>n</m> being 6). For, setting <m>n=3m</m>, we see that <m>y^2</m> is the product of <m>x^2+x+1</m> and <m>F=x^{3m-3}+\dots+x^3+1</m>. These two factors are relatively prime since <m>x^3\equiv 1</m> gives <m>F\equiv m \pmod{x^2+x+1}</m>. Hence <m>x^2+x+1</m> is a square, which is impossible for <m>x\neq 0</m> since it lies between <m>x^2</m> and <m>(x+1)^2</m>.
+</p>
+
+<p>
+Brocard<xref ref="ch2-fn-62" text="custom"><m>{}^{62}</m></xref> had noted the solution <m>x=1</m>, <m>y=m.</m><!-- The page prints a period after m, before lower-case "if". --> if <m>n=m^2</m>.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 67 --><fn xml:id="ch2-fn-67"><em>Ibid.</em>, 22, 1915, 111<ndash/>4, 127.</fn> obtained six new solutions of problem (<em>i</em>):
+<!-- The page prints the multiplication dots in this table as periods on the baseline. -->
+<md>
+<mrow>&amp;x=2\cdot 47\cdot 193\cdot 239\cdot 701, &amp;&amp;y=2^7\cdot 3^3\cdot 5^3\cdot 13^3\cdot 17\cdot 97\cdot 149.</mrow>
+<mrow>&amp;x=2\cdot 5\cdot 23\cdot 41\cdot 83\cdot 239, &amp;&amp;y=2^8\cdot 3^3\cdot 5^2\cdot 7\cdot 13^3\cdot 29\cdot 53.</mrow>
+<mrow>&amp;x=3\cdot 13\cdot 23\cdot 47\cdot 83\cdot 239, &amp;&amp;y=2^{11}\cdot 3^2\cdot 5^3\cdot 7\cdot 13^3\cdot 17\cdot 53.</mrow>
+<mrow>&amp;x=2\cdot 3\cdot 13\cdot 23\cdot 83\cdot 193\cdot 701, &amp;&amp;y=2^8\cdot 3^3\cdot 5^4\cdot 7\cdot 13\cdot 17\cdot 53\cdot 97\cdot 149.</mrow>
+<mrow>&amp;x=3\cdot 5\cdot 13\cdot 41\cdot 193\cdot 239\cdot 701, &amp;&amp;y=2^9\cdot 3^3\cdot 5^3\cdot 7\cdot 13^3\cdot 17\cdot 29\cdot 97\cdot 149.</mrow>
+<mrow>&amp;x=2\cdot 5\cdot 13\cdot 43\cdot 191\cdot 239\cdot 307, &amp;&amp;y=2^{13}\cdot 3^2\cdot 5^3\cdot 11^2\cdot 17\cdot 29\cdot 37\cdot 53\cdot 113\cdot 197\cdot 241\cdot 257.</mrow>
+</md>
+Also <m>\sigma(N^2)=S^2</m> for <m>N=3\cdot 7\cdot 11\cdot 29\cdot 37</m>, <m>S=3\cdot 7\cdot 13\cdot 19\cdot 67</m>.
+</p>
+
+<!-- page 58 (PDF 76) -->
+<p>
+Gérardin<!-- Original: footnote 68 --><fn xml:id="ch2-fn-68"><pubtitle>L'intermédiaire des math.</pubtitle>, 24, 1917, 132<ndash/>3.</fn> gave five new solutions of (<em>i</em>):
+<!-- The page prints the multiplication dots in this table as periods on the baseline. In the last three pairs y is set on the line below x. -->
+<md>
+<mrow>&amp;x=3\cdot 11\cdot 31\cdot 443\cdot 499, &amp;&amp;y=2^9\cdot 3\cdot 5^4\cdot 13\cdot 37\cdot 61\cdot 157.</mrow>
+<mrow>&amp;x=2\cdot 3^3 31\cdot 443\cdot 449, &amp;&amp;y=2^7 3\cdot 5^4 11\cdot 13\cdot 37\cdot 61\cdot 157.</mrow>
+<mrow>&amp;x=11\cdot 17\cdot 41\cdot 43\cdot 239\cdot 307\cdot 443\cdot 499, &amp;&amp;</mrow>
+<mrow>&amp; &amp;&amp;y=2^{12}\cdot 3^3\cdot 5^7\cdot 7\cdot 11\cdot 13^3\cdot 29^2\cdot 37\cdot 61\cdot 157.</mrow>
+<mrow>&amp;x=2\cdot 11\cdot 17\cdot 23\cdot 41\cdot 211\cdot 467\cdot 577\cdot 853, &amp;&amp;</mrow>
+<mrow>&amp; &amp;&amp;y=2^{10}\cdot 3^4\cdot 5^3\cdot 7\cdot 13^2\cdot 17\cdot 29^2\cdot 53\cdot 61\cdot 113\cdot 193\cdot 197.</mrow>
+<mrow>&amp;x=3^3 11\cdot 13\cdot 23\cdot 83\cdot 193\cdot 701, &amp;&amp;</mrow>
+<mrow>&amp; &amp;&amp;y=2^9 3^3 5^3 7\cdot 11\cdot 13\cdot 17\cdot 53\cdot 61\cdot 97\cdot 149,</mrow>
+</md>
+the last following from his<xref ref="ch2-fn-67" text="custom"><m>{}^{67}</m></xref> fourth pair in view of
+<!-- The page prints the dots in "2^5 3.11^2" and "2^3 3.5^2" as periods on the baseline. -->
+<md>
+<mrow>\sigma(3^9 11^3):\ \sigma(2^3 3^3)=2^5 3\cdot 11^2 61^2:\ 2^3 3\cdot 5^2=2^2 11^2 61^2:\ 5^2.</mrow>
+</md>
+</p>
+
+<p>
+A. Cunningham and J. Blaikie<!-- Original: footnote 69 --><fn xml:id="ch2-fn-69"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 7, 1905, 68<ndash/>9.</fn> found solutions of the form <m>x=2^r p</m> of <m>s(x)=g^2</m>, where <m>s(n)</m> is the sum of the divisors <m>\lt n</m> of <m>n</m>.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch2-section-product-aliquot-parts">
+<title>Product of Aliquot Parts</title>
+
+<!-- Footnote numbers 70 to 74 are not printed: footnote 69 is followed by 75 (PDF 76). -->
+<p>
+Paul Halcke<!-- Original: footnote 75 --><fn xml:id="ch2-fn-75"><pubtitle>Deliciae Math. oder Math. Sinnen-Confect</pubtitle>, Hamburg, 1719, 197, Exs. 150<ndash/>2.</fn> noted that the product of the aliquot parts of 12, 20, or 45 is the square of the number; the product for 24 or 40 is the cube; the product for 48, 80 or 405 is the biquadrate.
+</p>
+
+<p>
+E. Lionnet<!-- Original: footnote 76 --><fn xml:id="ch2-fn-76"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 18, 1879, 306<ndash/>8. Lucas, <pubtitle>Théorie des nombres</pubtitle>, 1891, 373, Ex. 6</fn> defined a perfect number of the second kind to be a number equal to the product of its aliquot parts. The only ones are <m>p^3</m> and <m>pq</m>, where <m>p</m> and <m>q</m> are distinct primes.
+</p>
+</section>
 </chapter>

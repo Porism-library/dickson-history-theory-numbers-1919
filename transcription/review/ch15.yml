@@ -1,0 +1,10 @@
+entry: ch15
+decisions:
+  - pdf_page: 393
+    where: "first paragraph, last sentence (Fermat's question)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page clearly prints (2k)^{2m}+1 with 2m on one level; the transcription had silently mended it to (2k)^{2^m}. Restored as printed with a comment that the probable intent is (2k)^{2^m}."
+summary: "One finding, confirmed on the scan: the silently corrected exponent (2k)^{2m} on PDF 393 is restored as printed, with a misprint comment."

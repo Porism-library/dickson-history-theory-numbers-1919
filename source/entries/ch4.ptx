@@ -1,8 +1,412 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IV. Residue of (u^(p-1)-1)/p modulo p -->
+<!-- The heading prints the title in capitals: RESIDUE OF (U^{P-1}-1)/P MODULO P. -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript (as in ch1, ch10, ch11). -->
+<!-- Displays numbered (1), (2) in print have number="yes" and an Original comment; -->
+<!-- references to them are xrefs with the printed label. -->
+<!-- The chapter has no section headings. -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Residue of (u^(p-1)-1)/p modulo p</title>
-    <p>
-        Not yet transcribed (printed pages 105-112).
-    </p>
+    <title>Residue of <m>(u^{p-1}-1)/p</m> modulo <m>p</m></title>
+    <!-- Short title for tables of contents and running heads, which a title with math cannot serve. -->
+    <shorttitle>Residue of (u^(p-1)-1)/p modulo p</shorttitle>
+
+<!-- page 105 (PDF 123) -->
+<p>
+N. H. Abel<!-- Original: footnote 1 --><fn xml:id="ch4-fn-1"><pubtitle>Jour. für Math.</pubtitle>, 3, 1828, 212; <pubtitle>Oeuvres</pubtitle>, 1, 1881, 619.</fn> asked if there are primes <m>p</m> and integers <m>\alpha</m> for which
+<md>
+<!-- Original: (1) -->
+<mrow xml:id="ch4-eq-1" number="yes">\alpha^{p-1}\equiv 1 \pmod{p^2}, \qquad 1\lt\alpha\lt p.</mrow>
+</md>
+</p>
+
+<p>
+C. G. J. Jacobi<!-- Original: footnote 2 --><fn xml:id="ch4-fn-2"><em>Ibid.</em>, 301<ndash/>2; <pubtitle>Werke</pubtitle>, 6, 238<ndash/>9; <pubtitle>Canon Arithmeticus</pubtitle>, Berlin, 1839, Introd., xxxiv.</fn> noted that, for <m>p\leqq 37</m>, <xref ref="ch4-eq-1" text="custom">(1)</xref> holds only when <m>p=11</m>, <m>\alpha=3</m> or 9; <m>p=29</m>, <m>\alpha=14</m>; <m>p=37</m>, <m>\alpha=18</m>. Cf. Thibault<m>{}^{31}</m><!-- XREF: ch6, footnote 31 --> of <xref ref="ch6" text="custom">Ch. VI</xref>.
+</p>
+
+<p>
+G. Eisenstein<!-- Original: footnote 3 --><fn xml:id="ch4-fn-3"><pubtitle>Berlin Berichte</pubtitle>, 1850, 41.</fn> noted that, for <m>p</m> a prime, the function
+<md>
+<mrow>q_u=(u^{p-1}-1)/p</mrow>
+</md>
+has the properties
+<md>
+<!-- Original: (2) -->
+<mrow xml:id="ch4-eq-2" number="yes">q_{uv}\equiv q_u+q_v, \qquad q_{u+pv}\equiv q_u-\frac{v}{u} \pmod{p},</mrow>
+<mrow>2q_2\equiv 1-\tfrac{1}{2}+\tfrac{1}{3}-\tfrac{1}{4}+\dots-\frac{1}{p-1}\equiv\sum\frac{1}{s} \pmod{p},</mrow>
+</md>
+where <m>s=(p+1)/2, \dots, p-1</m>. All solutions of <xref ref="ch4-eq-1" text="custom">(1)</xref> are included in <m>\alpha\equiv u+puq_u</m>, <m>0\lt u\lt p</m>.
+</p>
+
+<p>
+E. Desmarest<!-- Original: footnote 4 --><fn xml:id="ch4-fn-4"><pubtitle>Théorie des nombres</pubtitle>, 1852, 295.</fn> noted that <xref ref="ch4-eq-1" text="custom">(1)</xref> holds for <m>p=487</m>, <m>\alpha=10</m>, and stated that <m>p=3</m> and <m>p=487</m> are the only primes <m>\lt 1000</m> for which 10 is a solution.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 5 --><fn xml:id="ch4-fn-5"><pubtitle>Comptes Rendus Paris</pubtitle>, 52, 1861, 161, 212, 307, 817; <pubtitle>Phil. Mag.</pubtitle>, 21, 1861, 136; <pubtitle>Coll. Math. Papers</pubtitle>, II, 229<ndash/>235, 241, 262<ndash/>3.</fn> stated that, if <m>p</m>, <m>r</m> are distinct primes, <m>p\gt 2</m>, then <m>q_r</m> is congruent modulo <m>p</m> to a sum of fractions with the successive denominators <m>p-1, \dots, 2, 1</m> and (as corrected) with numerators the repeated cycle of the positive integers <m>\leqq r</m> congruent modulo <m>r</m> to <m>1/p, 2/p, \dots, r/p</m>. Thus, for <m>r=5</m>,
+<md>
+<mrow>q_5\equiv\frac{1}{p-1}+\frac{2}{p-2}+\frac{3}{p-3}+\frac{4}{p-4}+\frac{5}{p-5}+\frac{1}{p-6}+\dots \qquad (p=10k+1),</mrow>
+<mrow>q_5\equiv\frac{3}{p-1}+\frac{1}{p-2}+\frac{4}{p-3}+\frac{2}{p-4}+\frac{5}{p-5}+\frac{3}{p-6}+\dots \qquad (p=10k+7).</mrow>
+</md>
+According as <m>p=4k+1</m> or <m>4k-1</m>, <m>q_2</m> is congruent to
+<md>
+<mrow>\frac{2}{p-3}+\frac{2}{p-4}+\frac{2}{p-7}+\frac{2}{p-8}+\frac{2}{p-11}+\dots,</mrow>
+<mrow>-\frac{2}{p-2}-\frac{2}{p-3}-\frac{2}{p-6}-\frac{2}{p-7}-\frac{2}{p-10}-\dots</mrow>
+</md>
+[the signs were given <m>+</m> erroneously]. For any <m>p</m>,
+<md>
+<mrow>q_2\equiv-\frac{1}{p-1}+\frac{1}{p-2}-\frac{1}{p-3}+\dots \pmod{p}.</mrow>
+</md>
+</p>
+
+<!-- page 106 (PDF 124) -->
+<p>
+Jean Plana<!-- Original: footnote 6 --><fn xml:id="ch4-fn-6"><pubtitle>Mem. Acad. Turin</pubtitle>, (2), 20, 1863, 120.</fn> developed <m>\{(M-1)+1\}^p</m> and obtained
+<md>
+<mrow>M^p-M-\{(M-1)^p-(M-1)\}=pf(M),</mrow>
+<mrow>f(M)=M-1+\frac{p-1}{2}(M-1)^2+\frac{(p-1)(p-2)}{2\cdot 3}(M-1)^3+\dots+(M-1)^{p-1}.</mrow>
+</md>
+Take <m>M=m, m-1, \dots, 1</m> in the first equation and add. Thus
+<md>
+<mrow>\frac{m^p-m}{p}=f(1)+\dots+f(m)=s_1+\frac{p-1}{2}s_2+\dots+s_{p-1},</mrow>
+</md>
+where <m>s_i=1^i+2^i+\dots+(m-1)^i</m>. For <m>j\gt 1</m>, we may replace <m>p</m> by <m>j</m> and get
+<md>
+<mrow>m^j-m=js_{j-1}+\binom{j}{2}s_{j-2}+\binom{j}{3}s_{j-3}+\dots+js_1,</mrow>
+</md>
+a result obtained by Plana by a long discussion [Euler<xref ref="ch4-fn-41" text="custom"><m>{}^{41}</m></xref>]. He concluded erroneously that each <m>s_i</m> is divisible by <m>m</m> (for <m>m=3</m>, <m>s_2=5</m>).
+</p>
+
+<p>
+F. Proth<!-- Original: footnote 7 --><fn xml:id="ch4-fn-7"><pubtitle>Comptes Rendus Paris</pubtitle>, 83, 1876, 1288.</fn> stated that, if <m>p</m> is a prime, <m>2^p-2</m> is not divisible by <m>p^2</m> [error, see Meissner<xref ref="ch4-fn-33" text="custom"><m>{}^{33}</m></xref>].
+</p>
+
+<p>
+M. A. Stern<!-- Original: footnote 8 --><fn xml:id="ch4-fn-8"><pubtitle>Jour. für Math.</pubtitle>, 100, 1887, 182<ndash/>8.</fn> proved that, if <m>p</m> is an odd prime,
+<md>
+<mrow>\frac{m^p-m}{p}\equiv s_1-\tfrac{1}{2}s_2+\tfrac{1}{3}s_3-\dots-\frac{1}{p-1}s_{p-1}\equiv\sigma_{p-1}+\tfrac{1}{2}\sigma_{p-2}+\dots+\frac{1}{p-1}\sigma_1</mrow>
+<mrow>\equiv\tfrac{1}{2}\left(\frac{m}{p-1}+\frac{m^2}{p-2}+\dots+m^{p-1}\right)+\frac{1}{p-2}s_2+\frac{1}{p-4}s_4+\dots+s_{p-1} \pmod{p},</mrow>
+</md>
+for <m>s_i</m> as by Plana and <m>\sigma_i=1^i+2^i+\dots+m^i</m>. Proof is given of the formula below <xref ref="ch4-eq-2" text="custom">(2)</xref> of Eisenstein<xref ref="ch4-fn-3" text="custom"><m>{}^{3}</m></xref> and Sylvester's formulæ for <m>q_2</m> (corrected), as well as several related formulæ.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 9 --><fn xml:id="ch4-fn-9"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 95, 1887, II, 616<ndash/>7.</fn> used Stern's congruences to prove that the coefficient of the highest power of <m>x</m> in a polynomial <m>f(x)</m> of degree <m>p-2</m> is congruent to <m>(m^p-m)/p</m> modulo <m>p</m> if <m>f(x)</m> satisfies one of the systems of equations
+<md>
+<mrow>f(\lambda)=(-1)^{\lambda+1}\lambda^{p-3}s_\lambda(m-1), \qquad f(\lambda)=\lambda^{p-3}s_{p-\lambda}(m) \qquad (\lambda=1, \dots, p-1).</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 10 --><fn xml:id="ch4-fn-10"><pubtitle>Théorie des nombres</pubtitle>, 1891, 423.</fn> proved that <m>q_2</m> is a square only for <m>p=2, 3, 7</m>, and stated the result by Desmarest.<xref ref="ch4-fn-4" text="custom"><m>{}^{4}</m></xref>
+</p>
+
+<p>
+F. Panizza<!-- Original: footnote 11 --><fn xml:id="ch4-fn-11"><pubtitle>Periodico di Mat.</pubtitle>, 10, 1895, 14<ndash/>16, 54<ndash/>58.</fn> enumerated the combinations <m>p</m> at a time of <m>ap</m> distinct things separated into <m>p</m> sets of <m>a</m> each, by counting for each <m>r</m> the combinations of the things belonging to <m>r</m> of the <m>p</m> sets:
+<md>
+<mrow>\binom{ap}{p}=\sum_{r=1}^{p}\binom{p}{r}\sum\binom{a}{i_1}\binom{a}{i_2}\cdots\binom{a}{i_r},</mrow>
+</md>
+<!-- page 107 (PDF 125) -->
+where <m>i_1+\dots+i_r=p</m>, <m>i_j\gt 0</m>. The term given by <m>r=p</m> is <m>a^p</m>. For <m>p</m> a prime, the left member is <m>\equiv a \pmod{p}</m> and we have Fermat's theorem. By induction on <m>r</m>,
+<md>
+<mrow>\sum\binom{a}{i_1}\cdots\binom{a}{i_r}=\sum_{i=0}^{r-1}(-1)^i\binom{r}{i}\binom{(r-i)a}{p}.</mrow>
+</md>
+Taking <m>r=p</m>, we have
+<md>
+<mrow>\frac{a^p-a}{p}=\frac{1}{p}\left\{\binom{ap}{p}-a\right\}+\sum_{i=1}^{p-1}(-1)^i\frac{1}{i}\binom{p-1}{i-1}\binom{(p-i)a}{p}.</mrow>
+</md>
+</p>
+
+<p>
+D. Mirimanoff<!-- Original: footnote 12 --><fn xml:id="ch4-fn-12"><pubtitle>Jour. für Math.</pubtitle>, 115, 1895, 295<ndash/>300.</fn> wrote <m>a_0</m> for the least positive integer making <m>a_0p+1</m> divisible by the prime <m>r\lt p</m>, and denoted the quotient by <m>r^{e_0}b_1</m>, where <m>b_1</m> is prime to <m>r</m>. Similarly, let <m>a_i</m> be the least positive integer such that <m>a_ip+b_i=r^{e_i}b_{i+1}</m>. We ultimately find an <m>n</m> for which <m>b_n=1</m>. Then <m>b_{n+i}=b_i</m>. By <xref ref="ch4-eq-2" text="custom">(2)</xref>,
+<md>
+<mrow>q_{b_i}-\frac{a_i}{b_i}\equiv e_iq_r+q_{b_{i+1}}, \qquad -\sum_{i=0}^{n-1}\frac{a_i}{b_i}\equiv q_r\sum e_i \pmod{p}.</mrow>
+</md>
+Let <m>r</m> belong to the exponent <m>\omega</m> modulo <m>p</m> and set <m>e\omega=p-1</m>. Then <m>\sum e_i=\omega</m>, while <m>1, b_1, \dots, b_{n-1}</m> are the distinct residues of the <m>e</m>th powers of the integers <m>\lt r</m> and prime to <m>r</m>. Thus
+<md>
+<mrow>q_r\equiv e\sum_{i=0}^{n-1}\frac{a_i}{b_i} \pmod{p}.</mrow>
+</md>
+The formula obtained by taking <m>r</m> a primitive root of <m>p</m> is included in the following, which holds also for any prime <m>r</m>:
+<md>
+<mrow>q_r\equiv\sum_{\beta_i=1}^{p-1}\frac{\alpha_i}{\beta_i} \pmod{p},</mrow>
+</md>
+<m>\alpha_i</m> being the least positive integer for which <m>\alpha_ip+\beta_i\equiv 0 \pmod{r}</m>. Set <m>\beta_i=p-\delta</m>, <m>p'p\equiv 1 \pmod{r}</m>, <m>0\lt p'\lt r</m>. Then <m>\alpha_i\equiv p'\delta-1 \pmod{r}</m>,
+<md>
+<mrow>q_r\equiv\sum_{\delta=1}^{p-1}\frac{\{p'\delta\}}{p-\delta} \pmod{p},</mrow>
+</md>
+<m>\{k\}</m> being the least positive residue modulo <m>r</m> of <m>k</m>. Whence Sylvester's<xref ref="ch4-fn-5" text="custom"><m>{}^{5}</m></xref> statement.
+</p>
+
+<p>
+J. S. Aladow<!-- Original: footnote 13 --><fn xml:id="ch4-fn-13"><pubtitle>St. Petersburg Math. Soc.</pubtitle> (Russian), 1899, 40<ndash/>44.</fn> proved that <xref ref="ch4-eq-1" text="custom">(1)</xref> has at most <m>(p\mp 1)/4</m> roots if <m>p=4m\pm 1</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 13a --><fn xml:id="ch4-fn-13a"><pubtitle>Messenger Math.</pubtitle>, 29, 1899<ndash/>1900, 158. See Cunningham<m>{}^{128}</m><!-- XREF: ch6, footnote 128 -->, <xref ref="ch6" text="custom">Ch. VI</xref>.</fn> listed 27 cases in which <m>r^{p-1}\equiv 1</m> or <m>r^l\equiv 1 \pmod{p^t}</m>, <m>r\lt p^{t-1}</m>, where <m>l</m> is a divisor of <m>p-1</m>. For the 11 cases of the first kind, <m>p=5, 7, 17, 19, 29, 37, 43, 71, 487</m>.
+</p>
+
+<p>
+W. Fr. Meyer<!-- Original: footnote 14 --><fn xml:id="ch4-fn-14"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 2, 1901, 141<ndash/>6.</fn> proved by induction that, if <m>p</m> is a prime, <m>x^{p-1}-1</m> is divisible by <m>p^k</m> <m>(1\leqq k\lt n)</m>, but not by <m>p^{k+1}</m>, for exactly <m>p^{n-1-k}(p-1)^2</m> positive integers <m>x\lt p^n</m> and prime to <m>p</m>, and is divisible by <m>p^n</m> for the remaining <m>p-1</m> such integers. Set
+<md>
+<mrow>A=a+\mu_1p+\dots+\mu_np^n \quad (1\leqq a\lt p,\ 0\leqq\mu_i\lt p), \qquad \lambda_\rho=(a^{p^\rho}-a^{p^{\rho-1}})/p^\rho.</mrow>
+</md>
+<!-- page 108 (PDF 126) -->
+If <m>k</m> is the least index for which <m>\mu_k\not\equiv\lambda_k</m>, <m>\mu_h\equiv\lambda_h \pmod{p}</m> for <m>h\lt k</m>, then <m>A^{p-1}-1</m> is divisible by <m>p^k</m>, but not by <m>p^{1+k}</m>.
+</p>
+
+<p>
+A. Palmström and A. Pollak<!-- Original: footnote 15 --><fn xml:id="ch4-fn-15"><pubtitle>L'intermédiaire des math.</pubtitle>, 8, 1901, 122, 205<ndash/>6 (7, 1900, 357).</fn> proved that, if <m>p</m> is a prime and <m>n</m>, <m>m</m> are the exponents to which <m>a</m> belongs modulo <m>p</m>, <m>p^2</m>, respectively, then <m>a^{np}-1</m> is divisible by <m>p^2</m>, so that <m>m</m> is a multiple of <m>n</m> and a divisor of <m>np</m>, whence <m>m=n</m> or <m>pn</m>. Thus according as <m>a^{p-1}</m> is or is not <m>\equiv 1 \pmod{p^2}</m>, <m>m=n</m> or <m>m=np</m>.
+</p>
+
+<p>
+Worms de Romilly<!-- Original: footnote 15a --><fn xml:id="ch4-fn-15a"><em>Ibid.</em>, 214<ndash/>5.</fn> noted that, if <m>\omega</m> is a primitive root of <m>p^2</m>, the incongruent roots of <m>x^{p-1}\equiv 1 \pmod{p^2}</m> are <m>\omega^{jp}(j=1, \dots, p-1)</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 16 --><fn xml:id="ch4-fn-16"><pubtitle>Quar. Jour. Math.</pubtitle>, 32, 1901, 1<ndash/>27, 240<ndash/>251.</fn> proved that if <m>r</m> is a positive integer <m>\lt p</m>, <m>p</m> a prime,
+<md>
+<mrow>r^{p-1}=1+g_1p+\tfrac{1}{2}({g_1}^2-g_2)p^2+\tfrac{1}{6}({g_1}^3-3g_1g_2+2g_3)p^3+\dots,</mrow>
+</md>
+where <m>g_n</m> is the sum of the <m>n</m>th powers of
+<md>
+<mrow>\frac{1}{\sigma}, \frac{2}{[2\sigma]}, \dots, \frac{r-1}{[(r-1)\sigma]}; \frac{1}{r+\sigma}, \frac{2}{r+[2\sigma]}, \dots, \frac{r-1}{r+[(r-1)\sigma]}; \frac{1}{2r+\sigma}, \dots,</mrow>
+</md>
+<m>\sigma</m> being the least positive residue modulo <m>r</m> of <m>-p</m>. If <m>\mu_i</m> is the least positive solution of <m>\sigma\mu_i\equiv i \pmod{r}</m>, viz., <m>p\mu_i+i\equiv 0</m>, then
+<md>
+<mrow>g_1=\frac{\mu_1}{1}+\frac{\mu_2}{2}+\dots+\frac{\mu_{r-1}}{r-1}+\frac{\mu_1}{r+1}+\frac{\mu_2}{r+2}+\dots+\frac{\mu_{r-1}}{2r-1}+\frac{\mu_1}{2r+1}+\dots.</mrow>
+</md>
+Set <m>\mu_r=0</m>, <m>\mu_{i+jr}=\mu_i</m>. Then
+<md>
+<mrow>g_n=\sum_{i=1}^{p-1}\left(\frac{\mu_i}{i}\right)^n, \qquad \sum_{i=1}^{p-1}\frac{\mu_i}{i^2}\equiv 0 \pmod{p}.</mrow>
+</md>
+Sylvester's corrected results are proved. From <m>(1+1)^p</m>,
+<md>
+<mrow>\frac{2^p-2}{p}\equiv 1-\tfrac{1}{2}+\tfrac{1}{3}-\dots-\frac{1}{p-1}\equiv 2\left(1+\tfrac{1}{3}+\dots+\frac{1}{p-2}\right) \pmod{p}.</mrow>
+</md>
+For <m>r'=r+kp</m>, let <m>\mu_i'</m> be the positive root of <m>p\mu_i'+i\equiv 0 \pmod{r'}</m>. Then
+<md>
+<mrow>r'^{p-1}=1+h_1p+\tfrac{1}{2}({h_1}^2-h_2)p^2+\dots, \qquad h_n=\sum_{i=1}^{p-1}\left(\frac{\mu_i'}{i}\right)^n.</mrow>
+</md>
+It is shown that, for some integer <m>t</m>,
+<md>
+<mrow>h_1-g_1+\frac{k}{r}=tp, \qquad h_2-g_2\equiv-2\frac{k}{r}-\frac{k^2}{r^2}+2t\equiv\frac{2k}{r}g_1-\frac{k^2}{r^2} \pmod{p},</mrow>
+<mrow>r^{p^i(p-1)}\equiv 1+g_1p^{i+1}-\tfrac{1}{2}g_2p^{i+2} \pmod{p^{i+3}}.</mrow>
+</md>
+</p>
+
+<p>
+Glaisher,<!-- Original: footnote 17 --><fn xml:id="ch4-fn-17"><pubtitle>Messenger Math.</pubtitle>, 30, 1900<ndash/>1, 78.</fn> using the same notations, gave
+<md>
+<mrow>r^{p-1}\equiv 1+p\left(\frac{\mu_1}{1}+\frac{\mu_2}{2}+\dots+\frac{\mu_{p-1}}{p-1}\right) \pmod{p^2}.</mrow>
+</md>
+</p>
+
+<!-- page 109 (PDF 127) -->
+<p>
+Glaisher<!-- Original: footnote 18 --><fn xml:id="ch4-fn-18"><pubtitle>Proc. London Math. Soc.</pubtitle>, 33, 1900<ndash/>1, 49<ndash/>50.</fn> considered <m>q_u</m> in connection with Bernoullian numbers and gave
+<md>
+<mrow>\frac{3^{p-1}-1}{p}\equiv-\tfrac{2}{3}\left(1+\frac{1}{2}+\dots+\frac{1}{k}\right) \pmod{p=3k+1}.</mrow>
+</md>
+</p>
+
+<p>
+A. Pleskot<!-- Original: footnote 19 --><fn xml:id="ch4-fn-19"><pubtitle>Zeitschrift für das Realschulwesen</pubtitle>, Wien, 27, 1902, 471<ndash/>2.</fn> duplicated the work of Plana.<xref ref="ch4-fn-6" text="custom"><m>{}^{6}</m></xref>
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 20 --><fn xml:id="ch4-fn-20"><pubtitle>Niedere Zahlentheorie</pubtitle>, I, 1902, 159<ndash/>169.</fn> gave an exposition of the work by Sylvester,<xref ref="ch4-fn-5" text="custom"><m>{}^{5}</m></xref> Stern,<xref ref="ch4-fn-8" text="custom"><m>{}^{8}</m></xref> Mirimanoff.<xref ref="ch4-fn-12" text="custom"><m>{}^{12}</m></xref>
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 21 --><fn xml:id="ch4-fn-21"><pubtitle>Math. Annalen</pubtitle>, 60, 1905, 471<ndash/>490.</fn> set, for any odd integer <m>p</m> and for <m>u</m> prime to <m>p</m>,
+<md>
+<mrow>q_u=\frac{1}{p}(u^{\phi(p)}-1).</mrow>
+</md>
+Then,<!-- Original: footnote * (printed on the line of footnote 20) --><fn xml:id="ch4-fn-star">The greatest integer <m>\leqq x</m> is denoted by <m>[x]</m>.</fn> as a generalization of <xref ref="ch4-eq-2" text="custom">(2)</xref>,
+<md>
+<mrow>q_{uv}\equiv q_u+q_v, \qquad q_{u+pv}\equiv q_u+\frac{v\phi(p)}{u} \pmod{p},</mrow>
+<mrow>q_u\equiv\sum_\nu\frac{1}{u\nu}\left[\frac{u\nu}{p}\right], \qquad 2q_2\equiv\sum\frac{1}{\lambda}\equiv-\sum\frac{1}{\mu} \pmod{p},</mrow>
+</md>
+where <m>\nu</m> ranges over the positive integers <m>\lt p</m> and prime to <m>p</m>; <m>\lambda</m> over those <m>\gt p/2</m>; <m>\mu</m> over those <m>\lt p/2</m>. Henceforth, let <m>p</m> be an odd prime and set <m>N=\{(p-1)!+1\}/p</m>. Then <m>N\equiv q_1+\dots+q_{p-1}</m>,
+<md>
+<mrow>q_2\equiv-\tfrac{1}{3}\sum_{\nu=1}^{[p/4]}\frac{1}{\nu}, \qquad 3q_3\equiv-2\sum_{\nu=1}^{[p/3]}\frac{1}{\nu}, \qquad 5q_5\equiv-2\sum_{a=1}^{[p/5]}\frac{1}{a}-2\sum_{b=1}^{[2p/5]}\frac{1}{b},</mrow>
+</md>
+modulo <m>p</m>. If <m>\psi(n)</m> is the number of sets of positive solutions <m>\lt p</m> of <m>\mu\nu=n</m> and hence the number of divisors between <m>n/p</m> and <m>p</m> of <m>n</m>,
+<md>
+<mrow>N\equiv\sum_{n=1}^{(p-1)^2}\frac{\psi(n)}{n}\left[\frac{n}{p}\right] \pmod{p}.</mrow>
+</md>
+Employing Legendre's symbol and Bernoullian numbers, we have
+<md>
+<mrow>A=\sum_{\nu=1}^{p-1}\left(\frac{\nu}{p}\right)q_\nu\equiv 0 \text{ or } (-1)^{n-1}2B_n \pmod{p},</mrow>
+</md>
+according as <m>p=4n+3</m> or <m>4n+1</m>. In the respective cases,
+<md>
+<mrow>\sum_{\nu=1}^{p-1}\left(\frac{\nu}{p}\right)pq_\nu\equiv Cl(-p) \text{ or } 0 \pmod{p},</mrow>
+</md>
+where <m>Cl(-\Delta)</m> is the number of classes of positive primitive forms <m>ax^2+bxy+cy^2</m> of negative discriminant <m>b^2-4ac=-\Delta</m>. Also, modulo <m>p</m>,
+<!-- The subscripts a and alpha in the next display are read by their shapes at 800 dpi: the round, -->
+<!-- stemless glyph as alpha, the glyph with a stem and tail as a (PDF 127). -->
+<md>
+<mrow>A-N\equiv\sum_{\nu=1}^{p-1}\frac{1}{\nu^2}\left[\frac{\nu^2}{p}\right], \qquad q_\alpha\equiv 2\sum_a\frac{1}{a\alpha}\left[\frac{a\alpha}{p}\right],</mrow>
+<mrow>q_a\equiv 2\sum_b\frac{1}{ab}\left[\frac{ab}{p}\right], \qquad q_b\equiv 2\sum_a q_a-2\sum_\beta q_\beta+2\sum_a\frac{1}{ab}\left[\frac{ab}{p}\right],</mrow>
+</md>
+where <m>a</m>, <m>\alpha</m> are quadratic residues of <m>p</m>, and <m>b</m>, <m>\beta</m> non-residues.
+</p>
+
+<!-- page 110 (PDF 128) -->
+<p>
+H. F. Baker<!-- Original: footnote 22 --><fn xml:id="ch4-fn-22"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 4, 1906, 131<ndash/>5.</fn> extended Sylvester's theorem to any modulus <m>N</m>:
+<md>
+<mrow>\frac{r^{\phi(N)}-1}{N}\equiv\sum_{i=1}^{\phi(N)}\frac{\{N'm_i\}}{N-m_i} \pmod{N},</mrow>
+</md>
+where the <m>m_i</m> denote the integers <m>\lt N</m> and prime to <m>N</m>, <m>N'N\equiv 1 \pmod{r}</m>, and <m>\{k\}</m> is the least positive residue modulo <m>r</m> of <m>k</m>.
+</p>
+
+<p>
+Lerch<!-- Original: footnote 23 --><fn xml:id="ch4-fn-23"><pubtitle>Comptes Rendus Paris</pubtitle>, 142, 1906, 35<ndash/>38.</fn> extended Mirimanoff's<xref ref="ch4-fn-12" text="custom"><m>{}^{12}</m></xref> formula to the case of a composite modulus <m>m</m>. Set
+<md>
+<mrow>q(a, m)=\frac{1}{m}(a^{\phi(m)}-1).</mrow>
+</md>
+Let <m>a</m> belong to the exponent <m>\phi(m)/e</m>. Then <m>q(a, m)\equiv e\sum\alpha/\beta \pmod{m}</m>, where <m>\beta</m> ranges over the residues of the incongruent powers of <m>a</m>, and <m>m\alpha+\beta\equiv 0 \pmod{a}</m>, <m>0\leqq\alpha\lt a</m>. As an extension of Sylvester's theorem,
+<md>
+<mrow>q(a, m)\equiv\sum\frac{r_\nu}{\nu}\equiv-\sum\frac{r_\nu'}{\nu} \pmod{m},</mrow>
+</md>
+where <m>\nu</m> ranges over the integers <m>\lt m</m> and prime to <m>m</m>, while
+<md>
+<mrow>mr_\nu+\nu\equiv 0, \qquad mr_\nu'-\nu\equiv 0 \pmod{a}, \qquad 0\leqq r_\nu\lt a, \qquad 0\leqq r_\nu'\lt a.</mrow>
+</md>
+For <m>m=m_1\dots m_k</m>, where the <m>m_j</m> are relatively prime,
+<md>
+<mrow>q(a, m)\equiv\sum_{j=1}^{k}n_jn_j'\phi(n_j)q(a, m_j) \pmod{m},</mrow>
+</md>
+where <m>m=m_jn_j</m>, <m>n_j^2n_j'\equiv 1 \pmod{m_j}</m>.
+</p>
+
+<p>
+H. Hertzer<!-- Original: footnote 24 --><fn xml:id="ch4-fn-24"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 13, 1908, 107.</fn> verified that, for <m>\alpha\lt p\lt 307</m>, <m>\alpha^{p-1}-1</m> is divisible by <m>p^3</m><!-- The exponent is a clear 3 at 1200 dpi (PDF 128); kept as printed. --> only for <m>\alpha=68</m>, <m>p=113</m>; <m>\alpha=3, 9</m>, <m>p=11</m>. He examined all the primes between 307 and 751, but only for <m>\alpha</m> and <m>p-\alpha</m> when <m>\alpha\lt\sqrt{p}</m>, finding only <m>p=113</m>, <m>\alpha=68</m>. Removing the restriction <m>\alpha\lt\sqrt{p}</m>, he found only the solutions
+<md>
+<mrow>p=11, \alpha=3; \qquad p=331, \alpha=18, 71; \qquad p=353, \alpha=14;</mrow>
+<mrow>p=487, \alpha=10, 175; \quad p=673, \alpha=22,</mrow>
+</md>
+together with the square of each <m>\alpha</m>.
+</p>
+
+<p>
+A. Friedmann and J. Tamarkine<!-- Original: footnote 25 --><fn xml:id="ch4-fn-25"><pubtitle>Jour. für Math.</pubtitle>, 135, 1909, 146<ndash/>156.</fn> gave formulas connecting <m>q_u</m> with Bernoullian numbers and <m>[u/p]</m>.
+</p>
+
+<p>
+A. Wieferich<!-- Original: footnote 26 --><fn xml:id="ch4-fn-26"><pubtitle>Jour. für Math.</pubtitle>, 136, 1909, 293<ndash/>302.</fn> proved that if <m>x^p+y^p+z^p=0</m> is satisfied by integers <m>x</m>, <m>y</m>, <m>z</m> prime to <m>p</m>, where <m>p</m> is an odd prime, then <m>2^{p-1}\equiv 1 \pmod{p^2}</m>. Shorter proofs were given by D. Mirimanoff<!-- Original: footnote 27 --><fn xml:id="ch4-fn-27"><pubtitle>L'enseignement math.</pubtitle>, 11, 1909, 455<ndash/>9.</fn> and G. Frobenius.<!-- Original: footnote 28 --><fn xml:id="ch4-fn-28"><pubtitle>Sitzungsber. Ak. Wiss. Berlin</pubtitle>, 1909, 1222<ndash/>4; reprinted in <pubtitle>Jour. für Math.</pubtitle>, 137, 1910, 314.</fn>
+</p>
+
+<p>
+D. A. Grave<!-- Original: footnote 29 --><fn xml:id="ch4-fn-29"><pubtitle>An elementary text on the theory of numbers</pubtitle> (in Russian), Kiev, 1909, p. 315; <pubtitle>Kiev Izv. Univ.</pubtitle>, 1909, Nos. 2<ndash/>10.</fn> gave the residue of <m>q_2</m> for each prime <m>p\lt 1000</m> and thought he could prove that <m>2^p-2</m> is never divisible by <m>p^2</m> (error, Meissner<xref ref="ch4-fn-33" text="custom"><m>{}^{33}</m></xref>).
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 30 --><fn xml:id="ch4-fn-30"><pubtitle>Report British Assoc.</pubtitle> for 1910, 530. <pubtitle>L'intermédiaire des math.</pubtitle>, 18, 1911, 47; 19, 1912, 159. <pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 8, 1910, xiii.</fn> verified that <m>2^p-2</m> is not divisible by <m>p^2</m> for any prime <m>p\lt 1000</m>, and<!-- Original: footnote 31 --><fn xml:id="ch4-fn-31"><pubtitle>L'intermédiaire des math.</pubtitle>, 18, 1911, 47. Cf., 20, 1913, 206.</fn> that <m>3^p-3</m> is not divisible by <m>p^2</m> for a prime <m>p=2^a3^b+1\lt 100</m>.
+</p>
+
+<p>
+W. H. L. Janssen van Raay<!-- Original: footnote 32 --><fn xml:id="ch4-fn-32"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, (2), 10, 1912, 172<ndash/>7.</fn> noted that <m>2^p-2</m> is not divisible by <m>p^2</m> in general.
+</p>
+
+<!-- page 111 (PDF 129) -->
+<p>
+L. Bastien<!-- Original: footnote 32a --><fn xml:id="ch4-fn-32a"><pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 4<ndash/>6. It is stated that G. Tarry had verified in 1911 that <m>2^p-2</m> is not divisible by a prime <m>p\lt 1013</m>.</fn> verified that <xref ref="ch4-eq-1" text="custom">(1)</xref> holds for <m>p\lt 50</m> only for <m>p=43</m>, <m>\alpha=19</m>, and for Jacobi's<xref ref="ch4-fn-2" text="custom"><m>{}^{2}</m></xref> cases. He stated that, if <m>p=4p\pm 1</m><!-- As printed: "p=4p±1" (clear at 1000 dpi, PDF 129); p=4h±1 is presumably meant, h being the h of the display. --> is a prime,
+<md>
+<mrow>-\tfrac{1}{2}q_2\equiv 1+1/3+1/5+\dots+1/(2h-1) \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+W. Meissner<!-- Original: footnote 33 --><fn xml:id="ch4-fn-33"><pubtitle>Sitzungsber. Ak. Wiss. Berlin</pubtitle>, 1913, 663<ndash/>7.</fn> gave a table showing the least positive residue of <m>(2^t-1)/p</m> modulo <m>p</m> for each prime <m>p\lt 2000</m>, where <m>t</m> is the exponent to which 2 belongs modulo <m>p</m>. In particular, <m>2^p-2</m> is divisible by the square of the prime <m>p=1093</m>, contrary to Proth<xref ref="ch4-fn-7" text="custom"><m>{}^{7}</m></xref> and Grave,<xref ref="ch4-fn-29" text="custom"><m>{}^{29}</m></xref> but for no other <m>p\lt 2000</m>.
+</p>
+
+<p>
+In the chapter on Fermat's last theorem<!-- XREF: Volume II, not in this book --> will be given not only the condition <m>q_2\equiv 0 \pmod{p}</m> of Wieferich<xref ref="ch4-fn-26" text="custom"><m>{}^{26}</m></xref> but also <m>q_3\equiv 0 \pmod{p}</m>, etc., with citations to D. Mirimanoff, <pubtitle>Comptes Rendus Paris</pubtitle>, 150, 1910, 204<ndash/>6, and <pubtitle>Jour. für Math.</pubtitle>, 139, 1911, 309<ndash/>324; H. S. Vandiver, <em>ibid.</em>, 144, 1914, 314<ndash/>8; G. Frobenius, <pubtitle>Sitzungsber. Ak. Wiss. Berlin</pubtitle>, 1910, 200<ndash/>8; 1914, 653<ndash/>81. These papers give further properties of <m>q_u</m>.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 34 --><fn xml:id="ch4-fn-34"><pubtitle>Jour. für Math.</pubtitle>, 142, 1913, 41<ndash/>50.</fn> employed the identity
+<md>
+<mrow>(a+b+c)^p-(a+b-c)^p+(a-b-c)^p-(a-b+c)^p</mrow>
+<mrow>=2\binom{p}{1}c\{(a+b)^{p-1}-(a-b)^{p-1}\}+2\binom{p}{3}c^3\{(a+b)^{p-3}-(a-b)^{p-3}\}+\dots</mrow>
+</md>
+for <m>a=b=1</m>, <m>c=2</m> or 1 to get expressions for <m>q_2</m> or <m>q_3</m>, whence
+<md>
+<mrow>\frac{3^p-3}{p}\equiv 2\left\{\frac{2^{p-1}}{1}+\frac{2^{p-3}}{3}+\frac{2^{p-5}}{5}+\dots+\frac{2^2}{p-2}\right\} \pmod{p},</mrow>
+</md>
+for an odd prime <m>p</m>. Comparing this with the value of <m>(3^p-3)/p</m> obtained by expanding <m>(2+1)^p</m>, we see that
+<md>
+<mrow>\frac{2^p-2}{p}\equiv 2^{p-1}+\tfrac{1}{2}\cdot 2^{p-2}+\tfrac{1}{3}\cdot 2^{p-3}+\dots+\frac{1}{p-1}\cdot 2 \pmod{p}.</mrow>
+</md>
+Again,
+<md>
+<mrow>q_2\equiv 2-\left(\frac{p-1}{2}\right)^2+\sum\operatorname{sgn}.(s-t)\,(-1)^{s+t+1}s \pmod{p},</mrow>
+</md>
+summed for all sets of solutions of <m>s^2\equiv t^2+1 \pmod{p}</m>. Finally,
+<md>
+<mrow>q_2\equiv\sum_{h=1}^{p-1}\left\{(r^h-r^{-h})\sum_g(r^{2gh}-1)^{-1}\right\},</mrow>
+</md>
+where <m>r</m> is a primitive <m>p</m>th root of unity.
+</p>
+
+<!-- The asterisks before the names Brocard and Verkaart are printed in the text (the book's mark -->
+<!-- for papers not seen by the author); they are not footnote marks. -->
+<p>
+*H. Brocard<!-- Original: footnote 35 --><fn xml:id="ch4-fn-35"><pubtitle>Revista de la Sociedad Mat. Española</pubtitle>, 3, 1913<ndash/>4, 113<ndash/>4.</fn> commented on <m>a^{p-1}\equiv 1 \pmod{p^n}</m>. *H. G. A. Verkaart<!-- Original: footnote 36 --><fn xml:id="ch4-fn-36"><pubtitle>Wiskundig Tijdschrift</pubtitle>, vol. 2, 1906, 238<ndash/>240.</fn> treated the divisibility of <m>a^p-a</m> by <m>p</m>. E. Fauquembergue<!-- Original: footnote 37 --><fn xml:id="ch4-fn-37"><pubtitle>L'intermédiaire des math.</pubtitle>, 1914, 33.</fn> checked that <m>2^p\equiv 2 \pmod{p^2}</m> for <m>p=1093</m>.
+</p>
+
+<p>
+N. G. W. H. Beeger<!-- Original: footnote 38 --><fn xml:id="ch4-fn-38"><pubtitle>Messenger Math.</pubtitle>, 43, 1913<ndash/>4, 72<ndash/>84.</fn> tabulated all roots of <m>x^{p-1}\equiv 1 \pmod{p^2}</m> for each prime <m>p\lt 200</m>. If <m>\omega</m> is a primitive root of <m>p^2</m>, the absolutely least residue
+<!-- page 112 (PDF 130) -->
+<m>\pm x_1</m> modulo <m>p^2</m> of <m>\omega^p</m> is a root, that <m>(\pm x_2)</m> of <m>{x_1}^2</m> is a second root, that <m>(\pm x_3)</m> of <m>x_1x_2</m> is a third root, etc., until the root <m>\pm x_s</m> is reached, where <m>s=(p-1)/2</m>. The remaining roots are <m>p^2-x_i(i=1, \dots, s)</m>. He proved that
+<md>
+<mrow>(x_1\dots x_s)^2\equiv(-1)^{\frac{p+1}{2}} \pmod{p^2}.</mrow>
+</md>
+Hence <m>x_1\dots x_s\equiv\pm 1</m> if <m>p=4n+1</m>.
+</p>
+
+<p>
+W. Meissner<!-- Original: footnote 39 --><fn xml:id="ch4-fn-39"><pubtitle>Sitzungsber. Berlin Math. Gesell.</pubtitle>, 13, 1914, 96<ndash/>107.</fn> wrote <m>h_m</m> for the residue <m>\lt p^m</m> of <m>h^{p^{m-1}}</m> modulo <m>p^m</m>. When <m>h</m> varies from 1 to <m>p-1</m>, we get <m>p-1</m> roots <m>h_m</m> of <m>x^{p-1}\equiv 1 \pmod{p^m}</m>. The product of the roots given by <m>h=1, \dots, (p-1)/2</m>, is <m>\equiv(-1)^z</m> or <m>(-1)^z\sigma</m> <m>\pmod{p^m}</m>, according as <m>p=4n-1</m> or <m>4n+1</m>, where <m>z</m> is the number of pairs of integers <m>\lt p/2</m> whose product is <m>\equiv-1 \pmod{p}</m>, and <m>\sigma</m> is the smaller of the two roots of <m>x^2\equiv-1 \pmod{p}</m>. No number <m>\lt p</m> which belongs to one of the exponents 2, 3, 4, 6, modulo <m>p</m>, can be a root of <m>x^{p-1}\equiv 1 \pmod{p^2}</m>. A root of the latter is given for each prime <m>p\lt 300</m>, and a root modulo <m>p^3</m> for each <m>p\lt 200</m>; also the exponent to which each root belongs.
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 40 --><fn xml:id="ch4-fn-40"><pubtitle>Ann. sc. l'école norm. sup.</pubtitle>, (3), 31, 1914, 171<ndash/>9.</fn> noted that, if we select <m>2r</m> distinct integers <m>a_s</m>, <m>b_s</m> <m>(s=1, \dots, r)</m> from <m>1, \dots, p-1</m>, such that <m>a_s+b_s=p</m>, then
+<md>
+<mrow>\frac{a_1\dots a_r}{b_1\dots b_r}=(-1)^r(1-pA), \quad A\equiv\sum_{s=1}^{r}\frac{1}{b_s}\equiv\sum_{s=1}^{r}\left(q_{a_s}-q_{b_s}\right) \pmod{p}.</mrow>
+</md>
+Proof is given of various results by Lerch,<xref ref="ch4-fn-21" text="custom"><m>{}^{21}</m></xref> also of simple relations between <m>q_a</m> and Bernoullian numbers, and of the final formula by Plana,<xref ref="ch4-fn-6" text="custom"><m>{}^{6}</m></xref> here attributed to Euler.<!-- Original: footnote 41 --><fn xml:id="ch4-fn-41">Euler, <pubtitle>Institutiones Calculi Diff.</pubtitle>, 1755, 406. Proof, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 48, 1888, 48.</fn>
+</p>
+
+<p>
+H. S. Vandiver<!-- Original: footnote 42 --><fn xml:id="ch4-fn-42"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 22, 1915, 61<ndash/>7.</fn> proved that there are not fewer than <m>[\sqrt{p}]</m> and not more than <m>p-(1+\sqrt{2p-5})/2</m> incongruent least positive residues of <m>1, 2^{p-1}, \dots, (p-1)^{p-1}</m>, modulo <m>p^2</m>.
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 43 --><fn xml:id="ch4-fn-43"><pubtitle>Oversigt Danske Vidensk. Selsk. Forhandlinger</pubtitle>, 1915, 518<ndash/>9, 177<ndash/>180; cf. Lerch's<xref ref="ch4-fn-21" text="custom"><m>{}^{21}</m></xref> <m>N</m>.</fn> noted that, if <m>a</m> is not divisible by the odd prime <m>p</m>,
+<md>
+<mrow>q_a\equiv\frac{a-1}{2a}+\sum_{s=1}^{(p-3)/2}\frac{1}{2s}(-1)^{s-1}B_s(a^{p-2s-1}-1) \pmod{p},</mrow>
+<mrow>q_1+q_2+\dots+q_{p-1}\equiv(-1)^{n-1}B_n+\frac{1}{p}-1 \pmod{p^2}, \quad n=(p-1)/2.</mrow>
+</md>
+</p>
+
+<p>
+W. Meissner<!-- Original: footnote 44 --><fn xml:id="ch4-fn-44"><pubtitle>Mitt. Math. Gesell. Hamburg</pubtitle>, 5, 1915, 172<ndash/>6, 180.</fn> gave various expressions for <m>q_2</m> and <m>q_3</m>.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 45 --><fn xml:id="ch4-fn-45"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 17, 1917, 102<ndash/>8.</fn> found all primes <m>p\lt 2000</m>, including those of the form <m>2^n-1</m>, for which <m>q_2</m> is symmetrical when written to the base 2.
+</p>
+
+<p>
+H. S. Vandiver<!-- Original: footnote 46 --><fn xml:id="ch4-fn-46"><pubtitle>Annals of Math.</pubtitle>, 18, 1917, 112.</fn> proved that <m>q_2\equiv 0 \pmod{p^2}</m> if and only if
+<md>
+<mrow>1+\frac{1}{3}+\frac{1}{5}+\dots+\frac{1}{p-2}\equiv 0 \pmod{p^2}.</mrow>
+</md>
+He gave various expressions for <m>(n^k-1)/m</m>.
+</p>
+
 </chapter>

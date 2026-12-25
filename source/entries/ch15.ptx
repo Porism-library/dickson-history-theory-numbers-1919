@@ -1,8 +1,289 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XV. Fermat numbers F_n = 2^(2^n) + 1 -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  Any other mention of the same reference number (earlier or -->
+<!-- later) is an xref to that fn showing the printed number as a superscript (as in ch10, ch12, ch13). -->
+<!-- The chapter has no section headings. -->
 <chapter xml:id="ch15" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Fermat numbers F_n = 2^(2^n) + 1</title>
-    <p>
-        Not yet transcribed (printed pages 375-380).
-    </p>
+    <title>Fermat numbers <m>F_n=2^{2^n}+1</m></title>
+    <!-- Short title for tables of contents and running heads, which a title with math cannot serve. -->
+    <shorttitle>Fermat numbers</shorttitle>
+
+<!-- page 375 (PDF 393) -->
+<p>
+Fermat<!-- Original: footnote 1 --><fn xml:id="ch15-fn-1"><pubtitle>Oeuvres</pubtitle>, 2, 1894, p. 206, letter to Frenicle, Aug. (?) 1640; 2, 1894, p. 309, letter to Pascal, Aug. 29, 1654 (Fermat asked Pascal to undertake a proof of the proposition, Pascal, III, 232; IV, 1819, 384); proposed to Brouncker and Wallis, June 1658, <pubtitle>Oeuvres</pubtitle>, 2, p. 404 (French transl., 3, p. 316). Cf. C. Henry, <pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 12, 1879, 500<ndash/>1, 716<ndash/>7; on p. 717, 42<ellipsis/>1 should end with 7, <em>ibid.</em>, 13, 1880, 470; A. Genocchi, <pubtitle>Atti Ac. Sc. Torino</pubtitle>, 15, 1879<ndash/>80, 803.</fn> expressed his belief that every <m>F_n</m> is a prime, but admitted that he had no proof. Elsewhere<!-- Original: footnote 2 --><fn xml:id="ch15-fn-2"><pubtitle>Oeuvres</pubtitle>, 1, 1891, p. 131 (French transl., 3, 1896, p. 120).</fn> he said that he regarded the theorem as certain. Later<!-- Original: footnote 3 --><fn xml:id="ch15-fn-3"><pubtitle>Oeuvres</pubtitle>, 2, 433<ndash/>4, letter to Carcavi, Aug., 1659.</fn> he implied that it may be proved by <q>descent.</q> It appears that Frenicle de Bessy confirmed this conjectured theorem of Fermat's. On several occasions Fermat<!-- Original: footnote 4 --><fn xml:id="ch15-fn-4"><pubtitle>Oeuvres</pubtitle>, 2, 208, 212, letters from Fermat to Frenicle and Mersenne, Oct. 18 and Dec. 25, 1640.</fn> requested Frenicle to divulge his proof, promising important applications. In the last letter cited, Fermat raised the question if <m>(2k)^{2^m}+1</m> is always a prime except when divisible by an <m>F_n</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 5 --><fn xml:id="ch15-fn-5"><pubtitle>Disq. Arith.</pubtitle>, Art. 365. Cf. <pubtitle>Werke</pubtitle>, 2, 151, 159. Same view by Klügel, <pubtitle>Math. Wörterbuch</pubtitle>, 2, 1805, 211; 3, 1808, 896.</fn> stated that Fermat affirmed (incorrectly) that the theorem is true. The opposite view was expressed by P. Mansion<!-- Original: footnote 6 --><fn xml:id="ch15-fn-6"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 5, 1879, 88, 122.</fn> and R. Baltzer.<!-- Original: footnote 7 --><fn xml:id="ch15-fn-7"><pubtitle>Jour. für Math.</pubtitle>, 87, 1879, 172.</fn>
+</p>
+
+<p>
+F. M. Mersenne<!-- Original: footnote 8 --><fn xml:id="ch15-fn-8"><pubtitle>Novarum Physico-Mathematicarum</pubtitle>, Paris, 1647, 181.</fn> stated that every <m>F_n</m> is a prime. Chr. Goldbach<!-- Original: footnote 9 --><fn xml:id="ch15-fn-9"><pubtitle>Corresp. Math. Phys.</pubtitle> (ed., Fuss), I, 1843, p. 10, letter of Dec. 1729; p. 20, May 22, 1730; p. 32, July 1730.</fn> called Euler's attention to Fermat's conjecture that <m>F_n</m> is always prime, and remarked that no <m>F_n</m> has a factor <m>\lt 100</m>; no two <m>F_n</m> have a common factor.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 10 --><fn xml:id="ch15-fn-10"><pubtitle>Comm. Ac. Petrop.</pubtitle>, 6, ad annos 1732<ndash/>3 (1739), 103<ndash/>7; <pubtitle>Comm. Arith. Coll.</pubtitle>, 1, p. 2.</fn> found that
+<md>
+    <mrow>F_5=2^{32}+1=641\cdot 6700417.</mrow>
+</md>
+</p>
+
+<p>
+Euler<!-- Original: footnote 11 --><fn xml:id="ch15-fn-11"><pubtitle>Novi Comm. Petrop.</pubtitle>, 1, 1747<ndash/>8, p. 20 [9, 1762, p. 99]; <pubtitle>Comm. Arith. Coll.</pubtitle>, 1, p. 55 [p. 357].</fn> proved that if <m>a</m> and <m>b</m> are relatively prime, every factor of <m>a^{2^n}+b^{2^n}</m> is 2 or of the form <m>2^{n+1}k+1</m> and noted that consequently any factor of <m>F_5</m> has the form <m>64k+1</m>, <m>k=10</m> giving the factor 641.
+</p>
+
+<p>
+Euler<!-- Original: footnote 11a --><fn xml:id="ch15-fn-11a"><pubtitle>Opera postuma</pubtitle>, I, 1862, 169<ndash/>171 (about 1770).</fn> and N. Beguelin<!-- Original: footnote 12 --><fn xml:id="ch15-fn-12"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1777, 1779, 239.</fn> used the binary scale to find the factor <m>641=1+2^7+2^9</m> of <m>F_5</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 13 --><fn xml:id="ch15-fn-13"><pubtitle>Disq. Arith.</pubtitle>, 1801, Arts. 335<ndash/>366; German transl. by Maser, 1889, pp. 397<ndash/>448, 630<ndash/>652.</fn> proved that a regular polygon of <m>m</m> sides can be constructed by ruler and compasses if <m>m</m> is a product of a power of 2 and distinct odd primes each of the form <m>F_n</m>, and stated that the construction is impossible if <m>m</m> is not such a product. This subject will be treated under Roots of Unity.<!-- XREF: a later volume, not in this book (the treatment of roots of unity) -->
+</p>
+
+<p>
+Sebastiano Canterzani<!-- Original: footnote 14 --><fn xml:id="ch15-fn-14"><pubtitle>Mem. Ist. Naz. Italiano, Bologna, Mat.</pubtitle>, 2, II, 1810, 459<ndash/>469.</fn> treated twenty cases, each with subdivisions depending on the final digits of possible factors, to find the factor 641 of <m>F_5</m>,
+<!-- page 376 (PDF 394) -->
+and proved in the same lengthy dull manner that the quotient is a prime.
+</p>
+
+<p>
+An anonymous writer<!-- Original: footnote 15 --><fn xml:id="ch15-fn-15"><pubtitle>Annales de Math.</pubtitle> (ed. Gergonne), 19, 1828<ndash/>9, 256.</fn> stated that
+<md>
+    <!-- Original: (1) -->
+    <mrow xml:id="ch15-eq-1" number="yes">2+1,\qquad 2^2+1,\qquad 2^{2^2}+1,\qquad 2^{2^{2^2}}+1,\dots</mrow>
+</md>
+are all primes and are the only primes <m>2^k+1</m>. See Malvy.<xref ref="ch15-fn-39" text="custom"><m>{}^{39}</m></xref>
+</p>
+
+<p>
+Joubin<!-- Original: footnote 16 --><fn xml:id="ch15-fn-16"><pubtitle>Mémoire sur les facteurs numériques</pubtitle>, Havre, 1831, note at end.</fn> suggested that these numbers <xref ref="ch15-eq-1"/> are possibly the ones really meant by Fermat,<xref ref="ch15-fn-1" text="custom"><m>{}^{1}</m></xref> evidently without having consulted all of Fermat's statements.
+</p>
+
+<p>
+G. Eisenstein<!-- Original: footnote 17 --><fn xml:id="ch15-fn-17"><pubtitle>Jour. für Math.</pubtitle>, 27, 1844, 87, Prob. 6.</fn> set the problem to prove that there is an infinitude of primes <m>F_n</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 18 --><fn xml:id="ch15-fn-18"><pubtitle>Comptes Rendus Paris</pubtitle>, 85, 1877, 136<ndash/>9.</fn> stated that one could test the primality of <m>F_6</m> in 30 hours by means of the series 3, 17, 577,<ellipsis/>, each term being one less than the double of the square of the preceding. Then <m>F_n</m> is a prime if <m>2^{n-1}</m> is the rank of the first term divisible by <m>F_n</m>, composite if no term is divisible by <m>F_n</m>. Finally, if <m>\alpha</m> is the rank of the first term divisible by <m>F_n</m>, the prime divisors of <m>F_n</m> are of the form <m>2^kq+1</m>, where <m>k=\alpha+1</m> [not <m>k=2^{\alpha+1}</m>]. See Lucas.<!-- Original: footnote 22 --><fn xml:id="ch15-fn-22"><pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 313.</fn>
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 19 --><fn xml:id="ch15-fn-19"><pubtitle>Comptes Rendus</pubtitle>, 85, 1877, 329<ndash/>331. Reprinted, with Lucas<xref ref="ch15-fn-18" text="custom"><m>{}^{18}</m></xref> and Landry,<xref ref="ch15-fn-29" text="custom"><m>{}^{29}</m></xref> <pubtitle>Sphinx-Oedipe</pubtitle>, 5, 1910, 33<ndash/>42.</fn> stated that the method of Lucas<xref ref="ch15-fn-18" text="custom"><m>{}^{18}</m></xref> is not decisive when <m>F_n</m> divides a term of rank <m>\alpha\lt 2^{n-1}</m>; for, if it does, we can conclude only that the prime divisors of <m>F_n</m> are of the form <m>2^{\alpha+2}q+1</m>, so that we can not say whether or not <m>F_n</m> is prime if <m>\alpha+2\leqq 2^{n-2}</m>. We may answer the question unambiguously by use of the new theorem: For <m>n\gt 1</m>, <m>F_n</m> is a prime if and only if it divides
+<md>
+    <mrow>k^{(F_n-1)/2}+1,</mrow>
+</md>
+where <m>k</m> is any quadratic non-residue of <m>F_n</m>, as 5 or 10. To apply this test, take the minimum residues modulo <m>F_n</m> of
+<md>
+    <mrow>k^2,\quad k^4,\quad k^8,\dots,\quad k^{2^{2^n-1}}.</mrow>
+</md>
+Proof was indicated by Lucas<m>{}^{29}</m><!-- XREF: ch17, footnote 29 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>, and by Morehead.<xref ref="ch15-fn-58" text="custom"><m>{}^{58}</m></xref>
+</p>
+
+<p>
+J. Pervouchine<!-- Original: footnote 20 --><fn xml:id="ch15-fn-20"><pubtitle>Bull. Ac. St. Pétersbourg</pubtitle>, (3), 24, 1878, 559 (presented by V. Bouniakowsky). <pubtitle>Mélanges math. ast. sc. St. Pétersbourg</pubtitle>, 5, 1874<ndash/>81, 505.</fn> (or Pervusîn) announced, November 1877, that
+<md>
+    <mrow>F_{12}\equiv 0 \pmod{114689=7\cdot 2^{14}+1}.</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 21 --><fn xml:id="ch15-fn-21"><pubtitle>Atti R. Accad. Sc. Torino</pubtitle>, 13, 1877<ndash/>8, 271 (Jan. 27, 1878). Cf. <pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 284; 5, 1879, 88. See Lucas<m>{}^{40}</m><!-- XREF: ch17, footnote 40 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>.</fn> announced the same result two months later and proved that every prime factor of <m>F_n</m> is <m>\equiv 1 \pmod{2^{n+2}}</m>.
+</p>
+
+<p>
+Lucas<xref ref="ch15-fn-22" text="custom"><m>{}^{22}</m></xref> employed the series 6, 34, 1154,<ellipsis/>, each term of which is 2 less than the square of the preceeding. Then <m>F_n</m> is a prime if the rank of the first term divisible by <m>F_n</m> is between <m>2^{n-1}</m> and <m>2^n-1</m>, but composite if no term is divisible by <m>F_n</m>. Finally, if <m>\alpha</m> is the rank of the first term divisible by <m>F_n</m>
+<!-- page 377 (PDF 395) -->
+and if <m>\alpha\lt 2^{n-1}</m>, the prime divisors of <m>F_n</m> are of the form<!-- Original: footnote * --><fn xml:id="ch15-fn-star">Lucas wrote <m>k=2^{\alpha+1}</m> in error, as noted by R. D. Carmichael on the proof-sheets of this History.</fn> <m>2^kq+1</m>, where <m>k=\alpha+1</m> [cf. Lucas<xref ref="ch15-fn-18" text="custom"><m>{}^{18}</m></xref>]. He noted (p. 238)<!-- page of Lucas's paper, not of this book --> that a necessary condition that <m>F_n</m> be a prime is that the residue modulo <m>F_n</m> of the term of rank <m>2^n-1</m> in this series is zero. He verified (p. 292)<!-- page of Lucas's paper, not of this book --> that <m>F_5</m> has the factor 641 and again stated that 30 hours would suffice to test <m>F_6</m>.
+</p>
+
+<p>
+F. Proth<!-- Original: footnote 23 --><fn xml:id="ch15-fn-23"><pubtitle>Comptes Rendus Paris</pubtitle>, 87, 1878, 374.</fn> stated that, if <m>k=2^n</m>, <m>2^k+1</m> is a prime if and only if it divides <m>m=3^{2^{k-1}}+1</m>. He<!-- Original: footnote 24 --><fn xml:id="ch15-fn-24"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 210<ndash/>1; 5, 1879, 31.</fn> indicated a proof by use of the series of Lucas defined by <m>u_0=0,\ u_1=1,\ \dots,\ u_n=3u_{n-1}+1</m> and the facts that <m>u_{p-1}</m> is divisible by the prime <m>p</m>, while <m>m=u_{2^k}/u_{2^{k-1}}</m>. Cf. Lucas.<!-- Original: footnote 26 --><fn xml:id="ch15-fn-26"><em>Ibid.</em>, 5, 1879, 137.</fn>
+</p>
+
+<p>
+E. Gelin<!-- Original: footnote 25 --><fn xml:id="ch15-fn-25"><em>Ibid.</em>, 4, 1878, 160.</fn> asked if the numbers <xref ref="ch15-eq-1"/> are all primes. Catalan<xref ref="ch15-fn-25" text="custom"><m>{}^{25}</m></xref> noted that the first four are.
+</p>
+
+<p>
+E. Lucas<xref ref="ch15-fn-26" text="custom"><m>{}^{26}</m></xref> noted that Proth's<xref ref="ch15-fn-23" text="custom"><m>{}^{23}</m></xref> theorem is the case <m>k=3</m> of Pepin's.<xref ref="ch15-fn-19" text="custom"><m>{}^{19}</m></xref>
+</p>
+
+<p>
+Pervouchine<!-- Original: footnote 27 --><fn xml:id="ch15-fn-27"><pubtitle>Bull. Ac. St. Pétersbourg</pubtitle>, (3), 25, 1879, 63 (presented by V. Bouniakowsky); <pubtitle>Mélanges math. astr. ac. St. Pétersbourg</pubtitle>, 5, 1874<ndash/>81, 519. Cf. <pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 284<ndash/>5; 5, 1879, 22.</fn> announced, February 1878, that <m>F_{23}</m> has the prime factor
+<md>
+    <mrow>5\cdot 2^{25}+1=167772161.</mrow>
+</md>
+</p>
+
+<p>
+W. Simerka<!-- Original: footnote 28 --><fn xml:id="ch15-fn-28"><pubtitle>Casopis</pubtitle>, Prag, 8, 1879, 36, 187<ndash/>8. F. J. Studnicka, <em>ibid.</em>, 11, 1881, 137.</fn> gave a simple verification of the last result and the fact (Pervouchine<xref ref="ch15-fn-20" text="custom"><m>{}^{20}</m></xref>) that <m>7\cdot 2^{14}+1</m> divides <m>F_{12}</m>.
+</p>
+
+<p>
+F. Landry,<!-- Original: footnote 29 --><fn xml:id="ch15-fn-29"><pubtitle>Comptes Rendus Paris</pubtitle>, 91, 1880, 138; <pubtitle>Bull. Bibl. Storia Sc. Mat.</pubtitle>, 13, 1880, 470; <pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 417; <pubtitle>Les Mondes</pubtitle>, (2), 52, 1880. Cf. Seelhoff, <pubtitle>Archiv Math. Phys.</pubtitle>, (2), 2, 1885, 329; Lucas, <pubtitle>Amer. Jour. Math.</pubtitle> 1, 1878, 292; <pubtitle>Récréat. Math.</pubtitle>, 2, 1883, 235; <pubtitle>l'intermédiaire des math.</pubtitle>, 16, 1909, 200.</fn> when of age 82 and after several months' labor, found that
+<md>
+    <mrow>F_6=274177\cdot 67280421310721,</mrow>
+</md>
+the first factor being a prime. He and Le Lasseur and Gérardin<!-- Original: footnote 29a --><fn xml:id="ch15-fn-29a"><pubtitle>Sphinx-Oedipe</pubtitle>, 5, 1910, 37<ndash/>42.</fn> each proved that the last factor is a prime (cf. Lucas<!-- Original: footnote 31 --><fn xml:id="ch15-fn-31"><pubtitle>Récréations Math.</pubtitle>, 2, 1883, 233<ndash/>5. Lucas,<xref ref="ch15-fn-35" text="custom"><m>{}^{35}</m></xref> 354<ndash/>5.</fn>).
+</p>
+
+<p>
+K. Broda<!-- Original: footnote 30 --><fn xml:id="ch15-fn-30"><pubtitle>Archiv Math. Phys.</pubtitle>, 68, 1882, 97.</fn> sought a prime factor <m>p</m> of <m>a^{32}+1</m> by considering
+<md>
+    <mrow>n=(a^{32}-1)(a^{64}+1)(a^{512}+a^{384}+a^{256}+a^{128}+1).</mrow>
+</md>
+Multiply by <m>u=(a^{32}+1)/p</m>. Thus <m>nu=(a^{640}-1)/p</m>. But <m>a^{640}\equiv 1 \pmod{641}</m>. Since each factor of <m>n</m> is prime to <m>p</m>, we take <m>a=2</m> and see that <m>2^{32}+1</m> is divisible by 641.
+</p>
+
+<p>
+E. Lucas<xref ref="ch15-fn-31" text="custom"><m>{}^{31}</m></xref> stated that he had verified that <m>F_6</m> is composite by his<xref ref="ch15-fn-22" text="custom"><m>{}^{22}</m></xref> test, before Landry found the factors.
+</p>
+
+<p>
+P. Seelhoff<!-- Original: footnote 32 --><fn xml:id="ch15-fn-32"><pubtitle>Zeitschr. Math. Phys.</pubtitle>, 31, 1886, 172<ndash/>4, 380. For <m>F_6</m>, p. 329.<!-- the subscript is blurred; read as 6 --> French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 1912, 84<ndash/>90.</fn> gave the factor <m>5\cdot 2^{39}+1</m> of <m>F_{36}</m> and commented on Beguelin.<xref ref="ch15-fn-12" text="custom"><m>{}^{12}</m></xref>
+</p>
+
+<!-- page 378 (PDF 396) -->
+<p>
+J. Hermes<!-- Original: footnote 33 --><fn xml:id="ch15-fn-33"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 4, 1886, 214<ndash/>5, footnote.</fn> indicated a test for composite <m>F_n</m> by Fermat's theorem.
+</p>
+
+<p>
+R. Lipschitz<!-- Original: footnote 34 --><fn xml:id="ch15-fn-34"><pubtitle>Jour. für Math.</pubtitle>, 105, 1889, 152<ndash/>6; 106, 1890, 27<ndash/>29.</fn> separated all integers into classes, the primes of one class being Fermat numbers <m>F_n</m>, and placed in a new light the question of the infinitude of primes <m>F_n</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 35 --><fn xml:id="ch15-fn-35"><pubtitle>Théorie des nombres</pubtitle>, 1891, preface, xii.</fn> stated the result of Proth,<xref ref="ch15-fn-23" text="custom"><m>{}^{23}</m></xref> but with a misprint [Cipolla<!-- Original: footnote 46 --><fn xml:id="ch15-fn-46">Also in <pubtitle>Annali di Mat.</pubtitle>, (3), 9, 1904, 141.</fn>].
+</p>
+
+<p>
+H. Scheffler<!-- Original: footnote 36 --><fn xml:id="ch15-fn-36"><pubtitle>Beiträge zur Zahlentheorie</pubtitle>, 1891, 147, 151<ndash/>2, 155 (bottom), 168.</fn> stated that Legendre believed that every <m>F_n</m> is a prime(!), and obtained artificially the factor 641 of <m>F_5</m>. He noted (p. 167)<!-- page of Scheffler's book, not of this book --> that
+<md>
+    <mrow>F_nF_{n+1}\dots F_{\alpha-1}=1+2^{2^n}+2^{2\cdot 2^n}+2^{3\cdot 2^n}+\dots+2^{2^\alpha-2^n}.</mrow>
+</md>
+He repeated (pp. 173<ndash/>8)<!-- pages of Scheffler's book --> the test by Pepin,<xref ref="ch15-fn-19" text="custom"><m>{}^{19}</m></xref> with <m>k=3</m>, and (p. 178) expressed his belief that the numbers <xref ref="ch15-eq-1"/> are all primes, but had no proof for <m>F_{16}</m>.
+</p>
+
+<p>
+W. W. R. Ball<!-- Original: footnote 37 --><fn xml:id="ch15-fn-37"><pubtitle>Math. Recreations and Problems</pubtitle>, ed. 2, 1892, 26; ed. 4, 1905, 36<ndash/>7; ed. 5, 1911, 39<ndash/>40.</fn> gave references and quoted known results.
+</p>
+
+<p>
+T. M. Pervouchine<!-- Original: footnote 38 --><fn xml:id="ch15-fn-38"><pubtitle>Math. Papers Chicago Congress of 1893</pubtitle>, I, 1896, 277.</fn> checked his verification that <m>F_{12}</m> and <m>F_{23}</m> are composite by comparing the residues on division by <m>10^3-2</m>.
+</p>
+
+<p>
+Malvy<!-- Original: footnote 39 --><fn xml:id="ch15-fn-39"><pubtitle>L'intermédiaire des math.</pubtitle>, 2, 1895, 41 (219).</fn> noted that the prime <m>2^8+1</m> is not in the series <xref ref="ch15-eq-1"/>.
+</p>
+
+<p>
+F. Klein<!-- Original: footnote 40 --><fn xml:id="ch15-fn-40"><pubtitle>Vorträge über ausgewählte Fragen der Elementar Geometrie</pubtitle>, 1895, 13; French transl., 1896, 26; English transl., <q><pubtitle>Famous Problems of Elementary Geometry</pubtitle>,</q> by Beman and Smith, 1897, 16.</fn> stated that <m>F_7</m> is composite.
+</p>
+
+<p>
+A. Hurwitz<!-- Original: footnote 41 --><fn xml:id="ch15-fn-41"><pubtitle>L'intermédiaire des math.</pubtitle>, 3, 1896, 214.</fn> gave a generalization of Proth's<xref ref="ch15-fn-23" text="custom"><m>{}^{23}</m></xref> theorem. Let <m>F_n(x)</m> denote an irreducible factor of degree <m>\phi(n)</m> of <m>x^n-1</m>. Then if there exists an integer <m>q</m> such that,<!-- a faint mark below the line after "that", read as a comma --> <m>F_{p-1}(q)</m> is divisible by <m>p</m>, <m>p</m> is a prime. When <m>p=2^k+1</m>, <m>F_{p-1}(x)=x^{2^{k-1}}+1</m>.
+</p>
+
+<p>
+J. Hadamard<!-- Original: footnote 42 --><fn xml:id="ch15-fn-42"><em>Ibid.</em>, p. 114.</fn> gave a very simple proof of the second remark by Lucas.<xref ref="ch15-fn-21" text="custom"><m>{}^{21}</m></xref>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 43 --><fn xml:id="ch15-fn-43"><pubtitle>Report British Assoc.</pubtitle>, 1899, 653<ndash/>4. The misprint in the second factor has been corrected to agree with the true<xref ref="ch15-fn-44" text="custom"><m>{}^{44}</m></xref> value <m>2^{13}.7.17+1</m>.</fn> found that <m>F_{11}</m> has the factor <m>319489\cdot 974849</m>.
+</p>
+
+<p>
+A. E. Western<!-- Original: footnote 44 --><fn xml:id="ch15-fn-44">Cunningham and Western, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, (2), 1, 1903, 175; <pubtitle>Educ. Times</pubtitle>, 1903, 270.</fn> found that <m>F_9</m> has the factor <m>2^{16}\cdot 37+1</m>, <m>F_{18}</m> the factor <m>2^{20}\cdot 13+1</m>, the quotient of <m>F_{12}</m> by the known factor <m>2^{14}\cdot 7+1</m> has the factors <m>2^{16}\cdot 397+1</m> and <m>2^{16}\cdot 7\cdot 139+1</m>. He verified the primality of the factor <m>2^{41}\cdot 3+1</m> of <m>F_{38}</m>, found by J. Cullen and A. Cunningham. He and A. Cunningham found that no more <m>F_n</m> have factors <m>\lt 10^6</m> and similar results.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 45 --><fn xml:id="ch15-fn-45"><pubtitle>Periodico di Mat.</pubtitle>, 18, 1903, 331.</fn> noted that, if <m>q</m> is a prime <m>\gt (9^{2^{m-2}}-1)/2^{m+1}</m> and <m>m\gt 1</m>, <m>2^mq+1</m> is a prime if and only if it divides <m>3^k+1</m> for <m>k=q\cdot 2^{m+1}</m>. He<xref ref="ch15-fn-46" text="custom"><m>{}^{46}</m></xref> pointed out the misprint in Lucas'<xref ref="ch15-fn-35" text="custom"><m>{}^{35}</m></xref> statement.
+</p>
+
+<p>
+Nazarevsky<!-- Original: footnote 47 --><fn xml:id="ch15-fn-47"><pubtitle>L'intermédiaire des math.</pubtitle>, 11, 1904, 215.</fn> proved Proth's<xref ref="ch15-fn-23" text="custom"><m>{}^{23}</m></xref> result by using the fact that 3 is a primitive root of a prime <m>2^k+1</m>.
+</p>
+
+<!-- page 379 (PDF 397) -->
+<p>
+A. Cunningham<!-- Original: footnote 47a --><fn xml:id="ch15-fn-47a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 1, 1902, 108; 5, 1904, 71<ndash/>2; 7, 1905, 72.</fn> noted that 3, 5, 6, 7, 10, 12 are primitive roots and 13, 15, 18, 21, 30 are quadratic residues of every prime <m>F_n\gt 5</m>. He factored <m>F_4^4+8+(F_0F_1F_2F_3)^4</m>.
+</p>
+
+<p>
+Thorold Gosset<!-- Original: footnote 48 --><fn xml:id="ch15-fn-48"><pubtitle>Mess. Math.</pubtitle>, 34, 1905, 153<ndash/>4.</fn> gave the two complex prime factors <m>a\pm bi</m> of the known real factors of composite <m>F_n</m>, <m>n=5, 6, 9, 11, 12, 18, 23, 36, 38</m>.
+</p>
+
+<p>
+J. C. Morehead<!-- Original: footnote 49 --><fn xml:id="ch15-fn-49"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 11, 1905, 543.</fn> verified by use of the criterion of Pepin<xref ref="ch15-fn-19" text="custom"><m>{}^{19}</m></xref> with <m>k=3</m> that <m>F_7</m> is composite, a result stated by Klein.<xref ref="ch15-fn-40" text="custom"><m>{}^{40}</m></xref>
+</p>
+
+<p>
+A. E. Western<!-- Original: footnote 50 --><fn xml:id="ch15-fn-50"><pubtitle>Proc. Lond. Math. Soc.</pubtitle>, (2), 3, 1905, xxi.</fn> verified in the same way that <m>F_7</m> is composite. The work was done independently and found to agree with Morehead's.
+</p>
+
+<p>
+J. C. Morehead<!-- Original: footnote 51 --><fn xml:id="ch15-fn-51"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 12, 1906, 449; <pubtitle>Annals of Math.</pubtitle>, (2), 10, 1908<ndash/>9, 99. French transl. in <pubtitle>Sphinx-Oedipe</pubtitle>, Nancy, 1911, 49.</fn> found that <m>F_{73}</m> has the prime factor <m>2^{75}\cdot 5+1</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 52 --><fn xml:id="ch15-fn-52"><pubtitle>Report British Assoc. Adv. Sc.</pubtitle>, 1906, 485<ndash/>6.</fn> considered hyper-even numbers
+<md>
+    <mrow>E_{0,n}=2^n,\qquad E_{1,n}=2^{E_{0,n}},\dots,\qquad E_{r+1,n}=2^{E_{r,n}}.</mrow>
+</md>
+For <m>m</m> odd, the residues modulo <m>m</m> of <m>E_{r,0}, E_{r,1},\dots</m> have a non-recurrent part and then a recurring cycle.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 53 --><fn xml:id="ch15-fn-53"><pubtitle>Proc. London Math. Soc.</pubtitle>, (2), 5, 1907, 237<ndash/>274.</fn> gave tables of residues of <m>E_{1,n}</m>, <m>E_{2,n}</m>, <m>E_{r,0}</m>, <m>3^{3^n}</m> and <m>5^{5^n}</m><!-- the n of each exponent stands raised above the 3 and 5 (600 dpi) --> for the <m>n</m>'s forming the first cycle for each prime modulus <m>\lt 100</m> and for certain larger primes. A hyper-exponential number is like a hyper-even number, but with base <m>q</m> in place of 2. He discussed the quadratic, quartic and octic residue character of a prime modulo <m>F_n</m>, and of <m>F_n</m> modulo <m>F_{n+x}</m>.
+</p>
+
+<p>
+Cunningham and H. J. Woodall<!-- Original: footnote 54 --><fn xml:id="ch15-fn-54"><pubtitle>Messenger of Math.</pubtitle>, 37, 1907<ndash/>8, 65<ndash/>83.</fn> gave material on possible factors of <m>F_n</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 55 --><fn xml:id="ch15-fn-55"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 12, 1907, 21<ndash/>22, 28<ndash/>31.</fn> noted that, for every <m>F_n\gt 5</m>, <m>2F_n=t^2-(F_n-2)u^2</m> algebraically, and expressed <m>F_5</m> and <m>F_6</m> in two ways in each of the forms <m>a^2+b^2</m>, <m>c^2\pm 2d^2</m>. He<!-- Original: footnote 56 --><fn xml:id="ch15-fn-56"><em>Ibid.</em>, (2), 14, 1908, 28; (2), 8, 1905, 35<ndash/>6.</fn> noted that <m>F_n^3+E_n^3</m> is the algebraic product of <m>n+2</m> factors, where <m>E_n=2^{2^n}</m>, and that <m>M_n=(F_n^3+E_n^3)/(F_n+E_n)</m> is divisible by <m>M_{n-r}</m>. If <m>n-m\geqq 2</m>, <m>F_m^4+F_n^2</m> is composite.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 57 --><fn xml:id="ch15-fn-57"><pubtitle>Math. Gazette</pubtitle>, 4, 1908, 263.</fn> has considered the period of <m>1/N</m> to base 2, where <m>N</m> is a product <m>F_mF_{m-1}\dots F_{m-r}</m> of Fermat numbers.
+</p>
+
+<p>
+J. C. Morehead and A. E. Western<!-- Original: footnote 58 --><fn xml:id="ch15-fn-58"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 16, 1909, 1<ndash/>6. French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 1911, 50<ndash/>55.</fn> verified by a very long computation that <m>F_8</m> is composite. Use was made of the test by Pepin<xref ref="ch15-fn-19" text="custom"><m>{}^{19}</m></xref> with <m>k=3</m>, which was proved to follow from the converse of Fermat's theorem.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 59 --><fn xml:id="ch15-fn-59"><pubtitle>Niedere Zahlentheorie</pubtitle>, II, 1910, 93<ndash/>95.</fn> proved the tests by Pepin<xref ref="ch15-fn-19" text="custom"><m>{}^{19}</m></xref> and Lucas.<xref ref="ch15-fn-22" text="custom"><m>{}^{22}</m></xref>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 60 --><fn xml:id="ch15-fn-60"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 20, 1911, 75, 97<ndash/>98.</fn> noted that every <m>F_n\gt 5</m> can be represented by 4 quadratic forms of determinants <m>\pm G_n</m>, <m>\pm 2G_n</m>, where <m>G_n=F_0F_1\dots F_{n-1}</m>.
+</p>
+
+<p>
+Bisman<m>{}^{148}</m><!-- XREF: ch14, footnote 148 --> (of <xref ref="ch14" text="custom">Ch. XIV</xref>) separated 16 cases in finding the factor 641 of <m>F_5</m>.
+</p>
+
+<!-- page 380 (PDF 398) -->
+<p>
+A. Gérardin<!-- Original: footnote 61 --><fn xml:id="ch15-fn-61"><pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 13.</fn> noted that <m>F_n=(240x+97)(240y+161)</m> for all the <m>F_n</m> fully factored to date, and specified <m>x</m> and <m>y</m> more exactly in special cases.
+</p>
+
+<p>
+C. Henry<!-- Original: footnote 62 --><fn xml:id="ch15-fn-62"><pubtitle>Oeuvres de Fermat</pubtitle>, 4, 1912, 202<ndash/>4.</fn> gave references and quoted known results.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 63 --><fn xml:id="ch15-fn-63"><pubtitle>Annals of Math.</pubtitle>, (2), 15, 1913<ndash/>4, 67.</fn> gave a test for the primality of <m>F_n</m> equivalent to Pepin's<xref ref="ch15-fn-19" text="custom"><m>{}^{19}</m></xref> and a further generalization (p. 65)<!-- page of Carmichael's paper, not of this book --> in the direction of Hurwitz's.<xref ref="ch15-fn-41" text="custom"><m>{}^{41}</m></xref>
+</p>
+
+<p>
+R. C. Archibald<!-- Original: footnote 64 --><fn xml:id="ch15-fn-64"><pubtitle>Amer. Math. Monthly</pubtitle>, 21, 1914, 247<ndash/>251.</fn> cited many of the papers listed above and collected in a table the known factors of <m>F_n</m> with the exception of that given by Morehead.<xref ref="ch15-fn-51" text="custom"><m>{}^{51}</m></xref>
+</p>
+
+<p>
+For a remark on <m>F_n</m>, see Cunningham<m>{}^{101}</m><!-- XREF: ch7, footnote 101 --> of <xref ref="ch7" text="custom">Ch. VII</xref>.
+</p>
 </chapter>

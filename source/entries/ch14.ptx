@@ -1,8 +1,898 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XIV. Methods of factoring -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed for it, preceded by -->
+<!-- its printed number.  A later mention of the same reference number is an xref to that fn -->
+<!-- showing the printed number as a superscript (as in ch1, ch10, ch12).  The printed run of -->
+<!-- footnote numbers has gaps (no 24, 34-36, 77-79, 95-99, 107-109, 127-128); kept as printed. -->
+<!-- The chapter has eight headings in small capitals; each is a section.  No display is -->
+<!-- numbered in print. -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Methods of factoring</title>
-    <p>
-        Not yet transcribed (printed pages 357-374).
-    </p>
+
+<!-- page 357 (PDF 375) -->
+<section xml:id="ch14-section-difference-squares">
+<title>Factoring by Method of Difference of Two Squares</title>
+
+<p>
+Fermat<!-- Original: footnote 1 --><fn xml:id="ch14-fn-1">Fragment of a letter of about 1643, <pubtitle>Bull. Bibl. Storia Sc. Mat.</pubtitle>, 12, 1879, 715; <pubtitle>Oeuvres de Fermat</pubtitle>, 2, 1894, 256. At the time of his letter to Mersenne, Dec. 26, 1638, <pubtitle>Oeuvres</pubtitle>, 2, p. 177, he had no such method.</fn> described his method as follows: <q>An odd number not a square can be expressed as the difference of two squares in as many ways as it is the product of two factors, and if the squares are relatively prime the factors are. But if the squares have a common divisor <m>d</m>, the given number is divisible by <m>d</m> and the factors by <m>\sqrt{d}</m>. Given a number <m>n</m>, for example 2027651281, to find if it be prime or composite and the factors in the latter case. Extract the square root of <m>n</m>. I get <m>r=45029</m>, with the remainder 40440. Subtracting the latter from <m>2r+1</m>, I get 49619, which is not a square in view of the ending 19. Hence I add <m>90061=2+2r+1</m> to it. Since the sum 139680 is not a square, as seen by the final digits, I again add to it the same number increased by 2, <em>i. e.</em>, 90063, and I continue until the sum becomes a square. This does not happen until we reach 1040400, the square of 1020. For by an inspection of the sums mentioned it is easy to see that the final one is the only square (by their endings except for 499944). To find the factors of <m>n</m>, I subtract the first number added, 90061, from the last, 90081. To half the difference add 2. There results 12. The sum of 12 and the root <m>r</m> is 45041. Adding and subtracting the root 1020 of the final sum 1040400, we get 46061 and 44021, which are the two numbers nearest to <m>r</m> whose product is <m>n</m>. They are the only factors since they are primes. Instead of 11 additions, the ordinary method of factoring would require the<!-- A speck over "the" on the page; ignored. --> division by all the numbers from 7 to 44021.</q>
+</p>
+
+<p>
+Under Fermat,<xref ref="ch1-fn-317" text="custom"><m>{}^{317}</m></xref> <xref ref="ch1" text="custom">Ch. I</xref>, was cited Fermat's factorization of the number 100895598169 proposed to him by Mersenne in 1643.
+</p>
+
+<p>
+C. F. Kausler<!-- Original: footnote 2 --><fn xml:id="ch14-fn-2"><pubtitle>Euler's Algebra</pubtitle>, Frankfort, 1796, III, 2. Anhang, 269<ndash/>283. Cf. Kausler, <pubtitle>De Cribro Eratosthenis</pubtitle>, 1812.</fn> would add <m>1^2, 2^2, \dots</m> to <m>N</m> to make the sum a square.
+</p>
+
+<p>
+C. F. Kausler<!-- Original: footnote 3 --><fn xml:id="ch14-fn-3"><pubtitle>Nova Acta Acad. Petrop.</pubtitle>, 14, ad annos 1797<ndash/>8 (1805), 268<ndash/>289.</fn> proceeded as follows to express <m>4m+1</m> in the form <m>p^2-q^2</m>. Then <m>q</m> is even, <m>q=2Q</m>. Set <m>p-q=2\beta+1</m>. Then <m>m=Q(2\beta+1)+\beta(\beta+1)</m>. Subtract from <m>m</m> in turn the pronic numbers <m>\beta(\beta+1)</m>, a table of which he gave on pp. 232<ndash/>267, until we reach a difference divisible by <m>2\beta+1</m>.
+</p>
+
+<p>
+Ed. Collins,<!-- Original: footnote 4 --><fn xml:id="ch14-fn-4"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 6, 1840, 84<ndash/>88.</fn> in factoring <m>N</m> by expressing it as a difference of two squares, let <m>g^2</m> be the least odd or even square <m>\gt N</m>, according as <m>N\equiv 1</m> or 3 <m>\pmod{4}</m>, and set <m>N=g^2-r</m>. If <m>r</m> is not a square, set <m>r=h^2-c</m>, where <m>h^2</m> is the even or odd square just <m>\gt r</m>, according as <m>r</m> is even or odd, whence <m>c=4d</m>, <m>N=g^2-h^2+4d</m>. By trial find integers <m>x</m>, <m>y</m> such that both <m>g^2+x</m> and <m>h^2+y</m> are squares, while <m>x-y=4d</m>. Then <m>N</m> will be a difference of two squares.
+</p>
+
+<!-- page 358 (PDF 376) -->
+<p>
+F. Landry<!-- Original: footnote 5 --><fn xml:id="ch14-fn-5"><pubtitle>Aux mathématiciens de toutes les parties du monde: communication sur la décomposition des nombres en leurs facteurs simples</pubtitle>, Paris, 1867. Letter from Landry to C. Henry, <pubtitle>Bull. Bibl. Storia Sc. Mat.</pubtitle>, 13, 1880, 469<ndash/>70.</fn> used the method of Fermat, eliminating certain squares by their endings and others by the use of moduli.
+</p>
+
+<p>
+C. Henry<!-- Original: footnote 6 --><fn xml:id="ch14-fn-6"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 1880, 201; <pubtitle>Oeuvres de Fermat</pubtitle>, 4, 1912, 208; <pubtitle>Sphinx-Oedipe</pubtitle>, 4, 1909, 3e<!-- The page prints a small raised e after the 3. --> Trimestre, 17<ndash/>22.</fn> stated that Landry's method is merely a perfection of the method given in the article <q>nombre premier</q> in the <pubtitle>Dictionnaire des Mathématiques</pubtitle> of de Montferrier. It is improbable that the latter invented the method (based on the fact that an odd prime is a difference of two squares in a single way), since it was given by Fermat.
+</p>
+
+<p>
+F. Thaarup<!-- Original: footnote 7 --><fn xml:id="ch14-fn-7"><pubtitle>Tidsskrift for Mat.</pubtitle>, (4), 5, 1881, 77<ndash/>85.</fn> gave methods to limit the trials for <m>x</m> in <m>x^2-y^2=n</m>. We may multiply <m>n</m> by <m>f=a^2-b^2</m> and investigate <m>nf=X^2-Y^2</m>, <m>X=ax-by</m>, <m>Y=bx-ay</m>. We may test small values of <m>y</m>, or apply a mechanical test based on the last digit of <m>n</m>.
+</p>
+
+<p>
+C. J. Busk<!-- Original: footnote 8 --><fn xml:id="ch14-fn-8"><pubtitle>Nature</pubtitle>, 39, 1889, 413<ndash/>5.</fn> gave a method essentially that by Fermat. It was put into general algebraic form by W. H. H. Hudson.<!-- Original: footnote 9 --><fn xml:id="ch14-fn-9"><pubtitle>Nature</pubtitle>, 39, 1889, p. 510.</fn> Let <m>N</m> be the given number, <m>n^2</m> the next higher square. Then
+<md>
+<mrow>N=n^2-r_0=(n+1)^2-r_1=\dots,</mrow>
+</md>
+where <m>r_1, r_2, \dots</m> are formed from <m>r_0</m> by successive additions of <m>2n+1, 2n+3, 2n+5, \dots</m>. Thus <m>r_m=r_0+2mn+m^2</m>. If <m>r_m</m> is a square, <m>N</m> is a difference of two squares. A. Cunningham (<em>ibid.</em>, p. 559) discussed the conditions under which the method is practical, noting that the labor is prohibitive except in favorable cases such as the examples chosen by Busk.
+</p>
+
+<p>
+J. D. Warner<!-- Original: footnote 9a --><fn xml:id="ch14-fn-9a"><pubtitle>Proc. Amer. Assoc. Adv. Sc.</pubtitle>, 39, 1890, 54<ndash/>7.</fn> would make <m>N=A^2-B^2</m> by use of the final two digits.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 10 --><fn xml:id="ch14-fn-10"><pubtitle>Mess. Math.</pubtitle>, 20, 1890<ndash/>1, 37<ndash/>45. Cf. Meissner,<xref ref="ch14-fn-138" text="custom"><m>{}^{138}</m></xref> 137<ndash/>8.</fn> gave the 22 sets of last two digits of perfect squares, as an aid to expressing a number as a difference of two squares, and described the method of Busk, which is facilitated by a table of squares.
+</p>
+
+<p>
+F. W. Lawrence<!-- Original: footnote 11 --><fn xml:id="ch14-fn-11"><em>Ibid.</em>, 24, 1894<ndash/>5, 100.</fn> extended the method of Busk (practical only when the given odd number <m>N</m> is a product of two nearly equal factors) to the case in which the ratio of the factors is approximately <m>l/m</m>, where <m>l</m> and <m>m</m> are small integers. If <m>l</m> and <m>m</m> are both odd, subtract from <m>lmN</m> in turn the squares of <m>a, a+1, \dots</m>, where <m>a^2</m> just exceeds <m>lmN</m>, and see if<!-- A speck over the i of "if"; ignored. --> any remainder is a perfect square (<m>b^2</m>). If so, <m>lmN=(a+T)^2-b^2</m>.<!-- The page prints a capital italic T here (300 dpi); kept as printed. -->
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 12 --><fn xml:id="ch14-fn-12"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 27, 1896, 256<ndash/>7.</fn> expressed in general form Fermat's method to factor an odd number <m>m</m>. Let <m>a^2</m> be the largest square <m>\lt m</m> and set <m>m=a^2+r</m>. If <m>\rho\equiv 2a+1-r</m> is a square (<m>n^2</m>), we eliminate <m>r</m> and get <m>m=(a+1+n)\times(a+1-n)</m>.<!-- The page breaks the line before the multiplication sign. --> If <m>\rho</m> is not a square, add to <m>\rho</m> enough terms of the arithmetic progression <m>2a+3, 2a+5, \dots</m> to give a square:
+<md>
+<mrow>\rho+(2a+3)+\dots+(2a+2n-1)=s^2.</mrow>
+</md>
+<!-- page 359 (PDF 377) -->
+Then <m>2an+n^2-r=s^2</m> and <m>m=(a+n)^2-s^2</m>. The method is the more rapid the smaller the difference of the two factors.
+</p>
+
+<p>
+M. Neumann<!-- Original: footnote 13 --><fn xml:id="ch14-fn-13"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 27, 1896, 493<ndash/>5; 28, 1897, 248<ndash/>251.</fn> proved that this process of adding terms leads finally to a square and hence to factors, one of which may be 1.
+</p>
+
+<p>
+F. W. Lawrence<!-- Original: footnote 14 --><fn xml:id="ch14-fn-14"><pubtitle>Quar. Jour. Math.</pubtitle>, 28, 1896, 285<ndash/>311. French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 5, 1910, 98<ndash/>121, with an addition by Lawrence on <m>g^{2^k}+1</m>.</fn> denoted the sum of the two factors of <m>n</m> by <m>2a</m> and the difference by <m>2b</m>, whence <m>n=a^2-b^2</m>. Let <m>q</m> be the remainder obtained by dividing <m>n</m> by a chosen prime <m>p</m>, and write down the pairs of numbers <m>\lt p</m> such that the product of two of a pair is congruent to <m>q</m> modulo <m>p</m>. If <m>p=7</m>, <m>q=3</m>, the pairs are 1 and 3, 2 and 5, 4 and 6, whence <m>2a\equiv 4</m>, 0 or 3 <m>\pmod{7}</m>. Using various primes <m>p</m> and their powers, we get limitations on <m>a</m> which together determine <m>a</m>. The work may be done with stencils. The method was used by Lawrence<!-- Original: footnote 15 --><fn xml:id="ch14-fn-15"><pubtitle>Proc. Lond. Math. Soc.</pubtitle>, 28, 1897, 465<ndash/>475. French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 5, 1910, 130<ndash/>6.</fn> to show that five large numbers are primes, including 10, 11 and 12 place factors of <m>3^{23}-1</m>, <m>10^{29}-1</m>, <m>10^{25}-1</m>, respectively. The same examples were treated by other methods by D. Biddle.<!-- Original: footnote 16 --><fn xml:id="ch14-fn-16"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 71, 1899, 113<ndash/>4; cf. 93<ndash/>99.</fn>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 17 --><fn xml:id="ch14-fn-17"><em>Ibid.</em>, 69, 1898, 111.</fn> remarked that in computing by Busk's method a <m>k</m> for which <m>(s+k)^2-N</m> is a square, we may use the method of Lawrence, just described, to limit greatly the number of possible forms of <m>k</m>.
+</p>
+
+<p>
+F. J. Vaes<!-- Original: footnote 18 --><fn xml:id="ch14-fn-18"><pubtitle>Proc. Sect. Sciences Akad. Wetenschappen Amsterdam</pubtitle>, 4, 1902, 326<ndash/>336, 425<ndash/>436, 501<ndash/>8 (English); <pubtitle>Verslagen Ak. Wet.</pubtitle>, 10, 1901<ndash/>2, 374<ndash/>384, 474<ndash/>486, 623<ndash/>631 (Dutch).</fn> expressed <m>N</m> in the form <m>a^2-b^2</m> by use of the square <m>a^2</m> just <m>\gt N</m> and then increasing <m>a</m> by <m>1, 2, \dots</m>, and gave (pp. 501<ndash/>8) an abbreviation of the method. He strongly recommended the method of remainders (p. 425): If <m>p</m> is a factor of <m>G=h^2-g^2</m>, and if <m>g=(G-1)/2</m> has the remainder <m>r</m> when divided by <m>p</m>, then <m>h=(G+1)/2</m> must have the remainder <m>r+1</m>, so that <m>p</m> is a factor of <m>2r+1\equiv G</m>. For example, let <m>G=80047</m>, whence
+<md>
+<mrow>g=200^2+23=201\cdot 199+24=202\cdot 198+27, \dots.</mrow>
+</md>
+For <m>r=24, 27, 32, \dots</m> we see that <m>2r+1</m> is not a multiple of <m>201, 202, \dots</m> until we reach <m>g=209\cdot 191+\rho</m>, <m>\rho=104</m>, <m>2\rho+1=209</m>. Thus 209 divides <m>G</m>.
+</p>
+
+<p>
+P. F. Teilhet<!-- Original: footnote 19 --><fn xml:id="ch14-fn-19"><pubtitle>L'intermédiaire des math.</pubtitle>, 12, 1905, 201<ndash/>2. Cf. <pubtitle>Sphinx-Oedipe</pubtitle>, 1906<ndash/>7, 49<ndash/>50, 55.</fn> wrote <m>N=a^2-b</m> in the form <m>(a+k)^2-P</m>, where <m>P=k^2+2ak+b</m>. Give to <m>k</m> successive values <m>1, 2, \dots</m> (by additions to <m>P</m>), until <m>P</m> becomes a square <m>v^2</m>. To abbreviate consider the residues of <m>P</m> for small prime moduli.
+</p>
+
+<p>
+E. Lebon<!-- Original: footnote 20 --><fn xml:id="ch14-fn-20"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 40, 1911, 8<ndash/>9.</fn> proceeded as had Teilhet<xref ref="ch14-fn-19" text="custom"><m>{}^{19}</m></xref> and then set <m>f=a+k-v</m>. Then
+<md>
+<mrow>2kf=(a-f)^2-b,</mrow>
+</md>
+and we examine primes <m>f\lt a</m> to see if <m>k</m> is an integer.
+</p>
+
+<p>
+M. Kraitchik<!-- Original: footnote 21 --><fn xml:id="ch14-fn-21"><pubtitle>Sphinx-Oedipe</pubtitle>, Nancy, Mai, 1911, numéro spécial, pp. 10<ndash/>16.</fn> would express a given odd number <m>A</m> in the form <m>y^2-x^2</m> by use of various moduli <m>\rho</m>. Let <m>A\equiv r \pmod{\rho}</m> and let <m>a_1, \dots, a_n</m> be the
+<!-- page 360 (PDF 378) -->
+quadratic residues of <m>\rho</m>. Then <m>r+x^2\equiv a_i \pmod{\rho}</m>. Thus <m>a_i-r</m> must be a quadratic residue. Reject from <m>a_1, \dots, a_n</m> the terms for which <m>a_i-r</m> is not in the set. We get the possible residues of <m>x</m> modulo <m>\rho</m>. His method to factor <m>a^n\pm 1</m> is the same as Dickson's<xref ref="ch14-fn-118" text="custom"><m>{}^{118}</m></xref> and is applied to show that the factor <m>(2^{73}+2^{37}+1)/(5\cdot 239\cdot 9929)</m> of <m>2^{146}+1</m> is a prime in case it has no factor between 10500 and 108000.
+</p>
+
+<p>
+Kraitchik<!-- Original: footnote 22 --><fn xml:id="ch14-fn-22"><pubtitle>Sphinx-Oedipe</pubtitle>, 1912, 61<ndash/>4.</fn> extended the method of Lawrence.
+</p>
+
+<p>
+F. J. Vaes<!-- Original: footnote 23 --><fn xml:id="ch14-fn-23"><pubtitle>L'enseignement math.</pubtitle>, 15, 1913, 333<ndash/>4.</fn> applied his<xref ref="ch14-fn-18" text="custom"><m>{}^{18}</m></xref> method to factor Mersenne's<xref ref="ch14-fn-1" text="custom"><m>{}^{1}</m></xref> number. The same was factored by various methods in <pubtitle>L'Intermédiaire des Mathématiciens</pubtitle>, 19, 1912, 32<ndash/>5. J. Petersen, <em>ibid.</em>, 5, 1898, 214, noted that its product by 8 equals <m>k^2+k</m>, where <m>k=898423</m>.
+</p>
+</section>
+
+<section xml:id="ch14-section-sum-squares">
+<title>Method of Factoring by Sum of Two Squares</title>
+
+<!-- The printed footnote numbers go from 23 to 25; there is no footnote 24 on the page. -->
+<p>
+Frenicle de Bessy<!-- Original: footnote 25 --><fn xml:id="ch14-fn-25"><pubtitle>Oeuvres de Fermat</pubtitle>, 2, 1894, 232, Aug. 2, 1641.</fn> proposed to Fermat that he factor <m>h</m> given that
+<md>
+<mrow>h=a^2+b^2=c^2+d^2, \qquad \text{as } 221=100+121=196+25.</mrow>
+</md>
+</p>
+
+<p>
+In 1647, Mersenne<xref ref="ch1-fn-61" text="custom"><m>{}^{61}</m></xref> (of <xref ref="ch1" text="custom">Ch. I</xref>) noted that a number is composite if it be a sum of two squares in two ways.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 26 --><fn xml:id="ch14-fn-26">Letters to Goldbach, Feb. 16, 1745, May 6, 1747; <pubtitle>Corresp. Math. Phys.</pubtitle> (ed., Fuss), I, 1843, 313, 416<ndash/>9.</fn> noted that <m>N</m> is a prime if it is expressible as a sum of two squares in a single way, while if <m>N=a^2+b^2=c^2+d^2</m>, <m>N</m> is composite:
+<md>
+<mrow>N=\frac{\{(a-c)^2+(b-d)^2\}\{(a+c)^2+(b-d)^2\}}{4(b-d)^2}.</mrow>
+</md>
+</p>
+
+<p>
+Euler<!-- Original: footnote 27 --><fn xml:id="ch14-fn-27"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 4, 1752<ndash/>3, p. 3; <pubtitle>Comm. Arith.</pubtitle>, 1, 1849, 165<ndash/>173.</fn> proved, that, if a number <m>N=4n+1</m> is expressible as the sum of two relatively prime squares in a single way, it is a prime. For, if <m>N</m> were composite, then <m>N=(a^2+b^2)(c^2+d^2)</m> is the sum of the squares of <m>ac\pm bd</m> and <m>ad\mp bc</m>, contrary to hypothesis. If <m>N=a^2+b^2=c^2+d^2</m>, <m>N</m> is composite; for if we set <m>a=c+x</m>, <m>d=b+y</m>, and assume<!-- Original: footnote * --><fn xml:id="ch14-fn-star-euler">Euler gave a faultless proof in the margin of his posthumous paper, <pubtitle>Tractatus</pubtitle>, §570, <pubtitle>Comm. Arith.</pubtitle>, 2, 573; <pubtitle>Opera postuma</pubtitle>, I, 1862, 73. We have <m>(a+c)(a-c)=(b+d)(d-b)=pqrs</m>, <m>a+c=pq</m>, <m>a-c=rs</m>, <m>b+d=pr</m>, <m>d-b=qs</m> [since, if <m>p</m> be the g. c. d. of <m>a+c</m>, <m>b+d</m>, then <m>q(a-c)</m> is divisible by <m>r</m>, whence <m>a-c=rs</m>]. Hence <m>a^2+b^2=(p^2+s^2)(q^2+r^2)/4</m>.</fn> that the common value of <m>2cx+x^2</m> and <m>2by+y^2</m> is of the form <m>xyz</m>, we get
+<md>
+<mrow>2c=yz-x, \qquad 2b=xz-y, \qquad N=b^2+c^2+xyz=\tfrac{1}{4}(x^2+y^2)(1+z^2),</mrow>
+</md>
+whence <m>x^2+y^2</m> or <m>(x^2+y^2)/4</m> is a factor of <m>N</m>. To express <m>N</m> as a sum of two squares in all possible ways, use is made of the final digit of <m>N</m> to limit the squares <m>x^2</m> to be subtracted in seeking differences <m>N-x^2</m> which are squares. Several numerical examples of factoring are treated in full.
+</p>
+
+<p>
+Euler<!-- Original: footnote 28 --><fn xml:id="ch14-fn-28"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 13, 1768, 67; <pubtitle>Comm. Arith.</pubtitle>, 1, 379.</fn> gave abbreviations of the work of applying the preceding test. For example, if <m>4n+1=5m+2=x^2+y^2</m>, then <m>x</m> and <m>y</m> are of the form
+<!-- page 361 (PDF 379) -->
+<m>5p\pm 1</m>. To express a number as <m>x^2+y^2</m>, subtract squares in turn and seek a remainder which is a square.
+</p>
+
+<p>
+N. Beguelin<!-- Original: footnote 29 --><fn xml:id="ch14-fn-29"><pubtitle>Nouv. Mém. Acad. Sc. Berlin</pubtitle>, 1777, année 1775, 300.</fn> proposed to find <m>x</m> such that <m>4p^2x^2+1</m> is a prime by excluding the values <m>x</m> making the sum composite. The latter is the case if
+<md>
+<mrow>4p^2x^2+1=4b^2+(2c+1)^2, \qquad x^2=\frac{b^2+c^2+c}{p^2}.</mrow>
+</md>
+Set <m>x=q+b/p</m>. Then <m>b</m> is expressed rationally in terms of <m>c</m> and the known <m>p</m>. Taking <m>p=1</m>, he derived a tentative process for finding a prime, of the form <m>4x^2+1</m>, which exceeds a given number <m>a</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 30 --><fn xml:id="ch14-fn-30"><pubtitle>Nova Acta Petrop.</pubtitle>, 10, 1792 (1778), 63; <pubtitle>Comm. Arith.</pubtitle>, 2, 243<ndash/>8.</fn> proved that <m>1000^2+3^2</m> is prime since not expressible as a sum of two squares another way.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 30a --><fn xml:id="ch14-fn-30a"><pubtitle>Théorie des nombres</pubtitle>, ed. 3, 1830, I, 310. Simplification by Vuibert, <pubtitle>Jour. de math. élém.</pubtitle>, 10, p. 42. Cf. <pubtitle>l'intermédiaire des math.</pubtitle>, 1, 1894, 167, 245; 18, 1911, 256.</fn> factored numbers represented as a sum of two squares in two ways.
+</p>
+
+<p>
+J. P. Kulik's<!-- Original: footnote 30b --><fn xml:id="ch14-fn-30b"><pubtitle>Tafeln der Quadrat und Kubik Zahlen<ellipsis/>bis hundert Tausend</pubtitle>, Leipzig, 1848.</fn> tables VIII and IX, relating to the ending of squares, serve to test if <m>4n+1</m> is a sum of two squares and hence to test if it be prime or composite.
+</p>
+
+<p>
+Th. Harmuth<!-- Original: footnote 31 --><fn xml:id="ch14-fn-31"><pubtitle>Archiv Math. Phys.</pubtitle>, 67, 1882, 215<ndash/>9.</fn> suggested testing <m>a^2+b^2</m> for factors, where <m>a</m> and <m>b</m> are relatively prime, by noting that it is divisible by 5 if <m>a\equiv\pm 1</m>, <m>b\equiv\pm 2 \pmod{5}</m>, and similar facts for <m>p=13, 17, 29, 37</m>, there being <m>p-1</m> sets of values of <m>a</m>, <m>b</m> for each prime <m>p=4n+1</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 32 --><fn xml:id="ch14-fn-32"><pubtitle>Elemente der Zahlentheorie</pubtitle>, 1887, 295<ndash/>9.</fn> explained in full Euler's<xref ref="ch14-fn-27" text="custom"><m>{}^{27}</m></xref> method of factoring.
+</p>
+
+<p>
+R. W. D. Christie and A. Cunningham<!-- Original: footnote 33 --><fn xml:id="ch14-fn-33"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 11, 1907, 52<ndash/>3, 65<ndash/>7, 89<ndash/>90.</fn> granted <m>N=A^2+B^2=C^2+D^2</m> and showed how to find <m>a, \dots, d</m> so that <m>N=(a^2+b^2)(c^2+d^2)</m>. Similarly, if <m>N=x^2+Py^2</m> in two ways.
+</p>
+</section>
+
+<section xml:id="ch14-section-quadratic-forms">
+<title>Factoring by Use of Binary Quadratic Forms</title>
+
+<!-- The printed footnote numbers go from 33 to 37; there are no footnotes 34-36. -->
+<p>
+L. Euler<!-- Original: footnote 37 --><fn xml:id="ch14-fn-37"><pubtitle>Nova Acta Petrop.</pubtitle>, 13, 1795<ndash/>6 (1778), 14; <pubtitle>Comm. Arith.</pubtitle>, 2, 198<ndash/>214.</fn> noted that a number is composite if it be expressible in two ways in the form <m>f=\alpha x^2+\beta y^2</m>. The product of two numbers of the form <m>f</m> is of the form <m>g=\alpha\beta x^2+y^2</m>; the product of a number of the form <m>f</m> by one of the form <m>g</m> is of the form <m>f</m>. If for <m>m\gt 2</m> a composite number <m>mp</m> is expressible in a single way in the form <m>f</m>, there exist an infinitude of composite numbers <m>mq</m> expressible in a single way by <m>f</m>. He called (§34) a number <m>N</m> idoneal (numerus idoneus) if, for <m>\alpha\beta=N</m>, every number representable by <m>f=\alpha x^2+\beta y^2</m> (with <m>\alpha x</m> relatively prime to <m>\beta y</m>) is a prime, the square of a prime, the double of a prime or a power of 2, so that a number representable by <m>f</m> in a single way is a prime. It suffices to test <m>N+y^2\lt 4N</m>, <m>y</m> prime to <m>N</m>. He gave (§39, p. 208) the 65 idoneal numbers <m>1, 2, \dots, 1848</m> less than 10000.
+</p>
+
+<!-- page 362 (PDF 380) -->
+<p>
+Euler<!-- Original: footnote 38 --><fn xml:id="ch14-fn-38"><pubtitle>Nova Acta Petrop.</pubtitle>, 14, 1797<ndash/>8 (1778), 3; <pubtitle>Comm. Arith.</pubtitle>, 2, 215<ndash/>9.</fn> used the idoneal number 232 to find all values of <m>a\lt 300</m> for which <m>232a^2+1</m> is a prime, by excluding the values of <m>a</m> for which <m>232a^2+1=232x^2+y^2</m>, <m>y\gt 1</m>.
+</p>
+
+<p>
+Euler<!-- Original: footnote 39 --><fn xml:id="ch14-fn-39"><em>Ibid.</em>, p. 11; <pubtitle>Comm. Arith.</pubtitle>, 2, 220<ndash/>242. For <m>\lambda=2</m>, <pubtitle>Opera postuma</pubtitle>, I, 1862, 159.</fn> noted that <m>N=a^2+\lambda b^2=x^2+\lambda y^2</m> imply
+<md>
+<mrow>N=\tfrac{1}{4}(\lambda m^2+n^2)(\lambda p^2+q^2), \qquad a\pm x=\lambda mp, nq; \qquad y\pm b=mq, np,</mrow>
+</md>
+so that <m>\lambda p^2+q^2</m>, or its half or quarter, is a factor of <m>N</m>. He gave (p. 227) his<xref ref="ch14-fn-37" text="custom"><m>{}^{37}</m></xref> former table of 65 idoneal numbers. Given one representation by <m>\alpha x^2+\beta y^2</m>, where <m>\alpha\beta</m> is idoneal, he sought a second representation. If <m>N=4n+2</m> is idoneal, <m>4N</m> is idoneal.
+</p>
+
+<p>
+Euler<!-- Original: footnote 40 --><fn xml:id="ch14-fn-40"><em>Ibid.</em>, 12, 1794 (1778), 22; <pubtitle>Comm. Arith.</pubtitle>, 2, 249<ndash/>260.</fn> called <m>mx^2+ny^2</m> a congruent form if every number representable by it in a single way (with <m>x</m>, <m>y</m> relatively prime) is a prime, the square of a prime, the double of a prime, a power of 2, or the product of a prime by a factor of <m>mn</m>. Then also <m>mnx^2+y^2</m> is a congruent form and conversely. The product <m>mn</m> is called an idoneal or congruent number. His table of 65 idoneal numbers is reproduced (§18, p. 253). He stated rules for deducing idoneal numbers from given idoneal numbers. He factored numbers expressed in two ways by <m>\alpha x^2+\beta y^2</m>, where <m>\alpha\beta</m> is idoneal, and noted that a composite number may be expressible in a single way in that form if <m>\alpha\beta</m> is not idoneal.
+</p>
+
+<p>
+Euler<!-- Original: footnote 41 --><fn xml:id="ch14-fn-41"><em>Ibid.</em>, 15, ad annos 1799<ndash/>1802 (1778), 29; <pubtitle>Comm. Arith.</pubtitle>, 2, 261<ndash/>2.</fn> proved that the first five squares are the only square idoneal numbers.
+</p>
+
+<p>
+C. F. Kausler<!-- Original: footnote 42 --><fn xml:id="ch14-fn-42"><em>Ibid.</em>, 156<ndash/>180.</fn> proved Euler's theorem that a prime can be expressed in a single way in the form <m>mx^2+ny^2</m> if <m>m</m>, <m>n</m> are relatively prime. To find a prime <m>v</m> exceeding a given number, see whether <m>38x^2+5y^2=v</m> has a single set of positive solutions <m>x</m>, <m>y</m>; or use <m>1848x^2+y^2</m>. As the labor is smaller the larger the idoneal number <m>38\cdot 5</m> or 1848, it is an interesting question if there be idoneal numbers not in Euler's list of 65. Cf. Cunningham.<xref ref="ch14-fn-69" text="custom"><m>{}^{69}</m></xref>
+</p>
+
+<p>
+Euler<!-- Original: footnote 43 --><fn xml:id="ch14-fn-43"><pubtitle>Nouv. Mém. Berlin</pubtitle>, année 1776, 1779, 337; letter to Beguelin, May, 1778; <pubtitle>Comm. Arith.</pubtitle>, 2, 270<ndash/>1.</fn> gave the 65 idoneal numbers <m>n</m> (with 44 a misprint for 45) such that a number representable in a single way by <m>nx^2+y^2</m> (<m>x</m>, <m>y</m> relatively prime) is a prime. By using <m>n=1848</m>, he found primes exceeding 10 million.
+</p>
+
+<p>
+N. Fuss<!-- Original: footnote 44 --><fn xml:id="ch14-fn-44"><em>Ibid.</em>, 340<ndash/>6<!-- No full stop after "340-6" on the page. --></fn> stated the principles due to Euler.<xref ref="ch14-fn-37" text="custom"><m>{}^{37}</m></xref>
+</p>
+
+<p>
+E. Waring<!-- Original: footnote 45 --><fn xml:id="ch14-fn-45"><pubtitle>Medit. Algebr.</pubtitle>, ed. 3, 1782, 352.</fn> stated that a number is a prime if it be expressible in a single way in the form <m>a^2+mb^2</m> and conversely.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 46 --><fn xml:id="ch14-fn-46"><pubtitle>Théorie des nombres</pubtitle>, 1798, pp. 313<ndash/>320; ed. 2, 1808, pp. 287<ndash/>292. German transl. by Maser, 1, 329<ndash/>336. Cf. <pubtitle>Sphinx-Oedipe</pubtitle>, 1906<ndash/>7, 51.</fn> would express the number <m>A</m> to be factored, or one of its multiples <m>kA</m>, in the form <m>t^2+au^2</m>, where <m>a</m> is as small as possible and within the limits of his Tables III<ndash/>VII of the linear forms of divisors of <m>t^2\pm au^2</m>.
+<!-- page 363 (PDF 381) -->
+Then the divisors of <m>A</m> are included among these linear forms. When <m>\sqrt{kA}</m> is converted into a continued fraction, let <m>(\sqrt{kA}+I)/D</m> be a complete quotient, and <m>p/q</m> the corresponding convergent. Then <m>\pm D=p^2-kAq^2</m>, so that the divisors of <m>A</m> are divisors of <m>p^2\mp D</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 47 --><fn xml:id="ch14-fn-47"><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 303.</fn> stated that the 65 idoneal numbers <m>n</m> of Euler and no other numbers have the two properties that all classes of quadratic forms of determinant <m>-n</m> are ambiguous and that any two forms in the same genus (Geschlecht) are both properly and improperly equivalent.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 48 --><fn xml:id="ch14-fn-48"><em>Ibid.</em>, Arts. 329<ndash/>332.</fn> gave a method of factoring a number <m>M</m> based on the determination of various small quadratic residues of <m>M</m>.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 49 --><fn xml:id="ch14-fn-49"><em>Ibid.</em>, Arts. 333<ndash/>4.</fn> gave a second method of factoring <m>M</m> based on the finding of representations of <m>M</m> by forms <m>x^2+D</m>, where <m>D</m> is idoneal.
+</p>
+
+<p>
+F. Minding<!-- Original: footnote 50 --><fn xml:id="ch14-fn-50"><pubtitle>Anfangsgründe der Höheren Arith.</pubtitle>, 1832, 185<ndash/>7.</fn> gave an exposition of the method of Legendre.<xref ref="ch14-fn-46" text="custom"><m>{}^{46}</m></xref>
+</p>
+
+<p>
+P. L. Tchebychef<!-- Original: footnote 51 --><fn xml:id="ch14-fn-51"><pubtitle>Theorie der Congruenzen</pubtitle> (in Russian), 1849; German transl. by H. Schapira, 1889, Ch. 8, pp. 281<ndash/>292.</fn> gave a rapid process to find many forms <m>x^2\pm ay^2</m> which represent a given number <m>A</m> or a multiple of <m>A</m>. Then a table of the linear forms of the divisors of <m>x^2\pm ay^2</m> serves to limit the possible factors of <m>A</m>.
+</p>
+
+<p>
+Tchebychef<!-- Original: footnote 52 --><fn xml:id="ch14-fn-52"><pubtitle>Jour. de Math.</pubtitle>, 16, 1851, 257<ndash/>282; <pubtitle>Oeuvres</pubtitle>, 1, 73.</fn> gave theorems on the limits between which lie at least one set of integral solutions of <m>x^2-Dy^2=\pm N</m>. If there are two sets of solutions within the limits, <m>N</m> is composite. There are given various tests for primality by use of quadratic forms.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 53 --><fn xml:id="ch14-fn-53"><pubtitle>Werke</pubtitle>, 2, 1863, 508<ndash/>9.</fn> left posthumous tables to facilitate factoring by use of his<xref ref="ch14-fn-49" text="custom"><m>{}^{49}</m></xref> second method.
+</p>
+
+<p>
+F. Grube<!-- Original: footnote 54 --><fn xml:id="ch14-fn-54"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 19, 1874, 492<ndash/>519.</fn> criticized and completed certain of Euler's proofs relating<!-- A stray mark over the a of "relating" on the page; ignored. --> to idoneal numbers, here called Euler numbers. While Gauss<xref ref="ch14-fn-47" text="custom"><m>{}^{47}</m></xref> said it is easy to prove Euler's<xref ref="ch14-fn-43" text="custom"><m>{}^{43}</m></xref> criterion for idoneal numbers, Grube could prove only the following modification: Let <m>\Omega</m> be the set of numbers <m>D+n^2\leqq 4D</m> in which <m>n</m> is prime to <m>D</m>. According as all or not all numbers of <m>\Omega</m> are of the form <m>q, 2q, q^2, 2^{\lambda}</m> (<m>q</m> a prime), <m>D</m> is or is not an idoneal number.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 55 --><fn xml:id="ch14-fn-55"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 36. [Euler.<xref ref="ch14-fn-37" text="custom"><m>{}^{37}</m></xref>]</fn> proved that if <m>p</m> is a prime and <m>k</m> is a positive integer, and <m>p=x^2+ky^2</m>, then <m>p\neq x_1^2+ky_1^2</m> for values <m>x_1</m>, <m>y_1</m> distinct from <m>\pm x</m>, <m>\pm y</m>.
+</p>
+
+<p>
+P. Seelhoff<!-- Original: footnote 56 --><fn xml:id="ch14-fn-56"><pubtitle>Archiv Math Phys.</pubtitle><!-- No full stop after "Math" on the page. -->, (2), 2, 1885, 329; (2), 3, 1886, 325; <pubtitle>Zeitschrift Math. Phys.</pubtitle>, 31, 1886, 166, 174, 306; <pubtitle>Amer. Jour. Math.</pubtitle>, 7, 1885, 264; 8, 1886, 26<ndash/>44.</fn> made use of 170 determinants (including the 65 idoneal numbers of Euler and certain others of Legendre), such that every reduced form in the principal genus is of the type <m>ax^2+by^2</m>. To factor <m>N</m> seek among the numbers <m>m</m> of which <m>N</m> is a quadratic residue several values
+<!-- page 364 (PDF 382) -->
+for which <m>N</m> is representable by <m>x^2+my^2</m>. For example, if <m>N=31\cdot 2^{24}+1</m>,
+<md>
+<mrow>N=x^2+7\cdot 19\cdot 83k^2=y^2+19\cdot 83\,l^2=z^2-7r^2.</mrow>
+</md>
+Eliminating <m>19\cdot 83</m> between the first two, we get <m>\mu N=w^2-7t^2</m>. This with the third leads to factors of <m>N</m>. In general, when elimination of common factors of the <m>m</m>'s has led to representations of two multiples of <m>N</m> by the same form <m>x^2+ny^2</m>, we may factor <m>N</m> unless it be prime.
+</p>
+
+<p>
+H. Weber<!-- Original: footnote 57 --><fn xml:id="ch14-fn-57"><pubtitle>Math. Annalen</pubtitle>, 33, 1889, 390<ndash/>410.</fn> computed the class invariants for the 65 determinants of Euler and remarked that there is no known proof of the fact found by induction by Euler and Gauss that there are only 65 determinants such that all classes belonging to the determinant are ambiguous and hence each genus has only one class.
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 58 --><fn xml:id="ch14-fn-58"><pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 48, 1889, 135<ndash/>156.</fn> developed the theory of Gauss'<xref ref="ch14-fn-53" text="custom"><m>{}^{53}</m></xref> posthumous tables and the means of deducing complete tables from the given abridged tables. Pepin<!-- Original: footnote 59 --><fn xml:id="ch14-fn-59"><em>Ibid.</em>, 49, 1890, 163<ndash/>191.</fn> showed how to abridge the calculations in using the auxiliary tables of Gauss in factoring <m>a^n-1</m>, where <m>a</m> and <m>n</m> are primes.
+</p>
+
+<p>
+D. F. Seliwanoff<!-- Original: footnote 60 --><fn xml:id="ch14-fn-60"><pubtitle>Moscow Math. Soc.</pubtitle>, 15, 1891, 789; <pubtitle>St. Petersburg Math. Soc.</pubtitle>, 12, 1899.</fn> noted that the factoring of numbers of the form <m>t^2-Du^2</m> reduces to the solution of <m>(D/x)=1</m>, all solutions of which are easily found by use of six relations by Euler on these Jacobi symbols <m>(D/x)</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 61 --><fn xml:id="ch14-fn-61"><pubtitle>Théorie des nombres</pubtitle>, 1891, 356<ndash/>7.</fn> gave a clear proof of Euler's remark that a prime can not be expressed in two ways in the form <m>Ax^2+By^2</m>, if <m>A</m>, <m>B</m> are positive integers.
+</p>
+
+<p>
+S. Levänen<!-- Original: footnote 62 --><fn xml:id="ch14-fn-62"><pubtitle>Öfversigt af finska Vetenskaps-Soc. förhandlingar</pubtitle>, 34, 1892, 334<ndash/>376.</fn> showed and illustrated by examples and tables how binary quadratic forms may be applied to factoring.
+</p>
+
+<p>
+G. B. Mathews<!-- Original: footnote 63 --><fn xml:id="ch14-fn-63"><pubtitle>Theory of Numbers</pubtitle>, 1892, 261<ndash/>271. French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 1907<ndash/>8, 155<ndash/>8, 161<ndash/>70.</fn> gave an exposition of the subject.
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 64 --><fn xml:id="ch14-fn-64"><pubtitle>Memorie Accad. Pontif. Nuovi Lincei</pubtitle>, 9, I, 1893, 46<ndash/>76. Cf. Pepin,<xref ref="ch14-fn-65" text="custom"><m>{}^{65}</m></xref> 332.</fn> applied determinants <m>-8n-3</m> for which each genus has three classes of quadratic forms. The paper is devoted mainly to the solution of <m>x^2+(8n+3)y^2=4A</m>, where <m>A</m> is the number to be factored.
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 65 --><fn xml:id="ch14-fn-65"><em>Ibid.</em>, 17, 1900<ndash/>1, 321<ndash/>344; <pubtitle>Atti</pubtitle>, 54, 1901, 89<ndash/>93. Cf. Meissner<xref ref="ch14-fn-138" text="custom"><m>{}^{138}</m></xref>, 121<ndash/>2.</fn> assumed that the given number <m>N</m> had been tested and found to have no prime factor <m>\leqq p</m>. Let <m>\lambda x+1</m>, <m>\lambda y+1</m> be the two factors of <m>N</m>, each between <m>p</m> and <m>N/p</m>. The sum of the factors lies between <m>2\sqrt{N}</m> and <m>p+N/p</m>. Let <m>x-y=u</m>, <m>x+y=\rho z</m>. Then <m>(N-1)/\lambda=\lambda xy+x+y</m> gives
+<md>
+<mrow>\frac{4(N-1)}{\lambda^2}=\rho^2z^2+\frac{4\rho}{\lambda}z-u^2,</mrow>
+</md>
+in which special values are assigned to <m>\rho</m>. This equation yields a quadratic congruence for <m>u^2</m> with respect to an arbitrary prime modulus, used as an excludant. The method applies mainly to numbers <m>a^{\lambda}\pm 1</m>.
+</p>
+
+<p>
+E. Cahen<!-- Original: footnote 66 --><fn xml:id="ch14-fn-66"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 324<ndash/>7. <pubtitle>Sphinx-Oedipe</pubtitle>, 1907<ndash/>8, 149<ndash/>155.</fn> used the linear divisors of <m>x^2+Dy^2</m>.
+</p>
+
+<!-- page 365 (PDF 383) -->
+<p>
+A. Cunningham<!-- Original: footnote 67 --><fn xml:id="ch14-fn-67"><pubtitle>Brit. Assoc. Reports</pubtitle>, 1901, 552. The entry 10098201 is erroneous.</fn> and J. Cullen listed the 188 prime numbers <m>x^2+1848y^2</m> between <m>10^7</m> and <m>101\cdot 10^5</m>, with <m>x</m> prime to <m>1848y</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 68 --><fn xml:id="ch14-fn-68"><pubtitle>Proc. London Math. Soc.</pubtitle>, 33, 1900<ndash/>1, 361.</fn> noted that two representations of <m>N</m> by <m>\mu x^k+\nu y^k</m> lead to factors of <m>N</m> under certain conditions.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 69 --><fn xml:id="ch14-fn-69"><em>Ibid.</em>, 34, 1901<ndash/>2, 54.</fn> recalled that an idoneal number <m>I</m> has the property that, if an odd number <m>N</m> is expressible in only one way in the form <m>N=mx^2+ny^2</m>, where <m>mn=I</m>, and <m>mx^2</m> is prime to <m>ny^2</m>, then <m>N</m> is a prime or the square of a prime. Euler's largest <m>I</m> is 1848. There is no larger <m>I</m> under 50000, a computation checked by J. Cullen. Cunningham noted on the proof-sheets of this history that this limit has been extended to 100 000.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 70 --><fn xml:id="ch14-fn-70"><em>Ibid.</em>, (2), 1, 1903, 134.</fn> noted conditions that an odd prime be expressible by <m>t^2\pm qu^2</m> when <m>q</m> or <m>-q</m> is idoneal.
+</p>
+
+<p>
+F. N. Cole<!-- Original: footnote 71 --><fn xml:id="ch14-fn-71"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 10, 1903<ndash/>4, 134<ndash/>7.</fn> discussed Seelhoff's<xref ref="ch14-fn-56" text="custom"><m>{}^{56}</m></xref> method of factoring.
+</p>
+
+<p>
+Al. Laparewicz<!-- Original: footnote 72 --><fn xml:id="ch14-fn-72"><pubtitle>Prace mat. fiz.</pubtitle>, Warsaw, 16, 1905, 45<ndash/>70 (Polish).</fn> described and applied Gauss'<xref ref="ch14-fn-48" text="custom"><m>{}^{48,}</m></xref><xref ref="ch14-fn-49" text="custom"><m>{}^{49}</m></xref> two methods.
+</p>
+
+<p>
+P. Meyer<!-- Original: footnote 73 --><fn xml:id="ch14-fn-73"><pubtitle>Beweis eines von Euler entdeckten Satzes, betreffend die Bestimmung von Primzahlen</pubtitle>, Diss., Strassburg, 1906.</fn> discussed Euler's theorem that, if <m>n</m> is idoneal, a number representable only once by <m>x^2+ny^2</m> is a prime.
+</p>
+
+<p>
+R. Burgwedel<!-- Original: footnote 74 --><fn xml:id="ch14-fn-74"><pubtitle>Ueber die Eulerschen und Gausschen Methoden der Primzahlbestimmung</pubtitle>, Diss., Strassburg, 1910, 101 pp.</fn> gave an exposition and completion of the method of Euler<xref ref="ch14-fn-37" text="custom"><m>{}^{37-43}</m></xref><!-- The page prints the range "37-43" as one superscript; the link goes to its first note. --> and an exposition of the methods of Gauss.<xref ref="ch14-fn-48" text="custom"><m>{}^{48,}</m></xref><xref ref="ch14-fn-49" text="custom"><m>{}^{49}</m></xref>
+</p>
+
+<p>
+L. Valroff stated and A. Cunningham<!-- Original: footnote 74a --><fn xml:id="ch14-fn-74a"><pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 60, 77<ndash/>9.</fn> proved that <m>(Dx^2-a^2)(Dy^2-a^2)=Dz^2-a^2</m> implies that one factor is composite unless <m>x^2=y^2=4</m> when <m>a=1</m>, <m>D=2</m>, and in the remaining cases if the two factors are distinct and <m>\gt 1</m>.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 75 --><fn xml:id="ch14-fn-75"><pubtitle>Wiskundig Tijdschrift</pubtitle>, 10, 1913, 52<ndash/>62.</fn> gave a method illustrated for <m>N=a^2-5\cdot 29^2</m>, where <m>a=6326</m>. We shall have a second such representation <m>N=(a+5x)^2-5y^2</m> if
+<md>
+<mrow>E\equiv 5x^2+2ax+841=y^2.</mrow>
+</md>
+Use is made of various moduli <m>m=4, 3, 7, 25, \dots</m>. On square-ruled paper, mark <m>x=0, 1, 2, \dots</m> at the head of the columns. On the line for modulus <m>m</m>, shade the square under the heading <m>x</m> when <m>x</m> makes <m>E</m> a quadratic non-residue of <m>m</m>. Then examine the column in which occurs no shaded square. Up to <m>x\leqq 15</m>, these are <m>x=0</m> (excluded), and <m>x=4</m>, which gives <m>N=6346^2-5\cdot 227^2</m> and the factor <m>99^2-5\cdot 2^2</m>. The same diagram serves for all numbers <m>1050\,H+671</m>, our <m>N</m> being given by <m>H=38108</m>. To apply the method to <m>N=(2x)^4+1=(4x^2+1)^2-2(2x)^2</m>, seek a second representation <m>N=(4x^2+2p+1)^2-2(2u)^2</m>. The condition is <m>(2p+1)x^2+\tfrac{1}{2}p(p+1)=u^2</m>, solutions of which are found for <m>p=1, 8, 9, \dots, 6^2, 35^2, \dots</m> Or we may choose <m>x</m>, say <m>x=48</m>, and find <m>p=8</m>, <m>u=198</m>.
+</p>
+
+<!-- page 366 (PDF 384) -->
+<p>
+Gérardin<!-- Original: footnote 76 --><fn xml:id="ch14-fn-76"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 43, 1914, 26<ndash/>8. <pubtitle>Proc. Fifth Internat. Congress</pubtitle>, II, 1913, 572<ndash/>3; <pubtitle>Brit. Assoc. Reports</pubtitle>, 1912<ndash/>3, 405.</fn> gave a note on his machine to factor large numbers, especially those of the form <m>2x^4-1</m>.
+</p>
+</section>
+
+<section xml:id="ch14-section-final-digits">
+<title>Factoring by Method of Final Digits</title>
+
+<!-- The printed footnote numbers go from 76 to 80; there are no footnotes 77-79. -->
+<p>
+Johann Tessanek<!-- Original: footnote 80 --><fn xml:id="ch14-fn-80"><pubtitle>Abhandl. einer Privatgesellschaft in Böhmen, zur Aufnahme der Math., Geschichte,<ellipsis/></pubtitle>, Prag, I, 1775, 1<ndash/>64.</fn> gave a tedious method of factoring <m>N</m>, not divisible by 2, 3, or 5, when <m>N/10</m> is within the limits of a factor table. For example, let <m>N=10a+1</m>; its factors end in 1,1 or 3,7 or 9,9. To treat one of the four cases, consider a factor <m>10x+3</m>, the quotient being <m>10z+7</m>. Then <m>z</m> is the quotient of <m>a-2-7x</m> by <m>10x+3</m>. Give to <m>x</m> the values <m>1, 2, \dots</m>, and test <m>a-9</m> for the factor 13, <m>a-16</m> for 23, etc., by the factor table. He gave a lengthy extension<!-- Original: footnote 81 --><fn xml:id="ch14-fn-81">M. Cantor, <pubtitle>Geschichte Math.</pubtitle>, 4, 1908, 179.</fn> to divisors <m>100x+10f+g</m>. Again, to factor <m>N=2a+1</m>, given a table extending to <m>N/2</m>, note that if <m>2x+1</m> is a divisor of <m>N</m>, it divides <m>a-x</m>, which falls in the table. F. J. Studnicka<!-- Original: footnote 82 --><fn xml:id="ch14-fn-82"><pubtitle>Casopis</pubtitle>, 14, 1885, 120 (<pubtitle>Fortschr. der Math.</pubtitle>, 17, 1885, 125).</fn> quoted the last result.
+</p>
+
+<p>
+N. Beguelin<!-- Original: footnote 83 --><fn xml:id="ch14-fn-83"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1777 (1779), 265<ndash/>310.</fn> would factor <m>N=4p+3</m> by considering the final digit of <m>\pi=(N-11)/4</m> and hence find the proper line in an auxiliary table (pp. 291<ndash/>2), each line containing four fractional expressions. Proceed with each until we reach a fraction whose numerator is zero. Then its denominator is a factor of <m>N</m>.
+</p>
+
+<p>
+Georg Simon Klügel<!-- Original: footnote 84 --><fn xml:id="ch14-fn-84"><pubtitle>Leipziger Magazin für reine u. angewandte Math.</pubtitle> (eds., J. Bernoulli und Hindenburg), 1, 1787, 199-216.<!-- The page sets "199-216" with a short hyphen (600 dpi); kept. --></fn> noted that a number, not divisible by 2, 3 or 5, is of the form <m>30x+m</m> (<m>m=1, 7, 11, 13, 17, 19, 23, 29</m>). Suppose <m>10007=(30x+m)(30y+n)</m>. Then <m>(m, n)=(1, 17), (7, 11), (13, 29)</m> or <m>(19, 23)</m>. For <m>m=1</m>, <m>n=17</m>, we get
+<md>
+<mrow>x=\frac{333-y}{30y+17}, \qquad x\lt 4, \quad y\lt 4.</mrow>
+</md>
+But <m>x</m> is not integral for <m>y=0, 1, 2, 3</m>.
+</p>
+
+<p>
+Johann Andreas von Segner (<em>ibid.</em>, 217<ndash/>225) took two pages to prove that any number not divisible by 2 or 3 is of the form <m>6n\pm 1</m> and noted that, given a table of the least prime factor of each <m>6n\pm 1</m>, he could factor any number within the limits of the table!
+</p>
+
+<p>
+Sebastiano Canterzani<!-- Original: footnote 85 --><fn xml:id="ch14-fn-85"><pubtitle>Memorie dell' Istituto Nazionale Italiano, Classe di Fis. e Mat.</pubtitle>, Bologna, 2, 1810, II, 445<ndash/>476.</fn> would factor <m>10k+1</m>, by noting the last digits 1, 1 or 3, 7 or 9, 9 of its factors. If one factor ends in 7, there are 10 possibilities for the digit preceding 7; if one ends in 1 or 9, there are five cases; hence 20 cases in all. A. Niegemann<!-- Original: footnote 85a --><fn xml:id="ch14-fn-85a"><pubtitle>Entwickelung<ellipsis/>Theilbarkeit</pubtitle>, Jahresber. Kath. Gymn. Köln., 1847<ndash/>8, 23.</fn> used the same method.
+</p>
+
+<p>
+Anton Niegemann<!-- Original: footnote 86 --><fn xml:id="ch14-fn-86"><pubtitle>Archiv Math. Phys.</pubtitle>, 45, 1866, 203<ndash/>216.</fn> gave a method of computing a table of squares arranged according to the last two digits. Thus, if <m>A76=(10x-6)^2</m>, then
+<!-- page 367 (PDF 385) -->
+<m>A0=10x^2-12x-4</m>, whence <m>12x+4</m> is divisible by 10, so that <m>x=5d-2</m>. Then <m>A=25d^2-26d+6</m>. Thus if we delete the last two digits 7, 6 of squares <m>A76</m>, we obtain numbers <m>A</m> whose values for <m>d=1, 2, \dots</m> can be derived from the initial one 5 by successive additions of <m>49, 49+50, 49+2\cdot 50, \dots</m>. He gave such results for every pair of possible endings of squares.
+</p>
+
+<p>
+A similar method is applied to any composite number. One case is when the last two digits are <m>m</m>, 1 and <m>Am1=(10x-1)(10y-1)</m>. Then
+<md>
+<mrow>A0=10xy-y-x-m, \qquad y+x+m=10a, \qquad A=10ax-x^2-mx-a.</mrow>
+</md>
+The discriminant of the last equation must be a square. A table of values of <m>A</m> for each <m>a</m> may be formed by successive additions.
+</p>
+
+<p>
+G. Speckmann<!-- Original: footnote 87 --><fn xml:id="ch14-fn-87"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 12, 1894, 435.</fn> noted that the two factors of <m>N=2047</m> end in 1 and 7 or 3 and 9. Treating the first case, we see that, if <m>a</m> and <m>b</m> are the digits in tens place, <m>b+7a\equiv 4 \pmod{10}</m>, so that the factors end in 01 and 47, or 11 and 77, etc.
+</p>
+
+<p>
+G. Speckmann<!-- Original: footnote 88 --><fn xml:id="ch14-fn-88"><pubtitle>Archiv. Math. Phys.</pubtitle>, 14, 1896, 441<ndash/>3.</fn> wrote the given number prime to 3 in the form <m>9a+b</m> (<m>b\lt 9</m>), so that the sum of its digits is <m>\equiv b \pmod{9}</m>. By use of a small auxiliary table we have the residues modulo 9 of the sums of the digits of every possible pair of factors.
+</p>
+
+<p>
+R. W. D. Christie<!-- Original: footnote 89 --><fn xml:id="ch14-fn-89"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 69, 1898, 99<ndash/>104. Cf. Meissner,<xref ref="ch14-fn-138" text="custom"><m>{}^{138}</m></xref> 138<ndash/>9.</fn> and D. Biddle<!-- Original: footnote 90 --><fn xml:id="ch14-fn-90"><em>Ibid.</em>, 87<ndash/>88, 112<ndash/>4; 71, 1899, 93<ndash/>9; <pubtitle>Mess. Math.</pubtitle>, 28, 1898<ndash/>9, 120<ndash/>149, 192 (correction). Cf. Meissner,<xref ref="ch14-fn-138" text="custom"><m>{}^{138}</m></xref> 137<ndash/>8.</fn> made an extensive use of terminal digits.
+</p>
+
+<p>
+E. Barbette<!-- Original: footnote 91 --><fn xml:id="ch14-fn-91"><pubtitle>Mathesis</pubtitle>, (2), 9, 1899, 241.</fn> noted that <m>10d+u</m> has a divisor <m>10m-1</m> if and only if <m>d+mu</m> has that divisor. Set <m>d+mu=n(10m-1)</m>, <m>d=10d'+u'</m>. Then
+<md>
+<mrow>mn=d'+x, \qquad 10x=mu+n+u'.</mrow>
+</md>
+Eliminating <m>n</m>, we get a quadratic for <m>m</m>. Its discriminant is a quadratic function of <m>x</m> which is to be made a square. Similarly for <m>10m+1</m>, <m>10m\pm 3</m>.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 91a --><fn xml:id="ch14-fn-91a"><pubtitle>Sphinx-Oedipe</pubtitle>, 1906<ndash/>7, [1<ndash/>2, 17, 33], 49<ndash/>50, 54, 65<ndash/>7, 77<ndash/>8, 81<ndash/>4; 1907<ndash/>8, 33<ndash/>5; 5, 1910, 145<ndash/>7; 6, 1911, 157<ndash/>8.</fn> developed Barbette's<xref ref="ch14-fn-91" text="custom"><m>{}^{91}</m></xref> method.
+</p>
+
+<p>
+R. Rawson<!-- Original: footnote 92 --><fn xml:id="ch14-fn-92"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 71, 1899, 123<ndash/>4.</fn> found Fermat's<xref ref="ch14-fn-1" text="custom"><m>{}^{1}</m></xref> factors of a number proposed by Mersenne by writing it to the base 100 and expressing it as <m>(a\cdot 10^2+23)(b\cdot 10^2+3)</m>.
+</p>
+
+<p>
+J. Deschamps<!-- Original: footnote 93 --><fn xml:id="ch14-fn-93"><pubtitle>Bull. Soc. Philomathique de Paris</pubtitle>, (9), 10, 1908, 10<ndash/>26.</fn> would use the final digits and auxiliary tables.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 94 --><fn xml:id="ch14-fn-94"><pubtitle>Assoc. franç.</pubtitle>, 38, 1909, 145<ndash/>156; <pubtitle>Sphinx-Oedipe</pubtitle>, Nancy, 1908<ndash/>9, 129<ndash/>134, 145<ndash/>9; 4, 1909, 3e<!-- The page prints a small raised e after the 3. --> Trimestre, 17<ndash/>25.</fn> would factor <m>N</m> (prime to 2, 3, 5) by use of
+<md>
+<mrow>N=120n+K=(120x+a)(120y+b),</mrow>
+</md>
+and a table showing, for each of the 32 values of <m>K\lt 120</m>, the 16 pairs <m>a</m>, <m>b</m> (each <m>\lt 120</m>) such that <m>ab\equiv K \pmod{120}</m>. He factored Mersenne's number.<xref ref="ch14-fn-1" text="custom"><m>{}^{1}</m></xref>
+</p>
+</section>
+
+<section xml:id="ch14-section-continued-fractions">
+<title>Factoring by Continued Fractions or Pell Equations</title>
+
+<!-- The printed footnote numbers go from 94 to 100; there are no footnotes 95-99. -->
+<p>
+Franz von Schaffgotsch<!-- Original: footnote 100 --><fn xml:id="ch14-fn-100"><pubtitle>Abh. Böhmischen Gesell. Wiss.</pubtitle>, Prag, 2, 1786, 140<ndash/>7.</fn> would factor <m>a</m> by solving <m>az^2+1=x^2</m> (having
+<!-- page 368 (PDF 386) -->
+solutions if <m>a</m> is not a square) and testing <m>x^2-1</m> for a factor in common with <m>a</m>. Further, if <m>ay+1=x^2</m> does not hold for <m>1\lt x\lt a-1</m>, then <m>a</m> is a power of a prime and conversely [false if <m>a=10</m>].
+</p>
+
+<!-- Continued fractions: the page writes each partial quotient as a fraction whose -->
+<!-- denominator is followed by a plus sign on the denominator's line.  Here the plus sign -->
+<!-- is put inside the denominator, \frac{1}{a'+}, which keeps that reading. -->
+<p>
+Märcker<!-- Original: footnote 101 --><fn xml:id="ch14-fn-101"><pubtitle>Jour. für Math.</pubtitle>, 20, 1840, 355<ndash/>9. Cf. <pubtitle>l'intermédiaire des math.</pubtitle>, 20, 1913, 27<ndash/>8.</fn> noted that if there are <m>2n</m> terms in the period of
+<md>
+<mrow>\sqrt{A}=a+\frac{1}{a'+}\,\frac{1}{a''+}\dots</mrow>
+</md>
+and <m>Q=0</m>, <m>Q'=a</m>, <m>Q''=a'P'-Q', \dots,</m>
+<md>
+<mrow>P=1, \qquad P'=\frac{A-Q'^2}{P}, \qquad P''=\frac{A-Q''^2}{P'}, \dots,</mrow>
+</md>
+then the <m>n</m>th <m>P</m> or its half is a factor of <m>A</m>. If <m>A</m> is a prime, then the <m>n</m>th <m>P</m> is 2.
+</p>
+
+<p>
+J. G. Birch<!-- Original: footnote 102 --><fn xml:id="ch14-fn-102"><pubtitle>Mess. Math.</pubtitle>, 22, 1892<ndash/>3, 52<ndash/>5.</fn> derived a factor of <m>N</m> from a solution <m>x</m> of <m>x^2=Ny+1</m>. The continued fraction for <m>x/(N-x)</m> is of the form
+<md>
+<mrow>\frac{1}{a_0-1+}\,\frac{1}{a_1+}\,\frac{1}{a_2+}\dots+\frac{1}{a_2+}\,\frac{1}{a_1+}\,\frac{1}{a_0},</mrow>
+</md>
+and <m>N</m> is the continuant defined as the determinant with <m>a_0, a_1, \dots, a_{n-1}, a_n, a_{n-1}, \dots, a_1, a_0</m> in the main diagonal, elements <m>+1</m> just above this diagonal, elements <m>-1</m> just below, and zeros elsewhere. Then the continuant with the diagonal <m>a_0, \dots, a_{n-1}</m> is a factor of <m>N</m>.
+</p>
+
+<p>
+W. W. R. Ball<!-- Original: footnote 103 --><fn xml:id="ch14-fn-103"><em>Ibid.</em>, p. 82<ndash/>3. French transl., with Birch<xref ref="ch14-fn-102" text="custom"><m>{}^{102}</m></xref>, <pubtitle>Sphinx-Oedipe</pubtitle>, 1913, 86<ndash/>9.</fn> applied this method to a number of Mersenne.<xref ref="ch14-fn-1" text="custom"><m>{}^{1}</m></xref>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 104 --><fn xml:id="ch14-fn-104"><em>Ibid.</em>, 35, 1905<ndash/>6, 166<ndash/>185; abst. in <pubtitle>Proc. London Math. Soc.</pubtitle>, 3, 1905, xxii.</fn> noted that a set of solutions of <m>y^2-Dx^2=-1</m> gives at sight factors of <m>y^2+1</m>.
+</p>
+
+<p>
+M. V. Thielmann<!-- Original: footnote 105 --><fn xml:id="ch14-fn-105"><pubtitle>Math. Annalen</pubtitle>, 62, 1906, 401.</fn> illustrated his method by factoring <m>k=36343817</m>. The partial denominators in the continued fraction for <m>\sqrt{k}</m> are 1, 1, 2, 1, 1, 12056. Drop the last term and pass to the ordinary fraction <m>7/12</m>. Hence set <m>(12x+7)^2=12^2y+1</m>. The least solution is <m>x=4</m>, <m>y=21</m>. Using the part of the period preceding the middle term <m>w=2</m>, we get
+<md>
+<mrow>\frac{1}{1+1}=\frac{P}{M}, \qquad P=1, \qquad M=2, \qquad Q=wM+2P=6, \qquad u=MQ=12.</mrow>
+</md>
+Hence <m>t^2-21u^2=1</m> has the solution <m>t=55</m>. For a suitably chosen <m>n</m>,
+<md>
+<mrow>k=u^2n^2+2tn+21=\left(2q^2n+\frac{t\pm 1}{8}\right)\left(2M^2n+\frac{t\mp 1}{2q^2}\right),</mrow>
+</md>
+where <m>q</m> is the largest integer <m>\leqq Q/2</m>. Here <m>n=502</m> and the factors of <m>k</m> are <m>2\cdot 3^2n+7</m> and <m>2\cdot 2^2n+3</m>.
+</p>
+
+<p>
+D. N. Lehmer<!-- Original: footnote 106 --><fn xml:id="ch14-fn-106"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 13, 1906<ndash/>7, 501<ndash/>2. French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 6, 1911, 138<ndash/>9.</fn> noted that if <m>R=pq</m> is a product of two odd factors whose difference is <m>\lt 2\sqrt[4]{R}</m>, so that <m>\tfrac{1}{4}(p-q)^2\lt\sqrt{R}</m>, then
+<md>
+<mrow>x^2-Ry^2=\tfrac{1}{4}(p-q)^2</mrow>
+</md>
+has the integral solutions <m>x=(p+q)/2</m>, <m>y=1</m>. Hence <m>\tfrac{1}{4}(p-q)^2</m> is a denominator of a complete quotient in the expansion of <m>\sqrt{R}</m> as a continued fraction,
+<!-- page 369 (PDF 387) -->
+in view of the theorem of Lagrange: If <m>x^2-Ry^2=\pm D</m> has relatively prime integral solutions <m>x</m>, <m>y</m>, where <m>D\lt\sqrt{R}</m>, then <m>D</m> is a denominator of a complete quotient in the expansion of <m>\sqrt{R}</m> as a continued fraction.
+</p>
+</section>
+
+<section xml:id="ch14-section-various-moduli">
+<title>Factoring by use of Various Moduli</title>
+
+<!-- The printed footnote numbers go from 106 to 110; there are no footnotes 107-109. -->
+<p>
+C. F. Gauss<!-- Original: footnote 110 --><fn xml:id="ch14-fn-110"><pubtitle>Disq. Arith.</pubtitle>, 1801, Arts. 323<ndash/>6.</fn> gave a <q>method of exclusion,</q> based on the use of various small moduli, to express a given number in a given form <m>mx^2+ny^2</m>.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 111 --><fn xml:id="ch14-fn-111"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle>, Math.-Phys., (6), 2, 1841, 447<ndash/>69. Extract in <pubtitle>Bull. Ac. Sc.</pubtitle>, 6, p. 97. Cf. Nordlund.<xref ref="ch14-fn-117" text="custom"><m>{}^{117}</m></xref></fn> noted that information as to the prime factors of a number <m>N</m> may be obtained by comparing the solution <m>x=\phi(N)</m> of <m>2^x\equiv 1 \pmod{N}</m> with the least positive solution <m>x=a</m> found by a direct process such as the following: Since <m>2^a=NK+1</m>, multiply the given <m>N</m> by the unknown <m>K</m>, each expressed in the binary scale (base 2), add 1 and equate the result to <m>10\dots 0</m>. The digits of <m>K</m> are found seriatim and very simply.
+</p>
+
+<p>
+H. J. Woodall<!-- Original: footnote 112 --><fn xml:id="ch14-fn-112"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 70, 1899, 68<ndash/>71; 71, 1899, 124.</fn> expressed the number <m>N</m> to be factored in the form <m>\alpha^a+\beta^b+\dots+r</m>, where <m>r\lt 1000</m>, while <m>\alpha, \beta, \dots</m> are small, but not necessarily distinct. Hence the residues of <m>N</m> with respect to various moduli are readily found by tables of residues.
+</p>
+
+<p>
+F. Landry<!-- Original: footnote 113 --><fn xml:id="ch14-fn-113"><pubtitle>Procédés nouveaux<ellipsis/></pubtitle>, Paris, 1859. Cf. A. Aubry,<xref ref="ch14-fn-147" text="custom"><m>{}^{147}</m></xref> pp. 214<ndash/>7.</fn> employed the method of exclusion by small moduli.
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 114 --><fn xml:id="ch14-fn-114"><pubtitle>Mess. Math.</pubtitle>, 30, 1900<ndash/>1, 98, 190. <pubtitle>Math. Quest. Educat. Times</pubtitle>, 74, 1901, 147<ndash/>152.</fn> investigated factors <m>2\Delta p+1</m> by using moduli <m>\Delta^2</m>, <m>4\Delta^2</m>.
+</p>
+
+<p>
+C. E. Bickmore, A. Cunningham and J. Cullen<!-- Original: footnote 115 --><fn xml:id="ch14-fn-115"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 72, 1900, 99<ndash/>103.</fn> each treated the large factor of <m>10^{25}+1</m> by use of various moduli, and proved it is prime.
+</p>
+
+<p>
+J. Cullen<!-- Original: footnote 115a --><fn xml:id="ch14-fn-115a"><em>Ibid.</em>, 73, 1900, 133<ndash/>5; 75, 1901, 102<ndash/>4. <pubtitle>Proc. London Math. Soc.</pubtitle>, 34, 1901<ndash/>2, 323<ndash/>334; (2), 2, 1905, 138<ndash/>141.</fn> gave an effective graphical process to factor numbers by the use of various moduli; the numbers to be searched for in a diagram are all small.
+</p>
+
+<p>
+Alfred Johnsen<!-- Original: footnote 116 --><fn xml:id="ch14-fn-116"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, 15 A, 1904, 109<ndash/>110.</fn> used <m>R_t(p)</m> to denote the numerically least residue of <m>p</m> modulo <m>t</m>. Then, for every <m>p</m>, <m>t</m>, <m>k</m>,
+<md>
+<mrow>[R_t(k)]^2+R_t(p-k^2)\equiv R_t(p) \pmod{t}.</mrow>
+</md>
+If <m>t</m> is a factor of the given number <m>p</m>, the left member will be divisible by <m>t</m>. In practice take <m>k^2</m> to be the nearest square to <m>p</m>, larger or smaller. For example, let <m>p=4699</m>, <m>k^2=4624=68^2</m>, <m>p-k^2=75</m>. Then
+</p>
+
+<tabular top="major" bottom="major" left="major" right="major">
+    <col halign="center" right="minor"/>
+    <col halign="center" right="minor"/>
+    <col halign="center" right="minor"/>
+    <col halign="center"/>
+    <row bottom="minor">
+        <cell><m>t</m></cell>
+        <cell><m>[R_t(68)]^2</m></cell>
+        <cell><m>R_t(75)</m></cell>
+        <cell>Sum</cell>
+    </row>
+    <row>
+        <cell>7</cell>
+        <cell>4</cell>
+        <cell><m>-2</m></cell>
+        <cell>2</cell>
+    </row>
+    <row>
+        <cell>13</cell>
+        <cell>9</cell>
+        <cell><m>-3</m></cell>
+        <cell>6</cell>
+    </row>
+    <row>
+        <cell><m>\dots</m></cell>
+        <cell><m>\dots</m></cell>
+        <cell><m>\dots</m></cell>
+        <cell><m>\dots</m></cell>
+    </row>
+    <row>
+        <cell>37</cell>
+        <cell>36</cell>
+        <cell>1</cell>
+        <cell>37</cell>
+    </row>
+</tabular>
+
+<p>
+Thus 37 is the least factor of <m>p</m>.
+</p>
+
+<!-- page 370 (PDF 388) -->
+<p>
+K. P. Nordlund<!-- Original: footnote 117 --><fn xml:id="ch14-fn-117"><pubtitle>Göteborgs Kungl. Vetenskaps. Handl.</pubtitle>, (4), 1905, VII<ndash/>VIII, pp. 21<ndash/>4.</fn> would use the exponent <m>e</m> to which 2 belongs modulo <m>N</m> [Bouniakowsky<xref ref="ch14-fn-111" text="custom"><m>{}^{111}</m></xref>]. For <m>N=91</m>, <m>e=12</m> is not a divisor of <m>N-1</m>, so that <m>N</m> is composite, and we expect the factor 13.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 118 --><fn xml:id="ch14-fn-118"><pubtitle>Amer. Math. Monthly</pubtitle>, 15, 1908, 217<ndash/>222.</fn> found the factors of <m>56^7\pm 1</m>, <m>26^{13}+1</m>, <m>34^{17}+1</m>, <m>52^{13}+1</m> by an expeditious method. For example, each factor of
+<md>
+<mrow>b=\frac{56^7-1}{56-1}=1+56N</mrow>
+</md>
+is <m>\equiv 1 \pmod{14}</m>. Let <m>b=(1+14k)(1+14k_1)</m>. Then
+<md>
+<mrow>k+k_1+14kk_1=4N, \qquad k+k_1=4+14h.</mrow>
+</md>
+Thus <m>k</m> and <m>k_1</m> are the roots of a quadratic whose discriminant <m>Q</m> is of the second degree in <m>h</m>. By use of various moduli which are powers of small primes, the form of <m>h</m> is limited step by step, until finally at most a half dozen values of <m>h</m> remain to be tested directly.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 119 --><fn xml:id="ch14-fn-119"><pubtitle>Quar. Jour. Math.</pubtitle>, 40, 1909, 40<ndash/>43.</fn> gave further illustrations of the last method.
+</p>
+
+<p>
+J. Schatunovsky<!-- Original: footnote 120 --><fn xml:id="ch14-fn-120"><pubtitle>Der Grösste Gemeinschaftliche Teiler von Algebr. Zahlen zweiter Ordnung</pubtitle>, Diss. Strassburg, Leipzig, 1912.</fn> reduced to a minimum the number of trials in Gauss'<xref ref="ch14-fn-110" text="custom"><m>{}^{110}</m></xref> method of exclusion, taking the simplest case <m>m=1</m>. He gave theorems on the linear forms of the factors of <m>a^2+Db^2</m>, which lead easily to all its odd factors when <m>D</m> is an odd prime.
+</p>
+
+<p>
+H. C. Pocklington<!-- Original: footnote 121 --><fn xml:id="ch14-fn-121"><pubtitle>Proc. Cambridge Phil. Soc.</pubtitle>, 18, 1914<ndash/>5, 29<ndash/>30.</fn> would use Fermat's theorem to tell whether <m>N</m> is prime or composite. Choose an integer <m>x</m> and find the least positive residue of <m>x^{N-1}</m> modulo <m>N</m>; if <m>\neq 1</m>, <m>N</m> is composite. But if it be unity, let <m>p</m> be a prime factor (preferably the largest) of <m>N-1</m> and contained <m>a</m> times in it. Find the remainder <m>r</m> when <m>x^m</m> is divided by <m>N</m>, where <m>m=(N-1)/p</m>. If <m>r\neq 1</m>, let <m>\delta</m> be the g. c. d. of <m>r-1</m> and <m>N</m>. If <m>\delta\gt 1</m>, we have a factor of <m>N</m>. If <m>\delta=1</m>, all prime factors of <m>N</m> are of the form <m>kp^a+1</m>. But if <m>r=1</m>, replace <m>m</m> by <m>m/q</m>, where <m>q</m> is any prime factor of <m>m</m> and proceed as before.
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 121a --><fn xml:id="ch14-fn-121a"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 25, 1914, 43<ndash/>6.</fn> made use of various small moduli.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 121b --><fn xml:id="ch14-fn-121b"><pubtitle>L'enseignement math.</pubtitle>, 17, 1915, 244<ndash/>5.</fn> used various moduli to factor 77073877.
+</p>
+
+<p>
+See papers <xref ref="ch14-fn-14" text="custom">14</xref>, <xref ref="ch14-fn-15" text="custom">15</xref>, <xref ref="ch14-fn-21" text="custom">21</xref>, <xref ref="ch14-fn-22" text="custom">22</xref>, <xref ref="ch14-fn-48" text="custom">48</xref>, <xref ref="ch14-fn-65" text="custom">65</xref>.
+</p>
+</section>
+
+<section xml:id="ch14-section-two-numbers-6n">
+<title>Factoring Into Two Numbers <m>6n\pm 1</m></title>
+
+<p>
+G. W. Kraft<!-- Original: footnote 122 --><fn xml:id="ch14-fn-122"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 3, ad annos 1750<ndash/>1, 117<ndash/>8.</fn> noted that <m>6a+1=(6m+1)(6n+1)</m> implies
+<md>
+<mrow>n=\frac{a-m}{6m+1}.</mrow>
+</md>
+Find which <m>m=1, 2, 3, \dots</m> makes <m>n</m> an integer.
+</p>
+
+<p>
+Ed. Bartl<!-- Original: footnote 123 --><fn xml:id="ch14-fn-123"><pubtitle>Zur Theorie der Primzahlen</pubtitle>, Progr. Mies, Pilsen, 1871.</fn> tested <m>6\cdot 186+5</m> for a prime factor less than 31, just less than its square root, by noting that 186, 185, 184, 183, 182 are not divisible by 5, 11, 17, 23, 29, respectively; while the last of 7, 13, 19 is a factor.
+</p>
+
+<!-- page 371 (PDF 389) -->
+<p>
+F. Landry<!-- Original: footnote 124 --><fn xml:id="ch14-fn-124"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 9, 1880, 185-9.<!-- The page sets "185-9" with a short hyphen (600 dpi); kept. --></fn> treated the possible pairs <m>6n\pm 1</m> and <m>6n'\pm 1</m> of factors of <m>N</m>. Taking for example the case of the upper signs, we have
+<md>
+<mrow>6nn'+n+n'=\frac{N-1}{6}=6q+r.</mrow>
+</md>
+Set <m>n+n'=6h+r</m>. Then <m>nn'=q-h</m>, whence
+<md>
+<mrow>h=\frac{q-n'(r-n')}{6n'+1}.</mrow>
+</md>
+Give to <m>n'</m> values such that <m>6n'+1</m> is a prime <m>\lt\sqrt{N}</m>.
+</p>
+
+<p>
+K. P. Nordlund<!-- Original: footnote 125 --><fn xml:id="ch14-fn-125"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, Kjobenhavn, 15 A, 1904, 36<ndash/>40.</fn> treated <m>6p-1=(6m+1)(6n-1)</m> solved for <m>m</m>.
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 126 --><fn xml:id="ch14-fn-126"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 69, 1898, 87<ndash/>8; (2), 22, 1912, 38<ndash/>9, 84<ndash/>6.</fn> applied the method to <m>6n\pm 1</m>.
+</p>
+
+<p>
+Hansen,<m>{}^{99}</m><!-- XREF: ch13, footnote 99 --> of <xref ref="ch13" text="custom">Ch. XIII</xref>, used this method.
+</p>
+</section>
+
+<section xml:id="ch14-section-miscellaneous">
+<title>Miscellaneous Methods of Factoring</title>
+
+<!-- The printed footnote numbers go from 126 to 129; there are no footnotes 127-128. -->
+<p>
+Matsunaga<!-- Original: footnote 129 --><fn xml:id="ch14-fn-129">Japanese manuscript, first half eighteenth century, <pubtitle>Abhandl. Geschichte Math. Wiss.</pubtitle>, 30, 1912, 236<ndash/>7.</fn> wrote the number to be factored in the form <m>r^2+R</m>. For <m>r</m> odd, set <m>r=B_1</m>, <m>B_1-2=B_2</m>, <m>B_2-2=B_3, \dots</m> and perform the following calculations:
+<md>
+<mrow>R\amp =Q_1B_1+A_1, \amp K_1\amp =2Q_1, \amp K_2'\amp =K_1+4,</mrow>
+<mrow>A_1+K_2'\amp =Q_2B_2+A_2, \amp K_2\amp =2Q_2+K_2', \amp K_3'\amp =K_2+8,</mrow>
+<mrow>A_2+K_3'\amp =Q_3B_3+A_3, \amp K_3\amp =2Q_3+K_3', \amp K_4'\amp =K_3+8,</mrow>
+</md>
+etc., until we reach <m>A_n=0</m>; then <m>B_n</m> is a factor. If <m>r</m> is even, set <m>r-1=B_1</m> and replace <m>R</m> by <m>R+1</m> in what precedes.
+</p>
+
+<p>
+J. H. Lambert<!-- Original: footnote 130 --><fn xml:id="ch14-fn-130"><pubtitle>Nova Acta Eruditorum</pubtitle>, 1769, 107<ndash/>128.</fn> used periodic decimals [see Lambert,<m>{}^{6}</m><!-- XREF: ch6, footnote 6 --> <xref ref="ch6" text="custom">Ch. VI</xref>].
+</p>
+
+<p>
+Jean Bernoulli<!-- Original: footnote 131 --><fn xml:id="ch14-fn-131"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1771, 1773, 323.</fn> gave a method based on that of Lambert (<pubtitle>Mém. de Math. Allemands</pubtitle>, vol. 2). Let <m>A=a^2+b</m> have the factors <m>a-x</m> and <m>a+x+y</m>. Then <m>x^2=ay-xy-b</m>. Solve for <m>x</m>. Thus <m>y^2+4ay-4b</m> must be a square. Take <m>y=1, 2, \dots</m> and use a table of squares.
+</p>
+
+<!-- The table below is printed at the foot of page 371, inside the next paragraph's sentence -->
+<!-- "(the remainder / on dividing ...)", which continues on page 372.  It is placed after the -->
+<!-- paragraph here, since a table cannot stand inside a paragraph. -->
+<p>
+J. Gough<!-- Original: footnote 132 --><fn xml:id="ch14-fn-132"><pubtitle>Jour. Nat. Phil. Chem. Arts</pubtitle> (ed., Nicholson), 1, 1809, 1<ndash/>4.</fn> gave a method to find the factors <m>r</m>, <m>s</m> of each number <m>f^2-c</m> between <m>(f-1)^2</m> and <m>f^2</m>. For example, let <m>f=3</m> and make a double row for each <m>r=1, \dots, f</m>. In the upper row for <m>r=1</m>, insert <m>2f-1, \dots, 1, 0</m>; in the lower, <m>(f-1)^2, \dots, f^2</m>. In the upper row for <m>r=2</m>, insert 1 (the remainder
+<!-- page 372 (PDF 390) -->
+on dividing <m>f^2</m> by 2), <m>1+2</m>, <m>1+2+2</m> under 1, 3, 5 of the first row for <m>r=1</m>; in the lower row, insert 4 (the quotient), <m>4-1</m>, <m>4-2</m>. To factor <m>f^2-c</m>, locate the column headed by the given <m>c</m>; thus, for <m>c=3</m>, the factors are <m>s=6</m>, <m>r=1</m> and <m>s=3</m>, <m>r=2</m>. Since <m>c=2</m> occurs only in the first row, <m>9-2</m> is prime.
+</p>
+
+<tabular top="major" bottom="major" left="major" right="major">
+    <col halign="center" right="minor"/>
+    <col halign="left"/>
+    <col halign="center"/>
+    <col halign="center"/>
+    <col halign="center"/>
+    <col halign="center"/>
+    <col halign="center"/>
+    <row>
+        <cell><m>r=1</m></cell>
+        <cell><m>c=5</m></cell>
+        <cell>4</cell>
+        <cell>3</cell>
+        <cell>2</cell>
+        <cell>1</cell>
+        <cell>0</cell>
+    </row>
+    <row bottom="minor">
+        <cell/>
+        <cell><m>s=4</m></cell>
+        <cell>5</cell>
+        <cell>6</cell>
+        <cell>7</cell>
+        <cell>8</cell>
+        <cell>9</cell>
+    </row>
+    <row>
+        <cell><m>r=2</m></cell>
+        <cell><m>c=5</m></cell>
+        <cell/>
+        <cell>3</cell>
+        <cell/>
+        <cell>1</cell>
+        <cell/>
+    </row>
+    <row bottom="minor">
+        <cell/>
+        <cell><m>s=2</m></cell>
+        <cell/>
+        <cell>3</cell>
+        <cell/>
+        <cell>4</cell>
+        <cell/>
+    </row>
+    <row>
+        <cell><m>r=3</m></cell>
+        <cell><m>c=</m></cell>
+        <cell/>
+        <cell/>
+        <cell/>
+        <cell/>
+        <cell>0</cell>
+    </row>
+    <row>
+        <cell/>
+        <cell><m>s=</m></cell>
+        <cell/>
+        <cell/>
+        <cell/>
+        <cell/>
+        <cell>3</cell>
+    </row>
+</tabular>
+
+<p>
+Joubin,<!-- Original: footnote 133 --><fn xml:id="ch14-fn-133"><pubtitle>Sur les facteurs numériques</pubtitle>, Havre, 1831.</fn> J. P. Kulik,<!-- Original: footnote 134 --><fn xml:id="ch14-fn-134"><pubtitle>Abh. K. Böhm. Gesell. Wiss.</pubtitle>, 1, 1841 (2, 1842<ndash/>3, 47, graphical determination of primes).</fn> O. V. Kielsen,<!-- Original: footnote 135 --><fn xml:id="ch14-fn-135"><pubtitle>Om et heel tals upplösning i factorer</pubtitle>, Kjöbenhavn, 1841.</fn> and G. K. Winter<!-- Original: footnote 136 --><fn xml:id="ch14-fn-136"><pubtitle>Madras Jour. Lit. Sc.</pubtitle>, 1886<ndash/>7, 13.</fn> published papers not accessible to the author.
+</p>
+
+<p>
+E. Lucas gave methods of factoring and tests for primes (<xref ref="ch17" text="custom">Ch. XVII</xref>).
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 137 --><fn xml:id="ch14-fn-137"><pubtitle>Mess. Math.</pubtitle>, 28, 1898<ndash/>9, 116<ndash/>20; <pubtitle>Math. Quest. Educat. Times</pubtitle>, 70, 1899, 100, 122; 75, 1901, 48; extension, (2), 29, 1916, 43<ndash/>6.</fn> wrote the proposed number <m>N</m> in the form <m>S^2+A</m>, where <m>S^2</m> is the largest square <m>\lt N</m>. Write three rows of numbers, the first beginning with <m>A</m>, or <m>A-S</m> if <m>A\gt S</m>; the second beginning with <m>S</m> (or <m>S+1</m>) and increasing by 1; the third beginning with <m>S</m> and decreasing by 1. Let <m>A_n</m>, <m>B_n</m>, <m>C_n</m> be the <m>n</m>th elements in the respective rows. Then
+<md>
+<mrow>C_n=C_{n-1}-1, \qquad B_n=B_{n-1}+1, \qquad A_n=A_{n-1}+B_{n-1}-C_n,</mrow>
+</md>
+except that, when <m>A_n\gt C_n</m>, we subtract <m>C_n</m> from <m>A_n</m> as often (say <m>k</m> times) as will leave a positive remainder, and then <m>B_n=B_{n-1}+1+k</m>. When we reach a value of <m>n</m> for which <m>A_n=0</m>, we have <m>N=B_nC_n</m>. For example, if <m>N=589=24^2+13</m>, the rows are
+<md>
+<mrow>\begin{array}{rrrrrrl} 13 \amp 14 \amp 17 \amp 1 \amp 9 \amp 0 \amp \\ 24 \amp 25 \amp 26 \amp 28 \amp 29 \amp 31 \amp \qquad \text{(factors 31, 19).} \\ 24 \amp 23 \amp 22 \amp 21 \amp 20 \amp 19 \amp \end{array}</mrow>
+</md>
+It may prove best to start with <m>2N</m> instead of with <m>N</m>.
+</p>
+
+<p>
+O. Meissner<!-- Original: footnote 138 --><fn xml:id="ch14-fn-138"><pubtitle>Math. Naturw. Blätter</pubtitle>, 3, 1906, 97, 117, 137.</fn> reviewed many methods of factoring.
+</p>
+
+<p>
+R. W. D. Christie<!-- Original: footnote 139 --><fn xml:id="ch14-fn-139"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 12, 1907, 90<ndash/>1, 107<ndash/>8.</fn> gave an obscure method by use of <q>roots.</q>
+</p>
+
+<p>
+Christie<!-- Original: footnote 140 --><fn xml:id="ch14-fn-140"><em>Ibid.</em>, (2), 13, 1908, 42<ndash/>3, 62<ndash/>3.</fn> noted that, if <m>N=AB</m>,
+<md>
+<mrow>A=(4bN+d^2-d)/(2b), \qquad B=(4bN+d^2+d)/2, \qquad d\equiv a-bc,</mrow>
+</md>
+whence <m>d^2=(B-bA)^2</m>.
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 141 --><fn xml:id="ch14-fn-141"><em>Ibid.</em>, (2), 14, 1908, 34. The process is well adapted to factoring <m>2^p-1</m>, (2), 23, 1913, 27<ndash/>8.</fn> gave a method of finding the factors of <m>N</m> given those of <m>N+1</m>. Set <m>L=N-1</m>. Try to choose <m>K</m> and <m>M</m> so that <m>KM=N+1</m> and so that <m>1+K</m> is a factor of <m>N</m>. Since <m>2N=(1+K)\,M+L-M</m>, we will have <m>L-M=(1+K)m</m>, whence <m>2N=(1+K)(M+m)</m>. For <m>N=1829</m>, <m>N+1=2\cdot 3\cdot 5\cdot 61</m>. Take <m>K=30</m>, <m>M=61</m>. Then <m>m=57</m>, <m>M+m=2\cdot 59</m>, <m>N=31\cdot 59</m>. He gave (<em>ibid.</em>, p. 43) the theoretical test that <m>N=S^2+A</m> is composite if the sum of <m>r</m> terms of
+<md>
+<mrow>\frac{A}{S}+\frac{N}{S(S-1)}+\frac{N}{(S-1)(S-2)}+\dots</mrow>
+</md>
+is an integer for some value of <m>r</m>.
+</p>
+
+<!-- page 373 (PDF 391) -->
+<p>
+E. Lebon<!-- Original: footnote 141a --><fn xml:id="ch14-fn-141a"><pubtitle>Il Pitagora</pubtitle>, Palermo, 14, 1907<ndash/>8, 96<ndash/>7.</fn> would first test <m>N</m> for prime factors <m>P</m> just <m>\lt\sqrt{N}</m>. Let <m>Q</m> be the quotient and <m>R</m> the remainder on dividing <m>N</m> by <m>P</m>. If <m>Q</m> and <m>R</m> have a common factor, it divides <m>N</m>; if not, <m>N</m> is not divisible by any factor of <m>Q</m> or of <m>R</m>.
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 142 --><fn xml:id="ch14-fn-142"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 19, 1911, 99<ndash/>100; 22, 1912, 38<ndash/>9; <pubtitle>Educat. Times</pubtitle>, 63, 1910, 500; <pubtitle>Math. Quest. and Solutions</pubtitle>, 2, 1916, 36<ndash/>42.</fn> considered <m>N=S^2+A=(S+u)(S-v)</m>, wrote <m>uv=N_1</m> and obtained like equations in letters with subscripts unity. Then treat <m>u_1v_1=N_2</m> similarly, etc.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 143 --><fn xml:id="ch14-fn-143"><em>Ibid.</em>, (2), 20, 1911, 59<ndash/>64; <pubtitle>Educat. Times</pubtitle>, 64, 1911, 135.</fn> noted that the number of steps in Biddle's<xref ref="ch14-fn-142" text="custom"><m>{}^{142}</m></xref> process is approximately the value of <m>k</m> in <m>2^k=N</m>, and developed the process.
+</p>
+
+<p>
+E. Lebon<!-- Original: footnote 144 --><fn xml:id="ch14-fn-144"><pubtitle>Bull. soc. philomathique de Paris</pubtitle>, (10), 2, 1910, 45<ndash/>53; <pubtitle>Sphinx-Oedipe</pubtitle>, 1908<ndash/>9, 81<ndash/>3, 97<ndash/>101<!-- No full stop after "97-101" on the page. --></fn> treated the decomposition of forms
+<md>
+<mrow>x^{\alpha}\pm x^{\beta}\pm x^{\gamma}\pm\dots\pm 1 \qquad (\alpha\gt\beta\gt\gamma\dots)</mrow>
+</md>
+of degrees <m>\leqq 9</m> into two such forms, using a table of those forms of degrees <m>\leqq 4</m> with all coefficients positive which are not factorable. The base most used in the examples is <m>x=10</m>. But bases 2 and 3 are considered.
+</p>
+
+<p>
+E. Barbette<!-- Original: footnote 145 --><fn xml:id="ch14-fn-145"><pubtitle>L'enseignement math.</pubtitle>, 13, 1911, 261<ndash/>277.</fn> quoted from his<!-- Original: footnote 146 --><fn xml:id="ch14-fn-146"><pubtitle>Les sommes de <m>p</m>-ièmes puissances distinctes égales à une <m>p</m>-ième puissance</pubtitle>, Paris, 1910, 20-76.<!-- The page sets "20-76" with a short hyphen (600 dpi); kept. --></fn> text the theorem that any integer <m>N</m> can be expressed in each of the four forms
+<md>
+<mrow>N=\Delta_x-\Delta_y, \qquad 8N=x^2-y^2, \qquad Nz=\Delta_x, \qquad 8Nz+1=y^2,</mrow>
+</md>
+where <m>\Delta_x=x(x+1)/2</m>. The resulting new methods of factoring are now simplified by use of triangular and quadratic residues. The first formula implies <m>N=(x-y)(x+y+1)/2</m>. In his text, he considered the sum
+<md>
+<mrow>N=(y+1)+(y+2)+\dots+(x-1)+x=\Delta_x-\Delta_y</mrow>
+</md>
+of consecutive integers. Treating four types of numbers <m>N</m>, he proved that this equation has 1, 2 or more than 2 sets of integral solutions <m>x</m>, <m>y</m>, according as <m>N</m> is a power of 2, an odd prime, or a composite number not a power of 2. He proved independently, but again by use of sums of consecutive integers, that every composite number not a power of 2 can be given the form<!-- Original: footnote * --><fn xml:id="ch14-fn-star-barbette">This follows from the former result <m>N=(x-y)(x+y+1)/2</m> by setting <m>x=v</m>, <m>y=v-u</m>. To give a direct proof, take <m>u</m> to be the least odd factor <m>\gt 1</m> of the composite number <m>N</m> not a power of 2; then <m>q=N/u</m> can be given the form <m>v-(u-1)/2</m> by choice of <m>v</m>. If <m>v\lt u</m>, then <m>q\lt(u+1)/2\lt u</m>, so that <m>q</m> has no odd factor and <m>q=2^h</m>. But <m>N=2^hU</m> is of the desired form if we take <m>v=u/2=N</m>.<!-- The last two equality signs of this note are printed heavy (worn type); read as "=". --></fn> <m>N=u(2v-u+1)/2</m>, where <m>u</m> and <m>v</m> are integers and <m>v\geqq u\geqq 3</m>. Solving for <m>u</m>, and setting <m>x=2v+1</m>, we get <m>2u=x+(x^2-8N)^{1/2}</m>. Hence <m>x^2-8N=y^2</m> is solvable in integers [evidently by <m>x=2N+1</m>, <m>y=2N-1</m>]. Finally, <m>Nz=\Delta_x</m> is equivalent to <m>(2x+1)^2=8Nz+1</m>. For four types of numbers <m>N</m>, the solutions of <m>y^2=8Nz+1</m> are found and seen to involve at least two arbitrary constants.
+</p>
+
+<p>
+A. Aubry<!-- Original: footnote 147 --><fn xml:id="ch14-fn-147"><pubtitle>Sphinx-Oedipe</pubtitle>, numéro spéc., June, 1911, 1<ndash/>27. Errata and addenda, numéro spéc., Jan., 1912, 7<ndash/>9, 14. <pubtitle>L'enseignement math.</pubtitle>, 15, 1913, 202<ndash/>231.</fn> reviewed various methods of factoring.
+</p>
+
+<!-- page 374 (PDF 392) -->
+<p>
+S. Bisman<!-- Original: footnote 148 --><fn xml:id="ch14-fn-148"><pubtitle>Mathesis</pubtitle>, (4), 2, 1912, 58<ndash/>60.</fn> noted that <m>N</m> is composite if and only if there exist two integers <m>A</m>, <m>B</m> such that <m>A+2B</m> and <m>A+2BN</m> divide <m>2(N-1)</m> and <m>(N-1)A</m>, respectively. But there is no convenient maximum for the smaller integer <m>B</m>. To find the factor 641 of <m>2^{32}+1</m> there are 16 cases.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 149 --><fn xml:id="ch14-fn-149"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 41, 1912, 54<ndash/>7.</fn> gave a report on methods of factoring.
+</p>
+
+<p>
+J. A. Gmeiner,<!-- Original: footnote 150 --><fn xml:id="ch14-fn-150"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 24, 1913, 3<ndash/>26.</fn> to factor <m>a</m>, prime to 6, determined <m>b</m> and <m>\epsilon</m> so that <m>9a=16b+\epsilon</m>, <m>0\leqq\epsilon\lt 16</m>. Let <m>\omega^2</m> be the largest square <m>\lt b</m> and set <m>b=\omega^2+\rho</m>, <m>\sigma=\rho-\omega</m>. Hence <m>9a=16(\omega-x)(\omega+x+1)+\tau(x)</m>, where
+<md>
+<mrow>\tau(x)=16\sigma+\epsilon+16x(x+1).</mrow>
+</md>
+Since <m>\tau(x)=\tau(x-1)+32x</m>, we may rapidly tabulate the values of <m>\tau(x)</m> for <m>x=0, 1, 2, \dots</m>. If we reach the value zero, we have two factors of <m>a</m>. To prove that <m>a</m> is a prime, we need extend the table until <m>\omega+x+1</m> is the largest square <m>\lt a</m>. To modify the process, use <m>4a=7b+\epsilon</m>.
+</p>
+
+<p>
+A. Reymond<!-- Original: footnote 151 --><fn xml:id="ch14-fn-151"><pubtitle>L'enseignement math.</pubtitle>, 18, 1916, 332<ndash/>5.</fn> used the graphs of <m>y=x/n</m> (<m>n=1, 2, 3, 5, \dots</m>), marking on each the points with integral coordinates. He omitted <m>y=x/4</m> since its integral points are on <m>y=x/2</m>. Since 17 is not<!-- The page sets "is not" with only a hair space between the words. --> the abscissa of an integral point on <m>y=x/n</m> for <m>1\lt n\lt 17</m>, 17 is a prime. [Möbius<m>{}^{53a}</m><!-- XREF: ch13, footnote 53a --> of <xref ref="ch13" text="custom">Ch. XIII</xref>.]
+</p>
+
+<p>
+A. J. Kempner<!-- Original: footnote 152 --><fn xml:id="ch14-fn-152"><pubtitle>Amer. Math. Monthly</pubtitle>, 24, 1917, 317<ndash/>321.</fn> found, by use of a figure perspective to Reymond's<xref ref="ch14-fn-151" text="custom"><m>{}^{151}</m></xref>, how to test the primality of numbers by means of the straight edge.
+</p>
+
+<p>
+D. Biddle and A. Cunningham<!-- Original: footnote 153 --><fn xml:id="ch14-fn-153"><pubtitle>Math. Quest. and Solutions</pubtitle>, 3, 1917, 21<ndash/>23.</fn> factor a product <m>N</m> of two primes by finding <m>N_1\lt N</m> and <m>N_2\gt N</m> such that <m>N_2-N=N-N_1+2</m>, while each of <m>N_1</m> and <m>N_2</m> is a product of two even factors, the two smaller factors differing by 2 and the two larger factors differing by 2.
+</p>
+</section>
 </chapter>

@@ -1,0 +1,18 @@
+entry: ch8
+decisions:
+  - pdf_page: 241
+    where: "Gauss (footnote 4) paragraph: 'roots α, . . .' and 'Substituting y+α for x'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["a", "\\alpha"]
+    note: "The page prints the Greek α in both places, unlike the italic coefficient a in ax^n and ay^n. Both are now \\alpha."
+  - pdf_page: 267
+    where: "L. E. Dickson (footnote 99) paragraph: 'the Galois field GF[p^r] of order p^n'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page plainly prints 'of order p^n' after GF[p^r]. This is a misprint for p^r, but the transcription had silently corrected it. It is now kept as printed, with an XML comment."
+summary: "Both findings were confirmed on the scan and fixed. On PDF 241 two roots written as Latin a are now α, as printed. On PDF 267 the printed misprint 'of order p^n' is restored with a comment."

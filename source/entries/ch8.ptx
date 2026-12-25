@@ -33,7 +33,7 @@ A. M. Legendre<!-- Original: footnote 3 --><fn xml:id="ch8-fn-3"><pubtitle>Mém.
 </p>
 
 <p>
-C. F. Gauss<!-- Original: footnote 4 --><fn xml:id="ch8-fn-4"><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 43.</fn> proved the theorem by assuming that there is a congruence <m>ax^n+\dots\equiv 0 \pmod{p}</m> with more than <m>n</m> roots <m>a, \dots</m>, and that every congruence of degree <m>l</m>, <m>l\lt n</m>, has at most <m>l</m> roots. Substituting <m>y+a</m> for <m>x</m>, we obtain a congruence <m>ay^n+\dots\equiv 0</m> with more than <m>n</m> roots, one of which is zero. Removing the factor <m>y</m>, we obtain <m>ay^{n-1}+\dots\equiv 0</m> with more than <m>n-1</m> roots, contrary to hypothesis.
+C. F. Gauss<!-- Original: footnote 4 --><fn xml:id="ch8-fn-4"><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 43.</fn> proved the theorem by assuming that there is a congruence <m>ax^n+\dots\equiv 0 \pmod{p}</m> with more than <m>n</m> roots <m>\alpha, \dots</m>, and that every congruence of degree <m>l</m>, <m>l\lt n</m>, has at most <m>l</m> roots. Substituting <m>y+\alpha</m> for <m>x</m>, we obtain a congruence <m>ay^n+\dots\equiv 0</m> with more than <m>n</m> roots, one of which is zero. Removing the factor <m>y</m>, we obtain <m>ay^{n-1}+\dots\equiv 0</m> with more than <m>n-1</m> roots, contrary to hypothesis.
 </p>
 
 <p>
@@ -1041,7 +1041,7 @@ where the symbol in the left member is that of Legendre [see quadratic residues]
 </p>
 
 <p>
-L. E. Dickson<!-- Original: footnote 99 --><fn xml:id="ch8-fn-99"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 6, 1900, 203<ndash/>4.</fn> proved the existence of the Galois field <m>GF[p^r]</m> of order <m>p^r</m> by induction from <m>r=n</m> to <m>r=qn</m>, by showing that
+L. E. Dickson<!-- Original: footnote 99 --><fn xml:id="ch8-fn-99"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 6, 1900, 203<ndash/>4.</fn> proved the existence of the Galois field <m>GF[p^r]</m> of order <m>p^n</m><!-- As printed: "of order p^n"; the order of GF[p^r] is p^r. --> by induction from <m>r=n</m> to <m>r=qn</m>, by showing that
 <md>
 <mrow>(x^{p^{nq}}-x)/(x^{p^n}-x)</mrow>
 </md>

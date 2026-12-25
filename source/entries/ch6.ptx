@@ -1,8 +1,870 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VI. Periodic decimal fractions; periodic fractions; factors of 10^n ± 1 -->
+<!-- The heading prints the title in capitals: PERIODIC DECIMAL FRACTIONS; PERIODIC FRACTIONS; FACTORS OF 10^n±1. -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  Any other mention of the same reference number (earlier or -->
+<!-- later) is an xref to that fn showing the printed number as a superscript (as in ch1, ch4, ch16). -->
+<!-- The chapter has no section heading at its start; the small-capital heading at its end -->
+<!-- ("Further Papers Involving No Theory of Numbers") is a titled paragraphs block, as in ch1 and ch16. -->
+<!-- An asterisk before an author's name (a work not seen by the author of the book) is kept as printed. -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Periodic decimal fractions; periodic fractions; factors of 10^n ± 1</title>
-    <p>
-        Not yet transcribed (printed pages 159-179).
-    </p>
+    <title>Periodic decimal fractions; periodic fractions; factors of <m>10^n\pm 1</m></title>
+    <!-- Short title in plain text (running heads, table of contents fallbacks), as the survey writes the title. -->
+    <shorttitle>Periodic decimal fractions; periodic fractions; factors of 10^n ± 1</shorttitle>
+
+<!-- page 159 (PDF 177) -->
+<p>
+Ibn-el-Banna<!-- Original: footnote 1 --><fn xml:id="ch6-fn-1">Cf. E. Lucas, <pubtitle>Arithmétique amusante</pubtitle>, 1895, 63<ndash/>9; Brocard.<xref ref="ch6-fn-103" text="custom"><m>{}^{103}</m></xref></fn> (Albanna) in the thirteenth century factored <m>10^n-1</m> for small values of <m>n</m>. The Arab Sibt el-Mâridini<!-- Original: footnote 1a --><fn xml:id="ch6-fn-1a">Carra de Vaux, <pubtitle>Bibliotheca Matb.</pubtitle><!-- As printed: "Matb." with a closed b (footnote 2 prints "Math."). -->, (2), 13, 1899, 33<ndash/>4.</fn> in the fifteenth century noted that in the sexagesimal division of <m>47^\circ\ 50'</m> by <m>1^\circ\ 25'</m> the quotient has a period of eight terms.
+</p>
+
+<p>
+G. W. Leibniz<!-- Original: footnote 2 --><fn xml:id="ch6-fn-2">Manuscript in Bibliothek Hannover, vol. III, 24; XII, 2, Blatt 4; also, III, 25, Blatt 1, seq., 10, Jan., 1687. Cf. D. Mahnke, <pubtitle>Bibliotheca Math.</pubtitle>, (3), 13, 1912<ndash/>3, 45<ndash/>48.</fn> in 1677 noted that <m>1/n</m> gives rise to a purely periodic fraction to any base <m>b</m>, later adding the correction that <m>n</m> and <m>b</m> must be relatively prime. The length of the period of the decimal fraction for <m>1/n</m>, where <m>n</m> is prime to 10, is a divisor of <m>n-1</m> [erroneous for <m>n=21</m>; cf. Wallis<xref ref="ch6-fn-3" text="custom"><m>{}^{3}</m></xref>].
+</p>
+
+<p>
+John Wallis<!-- Original: footnote 3 --><fn xml:id="ch6-fn-3"><pubtitle>Treatise of Algebra both historical &amp; practical</pubtitle>, London, 1685, ch. 89, 326<ndash/>8 (in manuscript, 1676).</fn> noted that, if <m>N</m> has a prime factor other than 2 and 5, the reduced fraction <m>M/N</m> equals an unending decimal fraction with a repetend of at most <m>N-1</m> digits. If <m>N</m> is not divisible by 2 or 5, the period has two digits if <m>N</m> divides 99, but not 9; three digits if <m>N</m> divides 999, but not 99. The period of <m>1/21</m> has six digits and 6 is not a divisor of <m>21-1</m>. The length of the period for the reciprocal of a product equals the l. c. m. of the lengths of the periods of the reciprocals of the factors [cf. Bernoulli<xref ref="ch6-fn-8" text="custom"><m>{}^{8}</m></xref>]. Similar results hold for base 60 in place of 10.
+</p>
+
+<p>
+J. H. Lambert<!-- Original: footnote 4 --><fn xml:id="ch6-fn-4"><pubtitle>Acta Helvetica</pubtitle>, 3, 1758, 128<ndash/>132.</fn> noted that all periodic decimal fractions arise from rational fractions; if the period <m>p</m> has <m>n</m> digits and is preceded by a decimal with <m>m</m> digits, we have
+<md>
+<mrow>a+\frac{b}{10^m}+r, \qquad r=\frac{p}{10^m10^n}+\frac{p}{10^m10^{2n}}+\dots=\frac{p}{10^m(10^n-1)}.</mrow>
+</md>
+</p>
+
+<p>
+John Robertson<!-- Original: footnote 5 --><fn xml:id="ch6-fn-5"><pubtitle>Phil. Trans.</pubtitle>, London, 58, 1768, 207<ndash/>213.</fn> noted that a pure periodic decimal with a period <m>P</m> of <m>k</m> digits equals <m>P/9\dots 9</m>, where there are <m>k</m> digits 9.
+</p>
+
+<p>
+J. H. Lambert<!-- Original: footnote 6 --><fn xml:id="ch6-fn-6"><pubtitle>Nova Acta Eruditorum</pubtitle>, Lipsiæ, 1769, 107<ndash/>128.</fn> concluded from Fermat's theorem that, if <m>a</m> is a prime other than 2 and 5, the number of terms in the period of <m>1/a</m> is a divisor of <m>a-1</m>. If <m>g</m> is odd and <m>1/g</m> has a period of <m>g-1</m> terms, then <m>g</m> is a prime. If <m>1/g</m> has a period of <m>m</m> terms, but <m>g-1</m> is not divisible by <m>m</m>, <m>g</m> is composite. Let <m>1/a</m> have a period of <m>2m</m> terms; if <m>a</m> is prime, <m>k=10^m+1</m> is divisible by <m>a</m>; if <m>a</m> is composite, <m>k</m> and <m>a</m> have a common factor; if <m>k</m> is divisible by <m>a</m> and if <m>m</m> is prime, each factor other than <m>2^p5^q</m> of <m>a</m> is of period <m>2m</m>.
+</p>
+
+<p>
+Let <m>a</m> be a composite number not divisible by 2, 3 or 5. If <m>1/a</m> has a period of <m>m</m> terms, where <m>m</m> is a prime, each factor of <m>a</m> produces a period
+<!-- page 160 (PDF 178) -->
+of <m>m</m> terms. If <m>1/a</m> has a period of <m>mn</m> terms, where <m>m</m> and <m>n</m> are primes, while no factor has such a period, one factor of <m>a</m> divides <m>10^m-1</m> and another divides <m>10^n-1</m>. If <m>1/a</m> has a period of <m>mnp</m> terms, where <m>m</m>, <m>n</m>, <m>p</m> are primes, but no factor has such a period, any factor of <m>a</m> divides <m>10^m-1, \dots,</m> or <m>10^{np}-1</m>. These theorems aid in factoring <m>a</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 7 --><fn xml:id="ch6-fn-7"><pubtitle>Algebra</pubtitle>, I, Ch. 12, 1770; French transl., 1774.</fn> gave numerical examples of the conversion of ordinary fractions into decimal fractions and the converse problem.
+</p>
+
+<p>
+Euler<!-- Original: footnote 7a --><fn xml:id="ch6-fn-7a"><pubtitle>Opusc. anal.</pubtitle>, 1, 1773, 242; <pubtitle>Comm. Arith. Coll.</pubtitle>, 2, p. 10, p. 25.</fn> noted that if <m>2p+1</m> is a prime <m>40n\pm 1</m>, <m>\pm 3</m>, <m>\pm 9</m>, <m>\pm 13</m>, it divides <m>10^p-1</m>; if <m>2p+1</m> is a prime <m>40n\pm 7</m>, <m>\pm 11</m>, <m>\pm 17</m>, <m>\pm 19</m>, it divides <m>10^p+1</m>.
+</p>
+
+<p>
+Jean Bernoulli<!-- Original: footnote 8 --><fn xml:id="ch6-fn-8"><pubtitle>Nouv. mém. acad. roy. Berlin</pubtitle>, année 1771 (1773), 273<ndash/>317.</fn> gave a résumé of the work by Wallis,<xref ref="ch6-fn-3" text="custom"><m>{}^{3}</m></xref> Robertson,<xref ref="ch6-fn-5" text="custom"><m>{}^{5}</m></xref> Lambert<xref ref="ch6-fn-6" text="custom"><m>{}^{6}</m></xref> and Euler,<xref ref="ch6-fn-7" text="custom"><m>{}^{7}</m></xref> and gave a table showing the full period for <m>1/D</m> for each odd prime <m>D\lt 200</m>, and a like table when <m>D</m> is a product of two equal or distinct primes <m>\lt 25</m>. When the two primes are distinct, the table confirms Wallis' assertion that the length of the period for <m>1/D</m> is the l. c. m. of the lengths of the periods for the reciprocals of the factors. But for <m>1/D^2</m>, where <m>D</m> is a prime <m>\gt 3</m>, the length of the period equals <m>D</m> times that for <m>1/D</m>. If the period for <m>1/D</m>, where <m>D</m> is a prime, has <m>D-1</m> digits, the period for <m>m/D</m> has the same digits permuted cyclically to begin with <m>m</m>. He gave (p. 310) a device communicated to him by Lambert: to find the period for <m>1/D</m>, where <m>D=181</m>, we find the remainder 7 after obtaining the part <m>p</m> composed of the first 15 digits of the period; multiply <m>1/D=p+7/D</m> by 7; thus the next 15 digits of the period are given by <m>7p</m>; since <m>7^3=D+162</m>, the third set of 15 digits is found by adding unity to <m>7^2p</m>, etc.; since 7 belongs to the exponent 12 modulo <m>D</m>, the period for <m>1/D</m> contains <m>15\cdot 12</m> digits.
+</p>
+
+<p>
+Jean Bernoulli<!-- Original: footnote 9 --><fn xml:id="ch6-fn-9"><em>Ibid.</em>, 318<ndash/>337.</fn> made use of various theorems due to Euler which give the possible linear forms of the divisors of <m>10^k\pm 1</m>, and obtained factors of <m>(10^k-1)/9</m> when <m>k\leqq 30</m>, except for <m>k=11</m>, 17, 19, 23, 29, with doubt as to the primality of the largest factor when <m>k=13</m>, 15 or <m>\geqq 19</m>. He stated (p. 325) erroneously<!-- Original: footnote 10 --><fn xml:id="ch6-fn-10">P. Seelhoff, <pubtitle>Zeitschrift Math. Phys.</pubtitle>, 31, 1886, 63. Reprinted, <pubtitle>Sphinx-Oedipe</pubtitle>, 5, 1910, 77<ndash/>8.</fn> that <m>(10^{11}+1)/11\cdot 23</m> has no factor <m>\lt 3000</m>. Also,
+<md>
+<mrow>10^{15}+1=7\cdot 11\cdot 13\cdot 211\cdot 9091\cdot 52081.</mrow>
+</md>
+He gave part of the periods for the reciprocals of various primes <m>\leqq 601</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 11 --><fn xml:id="ch6-fn-11"><pubtitle>Nouv. mém. acad. roy. Berlin</pubtitle>, année 1772 (1774), Histoire, pp. 35<ndash/>36; <pubtitle>Comm. Arith.</pubtitle>, 1, 584.</fn> wrote to Bernoulli concerning the latter's<xref ref="ch6-fn-9" text="custom"><m>{}^{9}</m></xref> paper and stated criteria for the divisibility of <m>10^p\pm 1</m> by a prime <m>2p+1=4n\pm 1</m>. If both 2 and 5 or neither occur among the divisors of <m>n</m>, <m>n\mp 2</m>, <m>n\mp 6</m>, then <m>10^p-1</m> is divisible by <m>2p+1</m>. But if only one of 2 and 5 occurs, then <m>10^p+1</m> is divisible by <m>2p+1</m> [cf. Genocchi<xref ref="ch6-fn-39" text="custom"><m>{}^{39}</m></xref>].
+</p>
+
+<p>
+Henry Clarke<!-- Original: footnote 12 --><fn xml:id="ch6-fn-12"><pubtitle>The rationale of circulating numbers</pubtitle>, London, 1777, 1794.</fn> discussed the conversion of ordinary fractions into decimals without dealing with theoretical principles.
+</p>
+
+<!-- page 161 (PDF 179) -->
+<p>
+Anton Felkel<!-- Original: footnote 13 --><fn xml:id="ch6-fn-13"><pubtitle>Abhand. Böhmischen Gesell. Wiss.</pubtitle>, Prag, 1, 1785, 135<ndash/>174.</fn> showed how to convert directly a periodic fraction written to one base into one to another base. He gave all primes <m>\lt 1000</m> which can divide a period with a prime number of digits <m>\lt 30</m>, as <m>29m+1=59, 233, \dots</m>.
+</p>
+
+<p>
+Oberreit<!-- Original: footnote 14 --><fn xml:id="ch6-fn-14">J. H. Lambert's <pubtitle>Deutscher Gelehrter Briefwechsel</pubtitle>, pub. by J. Bernoulli, Leipzig, vol. 5, 1787, 480<ndash/>1. The part (464<ndash/>479) relating to periodic decimals is mainly from Bernoulli's<xref ref="ch6-fn-9" text="custom"><m>{}^{9}</m></xref> paper.</fn> extended Bernoulli's<xref ref="ch6-fn-9" text="custom"><m>{}^{9}</m></xref> table of factors of <m>10^k\pm 1</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 15 --><fn xml:id="ch6-fn-15">Posthumous manuscript, dated Oct., 1795; <pubtitle>Werke</pubtitle>, 2, 1863, 412<ndash/>434.</fn> gave a table showing the period of the decimal fraction for <m>k/p^n</m>, <m>p^n\lt 467</m>, <m>p</m> a prime, and the period for <m>1/p^n</m>, <m>467\leqq p^n\leqq 997</m>.
+</p>
+
+<p>
+W. F. Wucherer<!-- Original: footnote 16 --><fn xml:id="ch6-fn-16"><pubtitle>Beyträge zum allgemeinern Gebrauch der Decimal Brüche</pubtitle>. . . ., Carlsruhe, 1796.</fn> gave five places of the decimal fraction for <m>n/d</m>, <m>d\lt 1000</m>, <m>n\lt d</m> for <m>d\lt 50</m>, <m>n\leqq 10</m> for <m>d\geqq 50</m>.
+</p>
+
+<p>
+Schröter published at Helmstadt in 1799 a table for converting ordinary fractions into decimal fractions.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 17 --><fn xml:id="ch6-fn-17"><pubtitle>Disq. Arith.</pubtitle>, 1801, Arts. 312<ndash/>8. A part was reproduced by Wertheim, <pubtitle>Elemente der Zahlentheorie</pubtitle>, 1887, 153<ndash/>6.</fn> proved that, if <m>a</m> is not divisible by the prime <m>p</m> (<m>p\neq 2, 5</m>), the length of the period for <m>a/p^n</m> is the exponent <m>e</m> to which 10 belongs modulo <m>p^n</m>. If we set <m>\phi(p^n)=ef</m> and choose a primitive root <m>r</m> of <m>p^n</m> such that the index of 10 is <m>f</m>, we can easily deduce from the periods for <m>k/p^n</m>, where <m>k=1, r, \dots, r^{f-1}</m>, the period for <m>m/p^n</m>, where <m>m</m> is any integer not divisible by <m>p</m>. For, if <m>i</m> be the index of <m>m</m> to the base <m>r</m>, and if <m>i=\alpha f+\beta</m>, where <m>0\leqq\beta\lt f</m>, we obtain the period for <m>m/p^n</m> from that for <m>r^\beta/p^n</m> by carrying the first <m>\alpha</m> digits to the end. He computed<xref ref="ch6-fn-15" text="custom"><m>{}^{15}</m></xref> the necessary periods for each <m>p^n\lt 1000</m>, but published here the table only to 100. By using partial fractions, we may employ the table to obtain the period for <m>a/b</m>, where <m>b</m> is a product of powers of primes within the limits of the table.
+</p>
+
+<p>
+H. Goodwyn<!-- Original: footnote 18 --><fn xml:id="ch6-fn-18"><pubtitle>Jour. Nat. Phil. Chem. Arts</pubtitle> (ed., Nicholson), London, 4, 1801, 402<ndash/>3.</fn> noted that, if <m>a\lt 17</m>, the period for <m>a/17</m> is derived from the period for <m>1/17</m> by a cyclic permutation of the digits. Thus we may print in a double line the periods for <m>1/17, \dots, 16/17</m> by showing the period for <m>1/17</m> and, above each digit <m>d</m> of the latter, showing the value of <m>a</m> such that the period for <m>a/17</m> begins with the digit <m>d</m>, while the rest of the period is to be read cyclically from that for <m>1/17</m>.
+</p>
+
+<p>
+Goodwyn<!-- Original: footnote 19 --><fn xml:id="ch6-fn-19"><em>Ibid.</em>, new series, 1, 1802, 314<ndash/>6. Cf. R. Law, <pubtitle>Ladies' Diary</pubtitle>, 1824, 44<ndash/>45, Quest. 1418.</fn> noted that when <m>1/p</m> is converted into a decimal fraction, <m>p</m> being prime, the sum of corresponding quotients in the two half periods is 9, and that for remainders is <m>p</m>, if <m>p\geqq 7</m>.
+</p>
+
+<p>
+J. C. Burckhardt<!-- Original: footnote 20 --><fn xml:id="ch6-fn-20"><pubtitle>Tables des diviseurs pour tous les nombres du premier million</pubtitle>, Paris, 1817, p. 114. For errata see Shanks,<xref ref="ch6-fn-61" text="custom"><m>{}^{61}</m></xref> Kessler,<xref ref="ch6-fn-92" text="custom"><m>{}^{92}</m></xref> Cunningham,<xref ref="ch6-fn-124" text="custom"><m>{}^{124}</m></xref> and Gérardin.<xref ref="ch6-fn-131" text="custom"><m>{}^{131}</m></xref></fn> gave the length of the period for <m>1/p</m> for each prime <m>p\leqq 2543</m> and for 22 higher primes. It follows that 10 is a primitive root of 148 of the 365 primes <m>p</m>, <m>5\lt p\lt 2500</m>.
+</p>
+
+<!-- page 162 (PDF 180) -->
+<p>
+H. Goodwyn<!-- Original: footnote 21 --><fn xml:id="ch6-fn-21"><pubtitle>The first centenary of a series of concise and useful tables of all the complete decimal quotients which can arise from dividing a unit, or any whole number less than each divisor, by all integers from 1 to 1024. To which is now added a tabular series of complete decimal quotients for all the proper vulgar fractions of which, when in their lowest terms, neither the numerator nor the denominator is greater than 100; with the equivalent vulgar fractions prefixed</pubtitle>. By Henry Goodwyn, London, 1818, pp. xiv<m>+</m>18; vii<m>+</m>30. The first part was printed in 1816 for private circulation and cited by J. Farey in <pubtitle>Philos. Mag. and Journal</pubtitle>, London, 47, 1816, 385.</fn> gave for each integer <m>d\leqq 100</m> a table of the periods for <m>n/d</m>, for the various integers <m>n\lt d</m> and prime to <m>d</m>. Also, a table giving the first eight digits of the decimal equivalent to every irreducible vulgar fraction <m>\lt 1/2</m>, whose numerator and denominator are both <m>\leqq 100</m>, arranged in order of magnitude, up to <m>1/2</m>.
+</p>
+
+<p>
+Goodwyn<!-- Original: footnotes 22, 23 (one mark) --><fn xml:id="ch6-fn-22"><pubtitle>A tabular series of decimal quotients for all the proper vulgar fractions of which, when in their lowest terms, neither the numerator nor the denominator is greater than 1000</pubtitle>, London, 1823, pp. v<m>+</m>153.</fn><fn xml:id="ch6-fn-23"><pubtitle>A table of the circles arising from the division of a unit, or any other whole number, by all the integers from 1 to 1024; being all the pure decimal quotients that can arise from this source</pubtitle>, London, 1823, pp. v<m>+</m>118.</fn> was without doubt the author of two tables, which refer to the preceding <q>short specimen</q> by the same author. The first gives the first eight digits of the decimal equivalent to every irreducible vulgar fraction, whose numerator and denominator are both <m>\leqq 1000</m>, from <m>1/1000</m> to <m>99/991</m> arranged in order of magnitude. In the second volume, the <q>table of circles</q> occupies 107 pages and contains all the periods (circles) of every denominator prime to 10 up to 1024; there is added a two-page table showing the quotient of each number <m>\leqq 1024</m> by its largest factor <m>2^a5^b</m>.
+</p>
+
+<p>
+For example, the entry in the <q>tabular series</q> under <m>\tfrac{57}{656}</m> is <m>.0868\dot{9}024</m>. The entry in the two-page table under 656 is 41. Of the various entries under 41 in the <q>table of circles,</q> the one containing the digits 9024 gives the complete period <m>\dot{9}024\dot{3}</m>. Hence <m>\tfrac{57}{656}=.0868\dot{9}024\dot{3}</m>.
+</p>
+
+<p>
+Glaisher<xref ref="ch6-fn-78" text="custom"><m>{}^{78}</m></xref> gave a detailed account of Goodwyn's tables and checks on them. They are described in the <pubtitle>British Assoc. Report</pubtitle>, 1873, pp. 31<ndash/>34, along with tables showing seven figures of the reciprocals of numbers <m>\lt 100000</m>.
+</p>
+
+<p>
+F. T. Poselger<!-- Original: footnote 24 --><fn xml:id="ch6-fn-24"><pubtitle>Abhand. Ak. Wiss. Berlin</pubtitle> (Math.), 1827, 21<ndash/>36.</fn> considered the quotients <m>0, a, b, \dots</m> and the remainders <m>1, \alpha, \beta, \dots</m> obtained by dividing <m>1, A, A^2, \dots</m> by the prime <m>p</m>; thus
+<md>
+<mrow>\frac{A}{p}=a+\frac{\alpha}{p}, \qquad \frac{A^2}{p}=aA+b+\frac{\beta}{p}, \dots.</mrow>
+</md>
+Adding, we see that the sum <m>1+\alpha+\beta+\dots</m> of the remainders of the period is a multiple <m>mp</m> of <m>p</m>; also, <m>m(A-1)=a+b+\dots</m>. Set
+<md>
+<mrow>M=k+\dots+bA^{t-2}+aA^{t-1},</mrow>
+</md>
+where <m>A</m> belongs to the exponent <m>t</m> modulo <m>p</m>. Then
+<md>
+<mrow>\frac{A^{nt}}{p}=\frac{1}{p}+MS, \qquad S=1+A^t+\dots+A^{(n-1)t}.</mrow>
+</md>
+<!-- page 163 (PDF 181) -->
+If <m>M</m> is divisible by <m>p</m>, we may take <m>n=1</m> and conclude that <m>A^t/p^2</m> differs from <m>1/p^2</m> by an integer. If <m>M</m> is not divisible by <m>p</m>, <m>S</m> must be, so that <m>n</m> is divisible by <m>p</m> and the length of the period is <m>pt</m>. In general, for the denominator <m>p^\lambda</m>, we have <m>n=1</m> if <m>M</m> is divisible by <m>p^{\lambda-1}</m>, but in the contrary case <m>n</m> is a multiple of <m>p^{\lambda-1}</m>. If the period for a prime <m>p</m> has an even number of digits, the sum of corresponding quotients in the two half periods is <m>p</m>.
+</p>
+
+<p>
+An anonymous writer<!-- Original: footnote 25 --><fn xml:id="ch6-fn-25"><pubtitle>Polytechnisches Journal</pubtitle> (ed., J. G. Dingler), Stuttgart, 34, 1829, 68; extract from <pubtitle>Mechanics' Magazine</pubtitle>, N. 313, p. 411.</fn> noted that, if we add the digits of the period of a circulating decimal, then add the digits of the new sum, etc., we finally get 9. From a number subtract that obtained by reversing its digits; add the digits of the difference; repeat for the sum, etc.; we get 9.
+</p>
+
+<p>
+Bredow<!-- Original: footnote 26 --><fn xml:id="ch6-fn-26"><pubtitle>Von den Perioden der Decimalbrüche</pubtitle>, Progr., Oels, 1834.</fn> gave the periods for <m>a/p</m>, where <m>p</m> is a prime or power of a prime between 100 and 200. He gave certain factors of <m>10^n-1</m> for <m>n=6</m><ndash/>10, 12<ndash/>16, 18, 21, 22, 28, 33, 35, 41, 44, 46, 58, 60, 96.
+</p>
+
+<p>
+E. Midy<!-- Original: footnote 27 --><fn xml:id="ch6-fn-27"><pubtitle>De quelques propriétés des nombres et des fractions décimales périodiques</pubtitle>, Nantes, 1836, 21 pp.</fn> noted that, if <m>a^n, a^{n_1}, \dots</m> are the least powers of <m>a</m> which, diminished by unity, give remainders divisible by <m>q^h, q_1^{h_1}, \dots,</m> respectively (<m>q, q_1, \dots</m> being distinct primes), and if the quotients are not divisible by <m>q, q_1, \dots,</m> respectively, and if <m>t</m> is the l. c. m. of <m>n, n_1, \dots,</m> then <m>a</m> belongs to the exponent <m>t</m> modulo <m>p=q^hq_1^{h_1}\dots</m>, and <m>a^t-1</m> is divisible by <m>q</m> only <m>h</m> times.
+</p>
+
+<p>
+Let the period of the pure decimal fraction for <m>a/b</m> have <m>2n</m> digits. If <m>b</m> is prime to <m>10^n-1</m>, the sum of corresponding digits in the half periods is always 9, and the sum of corresponding remainders is <m>b</m>. Next, let <m>b</m> and <m>10^n-1</m> have <m>d\gt 1</m> as their g. c. d. and set <m>b'=b/d</m>. Let <m>a_n</m> be the <m>n</m>th remainder in finding the decimal fraction. Then <m>a+a_n=b'k</m>, <m>a_1+a_{n+1}=b'k_1</m>, etc. The sums <m>q+q_n, q_1+q_{n+1}, \dots</m> of corresponding digits in the half periods equal
+<md>
+<mrow>(10k-k_1)/d, \qquad (10k_1-k_2)/d, \dots, \qquad (10k_{n-1}-k)/d.</mrow>
+</md>
+Similar results hold when the period of <m>mn</m> digits is divided into <m>n</m> parts of <m>m</m> digits each. For example, in the period
+<md>
+<mrow>002481389578163771712158808933</mrow>
+</md>
+for <m>1/403</m>, the two halves are not complementary (<m>10^{15}-1</m> being divisible by 31); for <m>i=1, 2, 3</m>, the sum of the digits of rank <m>i, i+3, i+6, \dots, i+27</m> is always 45, while the corresponding sums of the remainders are 2015.
+</p>
+
+<p>
+N. Druckenmüller<!-- Original: footnote 27a --><fn xml:id="ch6-fn-27a"><pubtitle>Theorie der Kettenreihen</pubtitle>. . ., Trier, 1837.</fn> noted that any fraction can be expressed as <m>\alpha/x+\alpha_1/x^2+\dots</m>.
+</p>
+
+<p>
+J. Westerberg<!-- Original: footnote 28 --><fn xml:id="ch6-fn-28">See Chapter on Perfect Numbers.<xref ref="ch1-fn-104" text="custom"><m>{}^{104}</m></xref></fn> gave in 1838 factors of <m>10^n\pm 1</m> for <m>n\leqq 15</m>.
+</p>
+
+<p>
+G. R. Perkins<!-- Original: footnote 29 --><fn xml:id="ch6-fn-29"><pubtitle>Amer. Jour. Sc. Arts</pubtitle>, 40, 1841, 112<ndash/>7.</fn> considered the remainder <m>r_x</m> when <m>N^x</m> is divided by <m>P</m>, and the quotient <m>q</m> in <m>Nr_{x-1}=Pq_x+r_x</m>. If <m>r_k=P-1</m>, there are <m>2k</m> terms in the period of remainders, and
+<md>
+<mrow>r_{k+x}+r_x=P, \qquad q_{k+x}+q_x=N-1.</mrow>
+</md>
+[These results relate to <m>1/P</m> written to the base <m>N</m>.]
+</p>
+
+<!-- page 164 (PDF 182) -->
+<p>
+E. Catalan<!-- Original: footnote 30 --><fn xml:id="ch6-fn-30"><pubtitle>Nouv. Ann. Math.</pubtitle>, 1, 1842, 464<ndash/>5, 467<ndash/>9.</fn> converted periodic decimals into ordinary fractions without using infinite progressions. When <m>1/13</m> is converted into a decimal, the period of remainders is 1, 10, 9, 12, 3, 4; repeat the period; starting in the series of 12 terms with any term (as 10), take the fourth term (4) after it, the fourth term (12) after that, etc.; then the sum 26 of the three is a multiple of 13. In general, if <m>D</m> is a prime and <m>D-1=mn</m>, the sum of <m>n</m> terms taken <m>m</m> by <m>m</m> in the period for <m>N/D</m> is a multiple of <m>D</m> [cf. Thibault<xref ref="ch6-fn-31" text="custom"><m>{}^{31}</m></xref>].
+</p>
+
+<p>
+If the sum of two terms of the period of remainders for <m>N/D</m> is <m>D</m>, the same is true of the terms following them. Hence the sum of corresponding terms of the two half periods is <m>D</m>. This happens if the number of terms of the period is <m>\phi(D)</m>.
+</p>
+
+<p>
+Thibault<!-- Original: footnote 31 --><fn xml:id="ch6-fn-31"><em>Ibid.</em>, 2, 1843, 80<ndash/>89.</fn> denoted the numbers of digits in the periods for <m>1/d</m> and <m>1/d'</m> by <m>m</m> and <m>m'</m>. If <m>d'</m> is divisible by <m>d</m>, <m>m'</m> is divisible by <m>m</m>. If <m>d</m> and <m>d'</m> have no common prime factor other than 2 or 5, the number of digits in the period for <m>1/dd'</m> is the l. c. m. of <m>m, m'</m>. Hence it suffices to know the length of the period for <m>1/p^\alpha</m>, where <m>p</m> is a prime. If <m>1/p</m> has a period of <m>m</m> digits and if <m>1/p^n</m> is the last one of the series <m>1/p, 1/p^2, \dots</m> which has a period of <m>m</m> digits, then the period for <m>1/p^\alpha</m> for <m>\alpha\gt n</m> has <m>mp^{\alpha-n}</m> digits. For <m>p=3</m>, we have <m>n=2</m>; hence <m>1/3^r</m> for <m>r\geqq 2</m> has a period of <m>3^{r-2}</m> digits. For any prime <m>p</m> for which <m>7\leqq p\leqq 101</m>, we have <m>n=1</m>, so that <m>1/p^\alpha</m> has a period of <m>mp^{\alpha-1}</m> digits. Note that <m>1/p</m> and <m>1/p^2</m> have periods of the same length to base <m>b</m> if and only if <m>b^{p-1}\equiv 1 \pmod{p^2}</m>. Proof is given of Catalan's<xref ref="ch6-fn-30" text="custom"><m>{}^{30}</m></xref> first theorem, which holds only when <m>10^m\not\equiv 1 \pmod{D}</m>, i. e., when <m>m</m> is not a multiple of the number of digits in the period. For example, the sum of the <m>k</m>th and <m>(6+k)</m>th remainders for <m>1/13</m> is not a multiple of 13.
+</p>
+
+<p>
+E. Prouhet<!-- Original: footnote 32 --><fn xml:id="ch6-fn-32"><em>Ibid.</em>, 5, 1846, 661.</fn> proved Thibault's<xref ref="ch6-fn-31" text="custom"><m>{}^{31}</m></xref> theorem on the period for <m>1/p^n</m>. He<!-- Original: footnote 32a --><fn xml:id="ch6-fn-32a"><em>Ibid.</em>, 3, 1844, 376; 1851, 147<ndash/>152.</fn> noted that multiples of 142857 have the same digits permuted.
+</p>
+
+<p>
+P. Lafitte<!-- Original: footnote 33 --><fn xml:id="ch6-fn-33"><em>Ibid.</em>, 397<ndash/>9. Cf. <pubtitle>Amer. Math. Monthly</pubtitle>, 19, 1912, 130<ndash/>2.</fn> proved Midy's<xref ref="ch6-fn-27" text="custom"><m>{}^{27}</m></xref> theorem that, if <m>p</m> is a prime not dividing <m>m</m> and if the period for <m>m/p</m> has an even number of digits, the sum of the two halves of the period is <m>9\dots 9</m>.
+</p>
+
+<p>
+J. Sornin<!-- Original: footnote 34 --><fn xml:id="ch6-fn-34"><em>Ibid.</em>, 8, 1849, 50<ndash/>57.</fn> investigated the number <m>m</m> of digits in the period for <m>1/D</m>, where <m>D</m> is prime to 10. The period is <m>x=(10^m-1)/D</m>. First, let <m>D=10k+1</m>. Then <m>x=10y-1</m>, where
+<md>
+<mrow>y=\frac{10^{m-1}+k}{D}=10z+k, \qquad z=\frac{10^{m-2}-k^2}{D}.</mrow>
+</md>
+Finally, we reach <m>v=\{1-(-k)^m\}/D</m>, and <m>x</m> is an integer if and only if <m>v</m> is. Hence if we form the powers of the number <m>k</m> of tens in <m>D</m>, add 1 to the odd powers, but subtract 1 from the even powers of <m>k</m>, the first exponent giving a result divisible by <m>D</m> is the number <m>m</m> of digits in the period.
+<!-- page 165 (PDF 183) -->
+Next, if <m>D=10k-1</m>, we have a like rule to be applied only to the <m>k^m-1</m>. If <m>D=10k\pm 3</m>, <m>1/(3D)</m> has a denominator <m>10l\pm 1</m>, and the length of its period, found as above, is shown to be not less than that for <m>1/D</m>.
+</p>
+
+<p>
+Th. Bertram<!-- Original: footnote 35 --><fn xml:id="ch6-fn-35"><pubtitle>Einige Sätze aus der Zahlenlehre</pubtitle>, Progr. Cöln, Berlin, 1849, 14<ndash/>15.</fn> gave certain numbers <m>p</m> for which <m>1/p</m> has a given length <m>k</m> of period for <m>k\leqq 100</m>. Cf. Shanks.<xref ref="ch6-fn-62" text="custom"><m>{}^{62}</m></xref>
+</p>
+
+<p>
+J. R. Young<!-- Original: footnote 36 --><fn xml:id="ch6-fn-36"><pubtitle>London, Ed. Dublin Phil. Mag.</pubtitle>, 36, 1850, 15<ndash/>20.</fn> took a part of a periodic decimal, as <m>.1428571\ 428</m> for <m>1/7</m>, and marked off from the end a certain number (three) of digits. We can find a multiplier (as 6) such that the product, with the proper carrying (here 2) from the part marked off, has all the digits of the abridged number in the same cyclic order, except certain of the leading digits. In the special case the product is <m>.8571428</m>.
+</p>
+
+<p>
+W. Loof<!-- Original: footnote 37 --><fn xml:id="ch6-fn-37"><pubtitle>Archiv Math. Phys.</pubtitle>, 16, 1851, 54<ndash/>57. French transl. in <pubtitle>Nouv. Ann. Math.</pubtitle>, 14, 1855, 115<ndash/>7. Quoted by Brocard, <pubtitle>Mathesis</pubtitle>, 4, 1884, 38.</fn> gave the primes <m>p</m> for which the period for <m>1/p</m> has a given number <m>n</m> of digits, <m>n\leqq 60</m>, with no entry for <m>n=17</m>, 19, 37<ndash/>40, 47, 49, 57, 59, and with doubt as to the primality of large numbers entered for various other <m>n</m>'s.
+</p>
+
+<p>
+E. Desmarest<!-- Original: footnote 38 --><fn xml:id="ch6-fn-38"><pubtitle>Théorie des nombres</pubtitle>, Paris, 1852, 308. For errata, see Shanks<xref ref="ch6-fn-61" text="custom"><m>{}^{61}</m></xref> and Gérardin.<xref ref="ch6-fn-131" text="custom"><m>{}^{131}</m></xref></fn> gave the primes <m>P\lt 10000</m> for which 10 belongs to the exponent <m>(P-1)/t</m> for successive values of <m>t</m>. The table thus gives the length of the period for <m>1/P</m>. He stated (pp. 294<ndash/>5) that if <m>P</m> is a prime <m>\lt 1000</m>, and if <m>p</m> is the length of the period for <m>A/P</m>, then except for <m>P=3</m> and <m>P=487</m> the length of the period for <m>A/P^2</m> is <m>pP</m>.
+</p>
+
+<p>
+A. Genocchi<!-- Original: footnote 39 --><fn xml:id="ch6-fn-39"><pubtitle>Bull. Acad. Roy. Sc. Belgique</pubtitle>, 20, II, 1853, 397<ndash/>400.</fn> proved Euler's<xref ref="ch6-fn-11" text="custom"><m>{}^{11}</m></xref> rule by use of the quadratic reciprocity law. Thus 5 is a quadratic residue or non-residue of <m>N</m> according as <m>N=5m\pm 1</m> or <m>5m\pm 3</m>; for <m>4n+1=5m\pm 1</m>, <m>n</m> or <m>n-2</m> is divisible by 5; for <m>4n-1=5m\pm 1</m>, <m>n</m> or <m>n+2</m> is divisible by 5. Also, 2 is a residue of <m>4n\pm 1</m> for <m>n</m> even, a non-residue for <m>n</m> odd. Hence 10 is a residue of <m>N=4n\pm 1</m> for <m>n</m> even if <m>n</m> or <m>n\mp 2</m> is divisible by 5, and for <m>n</m> odd if neither is. Thus Euler's inclusion of <m>n\mp 6</m> is superfluous. By a similar proof, 10 is quadratic non-residue of <m>N=4n\pm 1</m> if both 2 and 5 occur among the divisors of <m>n\pm 2</m>, <m>n\pm 6</m>, or if neither occurs; a residue if a single one of them occurs.
+</p>
+
+<p>
+A. P. Reyer<!-- Original: footnote 39a --><fn xml:id="ch6-fn-39a"><pubtitle>Archiv Math. Phys.</pubtitle>, 25, 1855, 190<ndash/>6.</fn> noted that the period for <m>a/3^p</m> has <m>3^{p-2}</m> digits and gave the length of the period for <m>a/p</m> for each prime <m>p\lt 150</m>.
+</p>
+
+<p>
+*F. van Henekeler<!-- Original: footnote 39b --><fn xml:id="ch6-fn-39b"><pubtitle>Ueber die primitiven Wurzeln der Zahlen und ihre Anwendung auf Dezimalbrüche</pubtitle>, Leyden, 1855 (Dutch).</fn> treated decimal fractions.
+</p>
+
+<p>
+C. G. Reuschle<!-- Original: footnote 40 --><fn xml:id="ch6-fn-40"><pubtitle>Math. Abhandlung</pubtitle>. . . <pubtitle>Tabellen</pubtitle>, Progr. Stuttgart, 1856. Full title in <xref ref="ch1" text="custom">Ch. I</xref>.<xref ref="ch1-fn-108" text="custom"><m>{}^{108}</m></xref> Errata, Bork,<xref ref="ch6-fn-105" text="custom"><m>{}^{105}</m></xref> Hertzer,<xref ref="ch6-fn-119" text="custom"><m>{}^{119}</m></xref> Cunningham.<xref ref="ch6-fn-121" text="custom"><m>{}^{121}</m></xref><!-- As printed: 121 (footnote 121 is Tagiuri's); Cunningham's errata are probably those of footnote 124. --></fn> gave for each prime <m>p\lt 15000</m> the exponent <m>e</m> to which 10 belongs modulo <m>p</m>. Thus <m>e</m> is the length of the period for <m>1/p</m>. He gave all the prime factors of <m>10^n-1</m> for <m>n\leqq 16</m>, <m>n=18</m>, 20, 21, 22, 24, 26, 28, 30, 32, 36, 42; those of <m>10^n+1</m> for <m>n\leqq 18</m>, <m>n=21</m>; also cases up to <m>n=243</m> of the factors of the quotient obtained by excluding analytic factors.
+</p>
+
+<!-- page 166 (PDF 184) -->
+<p>
+W. Stammer<!-- Original: footnote 41 --><fn xml:id="ch6-fn-41"><pubtitle>Archiv Math. Phys.</pubtitle>, 27, 1856, 124.</fn> noted that <m>n/p=0.\dot{a}_1\dots\dot{a}_x</m> implies
+<md>
+<mrow>\frac{n}{p}(10^x-1)=a_1\dots a_x.</mrow>
+</md>
+</p>
+
+<p>
+J. B. Sturm<!-- Original: footnote 42 --><fn xml:id="ch6-fn-42"><em>Ibid.</em>, 33, 1859, 94<ndash/>95.</fn> used this result to explain the conversion of decimal into ordinary fractions without the use of series.
+</p>
+
+<p>
+M. Collins<!-- Original: footnote 43 --><fn xml:id="ch6-fn-43"><pubtitle>Math. Monthly</pubtitle> (ed., Runkle), Cambridge, Mass., 1, 1859, 295.</fn> stated that, if we multiply any decimal fraction having <m>m</m> digits in its period by one with <m>n</m> digits, we obtain a product with <m>9mn</m> digits in its period if <m>m</m> is prime to <m>n</m>, but with <m>n(10^m-1)</m> digits if <m>n</m> is divisible by <m>m</m>.
+</p>
+
+<p>
+J. E. Oliver<!-- Original: footnote 44 --><fn xml:id="ch6-fn-44"><em>Ibid.</em>, 345<ndash/>9.</fn> proved the last theorem. If <m>x'/x</m> gives a periodic fraction to the base <m>a</m> with a period of <m>\xi</m> figures, then <m>a^\xi\equiv 1 \pmod{x}</m> and conversely. The product of the periodic fractions for <m>x'/x, \dots, z'/z</m> with period lengths <m>\xi, \dots, \zeta</m> has the period length
+<md>
+<mrow>\frac{x\dots z}{M(x, \dots, z)}\cdot M(\xi, \dots, \zeta),</mrow>
+</md>
+where <m>M(x, \dots, z)</m> is the l. c. m. of <m>x, \dots, z</m>. He examined the cases in which the first factor in the formula is expressible in terms of <m>\xi, \dots, \zeta</m>.
+</p>
+
+<p>
+Fr. Heime<!-- Original: footnote 45 --><fn xml:id="ch6-fn-45"><pubtitle>Ueber relative Prim- und correspondirende Zahlen, primitive und sekundäre Wurzeln und periodische Decimalbrüche</pubtitle>, Progr., Berlin, 1860, 18 pp.</fn> and M. Pokorny<!-- Original: footnote 46 --><fn xml:id="ch6-fn-46"><pubtitle>Ueber einige Eigenschaften periodischer Dezimalbrüche</pubtitle>, Prag, 1864.</fn> gave expositions without novelty.
+</p>
+
+<p>
+Suffield<!-- Original: footnote 47 --><fn xml:id="ch6-fn-47"><pubtitle>Synthetic division in arithmetic, with some introductory remarks on the period of circulating decimals</pubtitle>, 1863, pp. iv<m>+</m>19.</fn> gave the more important rules for periodic decimals and indicated the close connection with the method of synthetic division.
+</p>
+
+<p>
+W. H. H. Hudson<!-- Original: footnote 48 --><fn xml:id="ch6-fn-48"><pubtitle>Oxford, Cambridge and Dublin Messenger of Math.</pubtitle>, 2, 1864, 1<ndash/>6. Glaisher<xref ref="ch6-fn-78" text="custom"><m>{}^{78}</m></xref> atrributed<!-- As printed: "atrributed". --> this useful anonymous paper to Hudson.</fn> called <m>d</m> a proper prime if the period for <m>n/d</m> has <m>d-1</m> digits. If the period for <m>r/p</m> has <m>n=(p-1)/\lambda</m> digits, there are <m>\lambda</m> periods for <m>p</m>. The sum of the digits in the period for a proper prime <m>p</m> is <m>9(p-1)/2</m>. If <m>1/p</m> has a period of <m>2n</m> digits, the sum of corresponding digits in the two half periods is 9, and this holds also if <m>p</m> is composite but has no factor dividing <m>10^n-1</m> [Midy<xref ref="ch6-fn-27" text="custom"><m>{}^{27}</m></xref>]. If <m>10p+1</m> is a proper prime, each digit <m>0, 1, \dots, 9</m> occurs <m>p</m> times in its period. If <m>a</m>, <m>b</m> are distinct primes with periods of <m>\alpha</m>, <m>\beta</m> digits, the number of digits in the period for <m>ab</m> is the l. c. m. of <m>\alpha</m>, <m>\beta</m> [Bernoulli<xref ref="ch6-fn-8" text="custom"><m>{}^{8}</m></xref>]. Let <m>p</m> have a period of <m>n</m> digits and <m>1/p=k/(10^n-1)</m>. Let <m>m</m> be the least integer for which
+<md>
+<mrow>\binom{m}{1}\frac{k}{p^{x-1}}+\binom{m}{2}\frac{k^2}{p^{x-2}}+\dots+\binom{m}{x-1}\frac{k^{x-1}}{p}</mrow>
+</md>
+is an integer; then <m>1/p^x</m> has a period of <m>mn</m> digits.
+</p>
+
+<!-- page 167 (PDF 185) -->
+<p>
+V. A. Lebesgue<!-- Original: footnote 49 --><fn xml:id="ch6-fn-49"><pubtitle>Mém. soc. sc. phys. et nat. de Bordeaux</pubtitle>, 3, 1864, 245.</fn> gave for <m>N\leqq 347</m> the periods for <m>1/N, r/N, \dots</m> [cf. Gauss<xref ref="ch6-fn-17" text="custom"><m>{}^{17}</m></xref>].
+</p>
+
+<p>
+Sanio<!-- Original: footnote 50 --><fn xml:id="ch6-fn-50"><pubtitle>Ueber die periodischen Decimalbrüche</pubtitle>, Progr., Memel, 1866.</fn> stated that, if <m>m, n, \dots</m> are distinct primes and <m>1/m, 1/n, \dots</m> have periods of length <m>q, q', \dots,</m> then <m>1/(m^an^b\dots)</m> has the period length <m>m^{a-1}n^{b-1}\dots qq'\dots</m>. He gave the length of the period for <m>1/p</m> for each prime <m>p\leqq 700</m>, and the factors of <m>10^n-1</m>, <m>n\leqq 18</m>.
+</p>
+
+<p>
+F. J. E. Lionnet<!-- Original: footnote 51 --><fn xml:id="ch6-fn-51"><pubtitle>Algèbre élém.</pubtitle>, ed. 3, 1868. <pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 7, 1868, 239. Proofs by Morel and Pellet, (2), 10, 1871, 39<ndash/>42, 92<ndash/>95.</fn> stated that, if the period for <m>a/b</m> has <m>n</m> digits, that for any irreducible fraction whose denominator is a multiple of <m>b</m> has a multiple of <m>n</m> digits. If the periods for the irreducible fractions <m>a/b, a'/b', \dots</m> have <m>n, n', \dots</m> digits, every irreducible fraction whose denominator is the l. c. m. of <m>b, b', \dots</m> has a period whose length is the l. c. m. of <m>n, n', \dots</m>. If the period for <m>1/p</m> has <m>n</m> digits and if <m>p^\alpha</m> is the highest power of the prime <m>p</m> which divides <m>10^n-1</m>, any irreducible fraction with the denominator <m>p^{\alpha+\beta}</m> has a period of <m>np^\beta</m> digits.
+</p>
+
+<p>
+C. A. Laisant and E. Beaujeux<!-- Original: footnote 52 --><fn xml:id="ch6-fn-52"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 7, 1868, 289<ndash/>304.</fn> proved that if <m>q</m> is a prime and the period for <m>1/q</m> to the base <m>B</m> is <m>P=ab\dots h</m>, with <m>q-1</m> digits, then
+<md>
+<mrow>P-(a+b+\dots+h)=(B-1)\sigma, \qquad q\left(\sigma+\frac{q-1}{2}\right)=\frac{B^{q-1}-1}{B-1},</mrow>
+</md>
+and stated that a like result holds for a composite number <m>q</m> if we replace <m>q-1</m> by <m>f=\phi(q)</m>. Their proof of the generalized Fermat theorem <m>B^f\equiv 1 \pmod{q}</m> is quoted under that topic.
+</p>
+
+<p>
+C. Sardi<!-- Original: footnote 53 --><fn xml:id="ch6-fn-53"><pubtitle>Giornale di Mat.</pubtitle>, 7, 1869, 24<ndash/>27.</fn> noted that if 10 is a primitive root of a prime <m>p=10n+1</m>, the period for <m>1/p</m> contains each digit <m>0, \dots, 9</m> exactly <m>n</m> times [Hudson<xref ref="ch6-fn-48" text="custom"><m>{}^{48}</m></xref>]. For <m>p=10n+3</m>, this is true of the digits other than 3 and 6, which occur <m>n+1</m> times. Analogous results are given for <m>10n+7</m>, <m>10n+9</m>.
+</p>
+
+<p>
+Ferdinand Meyer<!-- Original: footnote 54 --><fn xml:id="ch6-fn-54"><pubtitle>Archiv Math. Phys.</pubtitle>, 49, 1869, 168<ndash/>178.</fn> proved an immediate generalization from 10 to any base <m>k</m> prime to <m>b, b', \dots</m> of the statements by Lionnet.<xref ref="ch6-fn-51" text="custom"><m>{}^{51}</m></xref>
+</p>
+
+<p>
+Lehmann<!-- Original: footnote 54a --><fn xml:id="ch6-fn-54a"><pubtitle>Ueber Dezimalbrüche, welche aus gewöhnlichen Brüchen abgeleitet sind</pubtitle>, Progr., Leipzig, 1869.</fn> gave a clear exposition of the theory.
+</p>
+
+<p>
+C. A. Laisant and E. Beaujeux<!-- Original: footnote 55 --><fn xml:id="ch6-fn-55"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 9, 1870, 221<ndash/>9, 271<ndash/>281, 302<ndash/>7, 354<ndash/>360.</fn> considered the residues <m>r_0, r_1, \dots</m> when <m>A, AB, AB^2, \dots</m> are divided by <m>D_1</m>. Let <m>r_{i-1}B=Q_iD_1+r_i</m>. When written to the base <m>B</m>, let <m>D_1=a_p\dots a_2a_1</m>, and set <m>D_i=a_p\dots a_i</m>. Then
+<md>
+<mrow>a_1r_1+\dots+a_pr_p=D_1(r_1-Q_2D_2-\dots-Q_pD_p).</mrow>
+</md>
+The further results are either evident or not novel.
+</p>
+
+<p>
+For G. Barillari<m>{}^{60a}</m><!-- XREF: ch7, footnote 60a --> on the length of the period, see <xref ref="ch7" text="custom">Ch. VII</xref>.
+</p>
+
+<!-- page 168 (PDF 186) -->
+<p>
+*Th. Schröder<!-- Original: footnote 56 --><fn xml:id="ch6-fn-56">Progr. Ansbach, 1872.</fn> and J. Hartmann<!-- Original: footnote 57 --><fn xml:id="ch6-fn-57">Progr. Rinteln, 1872.</fn> treated periodic decimals.
+</p>
+
+<p>
+W. Shanks<!-- Original: footnote 58 --><fn xml:id="ch6-fn-58"><pubtitle>Messenger Math.</pubtitle>, 2, 1873, 41<ndash/>43.</fn> gave Lambert's method (Bernoulli,<xref ref="ch6-fn-8" text="custom"><m>{}^{8}</m></xref> end) for shortening the work of finding the length of the period for <m>1/N</m>.
+</p>
+
+<p>
+G. Salmon<!-- Original: footnote 59 --><fn xml:id="ch6-fn-59"><em>Ibid.</em>, pp. 49<ndash/>51, 80.</fn> remarked that the number <m>n</m> of digits in the period is known if we find two remainders which are powers of 2, since <m>10^a\equiv 2^p</m> and <m>10^b\equiv 2^q</m> imply <m>10^{aq-bp}\equiv 1</m>; also if we find three remainders which are products of powers of 2 and 3. Muir<xref ref="ch6-fn-71" text="custom"><m>{}^{71}</m></xref> noted that it is here implied that <m>aq-bp</m> equals <m>n</m>, whereas it is merely a multiple of <m>n</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 60 --><fn xml:id="ch6-fn-60"><em>Ibid.</em>, p. 188.</fn> proved that, for any base <m>r</m>,
+<md>
+<mrow>\frac{1}{(r-1)^2}=.012\dots\overline{r-3}\;\dot{\overline{r-1}},</mrow>
+</md>
+a generalization of <m>1/81=.\dot{0}1234567\dot{9}</m>.
+</p>
+
+<p>
+W. Shanks<!-- Original: footnote 61 --><fn xml:id="ch6-fn-61"><pubtitle>Proc. Roy. Soc. London</pubtitle>, 22, 1873<ndash/>4, 200<ndash/>10, 384<ndash/>8. Corrections by Workman.<xref ref="ch6-fn-117" text="custom"><m>{}^{117}</m></xref></fn> gave the length of the period for <m>1/p</m>, when <m>p</m> is a prime <m>\lt 30000</m>, and a list of 69 errors or misprints in the table by Desmarest,<xref ref="ch6-fn-38" text="custom"><m>{}^{38}</m></xref> and 11 in that by Burckhardt.<xref ref="ch6-fn-20" text="custom"><m>{}^{20}</m></xref>
+</p>
+
+<p>
+Shanks<!-- Original: footnote 62 --><fn xml:id="ch6-fn-62"><em>Ibid.</em>, pp. 381<ndash/>4. Cf. Bertram<xref ref="ch6-fn-35" text="custom"><m>{}^{35}</m></xref><!-- The superscript is smudged in the scan; read as 35, Bertram's footnote. -->, Loof.<xref ref="ch6-fn-37" text="custom"><m>{}^{37}</m></xref></fn> gave primes <m>p</m> for which the length <m>n</m> of the period for <m>1/p</m> is a given number <m>\leqq 100</m>, naturally incomplete. Shanks<!-- Original: footnote 63 --><fn xml:id="ch6-fn-63"><em>Ibid.</em>, 23, 1874<ndash/>5, 260<ndash/>1.</fn> gave additional entries <m>p</m> for <m>n=26</m>, <m>n=99</m>; noted corrections to his former table and stated that he had extended the table to 40000. Shanks<!-- Original: footnote 64 --><fn xml:id="ch6-fn-64"><em>Ibid.</em>, 24, 1875<ndash/>6, 392.</fn> mentioned an extension in manuscript from 40000 to 60000. An extension to 120000 in manuscript was made by Shanks, 1875<ndash/>1880. The manuscript, described by Cunningham,<xref ref="ch6-fn-124" text="custom"><m>{}^{124}</m></xref> who gave a list of errata, is in the Archives of the Royal Society of London.
+</p>
+
+<p>
+Shanks<!-- Original: footnote 65 --><fn xml:id="ch6-fn-65"><pubtitle>Messenger Math.</pubtitle>, 3, 1874, 52<ndash/>55.</fn> stated that if <m>a</m> is the length of the period for <m>1/p</m>, where <m>p</m> is a prime <m>\gt 5</m>, that for <m>1/p^n</m> is <m>ap^{n-1}</m> [without the restriction by Thibault,<xref ref="ch6-fn-31" text="custom"><m>{}^{31}</m></xref> Muir<xref ref="ch6-fn-71" text="custom"><m>{}^{71}</m></xref>].
+</p>
+
+<p>
+G. de Coninck<!-- Original: footnote 66 --><fn xml:id="ch6-fn-66"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 13, 1874, 569<ndash/>71; errata, 14, 1875, 191<ndash/>2.</fn> stated that, if the last digit (at the right) of <m>A</m> is 1 or 9, the last digit of the period for <m>1/A</m> is 9 or 1; while, if <m>A</m> is a prime not ending in 1 or 9, its last digit is the same as the last in the period.
+</p>
+
+<p>
+Moret-Blanc<!-- Original: footnote 67 --><fn xml:id="ch6-fn-67"><em>Ibid.</em>, (2), 14, 1875, 229<ndash/>231.</fn> noted that the last property holds for any <m>A</m> not divisible by 2 or 5. For, if <m>a</m> is the integer defined by the period for <m>1/A</m>, that for <m>(A-1)/A</m> is <m>(A-1)a</m>, whence <m>a+(A-1)a=10^n-1</m>, if <m>n</m> is the length of the periods. He noted corrections to the remaining nine laws stated by Coninck and implied that when corrected they become trivial or else known facts.
+</p>
+
+<!-- page 169 (PDF 187) -->
+<!-- In Broda's paragraph the page sets both Latin a (a digit) and alpha (the base), read by shape at 256 dpi. -->
+<p>
+Karl Broda<!-- Original: footnote 68 --><fn xml:id="ch6-fn-68"><pubtitle>Archiv Math. Phys.</pubtitle>, 56, 1874, 85<ndash/>98; 57, 1875, 297<ndash/>301.</fn> considered a periodic decimal fraction <m>F</m> having an even number <m>r</m> of digits in the period and a number <m>m</m> of <m>p</m> digits preceding the period. Let <m>x</m> be the first half of the period, <m>y</m> the second half. Then
+<md>
+<mrow>F=\frac{p}{10^m}+\frac{x}{10^{m+r}}+\frac{y}{10^{m+2r}}+\frac{x}{10^{m+3r}}+\dots=\frac{p}{10^m}+\frac{10^rx+y}{10^m(10^{2r}-1)}</mrow>
+<mrow>=\frac{9(p\cdot 10^r+x+p)+a}{9\cdot 10^m(10^r+1)}</mrow>
+</md>
+if <m>x+y=a(10^r-1)/9=a\dots a</m> (to <m>r</m> terms). The first paper treated the case <m>p=m=0</m>, and gave the generalization to base <m>\alpha</m> in place of 10:
+<md>
+<mrow>\frac{x}{\alpha^r}+\frac{y}{\alpha^{2r}}+\frac{x}{\alpha^{3r}}+\dots=\frac{a+(\alpha-1)x}{(\alpha-1)(\alpha^r+1)} \quad \text{if } x+y=a\frac{\alpha^r-1}{\alpha-1}.</mrow>
+</md>
+The case <m>a=\alpha-1</m> shows that a purely periodic fraction to the base <m>\alpha</m> equals <m>(x+1)/(\alpha^r+1)</m> if the sum of the half periods has all its digits (to base <m>\alpha</m>) equal to <m>\alpha-1</m>. Returning to the base 10, and taking <m>N=9(10^r+1)</m>, <m>Z=9x+a</m>, where each digit of <m>x</m> is <m>\leqq a</m>, we see that <m>Z/N</m> equals a decimal fraction in which <m>x</m> is the first half of the period of <m>r</m> digits, while the second half is such that the sum of corresponding digits in it and <m>x</m> is <m>a</m>. If <m>R</m> is the remainder after <m>r</m> digits of the period have been obtained, <m>R+Z=a(10^r+1)</m>.
+</p>
+
+<p>
+C. G. Reuschle<!-- Original: footnote 69 --><fn xml:id="ch6-fn-69"><pubtitle>Tafeln complexer Primzahlen</pubtitle>, Berlin, 1875. Errata by Cunningham, <pubtitle>Mess. Math.</pubtitle>, 46, 1916, 60<ndash/>1.</fn> gave tables which serve to find numbers belonging to a given exponent <m>\lt 100</m> with respect to a given prime modulus <m>\lt 1000</m>.
+</p>
+
+<p>
+P. Mansion<!-- Original: footnote 70 --><fn xml:id="ch6-fn-70"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 1, 1874<ndash/>5, 8<ndash/>12.</fn> gave a detailed proof that, if <m>n</m> is prime to 2, 3, 5, and if the period for <m>1/n</m> has <m>n-1</m> digits, the sum of corresponding digits in the half periods is 9.
+</p>
+
+<p>
+T. Muir<!-- Original: footnote 71 --><fn xml:id="ch6-fn-71"><pubtitle>Messenger Math.</pubtitle>, 4, 1875, 1<ndash/>5.</fn> proved that, if <m>p</m> is a prime, either of
+<md>
+<mrow>N^x\equiv 1 \pmod{p^s}, \qquad N^{xp^n}\equiv 1 \pmod{p^{s+n}}</mrow>
+</md>
+follows from the other. If <m>x_1</m> is the least positive integer <m>x</m> for which the first holds and if <m>p^s</m> is the highest power of <m>p</m> dividing <m>N^{x_1}-1</m>, then <m>x_1p^n</m> is the least positive integer <m>y</m> for which <m>N^y\equiv 1 \pmod{p^{s+n}}</m>. Hence the known theorem: If <m>N=\Pi p_i^{n_i}</m>, where <m>p_1, p_2, \dots</m> are distinct primes, and if the period for <m>1/p_i</m> has <m>m_i</m> digits, and if <m>p_i^{b_i}</m> is the highest power of <m>p_i</m> dividing <m>10^{m_i}-1</m>, the number of digits in the period for <m>1/N</m> is the l. c. m. of the <m>m_ip_i^{n_i-b_i}</m>. He asked if <m>b=1</m> when <m>p\gt 3</m>, as affirmed by Shanks.<xref ref="ch6-fn-65" text="custom"><m>{}^{65}</m></xref>
+</p>
+
+<p>
+Mansion's proof (<em>ibid.</em>, 5, 1876, 33) by use of periodic decimals of the generalized Fermat theorem is quoted under that topic.
+</p>
+
+<p>
+D. M. Sensenig<!-- Original: footnote 72 --><fn xml:id="ch6-fn-72"><pubtitle>The Analyst</pubtitle>, Des Moines, Iowa, 3, 1876, 25.</fn> noted that a prime <m>p\neq 2, 5</m>, divides <m>N</m> if it divides the sum of the digits of <m>N</m> taken in sets of as many figures each as there are digits in the period for <m>1/p</m>.
+</p>
+
+<!-- page 170 (PDF 188) -->
+<p>
+*A. J. M. Brogtrop<!-- Original: footnote 73 --><fn xml:id="ch6-fn-73"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, Amsterdam, 3, 1877, 58<ndash/>9.</fn> treated periodic decimals.
+</p>
+
+<p>
+G. Bellavitis<!-- Original: footnote 74 --><fn xml:id="ch6-fn-74"><pubtitle>Atti Accad. Lincei, Mem. Sc. Fis. Mat.</pubtitle>, (3), 1, 1877, 778<ndash/>800. <pubtitle>Transunti</pubtitle>, 206. See 62<em>a</em><!-- XREF: ch7, footnote 62a --> of <xref ref="ch7" text="custom">Ch. VII</xref>.</fn> noted that the use of base 2 renders much more compact and convenient Gauss'<xref ref="ch6-fn-15" text="custom"><m>{}^{15}</m></xref> table and hence constructed such a table.
+</p>
+
+<p>
+W. Shanks<!-- Original: footnote 75 --><fn xml:id="ch6-fn-75"><pubtitle>Proc. Roy. Soc. London</pubtitle>, 25, 1877, 551<ndash/>3.</fn> found that the period for <m>1/p</m>, where <m>p=487</m>, is divisible by <m>p</m>, so that the period for <m>1/p^2</m> has <m>p-1</m> digits.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 76 --><fn xml:id="ch6-fn-76"><pubtitle>Messenger Math.</pubtitle>, 7, 1878, 190<ndash/>1. Cf. Desmarest.<xref ref="ch6-fn-38" text="custom"><m>{}^{38}</m></xref></fn> formed the period <m>05263\dots</m> for <m>1/19</m> as follows: List 5; divide it by 2 and list the quotient 2; since the remainder is 1, divide 12 by 2 and list the quotient 6; divide it by 2 and list the quotient, etc. To get the period for <m>1/199</m>, start with 50. To get the period, apart from the prefixed zero, for <m>1/49</m>, start with 20 and divide always by 5; for <m>1/499</m>, start with 200.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 77 --><fn xml:id="ch6-fn-77"><pubtitle>Report British Assoc.</pubtitle>, 1878, 471<ndash/>3.</fn> noted that, if we regard as the same periods those in which the digits and their cyclic order are the same, even if commencing at different places, a number <m>q</m> prime to 10 will have <m>f</m> periods each of <m>a</m> digits, where <m>af=\phi(q)</m>. This was used to check Goodwyn's table.<xref ref="ch6-fn-23" text="custom"><m>{}^{23}</m></xref> If <m>q=39</m>, there are four periods each of six digits. If <m>q-1</m> belongs to the period for <m>1/q</m>, the two halves of every period are complementary; if not, the periods form pairs and the periods in each pair are complementary. For each prime <m>N\lt 1000</m>, except 3 and 487, the period for <m>1/N^k</m> has <m>nN^{k-1}</m> digits if that for <m>1/N</m> has <m>n</m> digits.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 78 --><fn xml:id="ch6-fn-78"><pubtitle>Proc. Cambridge Phil. Soc.</pubtitle>, 3, 1878, 185<ndash/>206.</fn> collected various known results on periodic decimals and gave an account of the tables relating thereto. If <m>q</m> is prime to 10 and if the period for <m>1/q</m> has <m>\phi(q)</m> digits, the products of the period by the <m>\phi(q)</m> integers <m>\lt q</m> and prime to <m>q</m> have the same digits in the same cyclic order; for example, if <m>q=49</m>. He gave (pp. 204<ndash/>6) for each <m>q\lt 1024</m> and prime to 10 the number <m>a</m> of digits in the period for <m>1/q</m>, the number <m>n</m> of periods of irreducible fractions <m>p/q</m>, not regarding as distinct two periods having the same digits in the same cyclic order, and, finally Euler's <m>\phi(q)</m>. The values of <m>a</m> and <m>n</m> were obtained by mere counting from the entries in Goodwyn's<xref ref="ch6-fn-23" text="custom"><m>{}^{23}</m></xref> <q>table of circles</q>; in every case, <m>an=\phi(q)</m>. For the prime <m>p=487</m>, he gave the full periods for <m>1/p</m> and <m>1/p^2</m>, each of 486 digits, thus verifying Desmarest's<xref ref="ch6-fn-38" text="custom"><m>{}^{38}</m></xref> statement of the exceptional character of this <m>p</m> [cf. Shanks<xref ref="ch6-fn-75" text="custom"><m>{}^{75}</m></xref>].
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 79 --><fn xml:id="ch6-fn-79"><pubtitle>Solutions of the Cambridge Senate-House Problems and Riders for 1878</pubtitle>, pp. 8<ndash/>9.</fn> again stated the chief rules for the lengths of periods.
+</p>
+
+<p>
+The problem was proposed<!-- Original: footnote 80 --><fn xml:id="ch6-fn-80"><pubtitle>Tidsskrift for Math.</pubtitle>, Kjobenhavn, 2, 1878, 28.</fn> to find a number whose products by <m>2, \dots, 6</m> have the same digits, but in a new order.
+</p>
+
+<p>
+Birger Hausted<!-- Original: footnote 81 --><fn xml:id="ch6-fn-81"><em>Ibid.</em>, pp. 180<ndash/>3. <pubtitle>Jornal de Sc. Math. e Ast.</pubtitle>, 2, 1878, 154<ndash/>6.</fn> solved this problem. Start with any number <m>a</m> of one digit, multiply it by any number <m>p</m> and let <m>b</m> be the digit in the units
+<!-- page 171 (PDF 189) -->
+place of the product <m>ap</m>, <m>\beta</m> the digit in the tens place. Write the digit <m>b</m> to the left of digit <m>a</m> to form the last two digits of the required number <m>P</m>. The number <m>c</m> in the units place in <m>bp+\beta</m> is written to the left of digit <m>b</m> in <m>P</m>. To <m>cp</m> add the digit in the tens place of <m>bp</m> and place the unit digit of the sum to the left of <m>c</m> in <m>P</m>. The process stops with the <m>k</m>th digit <m>t</m> if the next digit would give <m>a</m>. Then <m>P=t\dots cba</m> and its products by <m>k</m> integers or fractions has the same <m>k</m> digits in the same cyclic order. For <m>a=2</m>, <m>p=3</m>, we get <m>k=28</m> and see that <m>P</m> is the period of <m>2/27</m>, and the <m>k</m> multipliers are <m>m/2</m>, <m>m=1, \dots, 28</m>. [To have an example simpler than the author's, take <m>a=7</m>, <m>p=5</m>; then <m>P=142857</m>, the period of <m>1/7</m>; the multipliers are <m>1, \dots, 6</m>.] For proof, we have
+<md>
+<!-- The last b of the first line is printed upright; set as the same b. -->
+<mrow>P=10^{k-1}t+\dots+10^2c+10b+a, \qquad pP=10^{k-1}a+10^{k-2}t+\dots+10c+b,</mrow>
+<mrow>pP=10^{k-1}a+\frac{P-a}{10}, \qquad \frac{a}{10p-1}=\frac{P}{10^k-1},</mrow>
+</md>
+so that <m>P</m> is the period with <m>k</m> digits for <m>a/(10p-1)</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 82 --><fn xml:id="ch6-fn-82"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 5, 1879, 138<ndash/>9.</fn> gave the prime factors of <m>10^{13}\pm 1</m>, <m>10^{17}\pm 1</m>, <m>10^{21}\pm 1</m>, <m>10^{16}+1</m>, <m>10^{18}+1</m>, communicated to him by W. Loof, with the remark that <m>(10^{19}-1)/9</m> has no prime factor <m>\lt 3035479</m>. Lucas gave the factors of <m>10^{30}+1</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 83 --><fn xml:id="ch6-fn-83"><pubtitle>Nature</pubtitle>, 19, 1879, 208<ndash/>9.</fn> proved his<xref ref="ch6-fn-76" text="custom"><m>{}^{76}</m></xref> earlier statements, repeated his<xref ref="ch6-fn-77" text="custom"><m>{}^{77}</m></xref> earlier remarks, and noted that, if <m>q</m> is a prime such that the period for <m>1/q</m> has <m>q-1</m> digits, the products of the period for <m>1/q</m> by <m>1, 2, \dots, q-1</m> have the same digits in the same cyclic order. This property, well known for <m>q=7</m>, holds also for <m>q=17</m>, 19, 23, 29, 47, 59, 61, 97 and for <m>q=7^2</m>.
+</p>
+
+<p>
+O. Schlömilch<!-- Original: footnote 84 --><fn xml:id="ch6-fn-84"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 25, 1880, 416.</fn> stated that, to find every <m>N</m> for which the period for <m>1/N</m> has <m>2k</m> digits such that the sum of the <m>s</m>th and <m>(k+s)</m>th digits is 9 for <m>s=1, \dots, k</m>, we must take an integer <m>N=(10^k+1)/T</m>; then the first <m>k</m> digits of the period are the <m>k</m> digits of <m>T-1</m>.
+</p>
+
+<p>
+C. A. Laisant<!-- Original: footnote 85 --><fn xml:id="ch6-fn-85"><pubtitle>Mém. Soc. Sc. Phys. et Nat. de Bordeaux</pubtitle>, (2), 3, 1880, 213<ndash/>34.</fn> extended his investigations with Beaujeux<xref ref="ch6-fn-52" text="custom"><m>{}^{52,}</m></xref><xref ref="ch6-fn-55" text="custom"><m>{}^{\,55}</m></xref> and gave a summary of known properties of periodic fractions; also his<!-- Original: footnote 86 --><fn xml:id="ch6-fn-86"><pubtitle>Les Mondes</pubtitle>, 19, 1869, 331.</fn> process to find the period of simple periodic fractions without making divisions.
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 87 --><fn xml:id="ch6-fn-87"><pubtitle>Bull. Acad. Sc. St. Pétersbourg</pubtitle>, 27, 1881, 362<ndash/>9.</fn> noted that the property of the period of <m>1/N</m>, observed by Schlömilch<xref ref="ch6-fn-84" text="custom"><m>{}^{84}</m></xref> for <m>N=7</m>, 11, 13, 77, 91, 143, holds also for the periods of <m>k/N</m>, for <m>k=N-1</m> and <m>(N-1)/2</m>, with the same values of <m>N</m>. Consider the decimal fraction <m>0.y_1y_2\dots</m> with <m>y_m\equiv y_{m-1}+y_{m-2} \pmod{9}</m>, replacing any residue zero by 9, and taking <m>y_1\gt 0</m>, <m>y_2\gt 0</m>. The fraction is purely periodic and is either <m>0.\dot{9}</m> or <m>0.\dot{3}369663\dot{9}</m> or has the same digits permuted cyclically, or else has a period of 24 digits and begins with 1, 1 or 2, 2 or 4, 4, or has the same 24 digits permuted cyclically or by the interchange of the two halves
+<!-- page 172 (PDF 190) -->
+of the period. The property of Schlömilch holds for these and the generalization to any base, as well as for those with the law <m>y_m\equiv 2y_{m-1}+y_{m-2}</m>. But if
+<md>
+<mrow>y_m\equiv 3y_{m-1}-2y_{m-2} \pmod{9}, \qquad y_m\equiv(2^{m-1}-1)(y_2-y_1)+y_1 \pmod{9},</mrow>
+</md>
+the fact that <m>2^6\equiv 1 \pmod{9}</m> shows that the period has at most six digits. Those with six reduce by cyclic permutation to nine periods:
+<md>
+<mrow>167943, \quad 235986, \quad 278154, \quad 197346,</mrow>
+<mrow>265389, \quad 218457, \quad 764913, \quad 329568, \quad 751248.</mrow>
+</md>
+In the <m>k</m>th of these the sum of corresponding digits in the two half periods is always <m>\equiv k \pmod{9}</m>.
+</p>
+
+<p>
+Karl Broda<!-- Original: footnote 88 --><fn xml:id="ch6-fn-88"><pubtitle>Archiv Math. Phys.</pubtitle>, 68, 1882, 85<ndash/>99.</fn> examined for small values of <m>r</m> and certain primes <m>p</m> the solutions <m>x</m> of <m>x^r\equiv 1 \pmod{p}</m> to obtain a base <m>x</m> for which the periodic fraction for <m>1/p</m> has a period of <m>r</m> digits, and similarly the condition <m>x^r\equiv -1 \pmod{p}</m> for an even number of digits in the period (Broda<xref ref="ch6-fn-68" text="custom"><m>{}^{68}</m></xref>).
+</p>
+
+<p>
+F. Kessler<!-- Original: footnote 89 --><fn xml:id="ch6-fn-89"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 15, 1884, 29.</fn> factored <m>10^n-1</m> for <m>n=11</m>, 20, 22, 30.
+</p>
+
+<p>
+W. W. Johnson<!-- Original: footnote 90 --><fn xml:id="ch6-fn-90"><pubtitle>Messenger of Math.</pubtitle>, 14, 1884<ndash/>5, 14<ndash/>18.</fn> formed the period for <m>1/19</m> by placing 1 at the extreme right, next its double, etc., marking with a star a digit when there is 1 to carry:
+<md>
+<!-- The stars are printed above the digits, as here. -->
+<mrow>\overset{*}{0}\,5\,\overset{*}{2}\,6\,3\,\overset{*}{1}\,\overset{*}{5}\,\overset{*}{7}\,\overset{*}{8}\,9\,\overset{*}{4}\,7\,\overset{*}{3}\,\overset{*}{6}\,8\,4\,2\,1.</mrow>
+</md>
+To deduce the value of <m>1/19</m> written to the base 2, use 1 for each digit starred and 0 for the others, reversing the order:
+<md>
+<mrow>.\dot{0}\,0\,0\,0\,1\,1\,0\,1\,0\,1\,1\,1\,1\,0\,0\,1\,0\,\dot{1}.</mrow>
+</md>
+If we apply the first process with the multiplier <m>m</m>, we get the period for the reciprocal of <m>10m-1</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 91 --><fn xml:id="ch6-fn-91"><pubtitle>Jour. de math. élém.</pubtitle>, (2), 10, 1886, 160. Cf. <pubtitle>l'intermédiaire des math.</pubtitle>, 10, 1903, 183. Quoted by Brocard, <pubtitle>Mathesis</pubtitle>, 6, 1886, 153; 7, 1887, 73 (correction, 1889, 110).</fn> gave the prime factors of <m>10^n-1</m> for <m>n</m> odd, <m>n\leqq 17</m>, <m>n=21</m>, and certain factors for <m>n=19, \dots, 41</m>; those of <m>10^n+1</m> for <m>n\leqq 18</m> and <m>n=21</m>. He stated that the majority of the results were given by Loof and published by Reuschle. In 1886, Le Lasseur gave
+<md>
+<mrow>10^{17}-1=3^2\cdot 2071723\cdot 5363222[3]57,</mrow>
+</md>
+said by Loof to have no divisor <m>\lt 400,000</m> other than 3,9. On the omission of the digit 3, see Cunningham.<xref ref="ch6-fn-123" text="custom"><m>{}^{123}</m></xref>
+</p>
+
+<p>
+F. Kessler<!-- Original: footnote 92 --><fn xml:id="ch6-fn-92"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 3, 1886, 99<ndash/>102.</fn> listed nine errors in Burckhardt's<xref ref="ch6-fn-20" text="custom"><m>{}^{20}</m></xref> table and described his own manuscript of a table to <m>p=12553</m>, i. e., for the first 1500 primes.
+</p>
+
+<p>
+Van den Broeck<!-- Original: footnote 93 --><fn xml:id="ch6-fn-93"><pubtitle>Mathesis</pubtitle>, 6, 1886, 70. Proofs, 235<ndash/>6, and <pubtitle>Math. Quest. Educ. Times</pubtitle>, 54, 1891, 117.</fn> stated that <m>10^{3^n}-1</m> is divisible by <m>3^{n+2}</m>.
+</p>
+
+<p>
+A. Lugli<!-- Original: footnote 94 --><fn xml:id="ch6-fn-94"><pubtitle>Periodico di Mat.</pubtitle>, 2, 1887, 161<ndash/>174.</fn> proved that, if <m>p</m> is a prime <m>\neq 2, 5</m>, the length of the period of <m>1/p</m> is a divisor of <m>p-1</m>. If the number of digits in the period of <m>a/p</m> is an even number <m>2t</m>, the <m>t</m>th remainder on dividing <m>a</m> by <m>p</m> is <m>p-1</m>, and conversely. Hence, if <m>r_h</m> is the <m>h</m>th remainder, <m>r_h+r_{h+t}=p</m> (<m>h=1, \dots, t</m>), and the sum of all the <m>r</m>'s is <m>tp</m>. If the period of <m>1/p</m> has <m>s</m> digits, <m>s\lt p-1</m>, then
+<!-- page 173 (PDF 191) -->
+<m>p-1=sh</m> and we have <m>h</m> sets of <m>s</m> fractions whose periods differ only by the cyclic permutation of the digits. If <m>p</m> is a product of distinct primes <m>p_1, p_2\dots</m> and if the lengths of the periods of <m>1/p, 1/p_1, 1/p_2, \dots</m> are <m>s, s_1, s_2, \dots,</m> then <m>s</m> is the l. c. m. of <m>s_1, s_2, \dots</m>. If <m>p=p_1^\alpha p_2^\beta\dots</m>, and <m>s, s_1, s'</m> are the lengths of the periods of <m>1/p, 1/p_1, 1/p_1^\alpha</m>, then <m>s'</m> is one of the numbers <m>s_1, s_1p, \dots, s_1p_1^{\alpha-1}</m> and hence divides <m>(p_1-1)p_1^{\alpha-1}</m>; and <m>s</m> is a divisor of <m>\phi(p)</m>. Thus <m>p</m> divides <m>10^{\phi(p)}-1</m>.
+</p>
+
+<p>
+C. A. Laisant<!-- Original: footnote 95 --><fn xml:id="ch6-fn-95"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 16, 1887, II, 228<ndash/>235.</fn> used a lattice of points, whose abscissas are <m>a+r, a+2r, \dots, a+pr</m> and ordinates are their residues <m>\lt p</m> modulo <m>p</m>, to represent graphically periodic decimal fractions and to expand fractions into a difference of two series of ascending powers of fixed fractions.
+</p>
+
+<p>
+*A. Rieke<!-- Original: footnote 96 --><fn xml:id="ch6-fn-96"><pubtitle>Versuch über die periodischen Brüche</pubtitle>, Progr., Riga, 1887.</fn> noted that a periodic decimal with a period of <m>2m</m> digits equals <m>(A+1)/(10^m+1)</m>, where <m>A</m> is the first half of the period. He discussed the period length for any base.
+</p>
+
+<p>
+W. E. Heal<!-- Original: footnote 97 --><fn xml:id="ch6-fn-97"><pubtitle>Annals of Math.</pubtitle>, 3, 1887, 97<ndash/>103.</fn> noted that, if <m>B</m> contains all the prime factors of <m>N</m>, the number of digits in the fraction to the base <m>B</m> for <m>M/N</m> is the greatest integer in <m>(n+n'-1)/n'</m>, where <m>n-n'</m> is the greatest difference found by subtracting the exponent of each prime factor of <m>N</m> from the exponent of the same prime factor of <m>B</m>. If <m>B</m> contains no prime factor of <m>N</m>, the fraction for <m>M/N</m> is purely periodic, with a period of <m>\phi(N)</m> digits. If <m>B</m> contains some, but not all, of the prime factors of <m>N</m>, the number of digits preceding the period is the same as in the first theorem. The proofs are obscure. There is given the period for <m>1/p</m> when <m>p\lt 100</m> and has 10 as a primitive root [the same <m>p</m>'s as by Glaisher<xref ref="ch6-fn-83" text="custom"><m>{}^{83}</m></xref>]. Likewise for base 12, with <m>p\lt 50</m>.
+</p>
+
+<p>
+R. W. Genese<!-- Original: footnote 98 --><fn xml:id="ch6-fn-98"><pubtitle>Report British Assoc.</pubtitle>, 1888, 580<ndash/>1.</fn> noted that, if we multiply the period for <m>1/81</m> [Glaisher<xref ref="ch6-fn-60" text="custom"><m>{}^{60}</m></xref>] by <m>m</m>, where <m>m\lt 81</m> and prime to it, we get a period containing the digits <m>0, 1, \dots, 9</m> except <m>9n-m</m>, where <m>9n</m> is the multiple of 9 just exceeding <m>m</m>.
+</p>
+
+<p>
+Jos. Mayer<!-- Original: footnote 99 --><fn xml:id="ch6-fn-99"><pubtitle>Ueber die Grösse der Periode eines unendlichen Dezimalbruches, oder die Congruence <m>10^x\equiv 1 \pmod{P}</m></pubtitle>. Progr. K. Studienanstalt Burghausen, München, 1888, 52 pp.</fn> investigated the moduli with respect to which 10 belongs to a given exponent, and gave the factors of <m>10^n-1</m>, <m>n\lt 12</m>. He discussed the determination of the exponent to which 10 belongs for a given modulus by use of the theory of indices and by the methods of quadratic, cubic, biquadratic, <ellipsis/> residues. He used also the fact that there are <m>(\alpha-\alpha')(\beta-\beta')\dots</m> divisors of <m>p_1^\alpha p_2^\beta p_3^\gamma\dots</m> which divide no one of the fixed factors <m>p_1^ap_2^\beta p_3^\gamma\dots, p_1^\alpha p_2^bp_3^\gamma, \dots,</m> where <m>a\lt\alpha</m>, <m>b\lt\beta, \dots,</m> and <m>p_1, p_2, \dots</m> are distinct primes. He gave the length of the period for <m>1/p</m>, for each prime <m>p\leqq 2543</m> and 22 higher primes [Burckhardt<xref ref="ch6-fn-20" text="custom"><m>{}^{20}</m></xref>].
+</p>
+
+<p>
+L. Contejean<!-- Original: footnote 100 --><fn xml:id="ch6-fn-100"><pubtitle>Bull. soc. philomathique de Paris</pubtitle>, (8), 4, 1891<ndash/>2, 64<ndash/>70.</fn> proved that, in the conversion of an irreducible fraction <m>a/b</m> into a decimal fraction, if the remainders <m>a_r</m> and <m>a_m</m> are congruent modulo <m>b</m>, so that <m>10^ra\equiv 10^ma</m>, then <m>10^{m-r}-1</m> is divisible by the quotient <m>b'</m> of <m>b</m> by the highest factor <m>2^t5^s</m> of <m>b</m>. Thus the length of the period is
+<!-- page 174 (PDF 192) -->
+<m>m-r</m>, while <m>r</m> digits precede the period. The condition that the length of the period be the maximum <m>\phi(b')</m> is that 10 be a primitive root of <m>b'</m>, whence <m>b'=p^n</m>, since <m>b'\neq 4</m> or <m>2p^n</m>, <m>p</m> being an odd prime.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 101 --><fn xml:id="ch6-fn-101"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 36, 1891, 381<ndash/>3; <pubtitle>Die Elemente der Zahlentheorie</pubtitle>, 1892, 95<ndash/>97. A like discussion occurs in <pubtitle>l'intermédiaire des math.</pubtitle>, 5, 1898, 57<ndash/>8; 10, 1903, 91<ndash/>3.</fn> used a primitive root <m>g</m> of the prime <m>p</m> and set
+<md>
+<mrow>\frac{g^{p-1}-1}{p}=Q=c_{p-2}g^{p-2}+\dots+c_1g+c_0,</mrow>
+</md>
+to the base <m>g</m>. We get the multiples <m>Q, 2Q, \dots, (p-1)Q</m> by cyclic permutation of the digits of <m>Q</m>. For <m>p=7</m>, <m>g=10</m>, <m>Q=142857</m>.
+</p>
+
+<p>
+J. Kraus<!-- Original: footnote 102 --><fn xml:id="ch6-fn-102"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 37, 1892, 190<ndash/>1.</fn> generalized the last result. When <m>r_1/n</m> is converted into a periodic fraction to base <m>g</m>, prime to <m>n</m>, let <m>a_1, \dots, a_k</m> be the quotients and <m>r_1, \dots, r_k</m> the remainders. Then
+<md>
+<mrow>\frac{g^k-1}{n}\,r_\lambda=a_\lambda g^{k-1}+a_{\lambda+1}g^{k-2}+\dots+a_{\lambda-1} \qquad (\lambda=1, \dots, k),</mrow>
+</md>
+whence
+<md>
+<mrow>r_\lambda(a_1g^{k-1}+\dots+a_k)=r_1(a_\lambda g^{k-1}+\dots+a_{\lambda-1}).</mrow>
+</md>
+In particular, let <m>n</m> be such that it has a primitive root <m>g</m>, and take <m>r_1=1</m>. Then
+<md>
+<!-- As printed: the exponent of the second term is phi(n-2). -->
+<mrow>\frac{g^{\phi(n)}-1}{n}=Q=a_1g^{\phi(n)-1}+a_2g^{\phi(n-2)}+\dots+a_{\phi(n)},</mrow>
+</md>
+and if <m>r_\lambda</m> is prime to <m>n</m>, the product <m>r_\lambda Q</m> has the same digits as <m>Q</m> permuted cyclically and beginning with <m>a_\lambda</m>.
+</p>
+
+<p>
+H. Brocard<!-- Original: footnote 103 --><fn xml:id="ch6-fn-103"><pubtitle>El Progreso Matematico</pubtitle>, 1892, 25<ndash/>27, 89<ndash/>93, 114<ndash/>9. Cf. <pubtitle>l'intermédiaire des math.</pubtitle>, 2, 1895, 323<ndash/>4.</fn> gave a tentative method of factoring <m>10^n-1</m>.
+</p>
+
+<p>
+J. Mayer<!-- Original: footnote 104 --><fn xml:id="ch6-fn-104"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 39, 1894, 376<ndash/>382.</fn> gave conditions under which the period of <m>z/P</m> to base <m>a</m>, where <m>z</m> and <m>a</m> are relatively prime to <m>P</m>, shall be complete, i. e., corresponding digits of the two halves of the period have the sum <m>a-1</m>.
+</p>
+
+<p>
+Heinrich Bork<!-- Original: footnote 105 --><fn xml:id="ch6-fn-105"><pubtitle>Periodische Dezimalbrüche</pubtitle>, Progr. 67, Prinz Heinrichs-Gymn., Berlin, 1895, 41 pp.</fn> gave an exposition, without use of the theory of numbers, of known results on decimal fractions. There is here first published (pp. 36<ndash/>41) a table, computed by Friedrich Kessler, showing for each prime <m>p\lt 100000</m> the value of <m>q=(p-1)/e</m>, where <m>e</m> is the length of the period for <m>1/p</m>. The cases in which <m>q=1</m> or 2 were omitted for brevity. He stated that there are many errors in the table to 15000 by Reuschle.<xref ref="ch6-fn-40" text="custom"><m>{}^{40}</m></xref> Cunningham<xref ref="ch6-fn-124" text="custom"><m>{}^{124}</m></xref> listed errata in Kessler's table.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 106 --><fn xml:id="ch6-fn-106"><pubtitle>Quart. Jour. Math.</pubtitle>, 27, 1895, 366<ndash/>77.</fn> proved, without the use of the concept of periodic fractions, that every integer of <m>D</m> digits written to the base <m>N</m>, which is such that its products by <m>D</m> distinct integers have the same <m>D</m> digits in the same cyclic order, is of the form <m>A(N^D-1)/P</m>, where <m>A</m> and <m>P</m> are relatively prime. A number of this form is an integer only when <m>P</m> is prime
+<!-- page 175 (PDF 193) -->
+to <m>N</m>, and <m>D</m> is a multiple of the exponent <m>d</m> to which <m>N</m> belongs modulo <m>P</m>. The further discussion is limited to the case <m>D=d</m>, to exclude repetitions of the period of digits. Then the multipliers which cause a cyclic permutation of the digits are the least residues of <m>N, N^2, \dots, N^D</m> modulo <m>P</m>. For <m>A=1</m>, we have a solution for any <m>N</m> and any <m>P</m> prime to <m>N</m>. There are listed the 19 possible solutions with <m>A\gt 1</m>, <m>N\leqq 63</m>, and having the first digit <m>\gt 0</m>. The only one with <m>N=10</m> is 142857. General properties are noted.
+</p>
+
+<p>
+A like form is obtained (pp. 375<ndash/>7) for an integer of <m>D</m> digits written to the base <m>N</m>, such that its quotients by <m>D</m> distinct integers have the same <m>D</m> digits in the same cyclic order. The divisors are the least residues of <m>N^D, N^{D-1}, \dots, N</m> modulo <m>P</m>. For example, if <m>N=11</m>, <m>P=7</m>, <m>A=4</m>, we get <m>4(11^3-1)/7</m>, or 631 to base 11, whose quotients by 2 and 4 are 316 and 163, to base 11. Another example is 512 to base 9.
+</p>
+
+<p>
+E. Lucas<xref ref="ch6-fn-1" text="custom"><m>{}^{1}</m></xref> gave all the prime factors of <m>10^n-1</m> for <m>n\leqq 18</m>.
+</p>
+
+<p>
+F. W. Lawrence<!-- Original: footnote 107 --><fn xml:id="ch6-fn-107"><pubtitle>Proc. London Math. Soc.</pubtitle>, 28, 1896<ndash/>7, 465. Cf. Bickmore<xref ref="ch16-fn-49" text="custom"><m>{}^{49}</m></xref> of <xref ref="ch16" text="custom">Ch. XVI</xref>.</fn> proved that the large factors of <m>10^{25}-1</m> and <m>10^{29}-1</m> are primes.
+</p>
+
+<p>
+C. E. Bickmore<!-- Original: footnote 108 --><fn xml:id="ch6-fn-108"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 15, 1896, 222<ndash/>7.</fn> gave the factors of <m>10^n-1</m>, <m>n\leqq 100</m>. Here <m>(10^{23}-1)/9</m> is marked prime on the authority of Loof, whereas the latter regarded its composition as unknown [Cunningham<xref ref="ch6-fn-123" text="custom"><m>{}^{123}</m></xref>]. There is a misprint for 43037 in <m>10^{29}-1</m>.
+</p>
+
+<p>
+B. Bettini<!-- Original: footnote 109 --><fn xml:id="ch6-fn-109"><pubtitle>Periodico di Mat.</pubtitle>, 12, 1897, 43<ndash/>50.</fn> considered the number <m>n</m> of digits in the period of the decimal fraction for <m>a/b</m>, i. e., the exponent to which 10 belongs modulo <m>b</m>. If 10 is a quadratic non-residue of a prime <m>b</m>, <m>n</m> is even, but not conversely (p. 48). There is a table of values of <m>n</m> for each prime <m>b\leqq 277</m>.
+</p>
+
+<p>
+V. Murer<!-- Original: footnote 110 --><fn xml:id="ch6-fn-110"><em>Ibid.</em>, 142<ndash/>150.</fn> considered the <m>n=mq</m> remainders obtained when <m>a/b</m> is converted into a decimal fraction with a period of length <m>n</m>, separated them into sets of <m>m</m>, starting with a given remainder, and proved that the sum of the sets is a multiple of <m>9\dots 9</m> (to <m>m</m> digits). Further theorems are found when <m>q=1</m>, 2 or 3.
+</p>
+
+<p>
+J. Sachs<!-- Original: footnote 110a --><fn xml:id="ch6-fn-110a">Progr. 632, Baden-Baden, Leipzig, 1898.</fn> tabulated all proper fractions with denominators <m>\lt 250</m> and their decimal equivalents.
+</p>
+
+<p>
+B. Reynolds<!-- Original: footnote 111 --><fn xml:id="ch6-fn-111"><pubtitle>Messenger Math.</pubtitle>, 27, 1897<ndash/>8, 177<ndash/>87.</fn> repeated the rules given by Glaisher<xref ref="ch6-fn-78" text="custom"><m>{}^{78,}</m></xref><xref ref="ch6-fn-79" text="custom"><m>{}^{\,79}</m></xref> for the length of periods. He extended the rules by Sardi<xref ref="ch6-fn-53" text="custom"><m>{}^{53}</m></xref> and gave the number of times a given digit occurs in the various periods belonging to a denominator <m>N</m>, both for base 10 and other bases.
+</p>
+
+<p>
+Reynolds<!-- Original: footnote 112 --><fn xml:id="ch6-fn-112"><em>Ibid.</em>, 28, 1898<ndash/>9, 33<ndash/>36, 88<ndash/>91.</fn> gave numerical results on periodic fractions for various bases the lengths of whose period is 3 or 6, and on the length of the period for <m>1/N</m> for every base <m>\lt N-1</m>, when <m>N</m> is a prime.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 113 --><fn xml:id="ch6-fn-113"><em>Ibid.</em>, 29, 1899<ndash/>1900, 145<ndash/>179. Errata.<xref ref="ch6-fn-128" text="custom"><m>{}^{128}</m></xref></fn> applied to the question of the length of the period of a periodic fraction to any base the theory of binomial congruences [see
+<!-- page 176 (PDF 194) -->
+201<!-- XREF: ch7, footnote 201 --> of <xref ref="ch7" text="custom">Ch. VII</xref>]. He gave extensive tables, and references to papers on higher residues and to tables relating to period lengths.
+</p>
+
+<p>
+O. Fujimaki<!-- Original: footnote 114 --><fn xml:id="ch6-fn-114"><pubtitle>Jour. of the Physics School in Tokio</pubtitle>, 7, 1897, 16<ndash/>21; <pubtitle>Abh. Gesch. Math. Wiss.</pubtitle>, 28, 1910, 22.</fn> noted that if <m>10^m-1</m> is exactly divisible by <m>n</m>, and the quotient is <m>a_1\dots a_m</m> of <m>m</m> digits, the numbers obtained from the latter by cyclic permutations of the digits are all multiples of <m>a_1\dots a_m</m>.
+</p>
+
+<p>
+J. Cullen, D. Biddle, and A. Cunningham<!-- Original: footnote 115 --><fn xml:id="ch6-fn-115"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 72, 1900, 99<ndash/>101.</fn> proved that the large factor of 14 digits of <m>(10^{25}+1)/(10^5+1)</m> is a prime.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 116 --><fn xml:id="ch6-fn-116"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 428<ndash/>437.</fn> treated periodic fractions to any base.
+</p>
+
+<p>
+W. P. Workman<!-- Original: footnote 117 --><fn xml:id="ch6-fn-117"><pubtitle>Messenger Math.</pubtitle>, 31, 1901<ndash/>2, 115.</fn> corrected three errors in Shanks'<xref ref="ch6-fn-61" text="custom"><m>{}^{61}</m></xref> table.
+</p>
+
+<p>
+D. Biddle<!-- Original: footnote 118 --><fn xml:id="ch6-fn-118"><em>Ibid.</em>, p. 34; corrected, <em>ibid.</em>, 33, 1903<ndash/>4, 126 (p. 95).</fn> concluded erroneously that <m>(10^{17}-1)/9</m> is a prime.
+</p>
+
+<p>
+H. Hertzer<!-- Original: footnote 119 --><fn xml:id="ch6-fn-119"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 2, 1902, 249<ndash/>252.</fn> extended Kessler's<xref ref="ch6-fn-105" text="custom"><m>{}^{105}</m></xref> table from 100000 to 112400, noted Reuschle's<xref ref="ch6-fn-40" text="custom"><m>{}^{40}</m></xref> error on the conditions that 10 be a biquadratic residue of a prime <m>p</m> and gave the conditions that 10 be a residue of an 8th power modulo <m>p</m>. For errata in the table, see Cunningham.<xref ref="ch6-fn-124" text="custom"><m>{}^{124}</m></xref>
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 120 --><fn xml:id="ch6-fn-120"><pubtitle>Niedere Zahlentheorie</pubtitle>, I, 1902, 351<ndash/>363.</fn> proved the chief results on periodic fractions and cyclic numbers to any base <m>g</m>.
+</p>
+
+<p>
+A. Tagiuri<!-- Original: footnote 121 --><fn xml:id="ch6-fn-121"><pubtitle>Periodico di Mat.</pubtitle>, 18, 1903, 43<ndash/>58.</fn> proved theorems [F. Meyer,<xref ref="ch6-fn-54" text="custom"><m>{}^{54}</m></xref> Perkins<xref ref="ch6-fn-29" text="custom"><m>{}^{29}</m></xref>] on purely periodic fractions to any base and on mixed fractions.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 122 --><fn xml:id="ch6-fn-122"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 3, 1903, 136; <pubtitle>Messenger Math.</pubtitle>, 33, 1903<ndash/>4, 49.</fn> noted a misprint in Bickmore's<xref ref="ch6-fn-108" text="custom"><m>{}^{108}</m></xref> table and two omissions in Lucas'<xref ref="ch6-fn-91" text="custom"><m>{}^{91}</m></xref> table, but described inaccurately the latter table, as noted by A. Cunningham.<!-- Original: footnote 123 --><fn xml:id="ch6-fn-123"><pubtitle>Messenger Math.</pubtitle>, 33, 1903<ndash/>4, 95<ndash/>96.</fn>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 124 --><fn xml:id="ch6-fn-124"><em>Ibid.</em>, 145<ndash/>155.</fn> described various tables (cited above) which give the exponent to which 10 belongs, and listed many errata.
+</p>
+
+<p>
+J. R. Akerlund<!-- Original: footnote 125 --><fn xml:id="ch6-fn-125"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, Kjobenhavn, 16 A, 1905, 97<ndash/>103.</fn> gave the prime factors of <m>11\dots 1</m> (to <m>n</m> digits) for <m>n\leqq 16</m>, <m>n=18</m>.
+</p>
+
+<p>
+K. P. Nordlund<!-- Original: footnote 126 --><fn xml:id="ch6-fn-126"><pubtitle>Göteborgs Kungl. Vetenskaps-Handlingar</pubtitle>, (4), VII<ndash/>VIII, 1905.</fn> applied to periodic fractions the theorem that, if <m>n_1, \dots, n_r</m> are distinct odd primes, no one dividing <m>a</m>, then <m>N=n_1^{m_1}\dots n_r^{m_r}</m> divides <m>a^k-1</m>, where <m>k=\phi(N)/2^{r-1}</m>. He gave the period of <m>1/p</m> for <m>p</m> a prime <m>\lt 100</m> and of certain <m>a/p</m>.
+</p>
+
+<p>
+T. H. Miller,<!-- Original: footnote 127 --><fn xml:id="ch6-fn-127"><pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, 26, 1907<ndash/>8, 95<ndash/>6.</fn> generalizing the fact that the successive pairs of digits in the period for <m>1/7</m> are <m>14, 28, \dots,</m> investigated numbers <m>n</m> to the base <m>r</m> for which
+<md>
+<mrow>\frac{1}{n}=\frac{2n}{r^2}+\frac{4n}{r^4}+\frac{8n}{r^6}+\dots,</mrow>
+</md>
+<!-- page 177 (PDF 195) -->
+whence <m>r^2-2n^2=2</m>. Besides the case <m>r=10</m>, <m>n=7</m>, he found <m>r=58</m>, <m>n=41</m>, etc.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 128 --><fn xml:id="ch6-fn-128"><pubtitle>Math. Gazette</pubtitle>, 4, 1907<ndash/>8, 209<ndash/>210. <pubtitle>Sphinx-Oedipe</pubtitle>, 8, 1913, 131.</fn> noted two errors in his paper<xref ref="ch6-fn-113" text="custom"><m>{}^{113}</m></xref> and added
+<md>
+<mrow>252^{12}\equiv 1 \pmod{997^2}, \qquad 390112^4\equiv 1 \pmod{17^6}</mrow>
+</md>
+and cases modulo <m>p^2</m>, where <m>p=103</m>, 487, attributed to Th. Gosset.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 129 --><fn xml:id="ch6-fn-129"><pubtitle>Math. Gazette</pubtitle>, 4, 1907<ndash/>8, 259<ndash/>267; 6, 1911<ndash/>12, 63<ndash/>7, 108<ndash/>116.</fn> gave tables of the periods of <m>1/N</m> to the bases 2, 3, 5 for <m>N\leqq 100</m>.
+</p>
+
+<p>
+H. Hertzer<!-- Original: footnote 130 --><fn xml:id="ch6-fn-130"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 13, 1908, 107.</fn> noted three errors in Bickmore's<xref ref="ch6-fn-108" text="custom"><m>{}^{108}</m></xref> table.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 131 --><fn xml:id="ch6-fn-131"><pubtitle>Sphinx-Oedipe</pubtitle>, Nancy, 1908<ndash/>9, 101<ndash/>112.</fn> gave factors of <m>10^n-1</m>, <m>n\lt 100</m>, and a table of the exponents to which 10 belongs modulo <m>p</m>, a prime <m>\lt 10000</m>, with a list of errors in the tables by Burckhardt and Desmarest.
+</p>
+
+<p>
+A. Filippov<!-- Original: footnote 132 --><fn xml:id="ch6-fn-132"><pubtitle>Spaczinskis Bote</pubtitle>, 1908, pp. 252<ndash/>263, 321<ndash/>2 (Russian).</fn> gave two methods of determining the generating factor for the periodic fraction for <m>1/b</m> (cf. Lucas, <pubtitle>Théorie des nombres</pubtitle>, p. 178).
+</p>
+
+<p>
+G. C. Cicioni<!-- Original: footnote 133 --><fn xml:id="ch6-fn-133"><pubtitle>La divisibilità dei numeri e la teoria delle decimali periodiche</pubtitle>, Perugia, 1908, 150 pp.</fn> treated the subject.
+</p>
+
+<p>
+E. R. Bennett<!-- Original: footnote 134 --><fn xml:id="ch6-fn-134"><pubtitle>Amer. Math. Monthly</pubtitle>, 16, 1909, 79<ndash/>82.</fn> proved the standard theorems by means of group theory.
+</p>
+
+<p>
+W. H. Jackson<!-- Original: footnote 135 --><fn xml:id="ch6-fn-135"><pubtitle>Annals of Math.</pubtitle>, (2), 11, 1909<ndash/>10, 166<ndash/>8.</fn> noted that, if <m>a</m> is prime to 10 and if <m>b</m> is chosen so that <m>b\lt 10</m>, <m>ab=10m-1</m>, the period for <m>1/a</m> may be written as
+<md>
+<mrow>b\{1+10m+(10m)^2+\dots+(10m)^{s-1}\}-k\cdot 10^s,</mrow>
+</md>
+where <m>s</m> is the exponent to which 10 belongs modulo <m>a</m>, and <m>k</m> is a positive integer. Thus for <m>a=39</m>, <m>b=1</m>, we have <m>m=4</m>, <m>s=6</m>, and the period is
+<md>
+<mrow>1+40+\dots+(40)^5-k\cdot 10^6, \qquad \tfrac{1}{39}=.\dot{0}2564\dot{1}.</mrow>
+</md>
+</p>
+
+<p>
+G. Mignosi<!-- Original: footnote 136 --><fn xml:id="ch6-fn-136"><pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, 9, 1910, 128<ndash/>138.</fn> discussed the logic underlying the identification of an unending decimal with its generator <m>p/q</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 137 --><fn xml:id="ch6-fn-137"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 18, 1910, 25<ndash/>26.</fn> treated periodic decimals with multiples having the same digits permuted cyclically.
+</p>
+
+<p>
+F. Schuh<!-- Original: footnote 138 --><fn xml:id="ch6-fn-138"><pubtitle>Nieuw Archief Wiskunde</pubtitle>, (2), 9, 1911, 408<ndash/>439. Cf. Schuh,<m>{}^{123-4}</m><!-- XREF: ch7, footnotes 123-4 -->, <xref ref="ch7" text="custom">Ch. VII</xref>.</fn> considered the length <m>q_a</m> of the period for <m>1/p^a</m> for the base <m>g</m>, where <m>p</m> is a prime. He proved that <m>q_a</m> is of the form <m>q_1p^c</m>, where <m>0\leqq c\leqq a-2</m> when <m>p=2</m>, <m>a\gt 2</m>, while <m>0\leqq c\leqq a-1</m> in all other cases. For <m>a\gt 2</m>,
+<md>
+<mrow>q_{a-1}=q_1p^{c-1}, \dots, \qquad q_{a-c+1}=q_1p, \qquad q_{a-c}=\dots=q_2=q,</mrow>
+</md>
+where <m>q=q_1</m> except when <m>p=2</m>, <m>g=4m-1</m>, and then <m>q=2</m>. Equality of periods for moduli <m>p^a</m> and <m>p^b</m> can occur for an odd prime <m>p</m> only when this period is <m>q_1</m>, and for <m>p=2</m> only when it is 1 or 2. It is shown how to find the numbers <m>g</m> which give equal periods for <m>p^a</m> and <m>p</m>, and the odd numbers <m>g</m> which give the period 2 for <m>2^a</m>.
+</p>
+
+<!-- page 178 (PDF 196) -->
+<p>
+T. Ghezzi<!-- Original: footnote 139 --><fn xml:id="ch6-fn-139"><pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, 9, 1910, 263<ndash/>9.</fn> considered a proper irreducible fraction <m>m/p</m> with <m>p</m> prime to the base <m>b</m> of numeration. Let <m>b</m> belong to the exponent <m>n</m> modulo <m>p</m>. In
+<md>
+<mrow>mb=pq_1+r_1, \qquad r_1b=pq_2+r_2, \dots, \qquad 0\lt r_1\lt p, \quad 0\lt r_2\lt p, \dots,</mrow>
+</md>
+<m>r_1, \dots, r_n</m> are distinct and <m>r_n=m</m>. Multiply the respective equations by <m>b^{n-1}, b^{n-2}, \dots</m> and add; we see that
+<md>
+<mrow>\frac{m}{p}=\frac{q_1b^{n-1}+\dots+q_n}{b^n-1}.</mrow>
+</md>
+A similar proof shows that <m>m/p</m> equals a fraction with the denominator <m>b^t(b^n-1)</m> when <m>b=\alpha_1\alpha_2\alpha_3</m>, <m>p=p_1\alpha_1^r\alpha_2^s\alpha_3^t</m>, the <m>\alpha</m>'s being primes and <m>p_1</m> relatively prime to <m>b</m>, while <m>b^t</m> is the least power of <m>b</m> having the divisor <m>\alpha_1^r\alpha_2^s\alpha_3^t</m>, and <m>n</m> is the exponent to which <m>b</m> belongs modulo <m>p_1</m>.
+</p>
+
+<p>
+F. Stasi<!-- Original: footnote 140 --><fn xml:id="ch6-fn-140"><em>Ibid.</em>, 11, 1912, 226<ndash/>246.</fn> gave a long proof showing that the length of the period for <m>b/a</m> does not exceed that for <m>1/a</m>. If the period <m>A</m> for <m>1/p</m> has <m>m</m> digits and <m>n=pq</m> is prime to 10, the length of the period for <m>1/n</m> is <m>m</m> if <m>A</m> is divisible by <m>q</m>; is <m>mi</m> if <m>A</m> is prime to <m>q</m> and if the least <m>A(10^{m(k-1)}+\dots+1)</m> divisible by <m>q</m> has <m>m=i</m>; and is <m>mj</m> if <m>A=A'\alpha</m>, <m>q=\alpha q'</m>, with <m>A'</m>, <m>q'</m> relatively prime, while the least <m>A'(10^{m(k-1)}+\dots+1)</m> divisible by <m>q'</m> has <m>k=j</m>. For a prime <m>p\neq 2, 5</m>, let
+<md>
+<mrow>\frac{1}{p^h}=\frac{A_h}{10^m-1},</mrow>
+</md>
+and let <m>A_h</m> be the first of the periods of successive powers of <m>1/p</m> not divisible by <m>p</m>; then the period for <m>1/p^{h+k}</m> has <m>mp^k</m> digits. If <m>p_i</m> is a prime <m>\neq 2, 5</m>, and <m>r_i</m> is the length of the period for <m>1/p_i</m>, and if <m>1/p_i^{\beta_i}</m> is the highest power of <m>1/p_i</m> with a period of <m>r_i</m> digits, the length of the period for <m>1/p_i^{\alpha_i}</m> is <m>r_i'=r_ip_i^{\alpha_i-\beta_i}</m> and that for <m>1/\Pi p_i^{\alpha_i}</m> is a multiple of the l. c. m. of the <m>r_i'</m>.
+</p>
+
+<p>
+If <m>n</m> is prime to 10 and if <m>r_1, \dots, r_m=1</m> are the successive remainders on reducing <m>1/n</m> to a decimal, then <m>r_i^2\equiv r_{2i} \pmod{n}</m>. Hence if <m>1/n</m> has a period of <m>2i</m> digits, <m>r_i^2\equiv 1 \pmod{n}</m> and conversely. But if it has a period of <m>2i+1</m> digits, <m>r_{i+1}^2\equiv 10</m> and conversely.
+</p>
+
+<p>
+*K. W. Lichtenecker<!-- Original: footnote 141 --><fn xml:id="ch6-fn-141"><pubtitle>Zeitschr. für das Realschulwesen</pubtitle>, 37, 1912, 338<ndash/>349.</fn> gave the length of the period for <m>1/p</m>, when <m>p</m> is a prime <m>\leqq 307</m>, and the factors of <m>10^n-1</m>, <m>n\leqq 10</m>.
+</p>
+
+<p>
+L. Pasternak<!-- Original: footnote 142 --><fn xml:id="ch6-fn-142"><pubtitle>L'enseignement math.</pubtitle>, 14, 1912, 285<ndash/>9.</fn> noted that, after multiplying the terms of a fraction by 9, 3 or 7, we may assume the denominator <m>N=10m-1</m>. To convert <m>R_0/N</m> into a decimal, we have <m>10R_{k-1}=Ny_k+R_k</m> (<m>k=1, 2, \dots</m>). Set <m>R_k=10z_k+e_k</m>, <m>e_k\leqq 9</m>. Since <m>y_k\leqq 9</m>, <m>e_k=y_k</m> and <m>R_{k-1}=me_k+z_k</m>. Hence the successive digits of the period are the unit digits of the successive remainders.
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 143 --><fn xml:id="ch6-fn-143"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 202<ndash/>6.</fn> defined a unique development <m>a_0+a_1/n+a_2/n^2+\dots</m> of an arbitrary number, where the <m>a_i</m> are integers satisfying certain conditions. He studied the conditions that the development be limited or periodic.
+</p>
+
+<!-- page 179 (PDF 197) -->
+<p>
+Welsch<!-- Original: footnote 144 --><fn xml:id="ch6-fn-144"><pubtitle>L'intermédiaire des math.</pubtitle>, 21, 1914, 10.</fn> discussed briefly the length of the period of a decimal fraction.
+</p>
+
+<p>
+B. Howarth<!-- Original: footnote 145 --><fn xml:id="ch6-fn-145"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 28, 1915, 101<ndash/>4.</fn> noted that <m>D^2</m> is not a factor of <m>(10^{Dn}-1)/(10^n-1)</m> if <m>D</m> is a prime and <m>n</m> is not a multiple of the length of the period for <m>1/D</m>. Again,<!-- Original: footnote 146 --><fn xml:id="ch6-fn-146"><em>Ibid.</em>, 27, 1915, 33<ndash/>4.</fn> <m>(10^{mnp^2}-1)/9</m> is not divisible by <m>(10^{mp}-1)(10^{np}-1)/81</m>.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 147 --><fn xml:id="ch6-fn-147"><em>Ibid.</em>, 29, 1916, 76, 88<ndash/>9.</fn> factored <m>10^{99}\pm 1</m>. Known factors of <m>10^n\pm 1</m> are given.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 148 --><fn xml:id="ch6-fn-148"><pubtitle>Math. Quest. and Solutions</pubtitle>, 3, 1917, 59.</fn> gave factors of <m>10^{mpn}-1</m>.
+</p>
+
+<p>
+A. Leman<!-- Original: footnote 149 --><fn xml:id="ch6-fn-149"><pubtitle>Vom Periodischen Dezimalbruch zur Zahlentheorie</pubtitle>, Leipzig, 1916, 59 pp.</fn> gave an elementary exposition and inserted proofs of Fermat's theorem and related facts, with the aim to afford a concrete introduction to the more elementary facts of the theory of numbers.
+</p>
+
+<p>
+S. Weixer<!-- Original: footnote 150 --><fn xml:id="ch6-fn-150"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 47, 1916, 228<ndash/>230.</fn> would compute the period <m>P</m> for <m>1/p</m> by multiplication, beginning at the right. Let <m>c</m> be the final digit of <m>P</m>, whence <m>pc=10z-1</m>. Then <m>c</m> is the first digit of the period <m>P^1</m> for <m>z/p</m>. The units digit <m>c_1</m> of <m>cz=10z_1+c_1</m> is the tens digit of <m>P</m> and the units digit of <m>P^1</m>. In <m>c_1z+z_1=10z_2+c_2</m>, <m>c_2</m> is the hundreds digit of <m>P</m> and the tens digit of <m>P^1</m>, etc.
+</p>
+
+<p>
+A. Leman<!-- Original: footnote 151 --><fn xml:id="ch6-fn-151"><em>Ibid.</em>, 230<ndash/>1.</fn> discussed the preceding paper.
+</p>
+
+<p>
+Problems<!-- Original: footnote 152 --><fn xml:id="ch6-fn-152"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 12, 1881, 431; 20, 188; 23, 584.</fn> on decimal fractions may be cited here.
+</p>
+
+<p>
+O. Hoppe<!-- Original: footnote 153 --><fn xml:id="ch6-fn-153"><pubtitle>Proc. London Math. Soc.</pubtitle>, Records of Meeting, Dec. 6, 1917, and Feb. 14, 1918, for a revised proof.</fn> proved that <m>(10^{19}-1)/9</m> is a prime.
+</p>
+
+<p>
+M. Jenkins<!-- Original: footnote 154 --><fn xml:id="ch6-fn-154"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 7, 1867, 31<ndash/>2. Minor results, 32, 1880, 69; 34, 1881, 97<ndash/>8; 37, 1882, 44; 41, 1884, 113<ndash/>4; 58, 1893, 108<ndash/>9; 60, 1894, 128; 63, 1895, 34; 72, 1900, 75<ndash/>6; 74, 1901, 35; (2), 2, 1902, 65<ndash/>6, 84<ndash/>5; 4, 1903, 29, 65<ndash/>7, 95; 7, 1905, 97, 106, 109<ndash/>10; 8, 1905, 57; 9, 1906, 73. <pubtitle>Math. Quest. and Solutions</pubtitle>, 3, 1917, 72 (table); 4, 1917, 22.</fn> noted that if <m>N=a^pb^q\dots</m>, where <m>a, b, \dots</m> are distinct primes <m>\neq 2, 5</m>, the period for <m>1/N</m> is complementary (sum of corresponding digits of the half periods is 9) if and only if the lengths of the periods for <m>1/a, 1/b, \dots</m> contain the same power of 2.
+</p>
+
+<p>
+Kraitchik<m>{}^{125}</m><!-- XREF: ch7, footnote 125 --> of <xref ref="ch7" text="custom">Ch. VII</xref> and Levänen<xref ref="ch12-fn-37" text="custom"><m>{}^{37}</m></xref> of <xref ref="ch12" text="custom">Ch. XII</xref> gave tables of exponents to which 10 belongs. Bickmore and Cullen<xref ref="ch14-fn-115" text="custom"><m>{}^{115}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref> factored <m>10^{25}+1</m>.
+</p>
+
+<!-- Original: unnumbered heading, small capitals -->
+<paragraphs xml:id="ch6-paragraphs-further-papers">
+<title>Further Papers Involving No Theory of Numbers</title>
+<p>
+J. L. Lagrange, <pubtitle>Leçons élém. à l'école normale en 1795</pubtitle>, <pubtitle>Oeuvres</pubtitle> 7, 200.
+</p>
+<p>
+James Adams, <pubtitle>Annals Phil., Mag. Chem.</pubtitle> (Thompson), (2), 2, 1821, 16<ndash/>18.
+</p>
+<p>
+C. R. Telosius and S. Mörck, <pubtitle>Disquisitio</pubtitle>. . . . Acad. Carolina, Lundae, 1838 (in <pubtitle>Meditationum Math.</pubtitle> . . . Publice Defendent C. J. D. Hill, 1831, Pt. II).
+</p>
+<p>
+J. A. Arndt, <pubtitle>Archiv Math. Phys.</pubtitle>, 1, 1841, 101<ndash/>4.
+</p>
+<p>
+J. Dienger, <em>ibid.</em>, 11, 1848, 232; <pubtitle>Jour. für Math.</pubtitle>, 39, 1850, 67.
+</p>
+<p>
+Wm. Wiley, <pubtitle>Math. Magazine</pubtitle>, 1, 1882, 7<ndash/>8.
+</p>
+<p>
+A. V. Filippov, <pubtitle>Kagans Bote</pubtitle>, 1910, 214<ndash/>221 (pedagogic).
+</p>
+</paragraphs>
+
 </chapter>

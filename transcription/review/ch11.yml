@@ -1,0 +1,24 @@
+entry: ch11
+decisions:
+  - pdf_page: 347
+    where: "Gegenbauer (fn 12) paragraph, definition of R(α)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the marks round the last α are short brackets: the closing one shows a small leftward arm at the top, which a bar would not have. Brackets set round a single x-height letter are short, so the arms are smaller than in [∛m] below. They are the integral-part brackets of the conventions ([x]), and R(α)=α−[α] is the fractional part that the formulas need (α−|α| would be 0). The file reads [α] with a comment, as it should."
+  - pdf_page: 350
+    where: "footnote 24, book title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a clear closed b, \"Zablenkunststück\", unlike the h of \"Zahlentheorie\" next to it. It is now kept as printed, with a comment marking the misprint."
+  - pdf_page: 350
+    where: "footnote 36, \"(sc. matb. phys. et nat. 8)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"matb.\" with a clear closed b, unlike the earlier \"math.\" in the same footnote. It is now kept as printed, with a comment marking the misprint."
+summary: "Of three findings, two were real: two closed-b misprints in footnotes 24 and 36 had been silently corrected to h, and are now kept as printed with comments. The R(α)=α−[α] finding was rejected, because the marks are short-armed integral-part brackets."

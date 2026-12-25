@@ -1,0 +1,25 @@
+entry: ch3
+decisions:
+  - pdf_page: 89
+    where: "Poinsot paragraph, \"whence π≡π^{ν−1} (mod N), where ν=φ(N)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Settled on the archive's full-size photograph (zooms p89-nu-close, p89-nu-exponent), on the shapes, not on the mathematics. Both letters, in the exponent of π^{ν−1} and in 'ν=φ(N)', come to a pointed bottom with a hooked stroke at the upper left and a near-straight right stroke. The italic v on the same page, in 'number v of' and 'then v=2^{μ−1}' (zooms p89-v-number, p89-v-then), has a rounded bottom and a curl at the upper right, so it is clearly a different sort. The letter matches a sure Greek ν in ch4, PDF 128 ('where ν ranges', 'mr_ν+ν'; zooms p128-nu-ranges, p128-nu-mr). The page prints Greek ν, and the entry already has \\nu in both places."
+  - pdf_page: 95
+    where: "footnote 106 (E. Catalan), journal title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["é", "è"]
+    note: "Zoomed: the page prints Liège with a grave accent; the transcription had Liége"
+  - pdf_page: 101
+    where: "footnote 147 (Illgner)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints a space after the comma that follows the article title. The markup had no space, so the title ran into the journal name. Added the space."
+summary: "Of the three findings, two are fixed in footnotes: the accent in Liège (PDF 95) and a missing space after the article title (PDF 101). The third, Greek ν against italic v in 'ν=φ(N)' on PDF 89, is rejected: the archive's full-size photograph shows Greek ν, which the entry already has. No questions remain."

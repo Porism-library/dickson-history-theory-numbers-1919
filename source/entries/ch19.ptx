@@ -20,7 +20,7 @@ A. F. Möbius<!-- Original: footnote 1 --><fn xml:id="ch19-fn-1"><pubtitle>Jour.
 <md>
 <mrow>F(x)=\sum_{s=1}^{\infty}\frac{f(sx)}{s^n}\text{ implies }f(x)=\sum_{s=1}^{\infty}\mu(s)\frac{F(sx)}{s^n}.</mrow>
 </md>
-His results were expressed in more general form by Glaisher<m>{}^{69}</m><!-- XREF: ch10, footnote 69 --> and cited in <xref ref="ch10" text="custom">Chapter X</xref>. See also E. Meissel,<!-- Original: footnote 2 --><fn xml:id="ch19-fn-2"><em>Ibid.</em>, 48, 1854, 301<ndash/>316.</fn> who<!-- Original: footnote 3 --><fn xml:id="ch19-fn-3"><pubtitle>Observationes quaedam in theoria numerorum</pubtitle>, Berlin, 1850, pp. 3<ndash/>6.</fn> noted that
+His results were expressed in more general form by Glaisher<xref ref="ch10-fn-69" text="custom"><m>{}^{69}</m></xref> and cited in <xref ref="ch10" text="custom">Chapter X</xref>. See also E. Meissel,<!-- Original: footnote 2 --><fn xml:id="ch19-fn-2"><em>Ibid.</em>, 48, 1854, 301<ndash/>316.</fn> who<!-- Original: footnote 3 --><fn xml:id="ch19-fn-3"><pubtitle>Observationes quaedam in theoria numerorum</pubtitle>, Berlin, 1850, pp. 3<ndash/>6.</fn> noted that
 <!-- Original: (1) -->
 <md xml:id="ch19-eq-1" number="yes">\sum_{j=1}^{m}\mu(j)\left[\frac{m}{j}\right]=1.</md>
 </p>
@@ -144,7 +144,7 @@ if the sum <m>\sum h(d)H(n/d)</m>, for <m>d</m> ranging over the divisors of <m>
 </p>
 
 <p>
-N. V. Bougaief<!-- Original: footnote 16 --><fn xml:id="ch19-fn-16"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 652<ndash/>3. Cf. Cesàro, <em>ibid.</em>, 1340<ndash/>3; Cesàro,<xref ref="ch19-fn-12" text="custom"><m>{}^{12}</m></xref> pp. 315<ndash/>320; Bougaief, <pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 13, 1886<ndash/>8, 757<ndash/>77; 14, 1888<ndash/>90, 1<ndash/>44, 169<ndash/>201; 18, 1896, 1<ndash/>54; Kronecker<xref ref="ch19-fn-30" text="custom"><m>{}^{30}</m></xref> (p. 276); Berger<xref ref="ch19-fn-17a" text="custom"><m>{}^{17a}</m></xref> (pp. 106<ndash/>115); Gegenbauer<m>{}^{12}</m><!-- XREF: ch11, footnote 12 --> of <xref ref="ch11" text="custom">Ch. XI</xref><mdash/>all on <m>\sum\mu(d)\log d</m>.</fn> considered the function <m>\nu(x)</m> with the value <m>\log p</m> if <m>x</m> is a power of a prime <m>p</m>, the value 0 in all other cases. Then, if <m>d</m> ranges over the divisors of <m>n</m>, <m>\sum\nu(d)=\log n</m> implies <m>\sum\mu(d)\log d=-\nu(n)</m>.
+N. V. Bougaief<!-- Original: footnote 16 --><fn xml:id="ch19-fn-16"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 652<ndash/>3. Cf. Cesàro, <em>ibid.</em>, 1340<ndash/>3; Cesàro,<xref ref="ch19-fn-12" text="custom"><m>{}^{12}</m></xref> pp. 315<ndash/>320; Bougaief, <pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 13, 1886<ndash/>8, 757<ndash/>77; 14, 1888<ndash/>90, 1<ndash/>44, 169<ndash/>201; 18, 1896, 1<ndash/>54; Kronecker<xref ref="ch19-fn-30" text="custom"><m>{}^{30}</m></xref> (p. 276); Berger<xref ref="ch19-fn-17a" text="custom"><m>{}^{17a}</m></xref> (pp. 106<ndash/>115); Gegenbauer<xref ref="ch11-fn-12" text="custom"><m>{}^{12}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref><mdash/>all on <m>\sum\mu(d)\log d</m>.</fn> considered the function <m>\nu(x)</m> with the value <m>\log p</m> if <m>x</m> is a power of a prime <m>p</m>, the value 0 in all other cases. Then, if <m>d</m> ranges over the divisors of <m>n</m>, <m>\sum\nu(d)=\log n</m> implies <m>\sum\mu(d)\log d=-\nu(n)</m>.
 </p>
 
 <p>
@@ -209,7 +209,7 @@ P. Bachmann<!-- Original: footnote 20 --><fn xml:id="ch19-fn-20"><pubtitle>Die A
 <md>
 <mrow>F(1)=\sum_{n=1}^{\infty}\mu(n)f(n).</mrow>
 </md>
-Write <m>X=[x/n]</m>. Taking <m>F(n)=X, nX, \Phi(X)</m>, whence <m>f(n)=T(X), n\sigma(X), D(X)</m>, respectively, we obtain Lipschitz's<m>{}^{50}</m><!-- XREF: ch10, footnote 50 --> (<xref ref="ch10" text="custom">Ch. X</xref>) formulas:
+Write <m>X=[x/n]</m>. Taking <m>F(n)=X, nX, \Phi(X)</m>, whence <m>f(n)=T(X), n\sigma(X), D(X)</m>, respectively, we obtain Lipschitz's<xref ref="ch10-fn-50" text="custom"><m>{}^{50}</m></xref> (<xref ref="ch10" text="custom">Ch. X</xref>) formulas:
 <md>
 <mrow>[x]=\sum_{n=1}^{[x]}\mu(n)T\left[\frac{x}{n}\right]=\sum\mu(n)n\sigma\left[\frac{x}{n}\right],\qquad \Phi[x]=\sum\mu(n)D\left[\frac{x}{n}\right].</mrow>
 </md>
@@ -227,11 +227,11 @@ D. von Sterneck<!-- Original: footnote 21 --><fn xml:id="ch19-fn-21"><pubtitle>M
 </p>
 
 <p>
-The four properties hold for the function defined by the recursion formula <m>f(n)=\alpha f(n-1)+\beta f(n-2)</m>, where <m>\alpha</m> and <m>\beta</m> are relatively prime, with the initial conditions <m>f(1)=1</m>, <m>f(2)=\alpha</m>. For <m>\alpha=2x</m>, <m>\beta=b-x^2</m>, we have<!-- Original: footnote 22 --><fn xml:id="ch19-fn-22">Dirichlet, <pubtitle>Werke</pubtitle>, 1, 47<ndash/>62. See Dirichlet,<m>{}^{9}</m><!-- XREF: ch17, footnote 9 --> <xref ref="ch17" text="custom">Ch. XVII</xref>.</fn>
+The four properties hold for the function defined by the recursion formula <m>f(n)=\alpha f(n-1)+\beta f(n-2)</m>, where <m>\alpha</m> and <m>\beta</m> are relatively prime, with the initial conditions <m>f(1)=1</m>, <m>f(2)=\alpha</m>. For <m>\alpha=2x</m>, <m>\beta=b-x^2</m>, we have<!-- Original: footnote 22 --><fn xml:id="ch19-fn-22">Dirichlet, <pubtitle>Werke</pubtitle>, 1, 47<ndash/>62. See Dirichlet,<xref ref="ch17-fn-9" text="custom"><m>{}^{9}</m></xref> <xref ref="ch17" text="custom">Ch. XVII</xref>.</fn>
 <md>
 <mrow>f(n)=\frac{(x+\sqrt{b})^n-(x-\sqrt{b})^n}{2\sqrt{b}}.</mrow>
 </md>
-The case <m>\alpha=\beta=1</m> was discussed by Lucas<m>{}^{28}</m><!-- XREF: ch17, footnote 28 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>, and his test for primality holds for the present generalization.
+The case <m>\alpha=\beta=1</m> was discussed by Lucas<xref ref="ch17-fn-28" text="custom"><m>{}^{28}</m></xref> of <xref ref="ch17" text="custom">Ch. XVII</xref>, and his test for primality holds for the present generalization.
 </p>
 
 <p>
@@ -392,7 +392,7 @@ W. Kusnetzov<!-- Original: footnote 40 --><fn xml:id="ch19-fn-40"><pubtitle>Mat.
 </p>
 
 <p>
-K. Knopp<m>{}^{160}</m><!-- XREF: ch10, footnote 160 --> of <xref ref="ch10" text="custom">Ch. X</xref> gave many formulas involving <m>\mu(n)</m>.
+K. Knopp<xref ref="ch10-fn-160" text="custom"><m>{}^{160}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref> gave many formulas involving <m>\mu(n)</m>.
 </p>
 
 <p>
@@ -466,7 +466,7 @@ for any integer <m>\mu</m>, positive or negative. There are formulas like
 <mrow>n=\sum_{u=1}^{n}\mu^2(u)[\sqrt{n/u}],\qquad \sum_{u=1}^{n}\phi(u)=\tfrac{1}{2}+\tfrac{1}{2}\sum\mu(u)\left[\frac{n}{u}\right]^2,</mrow>
 <mrow>\sum\theta\left(\frac{n}{a}\right)\equiv\theta(\sqrt{n})\pmod{2},\qquad \sum\theta\left(\frac{n}{a^2}\right)-\sum\theta\left(\frac{n}{ab}\right)\equiv\theta(\sqrt[3]{n})\pmod{3},</mrow>
 </md>
-where <m>\theta(n)</m> is the number of primes <m>a\leqq n</m>. Other special results were cited under 155<!-- XREF: ch5, footnote 155 -->, <xref ref="ch5" text="custom">Ch. V</xref>; 6<!-- XREF: ch11, footnote 6 -->, <xref ref="ch11" text="custom">Ch. XI</xref>; 217<!-- XREF: ch18, footnote 217 -->, <xref ref="ch18" text="custom">Ch. XVIII</xref>.
+where <m>\theta(n)</m> is the number of primes <m>a\leqq n</m>. Other special results were cited under 155<!-- XREF: ch5, footnote 155 -->, <xref ref="ch5" text="custom">Ch. V</xref>; <xref ref="ch11-fn-6" text="custom">6</xref>, <xref ref="ch11" text="custom">Ch. XI</xref>; <xref ref="ch18-fn-217" text="custom">217</xref>, <xref ref="ch18" text="custom">Ch. XVIII</xref>.
 </p>
 
 <p>

@@ -686,7 +686,7 @@ D. Biddle<!-- Original: footnote 126 --><fn xml:id="ch14-fn-126"><pubtitle>Math.
 </p>
 
 <p>
-Hansen,<m>{}^{99}</m><!-- XREF: ch13, footnote 99 --> of <xref ref="ch13" text="custom">Ch. XIII</xref>, used this method.
+Hansen,<xref ref="ch13-fn-99" text="custom"><m>{}^{99}</m></xref> of <xref ref="ch13" text="custom">Ch. XIII</xref>, used this method.
 </p>
 </section>
 
@@ -884,7 +884,7 @@ Since <m>\tau(x)=\tau(x-1)+32x</m>, we may rapidly tabulate the values of <m>\ta
 </p>
 
 <p>
-A. Reymond<!-- Original: footnote 151 --><fn xml:id="ch14-fn-151"><pubtitle>L'enseignement math.</pubtitle>, 18, 1916, 332<ndash/>5.</fn> used the graphs of <m>y=x/n</m> (<m>n=1, 2, 3, 5, \dots</m>), marking on each the points with integral coordinates. He omitted <m>y=x/4</m> since its integral points are on <m>y=x/2</m>. Since 17 is not<!-- The page sets "is not" with only a hair space between the words. --> the abscissa of an integral point on <m>y=x/n</m> for <m>1\lt n\lt 17</m>, 17 is a prime. [Möbius<m>{}^{53a}</m><!-- XREF: ch13, footnote 53a --> of <xref ref="ch13" text="custom">Ch. XIII</xref>.]
+A. Reymond<!-- Original: footnote 151 --><fn xml:id="ch14-fn-151"><pubtitle>L'enseignement math.</pubtitle>, 18, 1916, 332<ndash/>5.</fn> used the graphs of <m>y=x/n</m> (<m>n=1, 2, 3, 5, \dots</m>), marking on each the points with integral coordinates. He omitted <m>y=x/4</m> since its integral points are on <m>y=x/2</m>. Since 17 is not<!-- The page sets "is not" with only a hair space between the words. --> the abscissa of an integral point on <m>y=x/n</m> for <m>1\lt n\lt 17</m>, 17 is a prime. [Möbius<xref ref="ch13-fn-53a" text="custom"><m>{}^{53a}</m></xref> of <xref ref="ch13" text="custom">Ch. XIII</xref>.]
 </p>
 
 <p>

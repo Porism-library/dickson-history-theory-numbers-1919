@@ -70,7 +70,7 @@ T. J. Stieltjes<!-- Original: footnote 10 --><fn xml:id="ch18-fn-10"><pubtitle>A
 </p>
 
 <p>
-J. Hacks<!-- Original: footnote 11 --><fn xml:id="ch18-fn-11"><pubtitle>Acta Math.</pubtitle>, 14, 1890<ndash/>1, 335.</fn> proved the existence of an infinitude of primes by use of his formula (<xref ref="ch11" text="custom">Ch. XI</xref>, Hacks<m>{}^{14}</m><!-- XREF: ch11, footnote 14 -->) for the number of integers <m>\leqq m</m> not divisible by a square.
+J. Hacks<!-- Original: footnote 11 --><fn xml:id="ch18-fn-11"><pubtitle>Acta Math.</pubtitle>, 14, 1890<ndash/>1, 335.</fn> proved the existence of an infinitude of primes by use of his formula (<xref ref="ch11" text="custom">Ch. XI</xref>, Hacks<xref ref="ch11-fn-14" text="custom"><m>{}^{14}</m></xref>) for the number of integers <m>\leqq m</m> not divisible by a square.
 </p>
 
 <p>
@@ -243,7 +243,7 @@ E. Landau<!-- Original: footnotes 46, 47 (printed as one mark "46, 47") --><fn x
 <md>
     <mrow>\frac{1}{\phi(k)}\int_2^x\frac{du}{\log u}+O(xe^t),\qquad t\equiv -\sqrt[\gamma]{\log x},</mrow>
 </md>
-where <m>\gamma</m> is a constant depending on <m>k</m>. For <m>O</m> see Pfeiffer<m>{}^{90}</m><!-- XREF: ch10, footnote 90 --> of <xref ref="ch10" text="custom">Ch. X</xref>.
+where <m>\gamma</m> is a constant depending on <m>k</m>. For <m>O</m> see Pfeiffer<xref ref="ch10-fn-90" text="custom"><m>{}^{90}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>.
 </p>
 
 <p>
@@ -309,11 +309,11 @@ L. Kronecker<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref> (pp. 440<nd
 </p>
 
 <p>
-E. Lucas gave a proof by use of his <m>u_n</m> (Lucas,<m>{}^{39}</m><!-- XREF: ch17, footnote 39 --> p. 291, of <xref ref="ch17" text="custom">Ch. XVII</xref>).
+E. Lucas gave a proof by use of his <m>u_n</m> (Lucas,<xref ref="ch17-fn-39" text="custom"><m>{}^{39}</m></xref> p. 291, of <xref ref="ch17" text="custom">Ch. XVII</xref>).
 </p>
 
 <p>
-A. Lefébure<m>{}^{30}</m><!-- XREF: ch16, footnote 30 --> of <xref ref="ch16" text="custom">Ch. XVI</xref> stated that the theorem follows from his results.
+A. Lefébure<xref ref="ch16-fn-30" text="custom"><m>{}^{30}</m></xref> of <xref ref="ch16" text="custom">Ch. XVI</xref> stated that the theorem follows from his results.
 </p>
 
 <p>
@@ -325,7 +325,7 @@ A. S. Bang<!-- Original: footnote 70 --><fn xml:id="ch18-fn-70"><pubtitle>Tidssk
 </p>
 
 <p>
-K. Zsigmondy<m>{}^{78}</m><!-- XREF: ch7, footnote 78 --> of <xref ref="ch7" text="custom">Ch. VII</xref> gave a proof. Also, E. Wendt,<!-- Original: footnote 71 --><fn xml:id="ch18-fn-71"><pubtitle>Jour. für Math.</pubtitle>, 115, 1895, 85.</fn> and Birkhoff and Vandiver<m>{}^{62}</m><!-- XREF: ch16, footnote 62 --> of <xref ref="ch16" text="custom">Ch. XVI</xref>.
+K. Zsigmondy<m>{}^{78}</m><!-- XREF: ch7, footnote 78 --> of <xref ref="ch7" text="custom">Ch. VII</xref> gave a proof. Also, E. Wendt,<!-- Original: footnote 71 --><fn xml:id="ch18-fn-71"><pubtitle>Jour. für Math.</pubtitle>, 115, 1895, 85.</fn> and Birkhoff and Vandiver<xref ref="ch16-fn-62" text="custom"><m>{}^{62}</m></xref> of <xref ref="ch16" text="custom">Ch. XVI</xref>.
 </p>
 
 <!-- page 419 (PDF 437) -->
@@ -473,7 +473,7 @@ G. Frobenius<!-- Original: footnote 111 --><fn xml:id="ch18-fn-111"><pubtitle>Si
 </p>
 
 <p>
-Lévy<xref ref="ch18-fn-15" text="custom"><m>{}^{15}</m></xref> examined <m>x^2-x-1</m>. He<!-- Original: footnote 112 --><fn xml:id="ch18-fn-112"><pubtitle>Bull. Soc. Math. France</pubtitle>, 1911, Comptes Rendus des Séances. Extract in <pubtitle>Sphinx-Oedipe</pubtitle>, 9, 1914, 6<ndash/>7.</fn> considered <m>f(x)=ax^2+abx+c</m>, where <m>a</m>, <m>b</m>, <m>c</m> are integers, <m>0\leqq a\lt 4</m>. Giving to <m>x</m> the values <m>0, 1, 2, \dots</m>, we get a set of integers such that, for every <m>n</m> exceeding a certain value, <m>f(n)</m> is either prime or admits a prime factor which divides a number <m>f(p)</m>, where <m>p\lt n</m>. For example, if for <m>f(x)=x^2-x+41</m> we grant that <m>f(0)</m>, <m>f(1)</m>, <m>f(2)</m>, <m>f(3)</m> and <m>f(4)</m> are primes, we can conclude that <m>f(x)</m> is prime for <m>x\leqq 40</m>. Likewise when 41 is replaced by 11 or 17. Again, <m>2x^2-2x+19</m> and <m>3x^2-3x+23</m> give successions of 18 and 22 primes respectively. Bouniakowsky<m>{}^{35}</m><!-- XREF: ch11, footnote 35 --> of <xref ref="ch11" text="custom">Ch. XI</xref> considered polynomials which represent an infinitude of primes.
+Lévy<xref ref="ch18-fn-15" text="custom"><m>{}^{15}</m></xref> examined <m>x^2-x-1</m>. He<!-- Original: footnote 112 --><fn xml:id="ch18-fn-112"><pubtitle>Bull. Soc. Math. France</pubtitle>, 1911, Comptes Rendus des Séances. Extract in <pubtitle>Sphinx-Oedipe</pubtitle>, 9, 1914, 6<ndash/>7.</fn> considered <m>f(x)=ax^2+abx+c</m>, where <m>a</m>, <m>b</m>, <m>c</m> are integers, <m>0\leqq a\lt 4</m>. Giving to <m>x</m> the values <m>0, 1, 2, \dots</m>, we get a set of integers such that, for every <m>n</m> exceeding a certain value, <m>f(n)</m> is either prime or admits a prime factor which divides a number <m>f(p)</m>, where <m>p\lt n</m>. For example, if for <m>f(x)=x^2-x+41</m> we grant that <m>f(0)</m>, <m>f(1)</m>, <m>f(2)</m>, <m>f(3)</m> and <m>f(4)</m> are primes, we can conclude that <m>f(x)</m> is prime for <m>x\leqq 40</m>. Likewise when 41 is replaced by 11 or 17. Again, <m>2x^2-2x+19</m> and <m>3x^2-3x+23</m> give successions of 18 and 22 primes respectively. Bouniakowsky<xref ref="ch11-fn-35" text="custom"><m>{}^{35}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref> considered polynomials which represent an infinitude of primes.
 </p>
 
 <p>
@@ -730,7 +730,7 @@ A. Martin<!-- Original: footnote 173 --><fn xml:id="ch18-fn-173"><pubtitle>Schoo
 <title>Tests for primality</title>
 
 <p>
-The fact that <m>n</m> is a prime if and only if it divides <m>1+(n-1)!</m> was noted by Leibniz,<m>{}^{7}</m><!-- XREF: ch3, footnote 7 --> Lagrange,<m>{}^{18}</m><!-- XREF: ch3, footnote 18 --> Genty,<m>{}^{24}</m><!-- XREF: ch3, footnote 24 --> Lebesgue,<m>{}^{85}</m><!-- XREF: ch3, footnote 85 --> and Catalan,<m>{}^{106}</m><!-- XREF: ch3, footnote 106 --> cited in <xref ref="ch3" text="custom">Chapter III</xref>, where was discussed the converse of Fermat's theorem in furnishing a primality test. Tests by Lucas, etc., were noted in <xref ref="ch17" text="custom">Ch. XVII</xref>. Further tests have been noted under Cipolla<m>{}^{172}</m><!-- XREF: ch1, footnote 172 --> and<!-- Original: footnote 176 --><fn xml:id="ch18-fn-176">Doubt as to the sufficiency of Cole's test has been expressed, <pubtitle>Proc. London Math. Soc.</pubtitle>, (2). 16, 1917<ndash/>8.</fn> Cole<m>{}^{173}</m><!-- XREF: ch1, footnote 173 --> of <xref ref="ch1" text="custom">Ch. I</xref>, Sardi<m>{}^{273}</m><!-- XREF: ch3, footnote 273 --> of <xref ref="ch3" text="custom">Ch. III</xref>, Lambert<m>{}^{6}</m><!-- XREF: ch6, footnote 6 --> of <xref ref="ch6" text="custom">Ch. VI</xref>, Zsigmondy<m>{}^{79}</m><!-- XREF: ch7, footnote 79 --> of <xref ref="ch7" text="custom">Ch. VII</xref>, Gegenbauer<m>{}^{80, 92}</m><!-- XREF: ch10, footnotes 80, 92 --> of <xref ref="ch10" text="custom">Ch. X</xref>, Jolivald<m>{}^{84}</m><!-- XREF: ch13, footnote 84 --> of <xref ref="ch13" text="custom">Ch. XIII</xref>, Euler,<m>{}^{26-43}</m><!-- XREF: ch14, footnotes 26-43 --> Tchebychef,<m>{}^{52}</m><!-- XREF: ch14, footnote 52 --> Schaffgotsch<m>{}^{100}</m><!-- XREF: ch14, footnote 100 --> and Biddle<m>{}^{141}</m><!-- XREF: ch14, footnote 141 --> of <xref ref="ch14" text="custom">Ch. XIV</xref>, Hurwitz<m>{}^{41}</m><!-- XREF: ch15, footnote 41 --> and Cipolla<m>{}^{45}</m><!-- XREF: ch15, footnote 45 --> of <xref ref="ch15" text="custom">Ch. XV</xref>. See also the papers by von Koch,<xref ref="ch18-fn-235" text="custom"><m>{}^{235}</m></xref> Hayashi,<xref ref="ch18-fn-239" text="custom"><m>{}^{239,}</m></xref><xref ref="ch18-fn-240" text="custom"><m>{}^{240}</m></xref> Andreoli,<xref ref="ch18-fn-244" text="custom"><m>{}^{244}</m></xref> and Petrovitch<xref ref="ch18-fn-245" text="custom"><m>{}^{245}</m></xref> of the next section.
+The fact that <m>n</m> is a prime if and only if it divides <m>1+(n-1)!</m> was noted by Leibniz,<m>{}^{7}</m><!-- XREF: ch3, footnote 7 --> Lagrange,<m>{}^{18}</m><!-- XREF: ch3, footnote 18 --> Genty,<m>{}^{24}</m><!-- XREF: ch3, footnote 24 --> Lebesgue,<m>{}^{85}</m><!-- XREF: ch3, footnote 85 --> and Catalan,<m>{}^{106}</m><!-- XREF: ch3, footnote 106 --> cited in <xref ref="ch3" text="custom">Chapter III</xref>, where was discussed the converse of Fermat's theorem in furnishing a primality test. Tests by Lucas, etc., were noted in <xref ref="ch17" text="custom">Ch. XVII</xref>. Further tests have been noted under Cipolla<xref ref="ch1-fn-172" text="custom"><m>{}^{172}</m></xref> and<!-- Original: footnote 176 --><fn xml:id="ch18-fn-176">Doubt as to the sufficiency of Cole's test has been expressed, <pubtitle>Proc. London Math. Soc.</pubtitle>, (2). 16, 1917<ndash/>8.</fn> Cole<xref ref="ch1-fn-173" text="custom"><m>{}^{173}</m></xref> of <xref ref="ch1" text="custom">Ch. I</xref>, Sardi<m>{}^{273}</m><!-- XREF: ch3, footnote 273 --> of <xref ref="ch3" text="custom">Ch. III</xref>, Lambert<m>{}^{6}</m><!-- XREF: ch6, footnote 6 --> of <xref ref="ch6" text="custom">Ch. VI</xref>, Zsigmondy<m>{}^{79}</m><!-- XREF: ch7, footnote 79 --> of <xref ref="ch7" text="custom">Ch. VII</xref>, Gegenbauer<m>{}^{80, 92}</m><!-- XREF: ch10, footnotes 80, 92 --> of <xref ref="ch10" text="custom">Ch. X</xref>, Jolivald<xref ref="ch13-fn-84" text="custom"><m>{}^{84}</m></xref> of <xref ref="ch13" text="custom">Ch. XIII</xref>, Euler,<m>{}^{26-43}</m><!-- XREF: ch14, footnotes 26-43 --> Tchebychef,<xref ref="ch14-fn-52" text="custom"><m>{}^{52}</m></xref> Schaffgotsch<xref ref="ch14-fn-100" text="custom"><m>{}^{100}</m></xref> and Biddle<xref ref="ch14-fn-141" text="custom"><m>{}^{141}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref>, Hurwitz<xref ref="ch15-fn-41" text="custom"><m>{}^{41}</m></xref> and Cipolla<xref ref="ch15-fn-45" text="custom"><m>{}^{45}</m></xref> of <xref ref="ch15" text="custom">Ch. XV</xref>. See also the papers by von Koch,<xref ref="ch18-fn-235" text="custom"><m>{}^{235}</m></xref> Hayashi,<xref ref="ch18-fn-239" text="custom"><m>{}^{239,}</m></xref><xref ref="ch18-fn-240" text="custom"><m>{}^{240}</m></xref> Andreoli,<xref ref="ch18-fn-244" text="custom"><m>{}^{244}</m></xref> and Petrovitch<xref ref="ch18-fn-245" text="custom"><m>{}^{245}</m></xref> of the next section.
 </p>
 
 <p>
@@ -1161,7 +1161,7 @@ F. Rogel<!-- Original: footnote 243 --><fn xml:id="ch18-fn-243"><pubtitle>Sitzun
 <md>
     <mrow>\sum_{\nu=1}^{p_{n+1}-1}(x_{\nu+1}-x_\nu)A(\nu)=-\Sigma x_p+x_{p_{n+1}}A(p_n),</mrow>
 </md>
-summed for the primes <m>p</m> between 1 and the <m>n</m>th prime <m>p_n</m>. By special choice of the <m>x</m>'s, we get formulas involving Euler's <m>\phi</m>-function (p. 1818), and the number or sum of the divisors of an integer. See Rogel<m>{}^{22}</m><!-- XREF: ch11, footnote 22 --> of <xref ref="ch11" text="custom">Ch. XI</xref>.
+summed for the primes <m>p</m> between 1 and the <m>n</m>th prime <m>p_n</m>. By special choice of the <m>x</m>'s, we get formulas involving Euler's <m>\phi</m>-function (p. 1818), and the number or sum of the divisors of an integer. See Rogel<xref ref="ch11-fn-22" text="custom"><m>{}^{22}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>.
 </p>
 
 <p>
@@ -1198,7 +1198,7 @@ E. Landau<!-- Original: footnote 246 --><fn xml:id="ch18-fn-246"><pubtitle>L'int
 </p>
 
 <p>
-See Cesàro<m>{}^{64}</m><!-- XREF: ch5, footnote 64 --> of <xref ref="ch5" text="custom">Ch. V</xref>, Gegenbauer<m>{}^{12}</m><!-- XREF: ch11, footnote 12 --> of <xref ref="ch11" text="custom">Ch. XI</xref>, and papers 62<ndash/>81<!-- XREF: ch13, footnotes 62-81 --> of <xref ref="ch13" text="custom">Ch. XIII</xref>.
+See Cesàro<m>{}^{64}</m><!-- XREF: ch5, footnote 64 --> of <xref ref="ch5" text="custom">Ch. V</xref>, Gegenbauer<xref ref="ch11-fn-12" text="custom"><m>{}^{12}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, and papers <xref ref="ch13-fn-62" text="custom">62</xref><ndash/><xref ref="ch13-fn-81" text="custom">81</xref> of <xref ref="ch13" text="custom">Ch. XIII</xref>.
 </p>
 </section>
 
@@ -1454,7 +1454,7 @@ so that the latter is asymptotic to <m>\pi(x)</m>. De la Vallée-Poussin<!-- Ori
 </p>
 
 <p>
-The history of this extensive subject is adequately presented in the luminous and exhaustive text by E. Landau,<xref ref="ch18-fn-47" text="custom"><m>{}^{47}</m></xref> in which is given (pp. 908<ndash/>961) a complete list of references. The reader may consult the article by J. Hadamard,<!-- Original: footnote 318 --><fn xml:id="ch18-fn-318"><pubtitle>Encyclopédie des sc. math.</pubtitle>, tome I, vol. 3, pp. 310<ndash/>345.</fn> the extensive report by G. Torelli,<!-- Original: footnote 319 --><fn xml:id="ch18-fn-319"><pubtitle>Atti R. Accad. Sc. Fis. Mat., Napoli</pubtitle>, (2), 11, 1902, No. 1, 222 pp.</fn> the summaries by Landau,<!-- Original: footnote 320 --><fn xml:id="ch18-fn-320"><pubtitle>Proc. Fifth Internat. Congress</pubtitle>, Cambridge, 1, 1913, 93<ndash/>108. <pubtitle>Math. Zeitschrift</pubtitle>, 1, 1918, 1<ndash/>24, 213<ndash/>9.</fn> also G. H. Hardy and J. E. Littlewood,<!-- Original: footnote 321 --><fn xml:id="ch18-fn-321"><pubtitle>Acta Math.</pubtitle>, 41, 1917, 119<ndash/>196.</fn> and the recent papers 42<ndash/>44<!-- XREF: ch19, footnotes 42-44 --> of <xref ref="ch19" text="custom">Chapter XIX</xref>.
+The history of this extensive subject is adequately presented in the luminous and exhaustive text by E. Landau,<xref ref="ch18-fn-47" text="custom"><m>{}^{47}</m></xref> in which is given (pp. 908<ndash/>961) a complete list of references. The reader may consult the article by J. Hadamard,<!-- Original: footnote 318 --><fn xml:id="ch18-fn-318"><pubtitle>Encyclopédie des sc. math.</pubtitle>, tome I, vol. 3, pp. 310<ndash/>345.</fn> the extensive report by G. Torelli,<!-- Original: footnote 319 --><fn xml:id="ch18-fn-319"><pubtitle>Atti R. Accad. Sc. Fis. Mat., Napoli</pubtitle>, (2), 11, 1902, No. 1, 222 pp.</fn> the summaries by Landau,<!-- Original: footnote 320 --><fn xml:id="ch18-fn-320"><pubtitle>Proc. Fifth Internat. Congress</pubtitle>, Cambridge, 1, 1913, 93<ndash/>108. <pubtitle>Math. Zeitschrift</pubtitle>, 1, 1918, 1<ndash/>24, 213<ndash/>9.</fn> also G. H. Hardy and J. E. Littlewood,<!-- Original: footnote 321 --><fn xml:id="ch18-fn-321"><pubtitle>Acta Math.</pubtitle>, 41, 1917, 119<ndash/>196.</fn> and the recent papers <xref ref="ch19-fn-42" text="custom">42</xref><ndash/><xref ref="ch19-fn-44" text="custom">44</xref> of <xref ref="ch19" text="custom">Chapter XIX</xref>.
 </p>
 </section>
 </chapter>

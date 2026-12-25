@@ -598,7 +598,7 @@ A. Cunningham and H. J. Woodall<!-- Original: footnote 89 --><fn xml:id="ch16-fn
 </p>
 
 <p>
-For factors of <m>2^n-1</m> and <m>10^n-1</m>, see <xref ref="ch1" text="custom">Chapters I</xref> and <xref ref="ch6" text="custom">VI</xref>. For factor tables of numbers <m>m\cdot 2^k\pm 1</m>, see Seelhoff<xref ref="ch13-fn-72" text="custom"><m>{}^{72}</m></xref> and Morehead<xref ref="ch13-fn-90" text="custom"><m>{}^{90}</m></xref> of <xref ref="ch13" text="custom">Ch. XIII</xref>; for <m>m\cdot 6^k\pm 1</m>, Dines<xref ref="ch13-fn-91" text="custom"><m>{}^{91}</m></xref>. For factors of several numbers <m>a^n-1</m>, see Lawrence<m>{}^{15}</m><!-- XREF: ch14, footnote 15 -->, Biddle<m>{}^{16}</m><!-- XREF: ch14, footnote 16 -->, and Kraitchik<m>{}^{21}</m><!-- XREF: ch14, footnote 21 --> of <xref ref="ch14" text="custom">Ch. XIV</xref>. For the form of factors of <m>a^k+b^k</m> when <m>k=2^n</m>, see Euler<m>{}^{11}</m><!-- XREF: ch15, footnote 11 --> of <xref ref="ch15" text="custom">Ch. XV</xref>. Various results in <xref ref="ch17" text="custom">Ch. XVII</xref> relate to factors of <m>a^n\pm b^n</m>.
+For factors of <m>2^n-1</m> and <m>10^n-1</m>, see <xref ref="ch1" text="custom">Chapters I</xref> and <xref ref="ch6" text="custom">VI</xref>. For factor tables of numbers <m>m\cdot 2^k\pm 1</m>, see Seelhoff<xref ref="ch13-fn-72" text="custom"><m>{}^{72}</m></xref> and Morehead<xref ref="ch13-fn-90" text="custom"><m>{}^{90}</m></xref> of <xref ref="ch13" text="custom">Ch. XIII</xref>; for <m>m\cdot 6^k\pm 1</m>, Dines<xref ref="ch13-fn-91" text="custom"><m>{}^{91}</m></xref>. For factors of several numbers <m>a^n-1</m>, see Lawrence<xref ref="ch14-fn-15" text="custom"><m>{}^{15}</m></xref>, Biddle<xref ref="ch14-fn-16" text="custom"><m>{}^{16}</m></xref>, and Kraitchik<xref ref="ch14-fn-21" text="custom"><m>{}^{21}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref>. For the form of factors of <m>a^k+b^k</m> when <m>k=2^n</m>, see Euler<xref ref="ch15-fn-11" text="custom"><m>{}^{11}</m></xref> of <xref ref="ch15" text="custom">Ch. XV</xref>. Various results in <xref ref="ch17" text="custom">Ch. XVII</xref> relate to factors of <m>a^n\pm b^n</m>.
 </p>
 
 <!-- Original: unnumbered heading, small capitals -->
@@ -630,7 +630,7 @@ Factors<!-- Original: footnote 100 --><fn xml:id="ch16-fn-100"><pubtitle>Math. Q
 </p>
 
 <p>
-For factors of <m>x^4+6bx^2+b^2</m> see Dirichlet<m>{}^{9}</m><!-- XREF: ch17, footnote 9 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>. See papers <xref ref="ch16-fn-28" text="custom">28</xref>, <xref ref="ch16-fn-28a" text="custom">28<em>a</em></xref>, <xref ref="ch16-fn-65" text="custom">65</xref>, <xref ref="ch16-fn-89" text="custom">89</xref> above.
+For factors of <m>x^4+6bx^2+b^2</m> see Dirichlet<xref ref="ch17-fn-9" text="custom"><m>{}^{9}</m></xref> of <xref ref="ch17" text="custom">Ch. XVII</xref>. See papers <xref ref="ch16-fn-28" text="custom">28</xref>, <xref ref="ch16-fn-28a" text="custom">28<em>a</em></xref>, <xref ref="ch16-fn-65" text="custom">65</xref>, <xref ref="ch16-fn-89" text="custom">89</xref> above.
 </p>
 </paragraphs>
 </chapter>

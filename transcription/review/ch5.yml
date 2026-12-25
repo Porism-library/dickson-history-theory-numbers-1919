@@ -1,0 +1,24 @@
+entry: ch5
+decisions:
+  - pdf_page: 135
+    where: "footnote 17 (Crelle)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints 'Encyklopädie der Zahlentheorie, Jour. für Math., ...' with no quotation marks, and no other footnote title in the entry is quoted; the <q> is removed."
+  - pdf_page: 145
+    where: "Cesàro paragraph, display after 'then (p. 77, p. 80)', third formula"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints phi(n/ ) with the fraction bar and a blank denominator. The transcription had supplied d. Under the standing rule it is now kept as printed (n over a \\phantom{d}), with an XML comment saying d is meant. The redundant UNREADABLE comment is gone."
+  - pdf_page: 170
+    where: "footnote 216 (Zsigmondy), after 'as did Carmichael.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The full-size photograph (zoom fn216-carmichael-mark-photo, -max) shows the mark after 'Carmichael.' as two digits in the bold small type of footnote reference marks, with no third digit (compare the three-digit 'Hammond.123' mark in footnote 85, PDF 151). Both digits have a curved top and a flat foot, like the 2 in 'Dirichlet's 21' and in '227' on the same page, not the rounded, notched bottom of the 3 in '233' and 'Laguerre.35'. So the page prints 22. That rests on the shapes only. Footnote 22 is Tchebychef, so this is a misprint, probably for 225 (Carmichael, PDF 173). That guess comes from the context, not from the page. The mark is now added as printed, as an unlinked superscript, with a comment. The UNREADABLE comment is gone."
+summary: "Fixed three departures from the page: unwanted quotation marks around a footnote title removed; a missing printed denominator that had been filled in (now kept as printed, with a comment); and the reference mark in footnote 216. The full-size photograph shows it as 22, a misprint (probably for 225). It is now kept as printed, with a comment. No questions remain."

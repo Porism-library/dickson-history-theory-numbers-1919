@@ -1,8 +1,554 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XIX. Inversion of functions; Möbius' function μ(n); numerical integrals and derivatives -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript (as in ch1, ch10, ch16). -->
+<!-- Mentions of a footnote of another chapter are the superscript number and an XREF comment. -->
+<!-- The print skips footnote numbers 45 to 54 (44 is followed by 55, PDF 467). -->
 <chapter xml:id="ch19" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Inversion of functions; Möbius' function μ(n); numerical integrals and derivatives</title>
-    <p>
-        Not yet transcribed (printed pages 441-451).
-    </p>
+    <title>Inversion of functions; Möbius' function <m>\mu(n)</m>; numerical integrals and derivatives</title>
+    <!-- Short title in plain text, as the survey writes the title. -->
+    <shorttitle>Inversion of functions; Möbius' function μ(n); numerical integrals and derivatives</shorttitle>
+
+<!-- page 441 (PDF 459) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch19-section-inversion">
+<title>Inversion; Function <m>\mu(n)</m></title>
+
+<p>
+A. F. Möbius<!-- Original: footnote 1 --><fn xml:id="ch19-fn-1"><pubtitle>Jour. für Math.</pubtitle>, 9, 1832, 105; <pubtitle>Werke</pubtitle>, 4, 591. He wrote <m>a_n</m> for <m>\mu(n)</m>.</fn> defined the function <m>\mu(n)</m> to be zero if <m>n</m> is divisible by a square <m>\gt 1</m>, but to be <m>(-1)^k</m> if <m>n</m> is a product of <m>k</m> distinct primes <m>\gt 1</m>, while <m>\mu(1)=1</m>. He employed the function in the reversion of series:
+<md>
+<mrow>F(x)=\sum_{s=1}^{\infty}\frac{f(sx)}{s^n}\text{ implies }f(x)=\sum_{s=1}^{\infty}\mu(s)\frac{F(sx)}{s^n}.</mrow>
+</md>
+His results were expressed in more general form by Glaisher<m>{}^{69}</m><!-- XREF: ch10, footnote 69 --> and cited in <xref ref="ch10" text="custom">Chapter X</xref>. See also E. Meissel,<!-- Original: footnote 2 --><fn xml:id="ch19-fn-2"><em>Ibid.</em>, 48, 1854, 301<ndash/>316.</fn> who<!-- Original: footnote 3 --><fn xml:id="ch19-fn-3"><pubtitle>Observationes quaedam in theoria numerorum</pubtitle>, Berlin, 1850, pp. 3<ndash/>6.</fn> noted that
+<!-- Original: (1) -->
+<md xml:id="ch19-eq-1" number="yes">\sum_{j=1}^{m}\mu(j)\left[\frac{m}{j}\right]=1.</md>
+</p>
+
+<p>
+R. Dedekind<!-- Original: footnote 4 --><fn xml:id="ch19-fn-4"><pubtitle>Jour. für Math.</pubtitle>, 54, 1857, pp. 21, 25.</fn> proved that, if <m>F(m)=\sum f(d)</m>, where <m>d</m> ranges over all the divisors of <m>m</m>, then
+<!-- Original: (2) -->
+<md xml:id="ch19-eq-2" number="yes">f(m)=F(m)-\sum F\left(\frac{m}{a}\right)+\sum F\left(\frac{m}{ab}\right)-\sum F\left(\frac{m}{abc}\right)+\dots,</md>
+where the summations extend over all the combinations <m>1, 2, 3, \dots</m> at a time of the distinct prime factors <m>a, b, \dots, k</m> of <m>m</m>. The proof follows from a distribution of all the factors of <m>m</m> into two sets <m>S</m> and <m>T</m>. Put all the divisors of <m>m</m> into set <m>S</m>; all divisors of <m>m/a</m> into set <m>T</m>, all of <m>m/b</m> into <m>T</m>, etc.; all divisors of <m>m/(ab)</m> into <m>S</m>, all of <m>m/(ac)</m> into <m>S</m>, etc.; all of <m>m/(abc)</m> into <m>T</m>, etc. Then, with the exception of <m>m</m> itself, every divisor of <m>m</m> occurs as often in the set <m>S</m> as in the set <m>T</m>. In particular, for Euler's <m>\phi(m)</m>, <m>m=\sum\phi(d)</m>, whence
+<md>
+<mrow>\phi(m)=m-\sum\frac{m}{a}+\sum\frac{m}{ab}-\dots=m\left(1-\frac{1}{a}\right)\left(1-\frac{1}{b}\right)\dots.</mrow>
+</md>
+</p>
+
+<p>
+For another example, see Dedekind<m>{}^{71}</m><!-- XREF: ch8, footnote 71 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>. Similarly, <m>F(m)=\prod f(d)</m> implies
+<md>
+<mrow>f(m)=\frac{F(m)\prod F\left(\frac{m}{ab}\right)\dots}{\prod F\left(\frac{m}{a}\right)\prod F\left(\frac{m}{abc}\right)\dots}.</mrow>
+</md>
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 5 --><fn xml:id="ch19-fn-5"><pubtitle>Jour. de Mathématiques</pubtitle>, (2), 2, 1857, 110<ndash/>2.</fn> stated simultaneously with Dedekind the inversion theorem for sums and made the same application to <m>\phi(m)</m>.
+</p>
+
+<p>
+Liouville<!-- Original: footnote 6 --><fn xml:id="ch19-fn-6"><pubtitle>Nouv. Ann. Math.</pubtitle>, 16, 1857, 181<ndash/>2.</fn> stated the theorem for sums as a problem.
+</p>
+
+<!-- page 442 (PDF 460) -->
+<p>
+B. Merry<!-- Original: footnote 7 --><fn xml:id="ch19-fn-7"><pubtitle>Nouv. Ann. Math.</pubtitle> 16, 1857, 434.</fn> gave a proof by noting that, if <m>d</m> is any divisor of <m>m</m>, and if <m>q</m> of the prime factors of <m>m</m> occur to the same power in <m>d</m> as in <m>m</m>, then <m>f(d)</m> occurs once in <m>F(m)</m>, <m>q</m> times in <m>\sum F(m/a)</m>, <m>q(q-1)/2</m> times in <m>\sum F(m/ab)</m>, etc. Thus the coefficient of <m>f(d)</m> in <xref ref="ch19-eq-2" text="custom">(2)</xref> is
+<md>
+<mrow>1-q+\frac{q(q-1)}{1\cdot 2}-\dots=(1-1)^q=0</mrow>
+</md>
+if <m>q\gt 0</m>, but is unity if <m>q=0</m>, i. e., if <m>d=m</m>. This proof is only another way of stating Dedekind's proof.
+</p>
+
+<p>
+R. Dedekind<!-- Original: footnote 8 --><fn xml:id="ch19-fn-8">Dirichlet's <pubtitle>Zahlentheorie, mit Zusätzen von Dedekind</pubtitle>, 1863, §138; ed. 2, 1871, p. 356; ed. 4, 1894, p. 360.</fn> gave another form and proof of his theorems. Let
+<md>
+<mrow>m\left(1-\frac{1}{a}\right)\left(1-\frac{1}{b}\right)\dots=\sum\nu_1-\sum\nu_2,</mrow>
+</md>
+where <m>\nu_1</m> ranges over the positive terms of the expanded product and <m>-\nu_2</m> over the negative terms. A simple proof shows that, if <m>\nu</m> is any divisor <m>\lt m</m> of <m>m</m>, there are as many terms <m>\nu_1</m> divisible by <m>\nu</m> as terms <m>\nu_2</m> divisible by <m>\nu</m>. Thus
+<md>
+<mrow>\sum f(\nu)=F(m),\qquad \prod f(\nu)=F(m)</mrow>
+</md>
+imply, respectively,
+<md>
+<mrow>f(m)=\sum F(\nu_1)-\sum F(\nu_2),\qquad f(m)=\frac{\prod F(\nu_1)}{\prod F(\nu_2)}.</mrow>
+</md>
+</p>
+
+<p>
+Liouville<!-- Original: footnote 8a --><fn xml:id="ch19-fn-8a"><pubtitle>Jour. de Math.</pubtitle>, (2), 8, 1863, 349.</fn> wrote <m>F(n)=\sum f(n/D^\mu)</m>, where <m>D</m> ranges over those divisors of <m>n=a^\alpha b^\beta\dots</m> for which <m>D^\mu</m> divides <m>n</m>. Then
+<md>
+<mrow>f(n)=F(n)-\sum F(n/a^\mu)+\sum F(n/a^\mu b^\mu)-\dots.</mrow>
+</md>
+</p>
+
+<p>
+E. Laguerre<!-- Original: footnote 9 --><fn xml:id="ch19-fn-9"><pubtitle>Bull. Soc. Math. France</pubtitle>, 1, 1872<ndash/>3, 77<ndash/>81.</fn> expressed <xref ref="ch19-eq-2" text="custom">(2)</xref> in the form
+<!-- Original: (3) -->
+<md xml:id="ch19-eq-3" number="yes">f(m)=\sum\mu\left(\frac{m}{d}\right)F(d),</md>
+where <m>d</m> ranges over the divisors of <m>m</m>. Let
+<md>
+<mrow>\sum_{n=1}^{\infty}f(n)\frac{x^n}{1-x^n}=\sum_{n=1}^{\infty}F(n)x^n,</mrow>
+</md>
+whence <m>F(m)=\sum f(d)</m>. For <m>m=\prod p^\alpha</m>, where the <m>p</m>'s are distinct primes, let <m>f(m)=\prod f(p^\alpha)</m>, and <m>f(p^n)=p^{n-1}(p-1)</m>. Then
+<md>
+<!-- As printed: the last term is f(p^{α−1}); the sum that gives p^α ends at f(p^α). -->
+<mrow>F(m)=\prod\{1+f(p)+\dots+f(p^{\alpha-1})\}=\prod p^\alpha=m.</mrow>
+</md>
+The hypotheses are satisfied if <m>f</m> is Euler's function <m>\phi</m>. This discussion deduces <m>\sum\phi(d)=m</m> from the usual expression of type <xref ref="ch19-eq-3" text="custom">(3)</xref> for <m>\phi(m)</m>, rather than the reverse as claimed.
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 10 --><fn xml:id="ch19-fn-10"><pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 6, 1872<ndash/>3, 179. Cf. Sterneck.<xref ref="ch19-fn-19" text="custom"><m>{}^{19}</m></xref></fn> proved <xref ref="ch19-eq-1" text="custom">(1)</xref>.
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 11 --><fn xml:id="ch19-fn-11"><pubtitle>Jour. für Math.</pubtitle>, 77, 1874, 289; 78, 1874, 53.</fn> defined <m>\mu(n)</m> and noted that <m>\sum\mu(d)=0</m> if <m>n\gt 1</m>, where <m>d</m> ranges over the divisors of <m>n</m>.
+</p>
+
+<!-- page 443 (PDF 461) -->
+<p>
+E. Cesàro<!-- Original: footnote 12 --><fn xml:id="ch19-fn-12"><pubtitle>Mém. soc. roy. sc. de Liège</pubtitle>, (2), 10, 1883, No. 6, pp. 26, 47, 56<ndash/>8.</fn> proved formulas, quoted in <xref ref="ch10" text="custom">Ch. X</xref>, which include <xref ref="ch19-eq-3" text="custom">(3)</xref> as a special case. His erroneous evaluation of the mean of <m>\mu(n)</m> is cited there.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 13 --><fn xml:id="ch19-fn-13"><pubtitle>Giornale di Mat.</pubtitle>, 23, 1885, 168 (175).</fn> reproduced the general formula just cited and extended it to three pairs of functions:
+<md>
+<mrow>\sum f_1(d)F_1\left(\frac{n}{d}\right)=\sum f_2(d)F_2\left(\frac{n}{d}\right)=\sum f_3(d)F_3\left(\frac{n}{d}\right),</mrow>
+<mrow>F_1(n)=\sum f_2(d)f_3\left(\frac{n}{d}\right),\qquad F_2=\sum f_3f_1,\qquad F_3=\sum f_1f_2.</mrow>
+</md>
+where, in each, <m>d</m> ranges over the divisors of <m>n</m>.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 14 --><fn xml:id="ch19-fn-14"><em>Ibid.</em>, 25, 1887, 14<ndash/>19. Cf. 1<ndash/>13 for a type of inversion formulas.</fn> noted that, if <m>h(n)+k(n)=1</m> and
+<md>
+<mrow>H(n)=h(p)h(q)\dots,\qquad K(n)=k(p)k(q)\dots,</mrow>
+</md>
+where <m>p, q, \dots</m> are the prime factors of <m>n</m>, then
+<md>
+<mrow>H(n)=\sum\mu(d)K(d),\qquad K(n)=\sum\mu(d)H(d).</mrow>
+</md>
+For <m>h(n)=k(n)=1/2</m>, then <m>H(n)=K(n)</m> is the reciprocal of the number of divisors, without square factors, of <m>n</m>.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 15 --><fn xml:id="ch19-fn-15"><pubtitle>Annali di Mat.</pubtitle>, (2), 13, 1885, 339; 14, 1886<ndash/>7, 141<ndash/>158.</fn> treated the inversion of series. Let <m>\Omega(x)=1</m> or 0, according as <m>x</m> is or is not in a given set <m>\Omega</m> of integers. Let <m>\Omega(x)\Omega(y)=\Omega(xy)</m>. Let <m>\epsilon_i(x)</m> be functions such that <m>\epsilon_\alpha\{\epsilon_\beta(x)\}=\epsilon_{\alpha\beta}(x)</m> for every pair of indices <m>\alpha</m>, <m>\beta</m>. Then
+<md>
+<mrow>F(x)=\sum_{\omega}h(\omega)f\{\epsilon_\omega(x)\},</mrow>
+</md>
+where <m>\omega</m> ranges over all the numbers of <m>\Omega</m>, implies that
+<md>
+<mrow>f(x)=\sum_{\omega}H(\omega)F\{\epsilon_\omega(x)\},</mrow>
+</md>
+if the sum <m>\sum h(d)H(n/d)</m>, for <m>d</m> ranging over the divisors of <m>n</m>, equals 1 or 0 according as <m>n=1</m> or <m>n\gt 1</m>. Cf. Möbius<xref ref="ch19-fn-1" text="custom"><m>{}^{1}</m></xref>.
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 16 --><fn xml:id="ch19-fn-16"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 652<ndash/>3. Cf. Cesàro, <em>ibid.</em>, 1340<ndash/>3; Cesàro,<xref ref="ch19-fn-12" text="custom"><m>{}^{12}</m></xref> pp. 315<ndash/>320; Bougaief, <pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 13, 1886<ndash/>8, 757<ndash/>77; 14, 1888<ndash/>90, 1<ndash/>44, 169<ndash/>201; 18, 1896, 1<ndash/>54; Kronecker<xref ref="ch19-fn-30" text="custom"><m>{}^{30}</m></xref> (p. 276); Berger<xref ref="ch19-fn-17a" text="custom"><m>{}^{17a}</m></xref> (pp. 106<ndash/>115); Gegenbauer<m>{}^{12}</m><!-- XREF: ch11, footnote 12 --> of <xref ref="ch11" text="custom">Ch. XI</xref><mdash/>all on <m>\sum\mu(d)\log d</m>.</fn> considered the function <m>\nu(x)</m> with the value <m>\log p</m> if <m>x</m> is a power of a prime <m>p</m>, the value 0 in all other cases. Then, if <m>d</m> ranges over the divisors of <m>n</m>, <m>\sum\nu(d)=\log n</m> implies <m>\sum\mu(d)\log d=-\nu(n)</m>.
+</p>
+
+<p>
+H. F. Baker<!-- Original: footnote 17 --><fn xml:id="ch19-fn-17"><pubtitle>Proc. London Math. Soc.</pubtitle>, 21, 1889<ndash/>90, 30<ndash/>32.</fn> gave a generalization of the inversion formula, the statement of which will be clearer after the consideration of one of his applications of it. Let <m>a_1, \dots, a_n</m> be distinct primes and <m>S</m> any set of positive integers. For <m>k\leqq n</m>, let <m>F(a_1, \dots, a_k)</m> denote the set of all the numbers in <m>S</m> which are divisible by each of the primes <m>a_{k+1}, a_{k+2}, \dots, a_n</m>, so that <m>F(a_1, \dots, a_n)=S</m>. For <m>k=0</m>, write <m>F(0)</m> for <m>F</m>, so that <m>F(0)</m> consists of the numbers of <m>S</m> which are divisible by <m>a_1, \dots, a_n</m>. Returning to the general <m>F(a_1, \dots, a_k)</m>, we divide it into sub-sets. Those of its numbers which are divisible by no one of <m>a_1, \dots, a_k</m> form the sub-set <m>f(a_1, \dots, a_k)</m>. Those divisible by <m>a_1</m>, but by no one of <m>a_2, \dots, a_k</m>, form the sub-set <m>f(a_2, a_3, \dots, a_k)</m>.
+<!-- page 444 (PDF 462) -->
+Those divisible by <m>a_1</m> and <m>a_2</m>, but by no one of <m>a_3, \dots, a_k</m>, form the sub-set <m>f(a_3, \dots, a_k)</m>. Finally, those divisible by <m>a_1\dots, a_k</m> form the sub-set designated <m>f(0)</m>. Thus
+<md>
+<mrow>F(a_1,a_2,\dots, a_k)=f(a_1, a_2,\dots, a_k)+\sum_1 f(a_2, a_3,\dots, a_k)+\sum_2 f(a_3, a_4,\dots,a_k)</mrow>
+<mrow>+\dots+\sum_{n-1}f(a_1)+f(0),</mrow>
+</md>
+where <m>\sum\limits_r</m> indicates that the summation extends over all combinations of <m>a_1, \dots, a_r</m> taken<!-- Original: footnote * --><fn xml:id="ch19-fn-star">Here and in the statement of the theorem occur confusing misprints for <m>k</m> and <m>n</m>.</fn> <m>k-r</m> at a time.
+</p>
+
+<p>
+When we have any such set or function <m>f(a_1, \dots, a_k)</m>, uniquely determined by <m>a_1, \dots, a_k</m>, independently of their order, and we define <m>F</m> by the foregoing formula, then we have the inverse formula
+<md>
+<mrow>f(a_1, a_2,\dots, a_n)=F(a_1, a_2,\dots, a_n)-\sum_1 F(a_2, a_3,\dots, a_n)+\sum_2 F(a_3, a_4,\dots,a_n)</mrow>
+<mrow>-\dots+(-1)^{n-1}\sum_{n-1}F(a_1)+(-1)^nF(0),</mrow>
+</md>
+where <m>\sum\limits_r</m> now indicates that the summation extends over all the combinations of <m>a_1, \dots, a_n</m> taken <m>n-r</m> at a time. The proof is just like that by B. Merry for Dedekind's formula.
+</p>
+
+<p>
+To give an example, let <m>n=2</m>, <m>a_1=2</m>, <m>a_2=3</m>, <m>S=3, 4, 6, 8</m>. Then <m>F(a_1)=3, 6</m>; <m>f(a_1)=3</m>, <m>f(0)=6</m>; <m>F(a_2)=4, 6, 8</m>; <m>f(a_2)=4, 8</m>. Thus
+<md>
+<mrow>F(a_1, a_2)-F(a_1)-F(a_2)+F(0)=S-(3, 6)-(4, 6, 8)+6\equiv 0=f(a_1, a_2).</mrow>
+</md>
+</p>
+
+<p>
+A. Berger<!-- Original: footnote 17a --><fn xml:id="ch19-fn-17a"><pubtitle>Nova Acta Regiae Soc. Sc. Upsaliensis</pubtitle>, (3), 14, 1891, No. 2, 46, 104.</fn> called <m>f_1</m> conjugate to <m>f_2</m> if <m>\sum f_1(d)f_2(d)=1</m> for <m>k=1</m>, 0 for <m>k\gt 1</m>, when <m>d</m> ranges over the divisors of <m>k</m>. Let <m>g(mn)=g(m)g(n)</m>, <m>g(1)=1</m>. Write <m>h(k)=\sum f(d)f_1(\delta)g(\delta)</m>, where <m>d\delta=k</m>. Then <m>f(k)=\sum f_2(d)g(d)h(\delta)</m>. Dedekind's inversion formula is a special case. For, if <m>f_1(n)\equiv 1</m>, then <m>f_2(n)\equiv\mu(n)</m>.
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 18 --><fn xml:id="ch19-fn-18"><pubtitle>Jour. für Math.</pubtitle>, 111, 1893, 346. Applied in <xref ref="ch5" text="custom">Ch. V</xref>, Zsigmondy.<m>{}^{77}</m><!-- XREF: ch5, footnote 77 --></fn> stated that if, for every positive integer <m>r</m>,
+<md>
+<mrow>\sum_c f(r_c)=F(r),</mrow>
+</md>
+where <m>c</m> ranges over all combinations of powers <m>\leqq r</m> of the relatively prime positive integers <m>n_1, \dots, n_\rho</m>, while <m>r_c</m> denotes the greatest integer <m>\leqq r/c</m>, then
+<md>
+<mrow>f(r)=F(r)-\sum_n F(r_n)+\sum_{n,n'}F(r_{nn'})-\dots,</mrow>
+</md>
+where the summation indices <m>n, n', \dots</m> range over the combinations of <m>n_1, \dots, n_\rho</m> taken <m>1, 2, \dots</m> at a time.
+</p>
+
+<p>
+R. D. von Sterneck<!-- Original: footnote 19 --><fn xml:id="ch19-fn-19"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 4, 1893, 53<ndash/>6.</fn> noted that, if <m>d</m> ranges over the divisors of <m>n</m> <m>\sum\theta(d)=\psi(n)</m> implies that
+<md>
+<!-- As printed: the lower limit of the sum is "=1", with no j. -->
+<mrow>F(m)\equiv\psi(1)+\dots+\psi(m)=\sum_{=1}^{m}\theta(j)\left[\frac{m}{j}\right].</mrow>
+</md>
+Taking <m>m=1, \dots, n</m> and solving, we get <m>\theta(n)</m> expressed as a determinant of order <m>n</m>, whence
+<md>
+<mrow>\theta(n)=\psi(n)-\sum\psi(d_1)+\sum\psi(d_2)-\dots+(-1)^\nu\psi(d_\nu),</mrow>
+</md>
+if <m>n=p_1^{\alpha_1}\dots p_\nu^{\alpha_\nu}</m> and <m>d_\rho</m> is derived from <m>n</m> by reducing <m>\rho</m> exponents by unity.
+</p>
+
+<!-- page 445 (PDF 463) -->
+<p>
+P. Bachmann<!-- Original: footnote 20 --><fn xml:id="ch19-fn-20"><pubtitle>Die Analytische Zahlentheorie</pubtitle>, 1894, 310.</fn> proved that <m>f(n)=\sum_{k=1}^{k=\infty}F(kn)</m> implies that
+<md>
+<mrow>F(1)=\sum_{n=1}^{\infty}\mu(n)f(n).</mrow>
+</md>
+Write <m>X=[x/n]</m>. Taking <m>F(n)=X, nX, \Phi(X)</m>, whence <m>f(n)=T(X), n\sigma(X), D(X)</m>, respectively, we obtain Lipschitz's<m>{}^{50}</m><!-- XREF: ch10, footnote 50 --> (<xref ref="ch10" text="custom">Ch. X</xref>) formulas:
+<md>
+<mrow>[x]=\sum_{n=1}^{[x]}\mu(n)T\left[\frac{x}{n}\right]=\sum\mu(n)n\sigma\left[\frac{x}{n}\right],\qquad \Phi[x]=\sum\mu(n)D\left[\frac{x}{n}\right].</mrow>
+</md>
+</p>
+
+<p>
+Let <m>F(n)</m> be zero if <m>n</m> is not a divisor of <m>P</m> and write <m>\psi(P/n)</m> for <m>F(n)</m>. Hence if <m>d</m> divides <m>P</m>, <m>f(d)=\sum\psi(P/kd)</m> implies <m>\psi(P)=\sum\mu(d)f(d)</m>, where <m>k</m> ranges over the divisors of <m>P/d</m>, and <m>d</m> over those of <m>P</m>.
+</p>
+
+<p>
+D. von Sterneck<!-- Original: footnote 21 --><fn xml:id="ch19-fn-21"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 37, 342.</fn> considered a function <m>f(n)</m> with the properties: (i) <m>f(1)=1</m>; (ii) the g. c. d. of <m>f(m)</m> and <m>f(n)</m> is <m>f(d)</m> if <m>d</m> is the g. c. d. of <m>m</m> and <m>n</m>; (iii) for primes <m>p</m>, other than specified ones, one of the numbers <m>f(p\pm 1)</m> is divisible by <m>p</m>; (iv) the g. c. d. of <m>f(\rho n)/f(n)</m> and <m>f(n)</m> divides <m>\rho</m>. Then if <m>L(n)</m> is the l. c. m. of the values of <m>f</m> for all the divisors <m>\lt n</m> of <m>n</m>, <m>F(n)=f(n)\div L(n)</m> is an integer which can be given the form
+<md>
+<mrow>F(n)=\frac{f(n)\prod f\left(\frac{n}{p_ip_j}\right)\prod f\left(\frac{n}{p_ip_jp_kp_l}\right)\dots}{\prod f\left(\frac{n}{p_i}\right)\prod f\left(\frac{n}{p_ip_jp_k}\right)\dots},\qquad n=\prod p_i^{l_i}.</mrow>
+</md>
+</p>
+
+<p>
+The four properties hold for the function defined by the recursion formula <m>f(n)=\alpha f(n-1)+\beta f(n-2)</m>, where <m>\alpha</m> and <m>\beta</m> are relatively prime, with the initial conditions <m>f(1)=1</m>, <m>f(2)=\alpha</m>. For <m>\alpha=2x</m>, <m>\beta=b-x^2</m>, we have<!-- Original: footnote 22 --><fn xml:id="ch19-fn-22">Dirichlet, <pubtitle>Werke</pubtitle>, 1, 47<ndash/>62. See Dirichlet,<m>{}^{9}</m><!-- XREF: ch17, footnote 9 --> <xref ref="ch17" text="custom">Ch. XVII</xref>.</fn>
+<md>
+<mrow>f(n)=\frac{(x+\sqrt{b})^n-(x-\sqrt{b})^n}{2\sqrt{b}}.</mrow>
+</md>
+The case <m>\alpha=\beta=1</m> was discussed by Lucas<m>{}^{28}</m><!-- XREF: ch17, footnote 28 --> of <xref ref="ch17" text="custom">Ch. XVII</xref>, and his test for primality holds for the present generalization.
+</p>
+
+<p>
+The four properties hold also for
+<md>
+<mrow>f(n)=\frac{a^n-b^n}{a-b},</mrow>
+</md>
+if <m>a</m>, <m>b</m> are relatively prime;<!-- Original: footnote 23 --><fn xml:id="ch19-fn-23">Zsigmondy, <pubtitle>Monatshefte Math. Phys.</pubtitle>, 3, 1892, 265.</fn> then <m>f(p-1)</m> is divisible by <m>p</m> if <m>p</m> is a prime not dividing <m>a</m>, <m>b</m> or <m>a-b</m>.
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 24 --><fn xml:id="ch19-fn-24"><em>Ibid.</em>, 7, 1896, 190<ndash/>3.</fn> gave a generalized inversion formula. Let <m>N</m> be any multiple of the relatively prime integers <m>n_1, \dots, n_s</m>. Set
+<md>
+<mrow>F(m, N, \epsilon)=\sum f\left(\left[\frac{m}{d}\right], \frac{N}{d}, \epsilon d\right),</mrow>
+</md>
+where <m>d</m> ranges over those divisors <m>\leqq m</m> of <m>N</m> which are products of powers
+<!-- page 446 (PDF 464) -->
+of <m>n_1, \dots, n_s</m>. Then, if <m>\alpha</m> ranges over those divisors <m>d</m> which are divisible by no one of <m>\nu_1, \dots, \nu_{s'}</m>, chosen from <m>n_1, \dots, n_s</m>,
+<md>
+<mrow>\sum_{\alpha}f\left(\left[\frac{m}{\alpha}\right], \frac{N}{\alpha}, \epsilon\alpha\right)=F(m, N, \epsilon)-\sum_{\nu}F\left(\left[\frac{m}{\nu}\right], \frac{N}{\nu}, \epsilon\nu\right)</mrow>
+<mrow>+\sum_{\nu, \nu'}F\left(\left[\frac{m}{\nu\nu'}\right], \frac{N}{\nu\nu'}, \epsilon\nu\nu'\right)-\dots.</mrow>
+</md>
+The left member equals <m>F(m, N, \epsilon)</m> constructed for the numbers other than <m>\nu_1, \dots, \nu_{s'}</m> of the set <m>n_1, \dots, n_s</m>. For <m>s'=s</m>, we have
+<md>
+<mrow>f(m, N, \epsilon)=F(m, N, \epsilon)-\sum_n F\left(\left[\frac{m}{n}\right], \frac{N}{n}, \epsilon n\right)+\dots.</mrow>
+</md>
+The latter becomes the series in Bachmann<xref ref="ch19-fn-20" text="custom"><m>{}^{20}</m></xref> when <m>m=\infty</m>, <m>N=0</m>, <m>\epsilon=1</m>, while <m>n_1, n_2, \dots</m> are primes.
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 25 --><fn xml:id="ch19-fn-25"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 106, IIa, 1897, 761<ndash/>830.</fn> considered <m>\sigma(n)=\mu(1)+\mu(2)+\dots+\mu(n)</m> and proved that
+<md>
+<mrow>\sum_{j=g+1}^{n}\mu(j)\left[\frac{n}{j}\right]=\sigma\left(\frac{n}{1}\right)+\sigma\left(\frac{n}{2}\right)+\dots+\sigma\left(\frac{n}{g}\right)-g\sigma(g),</mrow>
+<mrow>\sigma(n)=2\sigma(g)-\sum_{r, s=1}^{g}\mu(r)\mu(s)\left[\frac{n}{rs}\right],\qquad g=[\sqrt{n}].</mrow>
+</md>
+By means of a table (pp. 781<ndash/>830) of the values of <m>\sigma(n)</m> and <m>\mu(n)</m> for <m>n\lt 10000</m>, it is verified that <m>|\sigma(n)|\lt\sqrt{n}</m> for <m>1\lt n\lt 10000</m>.
+</p>
+
+<p>
+D. von Sterneck<!-- Original: footnote 26 --><fn xml:id="ch19-fn-26"><em>Ibid.</em>, 835<ndash/>1024; 110, IIa, 1901, 1053<ndash/>1102; 121, IIa, 1912, 1083<ndash/>96; <pubtitle>Proc. Fifth Intern. Congress Math.</pubtitle>, 1912, I, 341<ndash/>3.</fn> verified the last result up to 500 000, and for 16 larger values under 5 million.
+</p>
+
+<p>
+A. Berger<!-- Original: footnote 27 --><fn xml:id="ch19-fn-27"><pubtitle>Öfversigt Vetenskaps-Akad. Förhand.</pubtitle>, Stockholm, 55, 1898, 579<ndash/>618.</fn> noted that, if <m>g(m)g(n)=g(mn)</m>, <m>g(1)=1</m>,
+<md>
+<mrow>\sum\mu(d)g(d)=\prod\{1-g(p)\}\qquad (n\gt 1),</mrow>
+</md>
+where <m>d</m> ranges over all divisors of <m>n</m>, <m>p</m> over the prime divisors of <m>n</m>. If <m>\sum g(m)</m> is absolutely convergent,
+<md>
+<mrow>\sum_{k=1}^{\infty}\mu(k)g(k)=\prod\{1-g(p)\},</mrow>
+</md>
+where <m>p</m> ranges over all primes.
+</p>
+
+<p>
+D. von Sterneck<!-- Original: footnote 28 --><fn xml:id="ch19-fn-28"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 9, 1898, 43<ndash/>5.</fn> noted that, if <m>\theta(x)\leqq 1</m> for every <m>x</m> and if
+<md>
+<mrow>\sum_{x=1}^{n}\theta(x)\left[\frac{n}{x}\right]=f(n),</mrow>
+</md>
+then
+<md>
+<mrow>\left|\sum_{k=1}^{n}\theta(k)\right|\lt\frac{n}{9}+6+\left|f(n)-f\left[\frac{n}{2}\right]-f\left[\frac{n}{3}\right]-f\left[\frac{n}{6}\right]\right|.</mrow>
+</md>
+In particular, <m>|\sum\mu(k)|\lt 8+n/9</m>.
+</p>
+
+<p>
+D. F. Seliwanov<!-- Original: footnote 29 --><fn xml:id="ch19-fn-29"><pubtitle>Math. Soc. St. Pétersbourg</pubtitle>, 1899, 120.</fn> gave Dedekind's formula with application to <m>\phi(n)</m>.
+</p>
+
+<p>
+H. von Koch<!-- Original: footnote 29a --><fn xml:id="ch19-fn-29a"><pubtitle>Öfversigt K. Vetensk.-Akad. Förhand.</pubtitle>, Stockholm, 57, 1900, 659<ndash/>68.</fn> defined <m>\mu(k)</m> by use of infinite determinants.
+</p>
+
+<!-- page 447 (PDF 465) -->
+<p>
+E. B. Elliott<m>{}^{96}</m><!-- XREF: ch5, footnote 96 --> of <xref ref="ch5" text="custom">Ch. V</xref> gave<!-- The page shows a speck under the v of "gave". --> a generalization of <m>\mu(n)</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 30 --><fn xml:id="ch19-fn-30"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 246<ndash/>257. His <m>\epsilon_n</m> is <m>\mu(n)</m>.</fn> defined the function <m>\rho(n, k)</m> of the g. c. d. <m>(n, k)</m> of <m>n</m>, <m>k</m> to be 1 if <m>(n, k)=1</m>, 0 if <m>(n, k)\gt 1</m>, and proved for any function <m>f(n, k)</m> of <m>(n, k)</m> the identity
+<md>
+<mrow>\sum_{k=1}^{n}\rho(n, k)f(n, k)=\sum_d\sum_{k=1}^{n/d}\mu(d)f(n, kd),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m>. The left member is thus the sum of the values of <m>f(n, k)</m> for <m>k\lt n</m> and prime to <m>n</m>. Set
+<md>
+<mrow>F(n, d)=\sum_{k=1}^{n/d}f(n, kd),\qquad \Phi(n, d)=\sum_{k=1}^{n/d}\rho\left(\frac{n}{d}, k\right)f(n, kd).</mrow>
+</md>
+Thus when <m>d</m> ranges over the divisors of <m>n</m>,
+<md>
+<mrow>F(n, 1)=\sum_d\Phi(n, d),\qquad \Phi(n, 1)=\sum\mu(d)F(n, d)</mrow>
+</md>
+are consequences of each other. The same is true (p. 274) for
+<md>
+<mrow>h(n)=\sum f(d)g\left(\frac{n}{d}\right),\qquad f(n)=\sum\mu(d)g(d)h\left(\frac{n}{d}\right),</mrow>
+</md>
+if <m>g(rs)=g(r)g(s)</m>. Application is made (p. 335) to mean values.
+</p>
+
+<p>
+E. M. Lémeray<!-- Original: footnote 31 --><fn xml:id="ch19-fn-31"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 1, 1901, 163<ndash/>7.</fn> gave a generalized inversion theorem. Let <m>\psi_2(a, b)</m> be symmetrical in <m>a</m>, <m>b</m> and such that the function <m>\psi_3</m> defined by
+<md>
+<mrow>\psi_3(a, b, c)=\psi_2\{a, \psi_2(b, c)\}</mrow>
+</md>
+is symmetrical in <m>a</m>, <m>b</m>, <m>c</m>. Then the function
+<md>
+<!-- The mark after b looks like a semicolon (a comma with a speck above it); read as a comma. -->
+<mrow>\psi_4(a, b, c, d)=\psi_3\{a, b, \psi_2(c, d)\}</mrow>
+</md>
+will be symmetrical in <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> and similarly for <m>\psi_k(a_1, \dots, a_k)</m>. For example,
+<md>
+<mrow>\psi_2(a, b)=a\sqrt{1+b^2}+b\sqrt{1+a^2},\qquad \psi_3=abc+\sum a\sqrt{1+b^2}\sqrt{1+c^2}.</mrow>
+</md>
+Let <m>v=\Omega(y, u)</m> be the solution of <m>y=\psi_2(u, v)</m> for <m>v</m>. The theorem states that, if <m>d_1, \dots, d_k</m> are the divisors of <m>m=p^\alpha q^\beta r^\gamma\dots</m> and if <m>F(m)</m> be defined by
+<md>
+<mrow>F(m)=\psi_k\{f(d_1),\dots, f(d_k)\},</mrow>
+</md>
+we have inversely <m>f(m)=\Omega(G, H)</m>, where
+<md>
+<mrow>G=\psi_\mu\left\{F(m), F\left(\frac{m}{pq}\right), F\left(\frac{m}{pr}\right),\dots, F\left(\frac{m}{pqrs}\right),\dots\right\},</mrow>
+<mrow>H=\psi_\nu\left\{F\left(\frac{m}{p}\right), F\left(\frac{m}{q}\right),\dots, F\left(\frac{m}{pqr}\right),\dots\right\},</mrow>
+</md>
+where <m>\mu</m> is the number of combinations of the distinct prime factors <m>p</m>, <m>q, \dots</m> of <m>m</m> taken <m>0, 2, 4, \dots</m> at a time, and <m>\nu</m> the number taken <m>1, 3, 5, \dots</m> at a time.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 32 --><fn xml:id="ch19-fn-32"><pubtitle>Verslag. Wiss. Ak. Wetenschappen</pubtitle>, Amsterdam, 10, 1901<ndash/>2, 195<ndash/>207 (German.) English transl. in <pubtitle>Proc. Sect. Sc. Ak. Wet.</pubtitle>, 4, 1902, 169<ndash/>181.</fn> defined <m>\mu(x)</m> to be <m>+1</m> if <m>x</m> is a unit of the field <m>R(i)</m> of complex integers or a product of an even number of distinct primes of
+<!-- page 448 (PDF 466) -->
+<m>R(i)</m>, <m>-1</m> if a product of an odd number, 0 if <m>x</m> is divisible by the square of a prime of <m>R(i)</m>. Let <m>\{m\}</m> denote a complete set of residues <m>\neq 0</m> of complex integers modulo <m>m</m>. Then the sum of the values of <m>f(x)</m> for all complex integers <m>x</m> relatively prime to a given one <m>n</m>, which are in <m>\{m\}</m>, equals <m>\sum\mu(d)\sum f(dx)</m>, where <m>d</m> ranges over all divisors of <m>n</m> in <m>\{m\}</m>, and <m>x</m> ranges over <m>\{m/d\}</m><!-- The page shows only a faint low mark between m and d, the remains of a worn stroke; read as the slash of m/d (compare the worn bar of d|m in Fleck's formula below). -->. This is due, for the case of real numbers, to Nazimov<m>{}^{167}</m><!-- XREF: ch5, footnote 167 --> of <xref ref="ch5" text="custom">Chapter V</xref>. Again, <m>\sum\mu(d)=1</m> or 0 according as norm <m>n</m> is 1 or <m>\gt 1</m>. Also <m>\sum f(d)=F(n)</m> implies <m>\sum\mu(d)F(n/d)=f(n)</m>.
+</p>
+
+<p>
+J. C. Kluyver<!-- Original: footnote 33 --><fn xml:id="ch19-fn-33"><pubtitle>Verslag. Wiss. Ak. Wetenschappen</pubtitle>, Amsterdam, 15, 1906, 423<ndash/>9. <pubtitle>Proc. Sect. Sc. Ak. Wet.</pubtitle>, 9, 1906, 408<ndash/>14.</fn> employed Kronecker's<xref ref="ch19-fn-30" text="custom"><m>{}^{30}</m></xref> identity for special functions <m>f</m> and obtained known results like
+<md>
+<mrow>\sum\cos\frac{2\pi\nu}{n}=\mu(n),\qquad \prod 2\sin\frac{\pi\nu}{n}=e^{\gamma(n)},</mrow>
+</md>
+where <m>\nu</m> ranges over the integers <m>\lt n</m> and prime to <m>n</m>, while <m>\gamma(n)</m> is Bougaief's<xref ref="ch19-fn-16" text="custom"><m>{}^{16}</m></xref> function <m>\nu(n)</m>.
+</p>
+
+<p>
+P. Fatou<!-- Original: footnote 34 --><fn xml:id="ch19-fn-34"><pubtitle>Acta Math.</pubtitle>, 30, 1906, 392.</fn> noted that Merten's <m>\sigma(n)</m> does not oscillate between finite limits. E. Landau<!-- Original: footnote 35 --><fn xml:id="ch19-fn-35"><pubtitle>Rend. Circ. Mat. Palermo</pubtitle>, 26, 1908, 250.</fn> proved that it is at most of the order of <m>ne^t</m>, where <m>t=-a\sqrt{\log n}</m>. Landau<!-- Original: footnote 36 --><fn xml:id="ch19-fn-36"><pubtitle>Rend. Circ. Mat. Palermo</pubtitle>, 23, 1907, 367<ndash/>373.</fn> noted that Furlan<!-- Original: footnote 37 --><fn xml:id="ch19-fn-37"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 18, 1907, 235<ndash/>240.</fn> made a false use of analysis and ideal theory to obtain a result of Landau's on Merten's<xref ref="ch19-fn-25" text="custom"><m>{}^{25}</m></xref> <m>\sigma(n)</m>.
+</p>
+
+<p>
+O. Meissner<!-- Original: footnote 37a --><fn xml:id="ch19-fn-37a"><pubtitle>Math. Naturw. Blätter</pubtitle>, 4, 1907, 85<ndash/>6.</fn> employed primes <m>p_i</m>, <m>q_i</m>. For <m>n=\prod p_i^{e_i}</m> set <m>\mathrm{Z}(n)=\prod e_i^{p_i}</m> and <m>\mathrm{Z}_2(n)=\mathrm{Z}\{\mathrm{Z}(n)\}</m>. Then <m>\mathrm{Z}(n)=n</m> only if <m>n</m> is <m>\prod p_i^{p_i}</m> or 16 or <m>\prod p_i^{q_i}q_i^{p_i}</m>. Next, <m>\mathrm{Z}_2(n)=n</m> in these three cases and when the exponents <m>e_i</m> in <m>n</m> are distinct primes; otherwise, <m>\mathrm{Z}_2(n)\lt n</m>. We have <m>[1/\mathrm{Z}(n)]=\mu^2(n)</m>.
+</p>
+
+<p>
+R. Hackel<!-- Original: footnote 38 --><fn xml:id="ch19-fn-38"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 118, 1909, IIa, 1019<ndash/>34.</fn> extended the method of von Sterneck<xref ref="ch19-fn-28" text="custom"><m>{}^{28}</m></xref> and obtained various closer approximations, one<!-- Original: footnote 39 --><fn xml:id="ch19-fn-39">Sylvester, <pubtitle>Messenger Math.</pubtitle>, (2), 21, 1891<ndash/>2, 113<ndash/>120.</fn> being
+<md>
+<mrow>\left|\sum\theta(k)\right|\lt\frac{n}{26}+152+\left|\sum f\left[\frac{n}{a}\right]-\sum f\left[\frac{n}{b}\right]\right|,</mrow>
+</md>
+where <m>a=1, 6, 10, 14, 105</m>; <m>b=2, 3, 5, 7, 11, 13, 385, 1001</m>.
+</p>
+
+<p>
+W. Kusnetzov<!-- Original: footnote 40 --><fn xml:id="ch19-fn-40"><pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 27, 1910, 335<ndash/>9.</fn> gave an analytic expression for <m>\mu(n)</m>.
+</p>
+
+<p>
+K. Knopp<m>{}^{160}</m><!-- XREF: ch10, footnote 160 --> of <xref ref="ch10" text="custom">Ch. X</xref> gave many formulas involving <m>\mu(n)</m>.
+</p>
+
+<p>
+A. Fleck<!-- Original: footnote 40a --><fn xml:id="ch19-fn-40a"><pubtitle>Sitzungsber. Berlin Math. Gesell.</pubtitle>, 15, 1915, 3<ndash/>8.</fn> generalized <m>\mu(m)\equiv\mu_1(m)</m> by setting
+<md>
+<mrow>\mu_k(m)=\prod_{i=1}^{\lambda}(-1)^{\alpha_i}\binom{k}{\alpha_i},\qquad m=\prod_{i=1}^{\lambda}p_i^{\alpha_i}.</mrow>
+</md>
+Using the zeta function (12)<!-- XREF: ch10, (12) --> of <xref ref="ch10" text="custom">Ch. X</xref>, and <m>\phi_k</m> of Fleck<m>{}^{125}</m><!-- XREF: ch5, footnote 125 --> of <xref ref="ch5" text="custom">Ch. V</xref>, we have
+<md>
+<!-- Printed on one line; set on two so that it fits the page. -->
+<!-- The bar of d|m under both sums is worn to a faint dot on the page; read as d|m. -->
+<mrow>\sum_{d|m}\mu_k(d)=\mu_{k-1}(m),\qquad \sum_{m=1}^{\infty}\frac{\mu_{k-1}(m)}{m^s}=\zeta(s)\sum_{m=1}^{\infty}\frac{\mu_k(m)}{m^s},</mrow>
+<mrow>\phi_k(m)=\sum_{d|m}d\mu_{k+1}\left(\frac{m}{d}\right).</mrow>
+</md>
+</p>
+
+<!-- page 449 (PDF 467) -->
+<p>
+The theorem <m>\sum_{n=1}^{\infty}\mu(n)/n=0</m> and other results on sums involving <m>\mu(n)</m> play an important rôle in the theory of the asymptotic distribution of primes. In accord with the plan of not entering into details on that topic (<xref ref="ch18" text="custom">Ch. XVIII</xref>), the reader is referred for the former topic to the history and exposition by E. Landau,<!-- Original: footnote 41 --><fn xml:id="ch19-fn-41"><pubtitle>Handbuch<ellipsis/>Verteilung der Primzahlen</pubtitle>, II, 1909, 567<ndash/>637, 676<ndash/>96, 901<ndash/>2.</fn> and to the subsequent papers by A. Axer,<!-- Original: footnote 42 --><fn xml:id="ch19-fn-42"><pubtitle>Prace mat. fiz.</pubtitle>, Warsaw, 21, 1910, 65<ndash/>95; <pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 120, 1911, IIa, 1253<ndash/>98.</fn> E. Landau,<!-- Original: footnote 43 --><fn xml:id="ch19-fn-43"><pubtitle>Sitzungsber. Ak. Wiss. Wien. (Math.)</pubtitle>, 120, 1911, IIa, 973<ndash/>88; <pubtitle>Rend. Circ. Mat. Palermo</pubtitle>, 34, 1912, 121<ndash/>31.</fn> and J. F. Steffensen.<!-- Original: footnote 44 --><fn xml:id="ch19-fn-44"><pubtitle>Analytiske Studier<ellipsis/></pubtitle>, Diss., Kjobenhavn, 1912, 148 pp. <pubtitle>Fortschritte</pubtitle>, 43, 262<ndash/>3. Extract in <pubtitle>Acta Math.</pubtitle>, 37, 1914, 75<ndash/>112.</fn>
+</p>
+
+<p>
+Proofs of <xref ref="ch19-eq-2" text="custom">(2)</xref> or <xref ref="ch19-eq-3" text="custom">(3)</xref> are given in the following texts:
+</p>
+
+<!-- The list is printed in small type, each entry with a hanging indent and no marker. -->
+<p>
+<ul marker="">
+<li>P. Bachmann, <pubtitle>Die Lehre von der Kreistheilung</pubtitle>, 1872, 8<ndash/>11; <pubtitle>Die Elemente der Zahlentheorie</pubtitle>, 1892, 40<ndash/>4; <pubtitle>Grundlehren der Neueren Zahlentheorie</pubtitle>, 1907, 26<ndash/>9.</li>
+<li>T. J. Stieltjes, <pubtitle>Théorie des nombres</pubtitle>, <pubtitle>Ann. fac. Toulouse</pubtitle>, 4, 1890, 21.</li>
+<li>Borel and Drach, <pubtitle>Introd. théorie des nombres</pubtitle>, 1895, 24<ndash/>6.</li>
+<li>E. Cahen, <pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 346<ndash/>350.</li>
+<li>E. Landau,<xref ref="ch19-fn-41" text="custom"><m>{}^{41}</m></xref> 577<ndash/>9.</li>
+</ul>
+</p>
+
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch19-section-numerical-integrals">
+<title>Numerical Integrals and Derivatives</title>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 55 --><fn xml:id="ch19-fn-55"><pubtitle>Journal de la Soc. Philomatique de Moscou</pubtitle>, 5, 1871.</fn> (Bugaiev) called <m>F(n)</m> the numerical integral of <m>f(n)</m> if <m>F(m)=\sum f(\delta)</m>, summed for all the divisors <m>\delta</m> of <m>m</m>, and called <m>f(n)</m> the numerical derivative function of <m>F(n)</m>, denoted by <m>DF(n)</m> symbolically.
+</p>
+
+<p>
+Granting that there is, for every <m>n</m>, the development
+<md>
+<mrow>F(n)=a_1[n]+a_2\left[\frac{n}{2}\right]+a_3\left[\frac{n}{3}\right]+\dots</mrow>
+</md>
+where <m>[x]</m> is the largest integer <m>\leqq x</m>, then <m>a_k</m> is the numerical derivative of <m>F(k)-F(k-1)</m>. He developed <m>[n^{1/2}]</m>, <m>[n^{1/3}]</m>, etc.
+</p>
+
+<p>
+N. V. Bougaief,<!-- Original: footnote 56 --><fn xml:id="ch19-fn-56"><pubtitle>Theory of numerical derivatives</pubtitle>, Moscow, 1870<ndash/>3, 222 pp. Extracts from <pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 5, I, 1870<ndash/>2, 1<ndash/>63; 6, 1872<ndash/>3, I, 133<ndash/>180, 199<ndash/>254, 309<ndash/>360 (reviewed in <pubtitle>Bull. Sc. Math. Astr.</pubtitle>, 3, 1872, 200<ndash/>2; 5, 1873, 296<ndash/>8; 6, 1874, 314<ndash/>6). Résumé by Bougaief, <pubtitle>Bull. Sc. Math. Astr.</pubtitle>, 10, I, 1876, 13<ndash/>32.</fn> after amplifying the preceding remarks, proved that
+<md>
+<mrow>\sum_{d\delta=n}\theta(\delta)\chi(d)=\psi(n),\qquad \theta(n)\theta(m)=\theta(nm)</mrow>
+</md>
+imply
+<md>
+<mrow>\chi(n)=\theta(n)D\left\{\frac{\psi(n)}{\theta(n)}\right\}.</mrow>
+</md>
+Writing <m>D^{-1}\theta(d)</m> for <m>\sum\theta(d)</m>, summed for the divisors <m>d</m> of <m>n</m>, we have
+<md>
+<mrow>D^\mu\sum\chi(\delta)\theta(d)=\sum\chi(\delta)D^\mu\theta(d),</mrow>
+</md>
+for any integer <m>\mu</m>, positive or negative. There are formulas like
+<!-- page 450 (PDF 468) -->
+<md>
+<mrow>n=\sum_{u=1}^{n}\mu^2(u)[\sqrt{n/u}],\qquad \sum_{u=1}^{n}\phi(u)=\tfrac{1}{2}+\tfrac{1}{2}\sum\mu(u)\left[\frac{n}{u}\right]^2,</mrow>
+<mrow>\sum\theta\left(\frac{n}{a}\right)\equiv\theta(\sqrt{n})\pmod{2},\qquad \sum\theta\left(\frac{n}{a^2}\right)-\sum\theta\left(\frac{n}{ab}\right)\equiv\theta(\sqrt[3]{n})\pmod{3},</mrow>
+</md>
+where <m>\theta(n)</m> is the number of primes <m>a\leqq n</m>. Other special results were cited under 155<!-- XREF: ch5, footnote 155 -->, <xref ref="ch5" text="custom">Ch. V</xref>; 6<!-- XREF: ch11, footnote 6 -->, <xref ref="ch11" text="custom">Ch. XI</xref>; 217<!-- XREF: ch18, footnote 217 -->, <xref ref="ch18" text="custom">Ch. XVIII</xref>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 56a --><fn xml:id="ch19-fn-56a"><pubtitle>Giornale di Mat.</pubtitle>, 25, 1887, 1<ndash/>13.</fn> treated <m>\sum f(\delta)</m> in connection with median and asymptotic formulas.
+</p>
+
+<p>
+Bougaief<!-- Original: footnote 57 --><fn xml:id="ch19-fn-57"><pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 14, 1888<ndash/>90, 169<ndash/>197; 16, 1891, 169<ndash/>197 (Russian).</fn> treated numerical integrals, noting formulas like
+<md>
+<mrow>\sum_{d|n}\xi\left(\frac{n}{d}\right)\psi(d)=\sum_{d|\frac{n}{a}}\psi(d)+\sum_{d|\frac{n}{b}}\psi(d)+\dots,</mrow>
+</md>
+where <m>\xi(n)</m> is the number of prime factors <m>a, b, \dots</m> of <m>n=a^\alpha b^\beta\dots</m>,
+<md>
+<!-- As printed: the index under the second sum on the left is d|^n, with no denominator. -->
+<mrow>\sum_{d|n}\psi(d)=\sum_{d|\frac{n}{a}}\psi(d)+\sum_{d|^{n}}\psi(a^\alpha d)=\sum_{d|\frac{n}{a}}\psi(ad)+\sum_{d|\frac{n}{a^\alpha}}\psi(d).</mrow>
+</md>
+</p>
+
+<p>
+Bougaief<!-- Original: footnote 58 --><fn xml:id="ch19-fn-58"><em>Ibid.</em>, 17, 1893<ndash/>5, 720<ndash/>59.</fn> gave a large number of formulas of the type
+<md>
+<mrow>\sum\psi(d)\left[\frac{n}{d}\right]=\sum\nolimits^{n}\psi(d)+\sum\nolimits^{[n/2]}\psi(d)+\sum\nolimits^{[n/3]}\psi(d)+\dots,</mrow>
+</md>
+where, on the left, <m>d</m> ranges over all the divisors of <m>m</m>; while, on the right, <m>d</m> ranges over those divisors of <m>m</m> which do not exceed <m>n</m>, <m>[n/2], \dots</m>, respectively.
+</p>
+
+<p>
+Bougaief<!-- Original: footnote 59 --><fn xml:id="ch19-fn-59"><pubtitle>Comptes Rendus Paris</pubtitle>, 119, 1894, 1259.</fn> gave the relation
+<md>
+<mrow>\sum_{d|n}\theta(\sqrt{d})=\sum_p\xi_0\left(\frac{n}{p^2}, n\right),</mrow>
+</md>
+where <m>p</m> ranges over all primes <m>\leqq\sqrt{n}</m>, and <m>\xi_k(m, n)</m> is the sum of the <m>k</m>th powers of all divisors <m>\leqq m</m> of <m>n</m>, so that <m>\xi_0</m> is their number, and <m>\theta(t)</m> is the number of primes <m>\leqq t</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 60 --><fn xml:id="ch19-fn-60"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 6, 1895, 208.</fn> noted that the preceding result is a case of
+<md>
+<mrow>\sum_{d|n}g(d)h\left(\frac{n}{d}\right)\sum_{\lambda=1}^{d}f(\lambda)=\sum_{\lambda=1}^{n}f(\lambda)\left\{\sum_{d_\lambda}g(d_\lambda)h\left(\frac{n}{d_\lambda}\right)\right\},</mrow>
+</md>
+where <m>d_\lambda</m> ranges over the divisors <m>\geqq\lambda</m> of <m>n</m>. Special cases are
+<md>
+<mrow>\sum_d d^\rho\theta_k\left(d^{\frac{1}{\mu}}\right)=\sum_a a^k\bar{\xi}_\rho(a^\mu, n),\qquad \sum_d d^\rho\theta_k\left\{\left(\frac{n}{d}\right)^{\frac{1}{\mu}}\right\}=\sum_a a^k\xi_\rho\left(\frac{n}{a^\mu}, n\right),</mrow>
+</md>
+where <m>\bar{\xi}_\rho(m, n)</m> is the sum of the <m>\rho</m>th powers of the divisors <m>\geqq m</m> of <m>n</m>.
+</p>
+
+<!-- page 451 (PDF 469) -->
+<p>
+Bougaief<!-- Original: footnote 60a --><fn xml:id="ch19-fn-60a"><pubtitle>Comptes Rendus Paris</pubtitle>, 120, 1895, 432<ndash/>4.</fn> noted that, for an arbitrary function <m>\psi</m>,
+<md>
+<mrow>\sum\psi(d)\left[\frac{n^2+a}{d}\right]=\sum_{u=1}^{n}\sum_{n=1}^{[(n^2+a)/u]}\psi(d),\qquad \sum_{u=1}^{n}\sum_{n=1}^{[n^2/u]}\psi(d)=n\sum_{u=1}^{n}\sum_{n=1}^{[n/u]}\psi(d).</mrow>
+</md>
+</p>
+
+<p>
+N. V. Bervi<!-- Original: footnote 61 --><fn xml:id="ch19-fn-61"><pubtitle>Mat. Sbornik</pubtitle> (Math. Soc. Moscow), 18, 1896, 519; 19, 1897, 182.</fn> treated numerical integrals extended over solutions of indeterminate equations, in particular for <m>n=a+b(x+y)+cxy</m>, <m>b^2=b+ac</m>.
+</p>
+
+<p>
+Bougaief<!-- Original: footnote 62 --><fn xml:id="ch19-fn-62"><em>Ibid.</em>, 18, 1896, 1<ndash/>54 (Russian); see <pubtitle>Jahrb. Fortschritte Math.</pubtitle>, 27, 1896, p. 158.</fn> considered definite numerical integrals, viz., sums over all divisors, between <m>a</m> and <m>b</m>, of <m>n</m>. He expressed sums of <m>[x]</m>, the greatest integer <m>\leqq x</m>, as sums of values of <m>\zeta(n, m)</m>, viz., the number of divisors <m>\leqq n</m> of <m>m</m>. Also sums of <m>\zeta</m>'s expressed as <m>\zeta_i(1)+\zeta_i(2)+\dots+\zeta_i(n)</m>, where <m>\zeta_i(n)</m> is the number of the divisors of <m>n</m> which are <m>i</m>th powers.
+</p>
+
+<p>
+I. I. Cistiakov<!-- Original: footnote 62a --><fn xml:id="ch19-fn-62a"><em>Ibid.</em>, 20, 1899, 595; see <pubtitle>Fortschritte</pubtitle>, 1899, 194.</fn> (Tschistiakow) treated the second numerical derivative.
+</p>
+
+<p>
+Bougaief<!-- Original: footnote 62b --><fn xml:id="ch19-fn-62b"><em>Ibid.</em>, 549<ndash/>595. Two of the formulas are given in <pubtitle>Fortschritte</pubtitle>, 1899, 194.</fn> gave 13 general formulas on numerical integrals.
+</p>
+
+<p>
+Bougaief<!-- Original: footnote 63 --><fn xml:id="ch19-fn-63"><em>Ibid.</em>, 21, 1900, 335, 499; see <pubtitle>Fortschritte</pubtitle>, 31, 1900, 197.</fn> gave a method of transforming a sum taken over <m>1, 2, \dots, n</m> into a sum taken over all the divisors of <m>n</m>. He obtains various identities between functions.
+</p>
+
+<p>
+D. J. M. Shelly,<!-- Original: footnote 64 --><fn xml:id="ch19-fn-64"><pubtitle>Asociación española</pubtitle>, Granada, 1911, 1<ndash/>12.</fn> using distinct primes <m>a, b, \dots</m>, called
+<md>
+<mrow>N'=N\left(\frac{\alpha}{a}+\frac{\beta}{b}+\dots\right)</mrow>
+</md>
+the derivative of <m>N=a^\alpha b^\beta\dots</m>. Similar definitions are given for derivatives of fractions and for the case of fractional exponents <m>\alpha, \beta, \dots</m>. The primes are the only integers whose derivatives are unity.
+</p>
+
+</section>
+
 </chapter>

@@ -1,8 +1,631 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XX. Properties of the digits of numbers -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed with it, preceded by its printed -->
+<!-- number.  Any other mention of the same reference number (earlier or later) is an xref to that fn -->
+<!-- showing the printed number as a superscript (as in ch10, ch12, ch13, ch15, ch18). -->
+<!-- The chapter has no headings below its title: it is a run of paragraphs. -->
 <chapter xml:id="ch20" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Properties of the digits of numbers</title>
-    <p>
-        Not yet transcribed (printed pages 453-465).
-    </p>
+
+<!-- page 453 (PDF 471) -->
+<p>
+John Hill<!-- Original: footnote 1 --><fn xml:id="ch20-fn-1"><pubtitle>Arithmetic, both in Theory and Practice</pubtitle>, ed. 4, London, 1727, 322.</fn> noted that <m>139854276=11826^2</m> is formed of the nine digits permuted and believed erroneously that it is the only such square.
+</p>
+
+<p>
+N. Brownell<!-- Original: footnote 1a --><fn xml:id="ch20-fn-1a"><pubtitle>The Gentleman's Diary, or Math. Repository</pubtitle>, London, 1767; Davis' ed., 2, 1814, 123.</fn> found 169 and 961 as the squares whose three digits are in reverse order and whose roots are composed of the same digits in reverse order. The least digit in the roots is also the least in the squares, while the greatest digit in the roots is one-third of the greatest in the squares and one-half of the digit in the tens place.
+</p>
+
+<p>
+W. Saint<!-- Original: footnote 1b --><fn xml:id="ch20-fn-1b"><pubtitle>Jour. Nat. Phil. Chem. Arts</pubtitle> (ed., Nicholson), London, 24, 1809, 124<ndash/>6.</fn> proved that every odd number <m>N</m> not divisible by 5 is a divisor of a number <m>11\dots 1</m> of <m>D\leqq N</m> digits [by a proof holding only for <m>N</m> prime also to 3]. For, let <m>1\dots 1</m> (to <m>D</m> digits) have the quotient <m>q</m> and remainder <m>r</m> when divided by <m>D</m>. This remainder <m>r</m> must recur if the number of digits 1 be increased sufficiently. Hence let <m>1\dots 1</m> (to <m>D+d</m> digits) give the remainder <m>r</m> and quotient <m>Q</m> when divided by <m>D</m>. By subtraction, <m>D(Q-q)=1\dots 10\dots 0</m> (with <m>d</m> units followed by <m>D</m> zeros). Hence if <m>1\dots 1</m> (to <m>d</m> digits) were not divisible by every odd number <m>\leqq D</m> and prime to 5 [and to 3], there would be a remainder <m>R</m>; then <m>R0\dots 0</m> (with <m>D</m> zeros) would be divisible by an odd number prime to 5 [and to 3], which is impossible.
+</p>
+
+<p>
+P. Barlow<!-- Original: footnote 1c --><fn xml:id="ch20-fn-1c"><pubtitle>The Gentleman's Diary, or Math. Repository</pubtitle>, London, 1810, 38<ndash/>9, Quest. 952.</fn> stated, and several gave inadequate proofs, that no square has all its digits alike. He<!-- Original: footnote 1d --><fn xml:id="ch20-fn-1d"><em>Ibid.</em>, 1810, 39<ndash/>40, Quset. 953.<!-- As printed: "Quset." --></fn> stated and proved that <m>111111111^2=12345678987654321</m> is the largest square such that if unity be subtracted from each of its digits and again from each digit of the remainder, etc., all zeros being suppressed, each remainder is a square. Denote <m>(10^k-1)/(10-1)</m> by <m>\{k\}</m>. Then <m>\{\frac{1}{2}(x+1)\}^2</m> has <m>x</m> digits and exceeds <m>\{x\}</m> by <m>10\{\frac{1}{2}(x-1)\}^2</m>. Since zeros are suppressed we have a square as remainder, and the process can be repeated. It is stated that therefore the property holds only for <m>1^2</m>, <m>11^2</m>, <m>111^2, \dots</m>.
+</p>
+
+<p>
+Several<!-- Original: footnote 1e --><fn xml:id="ch20-fn-1e"><em>Ibid.</em>, 1811, 33<ndash/>4, Quest. 960.</fn> found that 135 is the only number <m>N</m> composed of three digits in arithmetical progression such that the digits will be reversed if 132 times the middle digit be added to <m>N</m>.
+</p>
+
+<p>
+W. Saint<!-- Original: footnote 1f --><fn xml:id="ch20-fn-1f"><pubtitle>Ladies' Diary</pubtitle>, 1810<ndash/>11, Quest., 1218; Leybourn's <pubtitle>M. Quest. L. D.</pubtitle>, 4, 1817, 139<ndash/>41.</fn> found the least integral square ending with the greatest number of equal digits. The possible final digits are 1, 4, 5, 6, 9. Any square is of the form <m>4n</m> or <m>4n+1</m>. Hence the final digit is 4. If the square terminated with more than three 4's, its quotient by 4 would be a square ending with two 1's, just proved to be impossible. Of the numbers ending with
+<!-- page 454 (PDF 472) -->
+three 4's, the least is 1444. J. Davey discussed only numbers of 3 or 4 digits of which the last 2 or 3 are equal, respectively.
+</p>
+
+<p>
+Several<!-- Original: footnote 1g --><fn xml:id="ch20-fn-1g"><pubtitle>Ladies' Diary</pubtitle>, 1811<ndash/>12, Quest. 1231; Leybourn, <em>l. c.</em>, 153<ndash/>4.</fn> found that the squares 169 and 961 are composed of the same digits in reverse order, have roots of two digits in reverse order, while the sum of the digits in each square equals the square of the sum of the digits in each root; finally, the sum of the digits in each root equals the square of their difference.
+</p>
+
+<p>
+An anonymous writer<!-- Original: footnote 2 --><fn xml:id="ch20-fn-2"><pubtitle>Annales de Math.</pubtitle> (ed., Gergonne), 3, 1812<ndash/>3, 384.</fn> proposed the problem to find a number <m>n</m> given the product of <m>n</m> by the number obtained from <m>n</m> by writing its digits in reverse order [Laisant<xref ref="ch20-fn-18" text="custom"><m>{}^{18}</m></xref>].
+</p>
+
+<p>
+P. Tédenat<!-- Original: footnote 3 --><fn xml:id="ch20-fn-3"><em>Ibid.</em>, 5, 1814<ndash/>5, 309<ndash/>321. Problem proposed on p. 220.<!-- page of the Annales, not of this book --></fn> considered the problem to find a number of <m>n</m> digits whose square ends with the same <m>n</m> digits in the same order. If <m>a</m> is such a number of <m>n-1</m> digits, so that <m>a^2=10^{n-1}b+a</m>, we can find a digit <m>A</m> to annex at the left of <m>a</m> to obtain a desired number <m>10^{n-1}A+a</m> of <m>n</m> digits. Squaring the latter, we obtain the condition <m>(2a-1)A\equiv -b\pmod{10}</m>.
+</p>
+
+<p>
+J. F. Français<!-- Original: footnote 4 --><fn xml:id="ch20-fn-4"><em>Ibid.</em>, 321<ndash/>2.</fn> noted the solutions
+<md>
+    <mrow>x\amp =2^np=5^nq+1, \amp x^2\amp =10^npq+x,</mrow>
+    <mrow>y\amp =5^nr=2^ns+1, \amp y^2\amp =10^nrs+y,</mrow>
+</md>
+in which the resulting condition <m>2^np-5^nq=1</m> or <m>5^nr-2^ns=1</m> is to be satisfied. Special solutions are given by <m>n=1</m>, <m>p=3</m>; <m>n=2</m>, <m>p=19</m>; <m>n=3</m>, <m>p=47</m>; <m>n=4</m>, <m>p=586</m>; etc., to <m>n=7</m>.
+</p>
+
+<p>
+J. D. Gergonne<!-- Original: footnote 5 --><fn xml:id="ch20-fn-5"><em>Ibid.</em>, 322<ndash/>7.</fn> generalized the problem to base <m>B</m>. Then
+<md>
+    <mrow>x(x-1)=B^ny.</mrow>
+</md>
+Let <m>p</m>, <m>q</m> be relatively prime and set <m>B^n=pq</m>. Then <m>x=pt</m>, <m>x-1=qu</m>, or vice versa. The condition <m>pt-qu=1</m> is solved for <m>t</m>, <m>u</m>. When <m>B=10</m>, <m>n=20</m>, the least <m>u</m> is 81199.
+</p>
+
+<p>
+Anonymous writers<!-- Original: footnote 6 --><fn xml:id="ch20-fn-6"><em>Ibid.</em>, 19, 1828<ndash/>9, 256; 20, 1829<ndash/>30, 304<ndash/>5.</fn> stated and proved by use of the decimal fraction for <m>1/n</m> that every number divides a number of the form <m>9\dots 90\dots 0</m>.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 7 --><fn xml:id="ch20-fn-7"><em>Ibid.</em>, 20, 1829<ndash/>30, 349<ndash/>352; <pubtitle>Jour. für Math.</pubtitle>, 5, 1830, 296.</fn> proved the generalization: Every number divides a number obtained by repeating any given set of digits and affixing a certain number of zeros, as <m>23\dots 230\dots 0</m>.
+</p>
+
+<p>
+Several<!-- Original: footnote 7a --><fn xml:id="ch20-fn-7a"><pubtitle>Ladies' Diary</pubtitle>, 1820, 36, Quest. 1347.</fn> found a square whose root has two digits, their quotient being equal to their difference. By <m>x/y=x-y</m>, <m>x=y+1+1/(y-1)</m>, an integer, whence <m>y=2</m>, <m>x=4</m>. Thus the squares are <m>24^2</m> or <m>42^2</m>.
+</p>
+
+<p>
+The<!-- Original: footnote 7b --><fn xml:id="ch20-fn-7b"><em>Ibid.</em>, 1822, 33, Quest. 1374.</fn> three digits of a number are in geometrical progression; the product of the sum of their cubes by the cube of their sum is 1663129; if the number obtained by reversing the digit be divided by the middle digit, the
+<!-- page 455 (PDF 473) -->
+quotient is <m>46\frac{1}{3}</m>. By the last condition, the middle digit must be 3, since not a higher multiple of 3. Hence the number is 931.
+</p>
+
+<p>
+To find a symmetrical number <m>abcba</m> of five digits whose square exhibits all ten digits, W. Rutherford<!-- Original: footnote 7c --><fn xml:id="ch20-fn-7c"><pubtitle>Ladies' Diary</pubtitle>, 1835, 38, Quest. 1576.</fn> noted that the square is divisible by 9 since the sum of the digits is divisible by 9. Hence the sum of the digits of the number is divisible by 3. Also <m>a\geqq 3</m>. Taking <m>c=a+b</m>, <m>c=8</m>, he got 35853. J. Sampson noted also the answers 84648, 97779.
+</p>
+
+<p>
+J. A. Grunert<!-- Original: footnote 8 --><fn xml:id="ch20-fn-8"><pubtitle>Jour. für Math.</pubtitle>, 5, 1830, 185<ndash/>6.</fn> proved by use of Euler's generalization of Fermat's theorem that<xref ref="ch20-fn-6" text="custom"><m>{}^{6}</m></xref> every number divides <m>9\dots 90\dots 0</m>.<!-- A pencil stroke after this sentence is a reader's mark, not transcribed. -->
+</p>
+
+<p>
+Drot<!-- Original: footnote 8a --><fn xml:id="ch20-fn-8a"><pubtitle>Nouv. Ann. Math.</pubtitle>, 4 1845, 637<ndash/>44; 5, 1846, 25. For references to tables of powers, 13, 1854, 424<ndash/>5.<!-- As printed: no comma after "4". --></fn> asked for the values of <m>x</m> for which <m>N^x</m> has the same final <m>k</m> digits as <m>N</m>, when <m>k=1</m>, 2 or 3.
+</p>
+
+<p>
+J. Bertrand<!-- Original: footnote 8b --><fn xml:id="ch20-fn-8b"><em>Ibid.</em>, 8, 1849, 354.</fn> discussed the numbers of digits of certain numbers.
+</p>
+
+<p>
+A. G. Emsmann<!-- Original: footnote 9 --><fn xml:id="ch20-fn-9"><pubtitle>Abhandlung über eine Aufgabe aus der Zahlentheorie</pubtitle>, Progr. Frankfurt, 1850, 36 pp.</fn> treated a number <m>b</m> of <m>n</m> digits to base 10 equal to the product of the sum of its digits by <m>a</m>, and such that if another number of <m>n</m> digits be subtracted from <m>b</m> the remainder shall equal the number obtained by writing the digits of <m>b</m> in reverse order.
+</p>
+
+<p>
+J. Booth<!-- Original: footnote 10 --><fn xml:id="ch20-fn-10"><pubtitle>Proc. Roy. Soc. London</pubtitle>, 7, 1854<ndash/>5, 42<ndash/>3.</fn> noted that a number of six digits formed by repeating any set of three digits is divisible by 7, 11, 13 [since by 1001].
+</p>
+
+<p>
+G. Bianchi<!-- Original: footnote 10a --><fn xml:id="ch20-fn-10a"><pubtitle>Proprieta e rapporti de' numeri interi e composti colle cifre semplici . . .</pubtitle>, Modena, 1856. Same in <pubtitle>Mem. di Mat. e di Fis. Soc. Ital. Sc.</pubtitle>, Modena, (2), 1, 1862, 1<ndash/>36, 207.</fn> noted various numerical relations like <m>10^9=11111111+8.1111111+8.9.111111+\dots+8.9^6.1+9^8=2222222+\dots+7.8^6.2+8^8</m>, <m>98=(12-1-0)9-1</m>, <m>987=(123-12-1)9-3</m>, <m>9876=(1234-123-13)9-6</m>.
+</p>
+
+<p>
+C. M. Ingleby<!-- Original: footnote 11 --><fn xml:id="ch20-fn-11"><pubtitle>Oxford, Cambr. and Dublin Messenger Math.</pubtitle>, 3, 1866, 30<ndash/>31.</fn> added the digits of a number <m>N</m> written to base <m>r</m>, then added the digits of this sum, etc., finally obtaining a number, designated <m>SN</m>, of a single digit; and proved that <m>S(MN)=S(SM\cdot SN)</m>.
+</p>
+
+<p>
+P. W. Flood<!-- Original: footnote 11a --><fn xml:id="ch20-fn-11a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 7, 1867, 30.</fn> proved that 64 is the only square the sum of whose digits less unity and product plus unity are squares.
+</p>
+
+<p>
+G. Cantor<!-- Original: footnote 12 --><fn xml:id="ch20-fn-12"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 14, 1869, 121<ndash/>8.<!-- The dash is printed broken, like "=". --></fn> employed any distinct positive integers <m>a, b, \dots</m>, considered the system of integers in which <m>a</m> occurs <m>\bar{a}</m> times, <m>b</m> occurs <m>\bar{b}</m> times, etc., and called a system simple if every number can be expressed in a single way in the form <m>\alpha a+\beta b+\dots</m>, where <m>\alpha=0, 1, \dots, \bar{a}</m>; <m>\beta=0, 1, \dots, \bar{b}</m>; <m>\dots</m>. A system is simple if and only if each basal number <m>k</m> divides the next one <m>l</m> and if <m>k</m> occurs <m>\bar{k}=(l/k)-1</m> times.
+</p>
+
+<p>
+G. Barillari<!-- Original: footnote 13 --><fn xml:id="ch20-fn-13"><pubtitle>Giornale di Mat.</pubtitle>, 9, 1871, 125<ndash/>135.</fn> noted that, if 10 belongs to the exponent <m>m</m> modulo <m>b</m>, the number <m>P=\alpha\beta\dots\lambda\alpha\beta\dots\lambda\dots</m>, obtained by repeating <m>h</m> times (<m>h\gt 1</m>) any set of <m>n</m> digits, is divisible by <m>b</m> if <m>b</m> is prime to <m>10^n-1</m> and if <m>nh</m> is a multiple
+<!-- page 456 (PDF 474) -->
+of <m>m</m>, but <m>P</m> is not divisible by <m>b</m> if <m>nh</m> is not a multiple of <m>m</m>. If <m>b</m> divides <m>10^n-1</m>, <m>P</m> is divisible by <m>b</m> when <m>h=b</m>, but not divisible by <m>b</m> when <m>h</m> is not a multiple of <m>b</m>.
+</p>
+
+<p>
+A. Morel<!-- Original: footnote 14 --><fn xml:id="ch20-fn-14"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 10, 1871, 44<ndash/>6, 187<ndash/>8.</fn> proved that the numbers ending with 12, 38, 62 or 88 are the only ones whose squares end with two equal digits.
+</p>
+
+<p>
+H. Hoskins<!-- Original: footnote 14a --><fn xml:id="ch20-fn-14a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 15, 1871, 89<ndash/>91.</fn> found the sum of the 117852 numbers of 7 digits which can be formed with the digits 1, 1, 2, 2, 2, 2, 2, 3, 3, 4, 5, 6, 7.
+</p>
+
+<p>
+J. Plateau<!-- Original: footnote 15 --><fn xml:id="ch20-fn-15"><pubtitle>Bull. Acad. Roy. de Belgique</pubtitle>, (2), 16, 1863, 62; 28, 1874, 468<ndash/>476.</fn> noted that every odd number not ending with 5 has a multiple of the form <m>11\dots 1</m> [Saint<xref ref="ch20-fn-1b" text="custom"><m>{}^{1b}</m></xref>].
+</p>
+
+<p>
+P. Mansion<!-- Original: footnote 16 --><fn xml:id="ch20-fn-16"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 1, 1874<ndash/>5, 8<ndash/>12; <pubtitle>Mathesis</pubtitle>, 3, 1883, 196<ndash/>7. <pubtitle>Bull. Bibl. Storia Sc. Mat.</pubtitle>, 10, 1877, 476<ndash/>7.</fn> proved the theorem of Plateau.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 17 --><fn xml:id="ch20-fn-17"><pubtitle>Messenger Math.</pubtitle>, 5, 1875<ndash/>6, 3<ndash/>5.</fn> deduced Crelle's<xref ref="ch20-fn-7" text="custom"><m>{}^{7}</m></xref> theorem from Plateau's.<xref ref="ch20-fn-15" text="custom"><m>{}^{15}</m></xref>
+</p>
+
+<p>
+C. A. Laisant<!-- Original: footnote 18 --><fn xml:id="ch20-fn-18"><pubtitle>Mém. soc. sc. phys. et nat. de Bordeaux</pubtitle>, (2), 1, 1876, 403<ndash/>11.</fn> treated a problem<xref ref="ch20-fn-2" text="custom"><m>{}^{2}</m></xref> on reversing digits.
+</p>
+
+<p>
+G. R. Perkins<!-- Original: footnote 18a --><fn xml:id="ch20-fn-18a"><pubtitle>Math. Miscellany</pubtitle>, Flushing, N. Y., 2, 1839, 92.</fn> and A. Martin<!-- Original: footnote 19 --><fn xml:id="ch20-fn-19"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 26, 1876, 28.</fn> stated that all powers of numbers ending with 12890625 end with the same digits.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 20 --><fn xml:id="ch20-fn-20"><pubtitle>Mém. Societé Sc. Liège</pubtitle>, (2), 6, 1877, No. 4.</fn> noted that the g. c. d. of two numbers of the form <m>1\dots 1</m> of <m>n</m> and <m>n'</m> digits is of like form and has <m>\Delta</m> digits, where <m>\Delta</m> is the g. c. d. of <m>n</m> and <m>n'</m>.
+</p>
+
+<p>
+Lloyd Tanner,<!-- Original: footnote 20a --><fn xml:id="ch20-fn-20a"><pubtitle>Messenger Math.</pubtitle>, 7, 1877<ndash/>8, 63<ndash/>4. Cases <m>r\leqq 12</m>, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 28, 1878, 32<ndash/>4.</fn> generalizing Martin's<xref ref="ch20-fn-19" text="custom"><m>{}^{19}</m></xref> question, found how many numbers <m>N</m> of <m>n</m> digits to the base <m>r</m> end with the same digits as their squares, i. e., <m>N^2-N=Kr^n</m>. If <m>r^n</m> is the product of <m>q</m> powers of primes, there are <m>2^q-2</m> values of <m>N</m>. He<!-- Original: footnote 20b --><fn xml:id="ch20-fn-20b"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 29, 1878, 94<ndash/>5.</fn> found numbers <m>M</m> and <m>N</m> with <m>n</m> digits to the base <m>r</m> such that the numbers formed by prefixing <m>M</m> to <m>N</m> and <m>N</m> to <m>M</m> have a given ratio.
+</p>
+
+<p>
+J. Plateau<!-- Original: footnote 21 --><fn xml:id="ch20-fn-21"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 61<ndash/>63.</fn> proposed the problem to find two numbers whose product has all its digits alike. Angenot noted that
+<md>
+    <mrow>\frac{b^{pq}-1}{b^p-1},\qquad \frac{b^p-1}{b-1}</mrow>
+</md>
+give a solution for base <m>b</m>. Catalan<xref ref="ch20-fn-21" text="custom"><m>{}^{21}</m></xref> noted that Euler's theorem
+<md>
+    <mrow>\frac{b^{\phi(n)}-1}{b-1}=nm</mrow>
+</md>
+for <m>n</m> prime to <m>b</m>, furnishes a solution <m>n</m>, <m>m</m>.
+</p>
+
+<p>
+Lloyd Tanner<!-- Original: footnote 22 --><fn xml:id="ch20-fn-22"><em>Ibid.</em>, 5, 1879, 217; 6, 1880, 43.</fn> stated and Laisant proved that 87109376 and 12890625 are the only numbers of 8 digits whose squares end with the same 8 digits.
+</p>
+
+<!-- page 457 (PDF 475) -->
+<p>
+Moret-Blanc<!-- Original: footnote 23 --><fn xml:id="ch20-fn-23"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 18, 1879, 329; proposed by Laisant, 17, 1878, 480.</fn> proved that 1, 8, 17, 18, 26, 27 are the only numbers equal to the sum of the digits of their cubes.
+</p>
+
+<p>
+C. Berdellé<!-- Original: footnote 23a --><fn xml:id="ch20-fn-23a"><pubtitle>Assoc. franç.</pubtitle>, 8, 1879, 176<ndash/>9.</fn> considered the last <m>n</m> digits of numbers, in particular of <m>5^k</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 24 --><fn xml:id="ch20-fn-24"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 519; <pubtitle>Mathesis</pubtitle>, 1888, 103.</fn> noted that the sum of the <m>p</m>th powers of ten consecutive integers ends with 5 unless <m>p</m> is a multiple of 4, when it ends with 3.
+</p>
+
+<p>
+F. de Rocquigny<!-- Original: footnote 25 --><fn xml:id="ch20-fn-25"><pubtitle>Les Mondes</pubtitle>, 53, 1880, 410<ndash/>2.</fn> noted that if a number of <m>n</m> digits equals the sum of the <m>2^n-1</m> products of its digits taken <m>1, 2, \dots, n</m> at a time, its final <m>n-1</m> digits are all 9.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 26 --><fn xml:id="ch20-fn-26"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 387; <pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 144, 287; 1884, 160.</fn> considered the period of the digits of rank <m>n</m> in powers of 5.
+</p>
+
+<p>
+Lists<!-- Original: footnote 26a --><fn xml:id="ch20-fn-26a"><pubtitle>Math. Magazine</pubtitle>, 1, 1882<ndash/>4; 69<ndash/>70; <pubtitle>l'intermédiaire des math.</pubtitle>, 4, 1897, 168; 14, 1907, 135; <pubtitle>Sphinx-Oedipe</pubtitle>, 1908<ndash/>9, 35; 5, 1910, 64; <pubtitle>Educ. Times</pubtitle>, March, 1905. <pubtitle>Math. Quest. Educ. Times</pubtitle>, 52, 1890, 61; (2), 8, 1905, 83<ndash/>6 (with history).</fn> have been given of squares formed by the nine digits <m>\gt 0</m>, or the ten digits, not repeated.
+</p>
+
+<p>
+O. Kessler<!-- Original: footnote 27 --><fn xml:id="ch20-fn-27"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 28, 1883, 60<ndash/>64.</fn> gave a table of divisors of numbers formed by repeating a given set of digits a small number of times.
+</p>
+
+<p>
+T. C. Simmons<!-- Original: footnote 27a --><fn xml:id="ch20-fn-27a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 41, 1884, 28<ndash/>9, 64<ndash/>5.</fn> noted that, if the sum of the digits of <m>n</m> is 10, that of <m>2n</m> is 11 unless each digit of <m>n</m> is <m>\lt 5</m> or two are 5. For 4 digits the numbers of each type are counted.
+</p>
+
+<p>
+J. S. Mackay<!-- Original: footnote 28 --><fn xml:id="ch20-fn-28"><pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, 4, 1885<ndash/>6, 55<ndash/>56.</fn> treated the last subject.
+</p>
+
+<p>
+E. Lemoine<!-- Original: footnote 29 --><fn xml:id="ch20-fn-29"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 4, 1885, 150<ndash/>1.</fn> considered numbers like <m>A=8607004053</m> such that, if <m>a</m> is the number derived by reversing the digits of <m>A</m>, the sum <m>A+a=12111011121</m> reverses into itself.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 30 --><fn xml:id="ch20-fn-30"><pubtitle>Jornal de sc. math. e ast.</pubtitle>, 7, 1886, 117<ndash/>128.</fn> considered the sum <m>\sigma(N)</m> of the digits of the first <m>N</m> integers. If <m>N_p=a_p\cdot 10^p+\dots+a_1\cdot 10+a_0</m> and <m>d=a_p\cdot 10^p-1</m>, then
+<md>
+    <mrow>\sigma(d)=10^{p-1}\cdot 5a_p(a_p-1+9p),\qquad \sigma(N_p)=\sigma(d)+(N_{p-1}+1)a_p+\sigma(N_{p-1}).</mrow>
+</md>
+Hence
+<md>
+    <mrow>\sigma(N_p)=\tfrac{1}{2}a_0(a_0+1)+\sum_{i=1}^{p}a_i\{10^{i-1}\cdot 5(a_i-1+9i)+N_{i-1}+1\}.<!-- The final stop is printed raised, like a centred dot. --></mrow>
+</md>
+The number of digits in <m>1, \dots, N</m> is <m>(p+1)(N+1)-(10^{p+1}-1)/9</m>. See the next paper.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 31 --><fn xml:id="ch20-fn-31"><em>Ibid.</em>, 8, 1887, 101<ndash/>3; <pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 190.</fn> noted that, in writing down the natural numbers <m>1, \dots, N</m>, where <m>N</m> is composed of <m>n</m> digits, the total number of digits written is <m>n(N+1)-1_n</m>, where <m>1_n=1\dots 1</m> (to <m>n</m> digits).
+</p>
+
+<p>
+E. Barbier<!-- Original: footnote 31a --><fn xml:id="ch20-fn-31a"><pubtitle>Comptes Rendus Paris</pubtitle>, 105, 1887, 795, 1238.</fn> asked what is the <m>10^{1000}</m>th digit written if the series of natural numbers be written down.
+</p>
+
+<!-- page 458 (PDF 476) -->
+<p>
+L. Gegenbauer<!-- Original: footnote 31b --><fn xml:id="ch20-fn-31b"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 95, 1887, II, 618<ndash/>27.</fn> proved generalizations of Cantor's<xref ref="ch20-fn-12" text="custom"><m>{}^{12}</m></xref> theorems, allowing negative coefficients. Given the distinct positive integers <m>\alpha_1, \alpha_2, \dots</m>, every positive integer is representable in a single way as a linear homogeneous function of <m>\alpha_1, \alpha_2, \dots</m> with integral coefficients if each <m>\alpha_\lambda</m> is divisible by <m>\alpha_{\lambda-1}</m> and the quotient equals the number of permissible values of the coefficients of the smaller of the two.
+</p>
+
+<p>
+R. S. Aiyar and G. G. Storr<!-- Original: footnote 31c --><fn xml:id="ch20-fn-31c"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 47, 1887, 64.</fn> found the number <m>p_n</m> of integers the sum of whose digits (each <m>\gt 0</m>) is <m>n</m>, by use of <m>p_n=p_{n-1}+\dots+p_{n-9}</m>.<!-- The final stop is printed raised. -->
+</p>
+
+<p>
+E. Strauss<!-- Original: footnote 32 --><fn xml:id="ch20-fn-32"><pubtitle>Acta Math.</pubtitle>, 11, 1887<ndash/>8, 13<ndash/>18.</fn> proved that, if <m>\alpha_1, \alpha_2, \dots</m> are any integers <m>\gt 1</m>, every positive rational or irrational number <m>\lt 1</m> can be written in the form
+<md>
+    <mrow>\frac{a_1}{\alpha_1}+\frac{a_2}{\alpha_1\alpha_2}+\frac{a_3}{\alpha_1\alpha_2\alpha_3}+\dots\qquad (a_1\lt \alpha_1,\ a_2\lt \alpha_2, \dots),</mrow>
+</md>
+the <m>a</m>'s being integers, and in a single way except in the case in which all the <m>a_i</m>, beginning with a certain one, have their maximum values, when also a finite representation exists.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 33 --><fn xml:id="ch20-fn-33"><pubtitle>Théorie des nombres</pubtitle>, 1891, p. 38. Cf. <pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 6, 1904, 71<ndash/>2.<!-- page of Lucas' book, not of this book --></fn> noted that the only numbers having the same final ten digits as their squares are those ending with ten zeros, nine zeros followed by 1, 8212890625 and 1787109376. He gave (ex. 4) the possible final nine digits<!-- Original: footnote * --><fn xml:id="ch20-fn-star-458">Same by Kraitchik, <pubtitle>Sphinx-Oedipe</pubtitle>, 6, 1911, 141.</fn> of numbers whose squares end with 224406889. He gave (p. 45, exs. 2, 3)<!-- page of Lucas' book, not of this book --> all the numbers of ten digits to base 6 or 12 whose squares end with the same ten digits. Similar special problems were proposed by Escott and Palmstrom in <pubtitle>l'Intermédiaire des Mathématiciens</pubtitle>, 1896, 1897.
+</p>
+
+<p>
+J. Kraus<!-- Original: footnote 34 --><fn xml:id="ch20-fn-34"><pubtitle>Zeitschr. Math. Phys.</pubtitle>, 37, 1892, 321<ndash/>339; 39, 1894, 11<ndash/>37.</fn> discussed the relations between the digits of a number expressed to two different bases.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 34a --><fn xml:id="ch20-fn-34a"><pubtitle>British Assoc. Report</pubtitle>, 1893, 699.</fn> called <m>N</m> an agreeable number of the <m>m</m>th order and <m>n</m>th degree in the <m>r</m>-ary scale if the <m>m</m> digits at the right of <m>N</m> are the same as the <m>m</m> digits at the right of <m>N^n</m> when each is expressed to base <m>r</m>; and tabulated all agreeable numbers to the fifth order and in some cases to the tenth. A number <m>N</m> of <m>m</m> digits is completely agreeable if the agreement of <m>N</m> with its <m>n</m>th power extends throughout its <m>m</m> digits, the condition being <m>N^n\equiv N\pmod{r^m}</m>.
+</p>
+
+<p>
+E. H. Johnson<!-- Original: footnote 34b --><fn xml:id="ch20-fn-34b"><pubtitle>Annals of Math.</pubtitle>, 8, 1893<ndash/>4, 160<ndash/>2.</fn> noted that, if <m>a</m> and <m>r-1</m> are relatively prime and <m>aa\dots a</m> (to <m>r-1</m> digits to base <m>r</m>) is divided by <m>r-1</m>, there appear in the quotient all the digits <m>1, 2, \dots, r-1</m> except one, which can be found by dividing the sum of its digits by <m>r-1</m>.
+</p>
+
+<p>
+C. A. Laisant<!-- Original: footnote 34c --><fn xml:id="ch20-fn-34c"><pubtitle>L'intermédiaire des math.</pubtitle>, 1894, 236; 1895, 262. Proof by <q>Nauticus,</q> <pubtitle>Mathesis</pubtitle>, (2), 5, 1895, 37<ndash/>42.</fn> stated that, if <m>N=123\dots n</m>, written to base <m>n+1</m>, be multiplied by any integer <m>\lt n</m> and prime to <m>n</m>, the product has the digits of <m>N</m> permuted.
+</p>
+
+<!-- page 459 (PDF 477) -->
+<p>
+Tables of primes to the base 2 are cited under Suchanek<xref ref="ch13-fn-79" text="custom"><m>{}^{80}</m></xref><!-- As printed: "80"; in Ch. XIII Suchanek is footnote 79 (footnote 80 there is von Sterneck), so the link goes to 79. --> of <xref ref="ch13" text="custom">Ch. XIII</xref>.
+</p>
+
+<p>
+There is a collection<!-- Original: footnote 34d --><fn xml:id="ch20-fn-34d"><pubtitle>Sammlung der Aufgaben. . .Zeitschr. Math. Naturw. Unterricht</pubtitle>, 1898, 35<ndash/>6.</fn> of eleven problems relating to digits.
+</p>
+
+<p>
+To find<!-- Original: footnote 34e --><fn xml:id="ch20-fn-34e"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 63, 1895, 92<ndash/>3.</fn> the number <m>\lt 90</m> which a person has in mind, ask him to annex a declared digit and to tell the remainder on division by 3, etc.
+</p>
+
+<p>
+T. Hayashi<!-- Original: footnote 35 --><fn xml:id="ch20-fn-35"><pubtitle>Jour. of the Physics School in Tokio</pubtitle>, 5, 1896, 153<ndash/>6, 266<ndash/>7; <pubtitle>Abhand. Geschichte der Math. Wiss.</pubtitle>, 28, 1910, 18<ndash/>20.</fn> gave relations between numbers to the base <m>r</m>:
+<md>
+    <mrow>\amp 123\dots\{r-1\}\cdot(r-1)+r=1\dots 1\quad \text{(to \(r\) digits),}</mrow>
+    <mrow>\amp \{r-1\}\{r-2\}\dots 321\cdot(r-1)-1=\{r-2\}\{r-2\}\dots\quad \text{(to \(r\) digits).}</mrow>
+</md>
+Several writers<!-- Original: footnote 36 --><fn xml:id="ch20-fn-36"><pubtitle>Jour. of the Physics School in Tokio</pubtitle>, 5, 1896, 82, 99<ndash/>103; <pubtitle>Abhand.</pubtitle>, 16<ndash/>18.</fn> proved that
+<md>
+    <mrow>123\dots\{r-1\}\cdot(r-2)+r-1=\{r-1\}\dots 321.</mrow>
+</md>
+</p>
+
+<p>
+T. Hayashi<!-- Original: footnote 37 --><fn xml:id="ch20-fn-37"><em>Ibid.</em>, 6, 1897, 148<ndash/>9; <pubtitle>Abhand.</pubtitle>, 21.</fn> noted that if <m>A=10+r(10)^2+r^2(10)^3+\dots</m> be multiplied or divided by any number, the digits of each period of <m>A</m> are permuted cyclically.
+</p>
+
+<p>
+A. L. Andreini<!-- Original: footnote 37a --><fn xml:id="ch20-fn-37a"><pubtitle>Periodico di Mat.</pubtitle>, 14, 1898<ndash/>9, 243<ndash/>8.</fn> found pairs of numbers <m>N</m> and <m>p</m> (as 37 and 3) such that the products of <m>N</m> by all multiples <m>\leqq (B-1)p</m> of <m>p</m> are composed of <m>p</m> equal digits to the base <m>B\leqq 12</m>, whose sum equals the multiplier.
+</p>
+
+<p>
+P. de Sanctis<!-- Original: footnote 38 --><fn xml:id="ch20-fn-38"><pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 52, 1899, 58<ndash/>62; 53, 1900, 57<ndash/>66; 54, 1901, 18<ndash/>28; <pubtitle>Memorie Accad. Pont. Nuovi Lincei</pubtitle>, 19, 1902, 283<ndash/>300; 26, 1908, 97<ndash/>107; 27, 1909, 9<ndash/>23; 28, 1910, 17<ndash/>31.</fn> gave theorems on the product of the significant digits of, or the sum of, all numbers of <m>n</m> digits to a general base, or the numbers beginning with given digits or with certain digits fixed, or those of other types.
+</p>
+
+<p>
+A. Palmstrom<!-- Original: footnote 39 --><fn xml:id="ch20-fn-39"><pubtitle>Skrifter udgivne af Videnskabs</pubtitle>, Kristiania, 1900, No. 3, 16 pp.</fn> treated the problem to find all numbers with the same final <m>n</m> digits as their squares. Two such numbers ending in 5 and 6, respectively, have the sum <m>10^n+1</m>. If the problem is solved for <m>n</m> digits, the <m>(n+1)</m>th digit can be found by recursion formulæ. There is a unique solution if the final digit (0, 1, 5 or 6) is given.
+</p>
+
+<p>
+A. Hauke<!-- Original: footnote 40 --><fn xml:id="ch20-fn-40"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 17, 1900, 156<ndash/>9.</fn> discussed obscurely <m>x^m\equiv x\pmod{s^r}</m> for <m>x</m> with <m>r</m> digits to base <m>s</m>. If <m>m=2</m>, while <m>r</m> and <m>s</m> are arbitrary, there are <m>2^\nu</m> solutions, <m>\nu</m> being the number of distinct prime factors of <m>s</m>.
+</p>
+
+<p>
+G. Valentin and A. Palmstrom<!-- Original: footnote 41 --><fn xml:id="ch20-fn-41"><pubtitle>Forhandlinger Videnskabs</pubtitle>, Kristiania, 1900<ndash/>1, 3<ndash/>9, 9<ndash/>13.</fn> discussed <m>x^k\equiv x\pmod{10^n}</m>, for <m>k=2, 3, 4, 5</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 42 --><fn xml:id="ch20-fn-42"><pubtitle>Anfangsgründe der Zahlenlehre</pubtitle>, 1902, 151<ndash/>3.</fn> determined the numbers with seven or fewer digits whose squares end with the same digits as the numbers, and treated simple problems about numbers of three digits with prescribed endings when written to two bases.
+</p>
+
+<!-- page 460 (PDF 478) -->
+<p>
+C. L. Bouton<!-- Original: footnote 43 --><fn xml:id="ch20-fn-43"><pubtitle>Annals of Math.</pubtitle>, (2), 3, 1901<ndash/>2, 35<ndash/>9. Generalized by E. H. Moore, 11, 1910, 93<ndash/>4.</fn> discussed the game <em>nim</em> by means of congruences between sums of digits of numbers to base 2.
+</p>
+
+<p>
+H. Piccioli<!-- Original: footnote 43a --><fn xml:id="ch20-fn-43a"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 2, 1902, 46<ndash/>7.</fn> employed <m>N=a_1\dots a_n</m> of <m>n\geqq 3</m> digits and numbers <m>a_{i_1}\dots a_{i_n}</m> and <m>a_{j_1}\dots a_{j_n}</m> obtained from <m>N</m> by an even and odd number of transpositions of digits. Then <m>\Sigma a_{i_1}\dots a_{i_n}=\Sigma a_{j_1}\dots a_{j_n}</m>.
+</p>
+
+<p>
+If<!-- Original: footnote 43b --><fn xml:id="ch20-fn-43b"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 1, 1902, 119<ndash/>120.</fn> a number of <m>n</m> digits to base <m>R</m> has <m>r</m> fixed digits, including the first, and the sum of these <m>r</m> is <m>\equiv -a\pmod{R-1}</m>, the number of ways of choosing the remaining digits so that the resulting number shall be divisible by <m>R-1</m> is the number of integers of <m>n-r</m> or fewer digits whose sum is <m>\equiv a\pmod{R-1}</m> and hence is <m>N+1</m> or <m>N</m>, according as <m>a=0</m> or <m>a\gt 0</m>, where <m>N=(R^{n-r}-1)/(R-1)</m>.
+</p>
+
+<p>
+G. Metcalfe<!-- Original: footnote 43c --><fn xml:id="ch20-fn-43c"><em>Ibid</em>, 63<ndash/>4.</fn> noted that 19 and 28 are the only integers which exceed by unity 9 times the integral parts of their cube roots.
+</p>
+
+<p>
+A. Tagiuri<!-- Original: footnote 44 --><fn xml:id="ch20-fn-44"><pubtitle>Periodico di Mat.</pubtitle>, 18, 1903, 45.</fn> proved that every number prime to the base <m>g</m> divides a number <m>1\dots 1</m> to base <m>g</m> (generalization of Plateau's<xref ref="ch20-fn-15" text="custom"><m>{}^{15}</m></xref> theorem).
+</p>
+
+<p>
+If<!-- Original: footnote 44a --><fn xml:id="ch20-fn-44a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 5, 1904, 82<ndash/>3.</fn> <m>A</m>, <m>B</m>, <m>C</m> have 2, 3, 4 digits respectively and <m>A</m> becomes <m>A'</m> on reversing its digits, and <m>2A-1=A'</m>, <m>3B-2A+10=B'</m>, <m>4C-B+1+[B/10]=C'</m>, then <m>A=37</m>, <m>B=329</m>, <m>C=2118</m>.
+</p>
+
+<p>
+P. F. Teilhet<!-- Original: footnote 45 --><fn xml:id="ch20-fn-45"><pubtitle>L'intermédiaire des math.</pubtitle>, 11, 1904, 14<ndash/>6.</fn> proved that we can form any assigned number of sets, each including any assigned number of consecutive integers, such that with the digits of the <m>q</m>th power of any one of these integers we can form an infinitude of different <m>q</m>th powers, provided <m>q\lt m</m>, where <m>m</m> is any given integer.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 45a --><fn xml:id="ch20-fn-45a"><pubtitle>Amer. Math. Monthly</pubtitle>, 12, 1905, 94<ndash/>5.</fn> determined all pairs of numbers of five digits such that their ten digits form a permutation of <m>0, 1, \dots, 9</m> and such that the sum of the two numbers is 93951.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 45b --><fn xml:id="ch20-fn-45b"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 8, 1905, 78.</fn> found cases of a number expressible to two bases by a single digit repeated three or more times. He<!-- Original: footnote 45c --><fn xml:id="ch20-fn-45c"><em>Ibid</em>, 10, 1906, 20.</fn> noted that all 10 digits or all <m>\gt 0</m> occur in the square of 10101010101010101 or of <m>1\dots 1</m> (to 9 digits), each square being unaltered on reversing its digits.
+</p>
+
+<p>
+He<!-- Original: footnote 45d --><fn xml:id="ch20-fn-45d"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 7, 1905, 43<ndash/>46.</fn> and T. Wiggins expressed each integer <m>\leqq 140</m> by use of four nines, as <m>13=9+\sqrt{9}+9/9</m>, allowing also <m>.\dot{9}=1</m>, <m>(\sqrt{9})!</m>, and the exponent <m>\sqrt{9}</m>, and cited a like table using four fours.
+</p>
+
+<p>
+If<!-- Original: footnote 45e --><fn xml:id="ch20-fn-45e"><em>Ibid.</em>, 7, 1905, 49<ndash/>50.</fn> <m>r\equiv 1\pmod{q}</m>, <m>1\dots 1</m> (with <m>q^n</m> digits to base <m>r</m>) is divisible by <m>q^n</m>.
+</p>
+
+<p>
+If<!-- Original: footnote 45f --><fn xml:id="ch20-fn-45f"><em>Ibid.</em>, 7, 1905, 60<ndash/>61.</fn> the square of a number <m>n</m> of <m>r</m> digits ends with those <m>r</m> digits, then <m>10^r+1-n</m> has the same property. Also, <m>(n-1)^3</m> ends with the same <m>r</m> digits
+<!-- page 461 (PDF 479) -->
+as <m>n-1</m>. If the cube of a number <m>n</m> of <m>r</m> digits ends with those <m>r</m> digits, <m>10^r-n</m> has the same property.
+</p>
+
+<p>
+P. Zühlke<!-- Original: footnote 46 --><fn xml:id="ch20-fn-46"><pubtitle>Sitz. Berlin Math. Gesell.</pubtitle>, 4, 1905, 10<ndash/>11 (Suppl., <pubtitle>Archiv Math. Phys.</pubtitle>, (3), 8, 1905).</fn> proved the three theorems of Palmstrom<xref ref="ch20-fn-39" text="custom"><m>{}^{39}</m></xref> and gave all solutions of <m>x^p\equiv x\pmod{10^3}</m> for <m>p=3, \dots, 12</m>.
+</p>
+
+<p>
+M. Koppe<!-- Original: footnote 47 --><fn xml:id="ch20-fn-47"><em>Ibid.</em>, 5, 1906, 74<ndash/>8. (Suppl., <pubtitle>Archiv</pubtitle>, (3), 11, 1907.)</fn> noted that by prefixing a digit to a solution 0, 1, 5 or 6 of <m>x^2\equiv x\pmod{10}</m> we get solutions of <m>x^2\equiv x\pmod{10^2}</m>, then for <m>10^3</m>, etc. We can pass from a solution with <m>n</m> digits for <m>10^n</m> to solutions with <m>2n</m> digits for <m>10^{2n}</m>. He treated also <m>x^5\equiv x\pmod{10^n}</m>.
+</p>
+
+<p>
+G. Calvitti<!-- Original: footnote 48 --><fn xml:id="ch20-fn-48"><pubtitle>Periodico di Mat.</pubtitle>, 21, 1906, 130<ndash/>142.</fn> treated the problem: Given a number <m>A</m>, a set <m>C</m> of <m>\gamma</m> digits, and a number <m>p</m> prime to the base <m>g</m>, to find the least number <m>x</m> of times the set <m>C</m> must be repeated at the right of <m>A</m> to give a number <m>N_x\equiv A\pmod{p}</m>. The condition is <m>G(N_1-N_0)\equiv 0\pmod{p}</m>, where
+<md>
+    <mrow>G=\frac{g^{x\gamma}-1}{g^\gamma-1}.<!-- The final stop is printed raised. --></mrow>
+</md>
+If <m>N_1-N_0\equiv 0</m>, any <m>x</m> is a solution. If not, the least value <m>\lambda</m> of <m>x</m> makes <m>G\equiv 0\pmod{p/\rho}</m>, where <m>\rho</m> is the g. c. d. of <m>N_1-N_0</m> and <m>p</m>. Then <m>\lambda</m> is the l. c. m. of <m>\lambda_1, \dots, \lambda_k</m>, where <m>\lambda_i</m> is the least root of <m>G\equiv 0\pmod{p_i}</m>, if <m>p/\rho</m> is the product of <m>p_1, \dots, p_k</m>, relatively prime in pairs. Hence the problem reduces to the case of a power of a prime <m>p</m>. Write <m>(a)_x</m> for <m>(a^x-1)/(a-1)</m>. It is shown that the least root of <m>(a)_x\equiv 0\pmod{p^k}</m> is <m>mp^{k-t}</m>, where <m>m</m> is the least root of <m>(a)_x\equiv 0\pmod{p}</m>, and <m>p^t</m> is the highest power of <m>p</m> dividing <m>(a)_m</m>. Given any set <m>C</m> of digits and any number <m>p</m> prime to the base <m>g</m>, there exist an infinitude of numbers <m>C\dots C</m> divisible by <m>p</m>.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 48a --><fn xml:id="ch20-fn-48a"><pubtitle>Sphinx-Oedipe</pubtitle>, 1, 1906, 19, 47<ndash/>8. Cf. <pubtitle>l'interméd. math.</pubtitle>, 22, 1915, 134, 215.</fn> added 220 to the sum of its digits, repeated the operation 18 times and obtained 418; 9 such operations on 284 gave 418. A. Boutin stated that if <m>a</m> and <m>b</m> lead finally to the same number, neither <m>a</m> nor <m>b</m> is divisible by 3, or both are divisible by 3 and not by 9, or both are divisible by 9.
+</p>
+
+<p>
+E. Malo<!-- Original: footnote 49 --><fn xml:id="ch20-fn-49"><pubtitle>Sur certaines propriétés arith. du tableau des puissances de 5</pubtitle>, <pubtitle>Sphinx-Oedipe</pubtitle>, 1906<ndash/>7, 97<ndash/>107; reprinted, Nancy, 1907, 13 pp., and in <pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 7, 1907, 419<ndash/>431.</fn> considered periodicity properties of <m>A</m> and <m>a</m> in
+<md>
+    <mrow>5^k=10^mA_{n,p}+a_p\qquad (a_p\lt 10^m,\quad k=n\cdot 2^{m-2}+p,\quad 0\leqq p\leqq 2^{m-2}-1),</mrow>
+</md>
+and solved Cesàro's<xref ref="ch20-fn-26" text="custom"><m>{}^{26}</m></xref> three problems on the digits of powers of 5.
+</p>
+
+<p>
+A. L. Andreini<!-- Original: footnote 50 --><fn xml:id="ch20-fn-50"><pubtitle>Il Pitagora</pubtitle>, Palermo, 14, 1907<ndash/>8, 39<ndash/>47.</fn> noted that the squares of <m>A</m> and <m>B</m> end with the same <m>p</m> digits if and only if the smaller of <m>r+s</m> and <m>u+v</m> equals <m>p</m>, where
+<md>
+    <mrow>A+B=\alpha\cdot 2^r\cdot 5^u,\qquad A-B=\beta\cdot 2^s\cdot 5^v.<!-- The final stop is printed raised. --></mrow>
+</md>
+</p>
+
+<!-- page 462 (PDF 480) -->
+<p>
+W. Jänichen<!-- Original: footnote 50b --><fn xml:id="ch20-fn-50b"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 13, 1908, 361. Proof by G. Szegö, 24, 1916, 85<ndash/>6.</fn> stated that, if <m>q_p(x)</m> denotes the sum of the digits of <m>x</m> to the base <m>p</m> and if <m>p</m> is a prime divisor of <m>n</m>, then, for <m>\mu</m> as in <xref ref="ch19" text="custom">Ch. XIX</xref>,
+<md>
+    <mrow>\sum_{d\mid n}\mu(d)q_p\left(\frac{n}{d}\right)=0.</mrow>
+</md>
+</p>
+
+<p>
+E. N. Barisien<!-- Original: footnote 50c --><fn xml:id="ch20-fn-50c"><pubtitle>Sphinx-Oedipe</pubtitle>, 1907<ndash/>8, 84<ndash/>86. For <m>p=n</m>, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 72, 1900, 126<ndash/>8.</fn> noted that the sum of all numbers of <m>n</m> digits formed with <m>p</m> distinct digits <m>\neq 0</m>, of sum <m>s</m>, is
+<md>
+    <mrow>s(p+1)^{n-2}\{p(10^{n-1}-1)/9+(p+1)10^{n-1}\}.</mrow>
+</md>
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 50d --><fn xml:id="ch20-fn-50d"><em>Ibid.</em>, 1908<ndash/>9, 84<ndash/>5.</fn> listed all the 124 squares formed of 7 distinct digits.
+</p>
+
+<p>
+Several writers<!-- Original: footnote 51 --><fn xml:id="ch20-fn-51"><pubtitle>L'intermédiaire des math.</pubtitle>, 16, 1909, 219; 17, 1910, 71, 203, 228, 286 [136].</fn> treated the problem to find four consecutive numbers <m>a</m>, <m>b=a+1</m>, <m>c=a+2</m>, <m>d=a+3</m>, such that <m>(a)_1=11\dots 1</m> (to <m>a</m> digits) is divisible by <m>a+1</m>, <m>(b)_1</m> by <m>2b+1</m>, <m>(c)_1</m> by <m>3c+1</m>, <m>(d)_1</m> by <m>4d+1</m>.
+</p>
+
+<p>
+A. Cunningham and E. B. Escott<!-- Original: footnote 52 --><fn xml:id="ch20-fn-52"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 15, 1909, 27<ndash/>8, 93<ndash/>4.</fn> treated the problems to find integers whose squares end with the same <m>n</m> digits or all with <m>n</m> given digits; to find numbers having common factors with the numbers obtained by permuting the digits cyclically, as
+<md>
+    <mrow>259=7\cdot 37,\qquad 592=16\cdot 37,\qquad 925=25\cdot 37.</mrow>
+</md>
+</p>
+
+<p>
+E. N. Barisien<!-- Original: footnote 53 --><fn xml:id="ch20-fn-53"><pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 13, 1909, 20<ndash/>21.</fn> noted that the squares of 625, 9376, 8212890625 end with the same digits, respectively. R. Vercellin<!-- Original: footnote 54 --><fn xml:id="ch20-fn-54"><pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 14, 1910<ndash/>11, 17<ndash/>20.</fn> treated the same topic.
+</p>
+
+<p>
+E. Nannei<!-- Original: footnote 55 --><fn xml:id="ch20-fn-55"><em>Ibid.</em>, 13, 1909, 84<ndash/>88.</fn> discussed a problem by E. N. Barisien: Take a number of six digits, reverse the digits and subtract; to the difference add the number with its digits reversed; we obtain one of 13 numbers <m>0, 9900, \dots, 1099989</m>. The problem is to find which numbers of six digits leads to a particular one of these 13, and to generalize to <m>n</m> digits.
+</p>
+
+<p>
+Several writers<!-- Original: footnote 56 --><fn xml:id="ch20-fn-56"><pubtitle>L'intermédiaire des math.</pubtitle>, 17, 1910, 122, 214<ndash/>6, 233<ndash/>5.</fn> examined numbers of 6 digits which become divisible by 7 after a suitable permutation of the digits; also<!-- Original: footnote 57 --><fn xml:id="ch20-fn-57"><em>Ibid.</em>, 170, 261<ndash/>4; 18, 1911, 207.</fn> couples of numbers, as 18 and 36, 36 and 54, whose g. c. d. 18 is the sum of their digits.
+</p>
+
+<p>
+E. N. Barisien<!-- Original: footnote 58 --><fn xml:id="ch20-fn-58"><pubtitle>Mathesis</pubtitle>, (3), 10, 1910, 65.</fn> gave ten squares not changed by reversing the digits, as <m>676=26^2</m>.
+</p>
+
+<p>
+A. Witting<!-- Original: footnote 59 --><fn xml:id="ch20-fn-59"><pubtitle>Zeitschrift Math.-Naturw. Unterricht</pubtitle>, 41, 1910, 45<ndash/>50.</fn> noted that, besides the evident ones 11 and 22, the only numbers of two digits whose squares are derived from the squares of the numbers with the digits interchanged by reversing the digits are 12 and 13. Similarly for the squares of 102 and 201, etc. Also,
+<md>
+    <mrow>102\cdot 402=201\cdot 204,\qquad 213\cdot 936=312\cdot 639,\qquad 213\cdot 624=312\cdot 426.</mrow>
+</md>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 60 --><fn xml:id="ch20-fn-60"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 18, 1910, 23<ndash/>24.</fn> treated three numbers <m>L</m>, <m>M</m>, <m>N</m> of <m>l</m>, <m>m</m>, <m>n</m> digits, respectively, such that <m>N=LM</m>, and <m>N</m> has all the digits of <m>L</m> and <m>M</m> and no others.
+</p>
+
+<!-- page 463 (PDF 481) -->
+<p>
+D. Biddle<!-- Original: footnote 61 --><fn xml:id="ch20-fn-61"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 19, 1911, 60<ndash/>2. Cf. (2), 17, 1900, 44.</fn> applied congruences to find numbers like 15 and 93 whose product 1395 has the same digits as the factors.
+</p>
+
+<p>
+P. Cattaneo<!-- Original: footnote 62 --><fn xml:id="ch20-fn-62"><pubtitle>Periodico di Mat.</pubtitle>, 26, 1911, 203<ndash/>7.</fn> considered numbers <m>Q</m> (and <m>C</m>) whose square (cube) ends with the same digits as the number itself. No <m>Q\gt 1</m> ends with 1. No two <m>Q</m>'s with the same number of digits end with 5 or with 6. All <m>Q</m>'s <m>\lt 10^{14}</m> are found. A single <m>C</m> of <m>n</m> digits ends with 4 or 6. Any <m>Q</m> is a <m>C</m>. Any <m>Q-1</m> is a <m>C</m>. If <m>N</m> is a <m>Q</m> with <m>n</m> digits and if <m>2N-1</m> has <m>n</m> digits, it is a <m>C</m>.
+</p>
+
+<p>
+M. Thié,<!-- Original: footnote 62a --><fn xml:id="ch20-fn-62a"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 11, 1911, 46.</fn> using all nine digits <m>\gt 0</m>, found numbers of 2, 3 or 4 digits with properties like <m>12\cdot 483=5796</m>.
+</p>
+
+<p>
+Pairs<!-- Original: footnote 62b --><fn xml:id="ch20-fn-62b"><pubtitle>Sphinx-Oedipe</pubtitle>, 6, 1911, 62.</fn> of cubes <m>3^3</m>, <m>6^6</m><!-- As printed: "6⁶" among the cubes. --> and <m>375^3</m>, <m>387^3</m> whose sums of digits are squares, <m>3^2</m> and <m>6^2</m>.
+</p>
+
+<p>
+T. C. Lewis<!-- Original: footnote 63 --><fn xml:id="ch20-fn-63"><pubtitle>Messenger Math.</pubtitle>, 41, 1911<ndash/>12, 185<ndash/>192.</fn> discussed changes in the digits of a number to base <m>r</m> not affecting its divisibility by <m>p</m>.
+</p>
+
+<p>
+Numbers<!-- Original: footnote 64 --><fn xml:id="ch20-fn-64"><pubtitle>L'intermédiaire des math.</pubtitle>, 18, 1911, 90<ndash/>91; 19, 1912, 267<ndash/>8.</fn> <m>B</m> and <m>B^n</m> having the same sum of digits.
+</p>
+
+<p>
+Pairs<!-- Original: footnote 65 --><fn xml:id="ch20-fn-65"><em>Ibid.</em>, 1911, 121, 239.</fn> of primes like <m>23\cdot 89=29\cdot 83</m>.
+</p>
+
+<p>
+Cases<!-- Original: footnote 66 --><fn xml:id="ch20-fn-66"><em>Ibid.</em>, 19, 1912, 26<ndash/>7, 187.</fn> like <m>7\cdot 9403=65821</m> and <m>3\cdot 1458=6\cdot 0729</m>, where the digits <m>0, 1, \dots, 9</m> occur without repetition.
+</p>
+
+<p>
+<m>N^{pn+1}</m> ending<!-- Original: footnote 67 --><fn xml:id="ch20-fn-67"><em>Ibid.</em>, 50<ndash/>1, 274<ndash/>9.</fn> with the same digits as <m>N</m>.
+</p>
+
+<p>
+Numbers<!-- Original: footnote 68 --><fn xml:id="ch20-fn-68"><em>Ibid.</em>, 77<ndash/>8, 97.</fn> like <m>512=(5+1+2)^3</m>, <m>47045881000000=(47+4+58+81)^6</m>.
+</p>
+
+<p>
+All<!-- Original: footnote 69 --><fn xml:id="ch20-fn-69"><em>Ibid.</em>, 125, 211.</fn> numbers like <m>2\cdot 5\cdot 27=1\cdot 18\cdot 15</m>, <m>2+5+27=1+15+18</m>.
+</p>
+
+<p>
+Number<!-- Original: footnote 70 --><fn xml:id="ch20-fn-70"><em>Ibid.</em>, 128.</fn> divisible by the same number reversed.
+</p>
+
+<p>
+Number<!-- Original: footnote 71 --><fn xml:id="ch20-fn-71"><em>Ibid.</em>, 137<ndash/>9, 202; 20, 1913, 80<ndash/>81.</fn> an exact power of the sum of its digits; two numbers each an exact power of the sum of the digits of the other.
+</p>
+
+<p>
+Solve<!-- Original: footnote 72 --><fn xml:id="ch20-fn-72"><em>Ibid.</em>, 221.</fn> <m>KN+P=N'</m>, <m>N'</m> derived from <m>N</m> by reversing the digits.
+</p>
+
+<p>
+Symmetrical numbers (<em>ibid.</em>, p. 195).<!-- page of l'intermédiaire, not of this book -->
+</p>
+
+<p>
+F. Stasi<!-- Original: footnote 73 --><fn xml:id="ch20-fn-73"><pubtitle>Il Boll. Matematica Gior. Sc.-Didat.</pubtitle>, 11, 1912, 233<ndash/>5.</fn> proved that, if <m>a</m>, <m>b</m> are given integers and <m>a</m> has <m>m</m> digits, we can find a multiple of <m>b</m> of the form
+<md>
+    <mrow>10^\rho(a\cdot 10^{mi}+a\cdot 10^{m(i-1)}+\dots+a),\qquad \rho\geqq 0.</mrow>
+</md>
+Taking <m>b</m> prime to <m>a</m> and to 10, we see that <m>b</m> divides <m>10^{mi}+\dots+1</m>. The case <m>m=1</m> gives the result of Plateau.<xref ref="ch20-fn-15" text="custom"><m>{}^{15}</m></xref>
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 73a --><fn xml:id="ch20-fn-73a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 21, 1912, 52<ndash/>3.</fn> and others wrote <m>N_1</m> for the sum of <m>N</m> and its digits to base <m>r</m>, <m>N_2</m> for the sum of <m>N_1</m> and its digits, etc., and found when <m>N_m</m> is divisible by <m>r-1</m>.<!-- A speck after the full stop is not transcribed. -->
+</p>
+
+<!-- page 464 (PDF 482) -->
+<p>
+A. Cunningham<!-- Original: footnote 74 --><fn xml:id="ch20-fn-74"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 42<ndash/>44.</fn> listed 63 symmetrical numbers <m>a_0a_1a_2a_1a_0</m> each a product of two symmetrical numbers of 3 digits, and all numbers <m>n^3</m>, <m>n\lt 10000</m>, and all <m>n^5</m>, <m>n^7</m>, <m>n^9</m>, <m>n^{11}</m>, <m>n\lt 1000</m>, ending with 2, 7, 8, symmetrical with respect to 2 or 3 digits, as <m>618^3=236029032</m>.
+</p>
+
+<p>
+Pairs<!-- Original: footnote 75 --><fn xml:id="ch20-fn-75"><em>Ibid.</em>, 80.</fn> of numbers whose l. c. m. equals the product of the digits.
+</p>
+
+<p>
+Pairs<!-- Original: footnote 76 --><fn xml:id="ch20-fn-76"><em>Ibid.</em>, 124, 262, 283<ndash/>4.</fn> of biquadrates, cubes and squares having the same digits.
+</p>
+
+<p>
+*P. de Sanctis<!-- Original: footnote 77 --><fn xml:id="ch20-fn-77"><pubtitle>Atti Accad. Romana Nuovi Lincei</pubtitle>, 66, 1912<ndash/>3, 43<ndash/>5.</fn> noted a property of numbers to the base <m>h^2+1</m>.
+</p>
+
+<p>
+L. von Schrutka<!-- Original: footnote 78 --><fn xml:id="ch20-fn-78"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 22, 1914, 365<ndash/>6.</fn> noted that 15, 18, 45 in <m>7\cdot 15=105</m>, <m>6\cdot 18=108</m> and <m>9\cdot 45=405</m> are the only numbers of two digits which by the insertion of zero become multiples.
+</p>
+
+<p>
+G. Andreoli<!-- Original: footnote 79 --><fn xml:id="ch20-fn-79"><pubtitle>Giornale di Mat.</pubtitle>, 52, 1914, 53<ndash/>7.</fn> considered numbers <m>N</m> of <m>n</m> digits to the base <m>k</m> whose <m>r</m>th powers end with the same <m>n</m> digits as <m>N</m>. Each decomposition of <m>k</m> into two relatively prime factors gives at most two such <m>N</m>'s. If the base is a power of a prime, there is no number <m>\gt 1</m> whose square ends with the same digits.
+</p>
+
+<p>
+Welsch<!-- Original: footnote 80 --><fn xml:id="ch20-fn-80"><pubtitle>L'intermédiaire des math.</pubtitle>, 21, 1914, 23<ndash/>4, 58.</fn> discussed the final digits of <m>p</m>th powers.
+</p>
+
+<p>
+H. Brocard<!-- Original: footnote 81 --><fn xml:id="ch20-fn-81"><em>Ibid.</em>, 22, 1915, 110<ndash/>1. Objections by Maillet, 23, 1916, 10<ndash/>12.</fn> discussed various powers of a number with the same sum of digits.
+</p>
+
+<p>
+A. Agronomof<!-- Original: footnote 82 --><fn xml:id="ch20-fn-82"><pubtitle>Suppl. al Periodico di Mat.</pubtitle>, 19, 1915, 17<ndash/>23.</fn> wrote <m>\overline{N}</m> for the number obtained by reversing the digits of <m>N</m> to base 10 and gave several long formulas for <m>\Sigma_{j=1}^{j=N}\overline{j}</m>.
+</p>
+
+<p>
+The<!-- Original: footnote 82a --><fn xml:id="ch20-fn-82a"><pubtitle>Sphinx-Oedipe</pubtitle>, 9, 1914, 42.</fn> only case in which <m>N^2-\overline{N}^2</m> is a square for two digits is <m>65^2-56^2=33^2</m>. There is no case for three digits.
+</p>
+
+<p>
+R. Burg<!-- Original: footnote 83 --><fn xml:id="ch20-fn-83"><pubtitle>Sitzungsber. Berlin Math. Gesell.</pubtitle>, 15, 1915, 8<ndash/>18.</fn> found the numbers <m>N</m> to base 10 such that the number obtained by reversing its digits is a multiple <m>kN</m> of <m>N</m>, in particular for <m>k=9</m>, 4.
+</p>
+
+<p>
+E. Lemoine<!-- Original: footnote 84 --><fn xml:id="ch20-fn-84"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 17, 1917, 234.</fn> asked a question on symmetrical numbers to base <m>b</m>.
+</p>
+
+<p>
+H. Sebban<!-- Original: footnote 85 --><fn xml:id="ch20-fn-85"><pubtitle>L'intermédiaire des math.</pubtitle>, 24, 1917, 31<ndash/>2.</fn> noted that 2025 is the only square of four digits which yields a square 3136 when each digit is increased by unity. Similarly, 25 is the only one of two digits.
+</p>
+
+<p>
+R. Goormaghtigh<!-- Original: footnote 86 --><fn xml:id="ch20-fn-86"><em>Ibid.</em>, 96. Cf. H. Brocard, 25, 1918, 35<ndash/>8, 112<ndash/>3.</fn> noted that this property of the squares of 5, 6 and 45, 56 is a special case of <m>A^2-B^2=1\dots 1</m> (to <m>2p</m> digits), where <m>A=5\dots 56</m>, <m>B=4\dots 45</m> (to <m>p</m> digits). Again, the factorizations <m>11111=41\cdot 271</m>, <m>1111111=239\cdot 4649</m> yield the answers <m>115^2</m>, <m>156^2</m> and <m>2205^2</m>, <m>2444^2</m>.
+</p>
+
+<!-- page 465 (PDF 483) -->
+<p>
+Several<!-- Original: footnote 86a --><fn xml:id="ch20-fn-86a"><pubtitle>L'intermédiaire des math.</pubtitle>, 25, 1918, 44<ndash/>5.</fn> gave <m>9\cdot n!+n+1=1\dots 1</m> for <m>n\leqq 9</m>, with generalization to any base.
+</p>
+
+<p>
+E. J. Moulton<!-- Original: footnote 87 --><fn xml:id="ch20-fn-87"><pubtitle>Amer. Math. Monthly</pubtitle>, 24, 1917, 340<ndash/>1.</fn> found the number of positive integers with <m>r+1</m> digits fewer than <m>p</m> of which are unity (or zero). L. O'Shaughnessy<!-- Original: footnote 88 --><fn xml:id="ch20-fn-88"><em>Ibid.</em>, 25, 1918, 27.</fn> found the number of positive integers <m>\lt 10^t</m> which contain the digit 9 exactly <m>r</m> times.
+</p>
+
+<p>
+Books<!-- Original: footnote 89 --><fn xml:id="ch20-fn-89">E. Lucas, <pubtitle>Arithmétique amusante</pubtitle>, 1895. E. Fourrey, <pubtitle>Récréations Arithmétiques</pubtitle>, 1899. W. F. White, <pubtitle>Scrap-Book of Elem. Math.</pubtitle>, etc.</fn> on mathematical recreations may be consulted.
+</p>
+
+<p>
+F. A. Halliday<!-- Original: footnote 90 --><fn xml:id="ch20-fn-90"><pubtitle>Math. Quest. and Solutions</pubtitle>, 3, 1917, 70<ndash/>3.</fn> considered numbers <m>N</m> formed by annexing the digits of <m>B</m> to the right of <m>A</m>, such that <m>N=(A+B)^2</m>, as for <m>81=(8+1)^2</m>. Set <m>N=A\cdot 10^n+B</m>. Then <m>A(10^n-1)=(A+B)(A+B-1)</m>, so that it is a question of the factors of <m>10^n-1</m>.
+</p>
+
+<p>
+*J. J. Osana<!-- Original: footnote 91 --><fn xml:id="ch20-fn-91"><pubtitle>Revista Soc. Mat. Española</pubtitle>, 5, 1916, 156<ndash/>160.</fn> discussed numbers of two and three digits.
+</p>
+
+<p>
+E. Gelin<!-- Original: footnote 92 --><fn xml:id="ch20-fn-92"><pubtitle>Mathesis</pubtitle>, (2), 6, 1896, Suppl. of 34 pp.</fn> listed 450 problems, many being on digits.
+</p>
+
 </chapter>

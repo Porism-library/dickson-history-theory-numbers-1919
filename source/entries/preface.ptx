@@ -1,7 +1,194 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
-    <p>
-        Not yet transcribed (printed pages iii-xii).
-    </p>
+<!-- page iii (PDF 9) -->
+<!-- The page carries a library stamp and shelf marks above the heading, and a reader's pencil underlining in the paragraph on perfect numbers: not transcribed. -->
+
+<p>
+The efforts of Cantor and his collaborators show that a chronological history of mathematics down to the nineteenth century can be written in four large volumes. To cover the last century with the same elaborateness, it has been estimated that about fifteen volumes would be required, so extensive is the mathematical literature of that period. But to retain the chronological order and hence devote a large volume to a period of at most seven years would defeat some of the chief purposes of a history, besides making it very inconvenient to find all of the material on a particular topic. In any event there is certainly need of histories which treat of particular branches of mathematics up to the present time.
+</p>
+
+<p>
+The theory of numbers is especially entitled to a separate history on account of the great interest which has been taken in it continuously through the centuries from the time of Pythagoras, an interest shared on the one extreme by nearly every noted mathematician and on the other extreme by numerous amateurs attracted by no other part of mathematics. This history aims to give an adequate account of the entire literature of the theory of numbers. The first volume presents in twenty chapters the material relating to divisibility and primality. The concepts, results, and authors cited are so numerous that it seems appropriate to present here an introduction which gives for certain chapters an account in untechnical language of the main results in their historical setting, and for the remaining chapters the few remarks sufficient to clearly characterize the nature of their contents.
+</p>
+
+<p>
+Perfect numbers have engaged the attention of arithmeticians of every century of the Christian era. It was while investigating them that Fermat discovered the theorem which bears his name and which forms the basis of a large part of the theory of numbers. A perfect number is one, like <m>6=1+2+3</m>, which equals the sum of its divisors other than itself. Euclid proved that <m>2^{p-1}(2^p-1)</m> is a perfect number if <m>2^p-1</m> is a prime. For <m>p=2</m>, 3, 5, 7, the values 3, 7, 31, 127 of <m>2^p-1</m> are primes, so that 6, 28, 496, 8128 are perfect numbers, as noted by Nicomachus (about A. D. 100). A manuscript dated 1456 correctly gave 33550336 as the fifth perfect number; it corresponds to the value 13 of <m>p</m>. Very many early writers believed that <m>2^p-1</m> is a prime for every odd value of <m>p</m>. But in 1536 Regius noted that
+<md>
+<mrow>2^9-1=511=7\cdot 73, \qquad 2^{11}-1=2047=23\cdot 89</mrow>
+</md>
+are not primes and gave the above fifth perfect number. Cataldi, who founded at Bologna the most ancient known academy of mathematics,
+<!-- page iv (PDF 10) -->
+noted in 1603 that <m>2^p-1</m> is composite if <m>p</m> is composite and verified that it is a prime for <m>p=13</m>, 17, and 19; but he erred in stating that it is also a prime for <m>p=23</m>, 29, and 37. In fact, Fermat noted in 1640 that <m>2^{23}-1</m> has the factor 47, and <m>2^{37}-1</m> the factor 223, while Euler observed in 1732 that <m>2^{29}-1</m> has the factor 1103. Of historical importance is the statement made by Mersenne in 1644 that the first eleven perfect numbers are given by <m>2^{p-1}(2^p-1)</m> for <m>p=2</m>, 3, 5, 7, 13, 17, 19, 31, 67, 127, 257; but he erred at least in including 67 and excluding 61, 89, and 107. That <m>2^{67}-1</m> is composite was proved by Lucas in 1876, while its actual factors were found by Cole in 1903. The primality of <m>2^{61}-1</m>, a number of 19 digits, was established by Pervušin in 1883, Seelhoff in 1886, and Hudelot in 1887. Both Powers and Fauquembergue proved in 1911<ndash/>14 that <m>2^{89}-1</m> and <m>2^{107}-1</m> are primes. The primality of <m>2^{31}-1</m> and <m>2^{127}-1</m> had been established by Euler and Lucas respectively. Thus <m>2^p-1</m> is known to be a prime, and hence lead to a perfect number, for the twelve values 2, 3, 5, 7, 13, 17, 19, 31, 61, 89, 107 and 127 of <m>p</m>. Since <m>2^p-1</m> is known (pp. 15<ndash/>31<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), pages 15 (PDF 33) to 31 (PDF 49) -->) to be composite for 32 primes <m>p \leqq 257</m>, only the eleven values <m>p=137</m>, 139, 149, 157, 167, 193, 199, 227, 229, 241, 257 now remain in doubt.
+</p>
+
+<p>
+Descartes stated in 1638 that he could prove that every even perfect number is of Euclid's type and that every odd perfect number must be of the form <m>ps^2</m>, where <m>p</m> is a prime. Euler's proofs (p. 19<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), page 19 (PDF 37), Euler's proofs -->) were published after his death. An immediate proof of the former fact was given by Dickson (p. 30<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), page 30 (PDF 48), Dickson's proof -->). According to Sylvester (pp. 26<ndash/>27<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), pages 26 (PDF 44) to 27 (PDF 45), Sylvester on odd perfect numbers -->), there exists no odd perfect number with fewer than six distinct prime factors, and none with fewer than eight if not divisible by 3. But the question of the existence of odd perfect numbers remains unanswered.
+</p>
+
+<p>
+A multiply perfect number, like 120 and 672, is one the sum of whose divisors equals a multiple of the number. They were actively investigated during the years 1631<ndash/>1647 by Mersenne, Fermat, St. Croix, Frenicle, and Descartes. Many new examples have been found recently by American writers.
+</p>
+
+<p>
+Two numbers are called amicable if each equals the sum of the aliquot divisors of the other, where an aliquot divisor of a number means a divisor other than the number itself. The pair 220 and 284 was known to the Pythagoreans. In the ninth century, the Arab Thâbit ben Korrah noted that <m>2^nht</m> and <m>2^ns</m> are amicable numbers if <m>h=3\cdot 2^n-1</m>, <m>t=3\cdot 2^{n-1}-1</m> and <m>s=9\cdot 2^{2n-1}-1</m> are all primes, and <m>n\gt 1</m>. This result leads to amicable numbers for <m>n=2</m> (giving the above pair), <m>n=4</m> and <m>n=7</m>, but for no further value <m>\leqq 200</m> of <m>n</m>. The chief investigation of amicable numbers is that by Euler who listed (pp. 45, 46<!-- XREF: ch1, Amicable Numbers (ch1-section-amicable), pages 45 (PDF 63) and 46 (PDF 64), Euler's list of pairs -->) 62 pairs. At the age of 16, Paganini announced in 1866 the remarkable new pair 1184 and 1210. A few new pairs of very large numbers have been found by Legendre, Seelhoff, and Dickson.
+</p>
+<!-- page v (PDF 11) -->
+
+<p>
+Interesting amicable triples and amicable numbers of higher order have been recently found by Dickson and Poulet (p. 50<!-- XREF: ch1, Generalizations of Amicable Numbers (ch1-section-generalizations-amicable), page 50 (PDF 68), Dickson and Poulet -->).
+</p>
+
+<p>
+Although it had been employed in the study of perfect and amicable numbers, the explicit expression for the sum <m>\sigma(n)</m> of all the divisors of <m>n</m> is reserved for <xref ref="ch2" text="custom">Chapter II</xref>, in which is presented the history of Fermat's two problems to solve <m>\sigma(x^3)=y^2</m> and <m>\sigma(x^2)=y^3</m> and John Wallis's problem to find solutions other than <m>x=4</m> and <m>y=5</m> of <m>\sigma(x^2)=\sigma(y^2)</m>.
+</p>
+
+<p>
+Fermat stated in 1640 that he had a proof of the fact, now known as Fermat's theorem, that, if <m>p</m> is any prime and <m>x</m> is any integer not divisible by <m>p</m>, then <m>x^{p-1}-1</m> is divisible by <m>p</m>. This is one of the fundamental theorems of the theory of numbers. The case <m>x=2</m> was known to the Chinese as early as 500 B. C. The first published proof was given by Euler in 1736. Of first importance is the generalization from the case of a prime <m>p</m> to any integer <m>n</m>, published by Euler in 1760: if <m>\phi(n)</m> denotes the number of positive integers not exceeding <m>n</m> and relatively prime to <m>n</m>, then <m>x^{\phi(n)}-1</m> is divisible by <m>n</m> for every integer <m>x</m> relatively prime to <m>n</m>. Another elegant theorem states that, if <m>p</m> is a prime, <m>1+\{1\cdot 2\cdot 3\ldots(p-1)\}</m> is divisible by <m>p</m>; it was first published by Waring in 1770, who ascribed it to Sir John Wilson. This theorem was stated at an earlier date in a manuscript by Leibniz, who with Newton discovered the calculus. But Lagrange was the first one to publish (in 1773) a proof of Wilson's theorem and to observe that its converse is true. In 1801 Gauss stated and suggested methods to prove the generalization of Wilson's theorem: if <m>P</m> denotes the product of the positive integers less than <m>A</m> and prime to <m>A</m>, then <m>P+1</m> is divisible by <m>A</m> if <m>A=4</m>, <m>p^m</m> or <m>2p^m</m>, where <m>p</m> is an odd prime, while <m>P-1</m> is divisible by <m>A</m> if <m>A</m> is not of one of these three forms. A very large number of proofs of the preceding theorems are given in the first part of <xref ref="ch3" text="custom">Chapter III</xref>. Various generalizations are then presented (pp. 84<ndash/>91<!-- XREF: ch3, pages 84 (PDF 102) to 91 (PDF 109), generalizations of Fermat's and Wilson's theorems -->). For instance, if <m>N=p_1^{e_1}\ldots p_s^{e_s}</m>, where <m>p_1,\ldots, p_s</m> are distinct primes,
+<md>
+<mrow>a^N-(a^{N/p_1}+\ldots+a^{N/p_s})+(a^{N/p_1p_2}+\ldots)-\ldots+(-1)^s a^{N/p_1\ldots p_s}</mrow>
+</md>
+is divisible by <m>N</m>, a fact due to Gauss for the case in which <m>a</m> is a prime.
+</p>
+
+<p>
+Many cases have been found in which <m>a^{n-1}-1</m> is divisible by <m>n</m> for a composite number <m>n</m>. But Lucas proved the following converse of Fermat's theorem: if <m>a^x-1</m> is divisible by <m>n</m> when <m>x=n-1</m>, but not when <m>x</m> is a divisor <m>\lt n-1</m> of <m>n-1</m>, then <m>n</m> is a prime.
+</p>
+
+<p>
+Any integral symmetric function of degree <m>d</m> of <m>1, 2,\ldots, p-1</m> with integral coefficients is divisible by the prime <m>p</m> if <m>d</m> is not a multiple of <m>p-1</m>. A generalization to the case of a divisor <m>p^n</m> is due to Meyer (p. 101<!-- XREF: ch3, page 101 (PDF 119), Meyer -->). Nielsen proved in 1893 that, if <m>p</m> is an odd prime and if <m>k</m> is odd and <m>1\lt k\lt p-1</m>, the sum of the products of <m>1, 2,\ldots, p-1</m> taken <m>k</m> at a time is divisible by <m>p^2</m>. Taking <m>k=p-2</m>, we see that if <m>p</m> is a prime <m>\gt 3</m> the numerator of the fraction
+<!-- page vi (PDF 12) -->
+equal to <m>1+1/2+1/3+\ldots+1/(p-1)</m> is divisible by <m>p^2</m>, a result first proved by Wolstenholme in 1862. Sylvester stated in 1866 that the sum of all products of <m>n</m> distinct numbers chosen from <m>1, 2,\ldots, m</m> is divisible by each prime <m>\gt n+1</m> which is contained in any term of the set <m>m-n+1,\ldots, m, m+1</m>. There are various theorems analogous to these.
+</p>
+
+<p>
+In <xref ref="ch4" text="custom">Chapter IV</xref> are given properties of the quotient <m>(u^{p-1}-1)/p</m>, which plays an important rôle in recent investigations on Fermat's last theorem (the impossibility of <m>x^p+y^p=z^p</m> if <m>p\gt 2</m>), the history of which will be treated in the final chapter of Volume II<!-- XREF: Volume II, final chapter (Fermat's last theorem), not in this book -->. Some of the present papers relate to <m>(u^{\phi(n)}-1)/n</m>, where <m>n</m> is not necessarily a prime.
+</p>
+
+<p>
+While Euler's <m>\phi</m>-function was defined above in order to state his generalization of Fermat's theorem, its numerous properties and generalizations are reserved for the long <xref ref="ch5" text="custom">Chapter V</xref>. In 1801 Gauss gave the result that <m>\phi(d_1)+\ldots+\phi(d_k)=n</m>, if <m>d_1,\ldots, d_k</m> are the divisors of <m>n</m>; this was generalized by Laguerre in 1872, H. G. Cantor in 1880, Busche in 1888, Zsigmondy in 1893, Vahlen in 1895, Elliott in 1901, and Hammond in 1916. In 1808 Legendre proved a simple formula for the number of integers <m>\leqq n</m> which are divisible by no one of any given set of primes. The asymptotic value of <m>\phi(1)+\ldots+\phi(G)</m> for <m>G</m> large was discussed by Dirichlet in 1849, Mertens in 1874, Perott in 1881, Sylvester in 1883 and 1897, Cesàro in 1883 and 1886<ndash/>8, Berger in 1891, and Kronecker in 1901. The solution of <m>\phi(x)=g</m> was treated by Cayley in 1857, Minin in 1897, Pichler in 1900, Carmichael in 1907<ndash/>9, Ranum in 1908, and Cunningham in 1915. H. J. S. Smith proved in 1875 that the <m>m</m>-rowed determinant, having as the element in the <m>i</m>th row and <m>j</m>th column any function <m>f(\delta)</m> of the greatest common divisor <m>\delta</m> of <m>i</m> and <m>j</m>, equals the product of <m>F(1), F(2),\ldots, F(m)</m>, where
+<md>
+<mrow>F(m)=f(m)-\Sigma f\left(\frac{m}{p}\right)+\Sigma f\left(\frac{m}{pq}\right)-\ldots, \qquad m=p^\alpha q^\beta\ldots.</mrow>
+</md>
+In particular, <m>F(m)=\phi(m)</m> if <m>f(\delta)=\delta</m>. In several papers (pp. 128<ndash/>130<!-- XREF: ch5, pages 128 (PDF 146) to 130 (PDF 148), Cesàro's determinants -->) Cesàro considered analogous determinants. The fact that 30 is the largest number such that all smaller numbers relatively prime to it are primes was first proved by Schatunowsky in 1893.
+</p>
+
+<p>
+A. Thacker in 1850 evaluated the sum <m>\phi_k(n)</m> of the <m>k</m>th powers of the integers <m>\leqq n</m> which are prime to <m>n</m>. His formula has been expressed in various symbolic forms by Cesàro and generalized by Glaisher and Nielsen. Crelle had noted in 1845 that <m>\phi_1(n)=\frac{1}{2}n\phi(n)</m>. In 1869 Schemmel considered the number of sets of <m>n</m> consecutive integers each <m>\lt m</m> and prime to <m>m</m>. In connection with linear congruence groups, Jordan evaluated the number of different sets of <m>k</m> positive integers <m>\leqq n</m> whose greatest common divisor is prime to <m>n</m>. This generalization of Euler's <m>\phi</m>-function has properties as simple as the latter function and occurs in many papers under a variety of notations. It in turn has been generalized (pp. 151<ndash/>4<!-- XREF: ch5, pages 151 (PDF 169) to 154 (PDF 172), generalizations of Jordan's function -->).
+</p>
+<!-- page vii (PDF 13) -->
+
+<p>
+The properties of the set of all irreducible fractions, arranged in order of magnitude, whose numerators are <m>\leqq m</m> and denominators are <m>\leqq n</m> (called a Farey series if <m>m=n</m>), have been discussed by many writers and applied to the approximation of numbers, to binary quadratic forms, to the composition of linear fractional substitutions, and to geometry (pp. 155<ndash/>8<!-- XREF: ch5, pages 155 (PDF 173) to 158 (PDF 176), Farey series -->).
+</p>
+
+<p>
+Some of the properties of periodic decimal fractions are already familiar to the reader in view of his study of arithmetic and the chapter of algebra dealing with the sum to infinity of a geometric progression. For the generalization to periodic fractions to any base <m>b</m>, not necessarily 10, the length of the period of the periodic fraction for <m>1/d</m>, where <m>d</m> is prime to <m>b</m>, is the least positive exponent <m>e</m> such that <m>b^e-1</m> is divisible by <m>d</m>. Hence this <xref ref="ch6" text="custom">Chapter VI</xref>, which reports upon more than 160 papers, is closely related to the following chapter and furnishes a concrete introduction to it.
+</p>
+
+<p>
+The subject of exponents and primitive roots is one of the important topics of the theory of numbers. To present the definitions in the customary, compact language, we shall need the notion of congruence. If the difference of two integers <m>a</m> and <m>b</m> is divisible by <m>m</m>, they are called congruent modulo <m>m</m> and we write <m>a\equiv b \pmod{m}</m>. For example, <m>8\equiv 2 \pmod{6}</m>. If <m>n^e\equiv 1 \pmod{m}</m>, but <m>n^s\not\equiv 1 \pmod{m}</m> for <m>0\lt s\lt e</m>, we say that <m>n</m> belongs to the exponent <m>e</m> modulo <m>m</m>. For example, 2 and 3 belong to the exponent 4 modulo 5, while 4 belongs to the exponent 2. In view of Euler's generalization of Fermat's theorem, stated above, <m>e</m> never exceeds <m>\phi(m)</m>. If <m>n</m> belongs to this maximum exponent <m>\phi(n)</m><!-- As printed: phi(n), where the sense asks phi(m). --> modulo <m>m</m>, <m>n</m> is called a primitive root of <m>m</m>. For example, 2 and 3 are primitive roots of 5, while 1 and 4 are not. Lambert stated in 1769 that there exists a primitive root of any prime <m>p</m>, and Euler gave a defective proof in 1773. In 1785 Legendre proved that there are exactly <m>\phi(e)</m> numbers belonging modulo <m>p</m> to any exponent <m>e</m> which divides <m>p-1</m>. In 1801 Gauss proved that there exist primitive roots of <m>m</m> if and only if <m>m=2</m>, 4, <m>p^k</m> or <m>2p^k</m>, where <m>p</m> is an odd prime. In particular, for a primitive root <m>a</m> of a prime modulus <m>p</m> and any integer <m>N</m> not divisible by <m>p</m>, there is an exponent <m>\mathrm{ind}\,N</m>, called the index of <m>N</m> by Gauss, such that <m>N\equiv a^{\mathrm{ind}\,N} \pmod{p}</m>. Indices play a rôle similar to logarithms, but we require two companion tables for each modulus <m>p</m>. The extension to a power of prime modulus is immediate. For a general modulus, systems of indices were employed by Dirichlet in 1837 and 1863 and by Kronecker in 1870. Jacobi's <pubtitle>Canon Arithmeticus</pubtitle> of 1839 gives companion tables of indices for each prime and power of a prime <m>\lt 1000</m>. Cunningham's <pubtitle>Binary Canon</pubtitle> of 1900 gives the residues of the successive powers of 2 when divided by each prime or power of a prime <m>\lt 1000</m> and companion tables showing the powers of 2 whose residues are <m>1, 2, 3,\ldots</m>. In 1846 Arndt proved that, if <m>g</m> is a primitive root of the odd prime <m>p</m>, <m>g</m> belongs to the exponent <m>p^{n-\lambda}(p-1)</m> modulo <m>p^n</m> if and only if <m>G=g^{p-1}-1</m> is divisible by <m>p^\lambda</m>, but not by <m>p^{\lambda+1}</m>, where
+<!-- page viii (PDF 14) -->
+<m>\lambda\lt n</m>; taking <m>\lambda=1</m>, we see that, if <m>G</m> is not divisible by <m>p^2</m>, <m>g</m> is a primitive root of <m>p^2</m> and of all higher powers of <m>p</m>. This <xref ref="ch7" text="custom">Chapter VII</xref> presents many more theorems on exponents, primitive roots, and binomial congruences, and cites various lists of primitive roots of primes <m>\lt 10000</m>.
+</p>
+
+<p>
+Lagrange proved easily that a congruence of degree <m>n</m> has at most <m>n</m> roots if the modulus is a prime. Lebesgue found the number of sets of solutions of <m>a_1x_1^m+\ldots+a_kx_k^m\equiv a \pmod{p}</m>, when <m>p</m> is a prime such that <m>p-1</m> is divisible by <m>m</m>. König (p. 226<!-- XREF: ch8, page 226 (PDF 244), König -->) employed a cyclic determinant and its minors to find the exact number of real roots of any congruence in one unknown; Gegenbauer (p. 228<!-- XREF: ch8, page 228 (PDF 246), Gegenbauer -->) and Rados (p. 233<!-- XREF: ch8, page 233 (PDF 251), Rados -->) gave generalizations to congruences in several unknowns.
+</p>
+
+<p>
+Galois's introduction of imaginary roots of congruences has not only led to an important extension of the theory of numbers, but has given rise to wide generalizations of theorems which had been obtained in subjects like linear congruence groups by applying the ordinary theory of numbers. Instead of the residues of integers modulo <m>p</m>, let us consider the residues of polynomials in a variable <m>x</m> with integral coefficients with respect to two moduli, one being a prime <m>p</m> and the other a polynomial <m>f(x)</m> of degree <m>n</m> which is irreducible modulo <m>p</m>. The residues are the <m>p^n</m> polynomials in <m>x</m> of degree <m>n-1</m> whose coefficients are chosen from the set <m>0, 1,\ldots, p-1</m>. These residues form a Galois field within which can be performed addition, subtraction, multiplication, and division (except by zero). As a generalization of Fermat's theorem, Galois proved that the power <m>p^n-1</m> of any residue except zero is congruent to unity with respect to our pair of moduli <m>p</m> and <m>f(x)</m>. He avoided our second modulus <m>f(x)</m> by introducing an undefined imaginary root <m>i</m> of <m>f(x)\equiv 0 \pmod{p}</m> and considering the residues modulo <m>p</m> of polynomials in <m>i</m>; but the above use of the two moduli affords the only logical basis of the theory. In view of the fullness of the reports in the text (pp. 233<ndash/>252<!-- XREF: ch8, pages 233 (PDF 251) to 252 (PDF 270), Galois imaginaries -->) of the papers on this subject, further comments here are unnecessary. The final topics of this long <xref ref="ch8" text="custom">Chapter VIII</xref> are cubic congruences and miscellaneous results on congruences and possess little general interest.
+</p>
+
+<p>
+In <xref ref="ch9" text="custom">Chapter IX</xref> are given Legendre's expression for the exponent of the highest power of a prime <m>p</m> which divides the factorial <m>1\cdot 2\ldots m</m>, and the generalization to the product of any integers in arithmetical progression; many theorems on the divisibility of one product of factorials by another product and on the residues of multinomial coefficients; various determinations of the sign in <m>1\cdot 2\ldots (p-1)/2\equiv\pm 1 \pmod{p}</m>; and miscellaneous congruences involving factorials.
+</p>
+
+<p>
+In the extensive <xref ref="ch10" text="custom">Chapter X</xref> are given many theorems and formulas concerning the sum of the <m>k</m>th powers of all the divisors of <m>n</m>, or of its even or odd divisors, or of its divisors which are exact <m>s</m>th powers, or of those divisors
+<!-- page ix (PDF 15) -->
+whose complementary divisors are even or odd or are exact <m>s</m>th powers, and the excess of the sum of the <m>k</m>th powers of the divisors of the form <m>4m+1</m> of a number over the sum of the <m>k</m>th powers of the divisors of the form <m>4m+3</m>, as well as more technical sums of divisors defined on pages 297, 301<ndash/>2, 305, 307<ndash/>8, 314<ndash/>5 and 318<!-- XREF: ch10, pages 297 (PDF 315), 301-2 (PDF 319-320), 305 (PDF 323), 307-8 (PDF 325-326), 314-5 (PDF 332-333) and 318 (PDF 336), definitions of technical sums of divisors -->. For the important case <m>k=0</m>, such a sum becomes the number of the divisors in question. There are theorems on the number of sets of positive integral solutions of <m>u_1u_2\ldots u_k=n</m> or of <m>x^ay^b=n</m>. Also Glaisher's cancellation theorems on the actual divisors of numbers (pp. 310<ndash/>11, 320<ndash/>21<!-- XREF: ch10, pages 310-11 (PDF 328-329) and 320-21 (PDF 338-339), Glaisher's cancellation theorems -->). Scattered through the chapter are approximation and asymptotic formulas involving some of the above functions.
+</p>
+
+<p>
+In <xref ref="ch11" text="custom">Chapter XI</xref> occur Dirichlet's theorem on the number of cases in the division of <m>n</m> by <m>1, 2,\ldots, p</m> in turn in which the ratio of the remainder to the divisor is less than a given proper fraction, and the generalizations on pp. 330<ndash/>1<!-- XREF: ch11, pages 330 (PDF 348) to 331 (PDF 349), generalizations of Dirichlet's theorem -->; theorems on the number of integers <m>\leqq n</m> which are divisible by no exact <m>s</m>th power <m>\gt 1</m>; theorems on the greatest divisor which is odd or has specified properties; many theorems on greatest common divisor and least common multiple; and various theorems on mean values and probability.
+</p>
+
+<p>
+The casting out of nines or of multiples of 11 or 7 to check arithmetical computations is of early origin. This topic and the related one of testing the divisibility of one number by another have given rise to the numerous elementary papers cited in <xref ref="ch12" text="custom">Chapter XII</xref>.
+</p>
+
+<p>
+The frequent need of the factors of numbers and the excessive labor required for their direct determination have combined to inspire the construction of factor tables of continually increasing limit. The usual method is essentially that given by Eratosthenes in the third century B. C. A special method is used by Lebon (pp. 355<ndash/>6<!-- XREF: ch13, pages 355 (PDF 373) to 356 (PDF 374), Lebon's method -->). Attention is called to Lehmer's <pubtitle>Factor Table for the First Ten Millions</pubtitle> and his <pubtitle>List of Prime Numbers from 1 to 10,006,721</pubtitle>, published in 1909 and 1914 by the Carnegie Institution of Washington. Since these tables were constructed anew with the greatest care and all variations from the chief former tables were taken account of, they are certainly the most accurate tables extant. Absolute accuracy is here more essential than in ordinary tables of continuous functions. Besides giving the history of factor tables and lists of primes, this <xref ref="ch13" text="custom">Chapter XIII</xref> cites papers which enumerate the primes in various intervals, prime pairs (as 11, 13), primes of the form <m>4n+1</m>, and papers listing primes written to be base 2<!-- As printed: "to be base 2"; probably "to the base 2" was meant. --> or large primes.
+</p>
+
+<p>
+<xref ref="ch14" text="custom">Chapter XIV</xref> cites the papers on factoring a number by expressing it as a difference of two squares, or as a sum of two squares in two ways, or by use of<!-- The f of "of" is faint on the page. --> binary quadratic forms, the final digits, continued fractions, Pell equations, various small moduli, or miscellaneous methods.
+</p>
+
+<p>
+Fermat expressed his belief that <m>F_n=2^{2^n}+1</m> is a prime for every value of <m>n</m>. While this is true if <m>n=1</m>, 2, 3, 4, it fails for <m>n=5</m> as noted by Euler. Later,
+<!-- page x (PDF 16) -->
+Gauss proved that a regular polygon of <m>m</m> sides can be constructed by ruler and compasses if <m>m</m> is a product of a power of 2 and distinct odd primes each of the form <m>F_n</m>, and stated correctly that the construction is impossible if <m>m</m> is not such a product. In view of the papers cited in <xref ref="ch15" text="custom">Chapter XV</xref>, <m>F_n</m> is composite if <m>n=5</m>, 6, 7, 8, 9, 11, 12, 18, 23, 36, 38 and 73, while nothing is known for other values <m>\gt 4</m> of <m>n</m>. No comment will be made on the next chapter which treats of the factors of numbers of the form <m>a^n\pm b^n</m> and of certain trinomials.
+</p>
+
+<p>
+In <xref ref="ch17" text="custom">Chapter XVII</xref> are treated questions on the divisors of terms of a recurring series and in particular of Lucas' functions
+<md>
+<mrow>u_n=\frac{a^n-b^n}{a-b}, \qquad v_n=a^n+b^n,</mrow>
+</md>
+where <m>a</m> and <m>b</m> are roots of <m>x^2-Px+Q=0</m>, <m>P</m> and <m>Q</m> being relatively prime integers. By use of these functions, Lucas obtained an extension of Euler's generalization of Fermat's theorem, which requires the correction noted by Carmichael (p. 406<!-- XREF: ch17, page 406 (PDF 424), Carmichael's correction -->), as well as various tests for primality, some of which have been employed in investigations on perfect numbers. Many papers on the algebraic theory of recurring series are cited at the end of the chapter.
+</p>
+
+<p>
+Euclid gave a simple and elegant proof that the number of primes is infinite. For the generalization that every arithmetical progression <m>n</m>, <m>n+m</m>, <m>n+2m,\ldots</m>, in which <m>n</m> and <m>m</m> are relatively prime, contains an infinitude of primes, Legendre offered an insufficient proof, while Dirichlet gave his classic proof by means of infinite series and the classes of binary quadratic forms, and extended the theorem to complex integers. Mertens and others obtained simpler proofs. For various special arithmetical progressions, the theorem has been proved in elementary ways by many writers. Dirichlet also obtained the theorems that, if <m>a</m>, <m>2b</m>, and <m>c</m> have no common factor, <m>ax^2+2bxy+cy^2</m> represents an infinitude of primes, while an infinitude of these primes are representable by any given linear form <m>Mx+N</m> with <m>M</m> and <m>N</m> relatively prime, provided <m>a, b, c, M, N</m> are such that the quadratic and linear forms can represent the same number.
+</p>
+
+<p>
+No complete proof has been found for Goldbach's conjecture in 1742 that every even integer is a sum of two primes. One of various analogous unproved conjectures is that every even integer is the difference of two consecutive primes in an infinitude of ways (in particular, there exists an infinitude of pairs of primes differing by 2). No comment will be made on the further topics of this <xref ref="ch18" text="custom">Chapter XVIII</xref>: polynomials representing numerous primes, primes in arithmetical progression, tests for primality, number of primes between assigned limits, Bertrand's postulate of the existence of at least one prime between <m>x</m> and <m>2x-2</m> for <m>x\gt 3</m>, miscellaneous results on primes, diatomic series, and asymptotic distribution of primes.
+</p>
+<!-- page xi (PDF 17) -->
+
+<p>
+If <m>F(m)=\Sigma f(d)</m>, summed for all the divisors <m>d</m> of <m>m</m>, we can express <m>f(m)</m> in terms of <m>F</m> by an inversion formula given in <xref ref="ch19" text="custom">Chapter XIX</xref> along with generalizations and related formulas. Bougaief called <m>F(m)</m> the numerical integral of <m>f(m)</m>.
+</p>
+
+<p>
+The final <xref ref="ch20" text="custom">Chapter XX</xref> gives many elementary results involving the digits of numbers mainly when written to the base 10.
+</p>
+
+<p>
+Since the history of each main topic is given separately, it has been possible without causing confusion to include reports on minor papers and isolated problems for the sake of completeness. In the cases of books and journals not usually accessible, the reports are quite full with some indication of the proofs. In other cases, proofs are given only when necessary to differentiate the paper from others deriving the same result.
+</p>
+
+<p>
+The references were selected mainly from the Subject Index of the <pubtitle>Royal Society of London Catalogue of Scientific Papers</pubtitle>, volume I, 1908 (with which also the proof-sheets were checked), and the supplementary annual volumes forming the <pubtitle>International Catalogue of Scientific Literature</pubtitle>, <pubtitle>Jahrbuch über die Fortschritte der Mathematik</pubtitle>, <pubtitle>Revue semestrielle des publications mathématiques</pubtitle>, Poggendorff's <pubtitle>Handwörterbuch</pubtitle>, Klügel's <pubtitle>Mathematische Wörterbuch</pubtitle>, Wölffing's <pubtitle>Mathematischer Bücherschatz</pubtitle> (a list of mathematical books and pamphlets of the nineteenth century), historical journals, such as <pubtitle>Bulletino di bibliografia e di storia delle scienze matematiche e fisiche</pubtitle>, <pubtitle>Bolletino</pubtitle><ellipsis/>, <pubtitle>Bibliotheca Mathematica</pubtitle>, <pubtitle>Abhandlungen zur Geschichte der mathematischen Wissenschaften</pubtitle>, various histories and encyclopedias, including the <pubtitle>Enclyclopédie des sciences mathématiques</pubtitle>. Further, the author made a direct examination at the stacks of books and old journals in the libraries of Chicago, California, and Cambridge Universities, and Trinity College, Cambridge, and the excellent John Crerar Library at Chicago. He made use of G. A. Plimpton's remarkable collection, in New York, of rare books and manuscripts. In 1912 the author made an extended investigation in the libraries of the British Museum, Kensington Museum, Royal Society, Cambridge Philosophical Society, Bibliothèque Nationale, Université de Paris, St. Geneviève, l'Institut de France, University of Göttingen, and the Königliche Bibliothek of Berlin (where there is a separate index of the material on the theory of numbers). Many books have since been borrowed from various libraries; the Ladies' and other Diaries were loaned by R. C. Archibald.
+</p>
+
+<p>
+At the end of the volume is a <xref ref="author-index" text="custom">separate index of authors</xref> for each of the twenty chapters, which will facilitate the tracing of the relation of a paper to kindred papers and hence will be of special service in the case of papers inaccessible to the reader. The concluding volume<!-- XREF: Volume II, not in this book --> will have a combined index of authors from which will be omitted minor citations found in the chapter indices.
+</p>
+<!-- page xii (PDF 18) -->
+
+<p>
+The <xref ref="subject-index" text="custom">subject index</xref> contains a list of symbols; while <m>[x]</m> usually denotes the greatest integer <m>\leqq x</m>, occasionally such square brackets are used to inclose an addition to a quotation. The symbol * before an author's name signifies that his paper was not available for report. The symbol † before a date signifies date of death. Initials are given only in the first of several immediately successive citations of an author.
+</p>
+
+<p>
+Although those volumes of Euler's <pubtitle>Opera Omnia</pubtitle> which contain his <pubtitle>Commentationes Arithmeticæ Collectæ</pubtitle> have been printed, they are not yet available; a table showing the pages of the <pubtitle>Opera</pubtitle> and the corresponding pages in the present volume of this history will be given in the concluding volume.
+</p>
+
+<p>
+The author is under great obligations to the following experts in the theory of numbers for numerous improvements resulting from their reading the initial page proofs of this volume: R. D. Carmichael, L. Chanzy, A. Cunningham, E. B. Escott, A. Gérardin, A. J. Kempner, D. N. Lehmer, E. Maillet, L. S. Shively, and H. J. Woodall; also the benefit of D. E. Smith's accurate and extensive acquaintance with early books and writers was fortunately secured; and the author's special thanks are due to Carmichael and Kempner, who read the final page proofs with the same critical attention as the initial page proofs and pointed out various errors and obscurities. To these eleven men who gave so generously of their time to perfect this volume, and especially to the last two, is due the gratitude of every devotee of number theory who may derive benefit or pleasure from this history. In return, such readers are requested to further increase the usefulness of this work by sending corrections, notices of omissions, and abstracts of papers marked not available for report, for insertion in the concluding volume.
+</p>
+
+<p>
+Finally, this laborious project would doubtless have been abandoned soon after its inception seven years ago had not President Woodward approved it so spontaneously, urged its completion with the greatest thoroughness, and given continued encouragement.
+</p>
+
+<!-- The signature is set flush right in small capitals, the date below it at the left in italics. -->
+<attribution>
+<line>L. E. Dickson.</line>
+<line><em>November, 1918.</em></line>
+</attribution>
 </preface>

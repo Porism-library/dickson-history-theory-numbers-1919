@@ -1,8 +1,1602 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: VIII. Higher congruences -->
+<!-- The heading prints the title in capitals: HIGHER CONGRUENCES. -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  Any other mention of the same reference number (earlier or -->
+<!-- later) is an xref to that fn showing the printed number as a superscript (as in ch1, ch6). -->
+<!-- Sections: the small-capital headings are unnumbered in print; they are sections here. -->
+<!-- Displays numbered (1), (2), ... in print have number="yes" and an Original comment; -->
+<!-- the printed numbering restarts often, so references to them are xrefs with the printed label. -->
+<!-- An asterisk before an author's name (a work not seen by the author of the book) is kept as printed. -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Higher congruences</title>
-    <p>
-        Not yet transcribed (printed pages 223-262).
-    </p>
+
+<!-- page 223 (PDF 241) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch8-section-at-most-n-roots">
+<title>A Congruence of Degree <m>n</m> has at most <m>n</m> Roots if the Modulus <m>p</m> is a Prime</title>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 1 --><fn xml:id="ch8-fn-1"><pubtitle>Mém. Ac. Berlin</pubtitle>, 24, année 1768 (1770), p. 192; <pubtitle>Oeuvres</pubtitle>, 2, 1868, 667<ndash/>9.</fn> proved that, if <m>a</m> is not divisible by the prime <m>p</m>, <m>ax^n+bx^{n-1}+\dots</m> is divisible by <m>p</m> for at most <m>n</m> integers <m>x</m> between <m>p/2</m> and <m>-p/2</m>. For, let <m>\alpha, \beta, \dots, \rho, \sigma</m> be <m>n+1</m> such distinct integers. Then the quotient of
+<md>
+<mrow>a(x^n-\alpha^n)+b(x^{n-1}-\alpha^{n-1})+\dots</mrow>
+</md>
+by <m>x-\alpha</m> is a polynomial <m>ax^{n-1}+\dots</m> which is divisible by <m>p</m> when <m>x=\beta, \dots, \sigma</m>. Proceeding as before, we finally have <m>a(\rho-\sigma)</m> divisible by <m>p</m>, which is impossible.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 2 --><fn xml:id="ch8-fn-2"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 18, 1773, p. 93; <pubtitle>Comm. Arith.</pubtitle>, 1, 519<ndash/>20.</fn> noted that <m>x^n-1</m> is divisible by a prime <m>p</m> for not more than <m>n</m> integers <m>x</m>, <m>0\lt x\lt p</m>. For, if <m>x=a</m>, is such an integer, then <m>x-a</m> divides <m>x^n-1-mp</m>, where <m>m</m> is a suitable integer; the quotient <m>f</m> is of degree <m>n-1</m>. If <m>x=b</m> is a second such integer, <m>x-b</m> divides <m>f-m'p</m>. Proceeding as in algebra, we obtain the theorem stated. [The argument is applicable to any polynomial of degree <m>n</m> in <m>x</m>.]
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 3 --><fn xml:id="ch8-fn-3"><pubtitle>Mém. Ac. Roy. Sc.</pubtitle>, Paris, 1785, 466; <pubtitle>Théorie des nombres</pubtitle>, 1798, 184.</fn> noted that <m>P\equiv(x-\alpha)Q+pA</m> has only one more root than <m>Q</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 4 --><fn xml:id="ch8-fn-4"><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 43.</fn> proved the theorem by assuming that there is a congruence <m>ax^n+\dots\equiv 0 \pmod{p}</m> with more than <m>n</m> roots <m>a, \dots</m>, and that every congruence of degree <m>l</m>, <m>l\lt n</m>, has at most <m>l</m> roots. Substituting <m>y+a</m> for <m>x</m>, we obtain a congruence <m>ay^n+\dots\equiv 0</m> with more than <m>n</m> roots, one of which is zero. Removing the factor <m>y</m>, we obtain <m>ay^{n-1}+\dots\equiv 0</m> with more than <m>n-1</m> roots, contrary to hypothesis.
+</p>
+
+<p>
+Gauss<!-- Original: footnote 5 --><fn xml:id="ch8-fn-5">Posthumous paper, <pubtitle>Werke</pubtitle>, 2, p. 217, Art. 338 (p. 214, Art. 333). Maser's German translation of Gauss' <pubtitle>Disq. Arith.</pubtitle>, etc., 1889, p. 607 (p. 604).</fn> noted that if <m>a</m> is a root of <m>\xi\equiv 0 \pmod{p}</m>, then <m>\xi</m> is divisible by <m>x-a</m> modulo <m>p</m>. If <m>a, b, \dots</m> are incongruent roots, <m>\xi</m> is divisible modulo <m>p</m> by the product <m>(x-a)(x-b)\dots</m>. Hence the number of roots does not exceed the degree of <m>\xi</m>.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 6 --><fn xml:id="ch8-fn-6"><pubtitle>Exercices de Math.</pubtitle>, 4, 1829, 219; <pubtitle>Oeuvres</pubtitle>, (2), 9, 261; <pubtitle>Comptes Rendus Paris</pubtitle>, 12, 1841, 831<ndash/>2; <pubtitle>Exercices d'Analyse et de Phys. Math.</pubtitle>, 2, 1841, 1<ndash/>40, <pubtitle>Oeuvres</pubtitle>, (2), 12.</fn> made the proof by use of <m>X\equiv(x-\alpha)X_1 \pmod{p}</m>, identically in <m>x</m>, where the degree of <m>X_1</m> is one less than the degree of <m>X</m>.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 7 --><fn xml:id="ch8-fn-7"><pubtitle>Berlin Abhand.</pubtitle>, Math., 1832, p. 34.</fn> and S. Earnshaw<!-- Original: footnote 8 --><fn xml:id="ch8-fn-8"><pubtitle>Cambridge Math. Jour.</pubtitle>, 2, 1841, 79.</fn> gave Lagrange's proof.
+</p>
+
+<p>
+Crelle<!-- Original: footnote 9 --><fn xml:id="ch8-fn-9"><pubtitle>Berlin Abhand.</pubtitle>, Math., 1843, 50<ndash/>54.</fn> proved that if <m>e_1, \dots, e_n</m> are <m>n</m> distinct roots,
+<md>
+<mrow>ax^n+\dots\equiv a(x-e_1)\dots(x-e_n)+pN.</mrow>
+</md>
+</p>
+
+<!-- page 224 (PDF 242) -->
+<p>
+L. Poinsot<!-- Original: footnote 10 --><fn xml:id="ch8-fn-10"><pubtitle>Jour. de Mathématiques</pubtitle>, 10, 1845, 12<ndash/>15.</fn> gave the proof due to Crelle.<xref ref="ch8-fn-9" text="custom"><m>{}^{9}</m></xref>
+</p>
+
+<p>
+J. A. Grunert<!-- Original: footnote 11 --><fn xml:id="ch8-fn-11">Klügel's <pubtitle>Math. Wörterbuch</pubtitle>, 5, 1831, 1069<ndash/>71.</fn> proceeded by induction from <m>n-1</m> to <m>n</m>, making use of the first part of Lagrange's proof.
+</p>
+
+<p>
+D. A. da Silva<!-- Original: footnote 12 --><fn xml:id="ch8-fn-12"><pubtitle>Proprietades<ellipsis/>Congruencias binomias</pubtitle>, Lisbon, 1854. Cf. C. Alasia, <pubtitle>Rivista di fisica, mat. e sc. nat.</pubtitle>, 4, 1903, p. 9.</fn> gave a proof.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<!-- The footnote numbers pass from 12 to 16 here: no footnotes 13, 14, 15 are printed. -->
+<section xml:id="ch8-section-number-of-roots">
+<title>Number of Roots of Higher Congruences</title>
+
+<p>
+G. Libri<!-- Original: footnote 16 --><fn xml:id="ch8-fn-16"><pubtitle>Mém. divers Savants Ac. Sc. de l'Institut de France</pubtitle> (Math.), 5, 1838, 32 (read 1825). <pubtitle>Jour. für Math.</pubtitle>, 9, 1832, 54. To be considered in vol. II.</fn> found that <m>f(x, y, \dots)\equiv 0 \pmod{m}</m> has
+<md>
+<mrow>\frac{1}{m}\sum_{x=a}^{b}\sum_{y=c}^{d}\dots\left\{\sum_{k=0}^{m-1}\cos\frac{2k\pi f}{m}+i\sin\frac{2k\pi f}{m}\right\}</mrow>
+</md>
+sets of solutions such that <m>a\leqq x\leqq b</m>, <m>c\leqq y\leqq d, \dots</m>. The total number of sets of solutions is
+<md>
+<mrow>\frac{1}{m}\sum_{x=0}^{m}\sum_{y=0}^{m}\dots\left\{1+\cos\frac{2\pi f}{m}+\cos\frac{4\pi f}{m}+\dots+\cos 2\frac{(m-1)\pi f}{m}\right\}.</mrow>
+</md>
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 17 --><fn xml:id="ch8-fn-17"><pubtitle>Jour. de Math.</pubtitle>, 2, 1837, 253<ndash/>292. Cf. vol. 3, 113; vol. 4, 366.</fn> proved that if <m>p</m> is a prime we obtain as follows the residue modulo <m>p</m> of the number <m>S_k</m> of sets of solutions of <m>F(x_1, \dots, x_n)\equiv 0 \pmod{p}</m>, in which each <m>x_i</m> is chosen from <m>0, 1, \dots, p-1</m>, and <m>F</m> is a polynomial with integral coefficients. Let <m>\Sigma A</m> be the sum of the coefficients of the terms <m>Ax_1^a\dots x_k^g</m> of the expansion of <m>F^{p-1}</m> in which each of the exponents <m>a, \dots, g</m> is a multiple <m>\gt 0</m> of <m>p-1</m>. Then <m>S_k\equiv(-1)^{k+1}\Sigma A \pmod{p}</m>.
+</p>
+
+<p>
+Henceforth, let <m>p=hm+1</m>. First, let <m>F=x^m-a</m>. In <m>F^{p-1}</m> the coefficient of <m>x^{m(p-1-n)}</m> is <m>\binom{p-1}{n}(-a)^n\equiv a^n \pmod{p}</m>. The exponent of <m>x</m> will be a multiple <m>\gt 0</m> of <m>p-1</m> only when <m>n=k(p-1)/d</m>, for <m>k=0, 1, \dots, d-1</m>, where <m>d</m> is the g. c. d. of <m>m</m> and <m>p-1</m>. Thus <m>S_1\equiv\Sigma a^{k(p-1)/d} \pmod{p}</m>, while evidently <m>S_1\lt p</m>. According as <m>a^{(p-1)/d}\equiv 1</m> or not, we get <m>S_1=d</m> or 0.
+</p>
+
+<p>
+Next, let <m>F=x^m-ay^m-b</m>. Set <m>c=ay^m+b</m>. In <m>(x^m-c)^{p-1}</m> we omit the terms in which the exponent of <m>x</m> is not a multiple <m>\gt 0</m> of <m>p-1</m> and also the <m>x^{m(p-1)}</m> not containing <m>y</m>. Since the arithmetical coefficient is <m>\equiv 1</m> as in the first case, we get
+<md>
+<mrow>c^hx^{m(p-1-h)}+c^{2h}x^{m(p-1-2h)}+\dots+c^{(m-1)h}x^{mk}.</mrow>
+</md>
+In this, we replace <m>c^{kh}</m> by those terms of <m>(ay^m+b)^{kh}</m> in which the exponents are multiples <m>\gt 0</m> of <m>p-1</m>, viz.,
+<md>
+<mrow>\sum_{l=0}^{k-1}\binom{kh}{lh}(ay^m)^{kh-lh}b^{lh}.</mrow>
+</md>
+Set <m>y=1</m>, and sum for <m>k=1, \dots, m-1</m>; we get <m>-S_2 \pmod{p}</m>. It is shown otherwise that <m>S_2</m> is a multiple <m>\lt mp</m> of <m>m</m>.
+</p>
+
+<p>
+To these two cases is reduced the solution of
+<!-- Original: (1) -->
+<md>
+<mrow xml:id="ch8-eq-1" number="yes">F=a_1x_1^m+\dots+a_kx_k^m\equiv a \pmod{p=hm+1}.</mrow>
+</md>
+<!-- page 225 (PDF 243) -->
+Denote by <m>P</m> the sum of the first <m>f</m> terms of <m>F</m> and by <m>Q</m> the sum of the last <m>k-f</m> terms. Let <m>g</m> be a primitive root of <m>p</m>. Let <m>P^0</m> be the number of sets of solutions of <m>P\equiv 0 \pmod{p}</m>; <m>P^{(i)}</m> the number for <m>P\equiv g^i \pmod{p}</m>; <m>Q^0</m> and <m>Q^{(i)}</m> the corresponding numbers for <m>Q\equiv 0</m>, <m>Q\equiv g^i</m>. Then the number of sets of solution of <m>P\equiv Q \pmod{p}</m> is <m>P^0Q^0+h\Sigma_{i=1}^{i=m}P^{(i)}Q^{(i)}</m>. Hence we may deduce the number of sets of solutions of <m>F\equiv 0</m> from the numbers for <m>P\equiv A</m> and <m>Q\equiv -A</m>. For <m>F\equiv a</m>, we employ <m>P=F</m>, <m>Q=g^kx^m</m> and get <m>F^0=P^0+(p-1)P^{(k)}</m>, which determines the desired <m>P^{(k)}</m>.
+</p>
+
+<p>
+The theory is applied in detail to <xref ref="ch8-eq-1" text="custom">(1)</xref> for <m>m=2</m>, <m>k</m> arbitrary, and for <m>m=3, 4</m>, <m>k=2</m>. Finally, the method of Libri<xref ref="ch8-fn-16" text="custom"><m>{}^{16}</m></xref> is amplified.
+</p>
+
+<p>
+Th. Schönemann<!-- Original: footnote 18 --><fn xml:id="ch8-fn-18"><pubtitle>Jour. für Math.</pubtitle>, 19, 1839, 293.</fn> noted that, if <m>S_k</m> is the sum of the <m>k</m>th powers of the roots of an equation <m>x^n+\dots=0</m> with integral coefficients, that of <m>x^n</m> being unity, and if <m>S_{(p-1)t}\equiv n \pmod{p}</m> for <m>t=1, 2, \dots, n</m>, where <m>p</m> is a prime <m>\gt n</m>, the corresponding congruence <m>x^n+\dots\equiv 0 \pmod{p}</m> has <m>n</m> real roots.
+</p>
+
+<p>
+A. L. Cauchy<!-- Original: footnote 19 --><fn xml:id="ch8-fn-19"><pubtitle>Comptes Rendus Paris</pubtitle>, 25, 1847, 36; <pubtitle>Oeuvres</pubtitle>, (1), 10, 324.</fn> considered <m>F(x)\equiv 0 \pmod{M}</m>, with <m>M=AB\dots</m>, where <m>A, B, \dots</m> are powers of distinct primes. If <m>F(x)\equiv 0 \pmod{A}</m> has <m>\alpha</m> roots, <m>F(x)\equiv 0 \pmod{B}</m> has <m>\beta</m> roots, etc., the proposed congruence has <m>\alpha\beta\dots</m> roots in all. For, if <m>a, b, \dots</m> are roots for the moduli <m>A, B, \dots</m> and <m>X\equiv a \pmod{A}</m>, <m>X\equiv b \pmod{B}, \dots</m>, then <m>X</m> is a root for modulus <m>M</m>.
+</p>
+
+<p>
+P. L. Tchebychef<!-- Original: footnote 20 --><fn xml:id="ch8-fn-20"><pubtitle>Theorie der Congruenzen</pubtitle>, in Russian, 1849; in German, 1889, §21.</fn> proved that, if <m>p</m> is a prime, a congruence <m>f(x)\equiv 0 \pmod{p}</m> of degree <m>m\lt p</m> has <m>m</m> roots if and only if the coefficients of the remainder obtained by dividing <m>x^p-x</m> by <m>f(x)</m> are all divisible by <m>p</m>.
+</p>
+
+<p>
+Ch. Hermite<!-- Original: footnote 21 --><fn xml:id="ch8-fn-21"><pubtitle>Jour. für Math.</pubtitle>, 47, 1854, 351<ndash/>7; <pubtitle>Oeuvres</pubtitle>, 1, 243<ndash/>250.</fn> proved the theorem: If <m>\mu</m> and <m>\mu'</m> are the numbers of sets of solutions of <m>\phi(x, y)\equiv 0</m> for the respective moduli <m>M</m> and <m>M'</m>, which are relatively prime, the number of sets of solutions modulo <m>MM'</m> is <m>\mu\mu'</m>. If <m>\phi\equiv 0</m> is solvable for a prime modulus <m>p</m>, it will be solvable modulo <m>p^n</m> if
+<md>
+<mrow>\phi\equiv 0, \qquad \frac{\partial\phi}{\partial x}\equiv 0, \qquad \frac{\partial\phi}{\partial y}\equiv 0 \pmod{p}</mrow>
+</md>
+have no common sets of solutions. In this case, the number of sets of solutions modulo <m>p^n</m> is <m>p^{n-1}\pi</m> if <m>\pi</m> is the number for modulus <m>p</m>. Similar results are said to hold for any number <m>k</m> of unknowns. If <m>M</m> is a product of powers of the distinct primes <m>p_1, \dots, p_n</m>, and if <m>\pi_i</m> is the number of sets of solutions of the congruence modulo <m>p_i</m>, then the number of sets for modulus <m>M</m> is
+<md>
+<mrow>M^{k-1}\frac{\pi_1\dots\pi_n}{(p_1\dots p_n)^{k-1}}.</mrow>
+</md>
+For <m>x^2+Ay^2\equiv\Delta \pmod{M}</m>, we have <m>\pi_i=p_i-(-A/p_i)</m>, where <m>(a/p)</m> is <m>\pm 1</m> according as <m>a</m> is a quadratic residue or non-residue of <m>p</m>.
+</p>
+
+<p>
+Julius König gave a theorem in a seminar at the Technische Hochschule in Budapest during the winter, 1881<ndash/>2, which was published in the following paper and that by Rados.<xref ref="ch8-fn-24" text="custom"><m>{}^{24}</m></xref>
+</p>
+
+<!-- page 226 (PDF 244) -->
+<!-- No footnote 22 is printed: the numbers pass from 21 to 23. -->
+<p>
+G. Raussnitz<!-- Original: footnote 23 --><fn xml:id="ch8-fn-23"><pubtitle>Math. und Naturw. Berichte aus Ungarn</pubtitle>, 1, 1882<ndash/>3, 266<ndash/>75.</fn> proved the theorem, due to König: Let
+<!-- Original: (2) -->
+<md>
+<mrow xml:id="ch8-eq-2" number="yes">f(x)=a_0x^{p-2}+a_1x^{p-3}+\dots+a_{p-2},</mrow>
+</md>
+where the <m>a</m>'s are integers and <m>a_{p-2}</m> is not divisible by the prime <m>p</m>. Then <m>f(x)\equiv 0 \pmod{p}</m> has real roots if and only if the cyclic determinant
+<!-- Original: (3) -->
+<md>
+<mrow xml:id="ch8-eq-3" number="yes">D=\begin{vmatrix} a_0 \amp a_1 \amp a_2 \amp \dots \amp a_{p-3} \amp a_{p-2}\\ a_1 \amp a_2 \amp a_3 \amp \dots \amp a_{p-2} \amp a_0\\ \hdotsfor{6}\\ a_{p-2} \amp a_0 \amp a_1 \amp \dots \amp a_{p-4} \amp a_{p-3} \end{vmatrix}</mrow>
+</md>
+is divisible by <m>p</m>. In order that it have at least <m>k</m> distinct real roots it is necessary that all <m>p-k</m> rowed minors of <m>D</m> be divisible by <m>p</m>. If also not all <m>p-k-1</m> rowed minors are divisible by <m>p</m>, the congruence has exactly <m>k</m> distinct real roots.
+</p>
+
+<p>
+The theorem is applicable to any congruence not having the root zero, since we may then reduce the degree to <m>p-2</m> by Fermat's theorem.
+</p>
+
+<p>
+Gustav Rados<!-- Original: footnote 24 --><fn xml:id="ch8-fn-24"><pubtitle>Jour. für Math.</pubtitle>, 99, 1886, 258<ndash/>60; <pubtitle>Math. Termes Ertesito, Magyar Tudon Ak.</pubtitle>, Budapest, 1, 1883, 296; 3, 1885, 178.</fn> proved König's theorem, using the fact that a system of <m>p-1</m> linear homogeneous congruences modulo <m>p</m> in <m>p-1</m> unknowns has at least <m>k</m> sets of solutions linearly independent modulo <m>p</m> if and only if the <m>p-k</m> rowed minors are divisible by <m>p</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 25 --><fn xml:id="ch8-fn-25"><pubtitle>Jour. für Math.</pubtitle>, 99, 1886, 363, 366.</fn> noted that, if <m>p</m> is a prime, the condition for the existence of exactly <m>p-m-1</m> roots of <xref ref="ch8-eq-2" text="custom">(2)</xref>, distinct from one another and from zero, is that the rank of the system
+<!-- Original: (3') -->
+<md>
+<mrow xml:id="ch8-eq-3p">(a_{i+k}) \qquad (i, k=0, 1, \dots, p-2) \tag{3'}</mrow>
+</md>
+modulo <m>p</m> is exactly <m>m</m>, where <m>a_{s+p-1}=a_s</m>. The same is the condition for the existence of a <m>(p-m-1)</m>-fold manifold of sets of solutions of the system of linear congruences
+<md>
+<mrow>\sum_{k=0}^{p-2}a_{h+k}\phi_k\equiv 0 \pmod{p} \qquad (h=0, 1, \dots, p-2).</mrow>
+</md>
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 26 --><fn xml:id="ch8-fn-26"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 1, 1901, 389-415, including several additions by Hensel (pp. 393, 399, 402<ndash/>3).</fn><!-- As printed: "389-415" with a short hyphen. --> gave a detailed proof of his preceding results, noted that the rank is <m>m</m> if not all principal <m>m</m>-rowed minors are divisible by <m>p</m> while all <m>m+1</m> rowed minors are, and added that <m>c_0+c_1x+\dots+c_{p-2}x^{p-2}\equiv 0 \pmod{p}</m> has exactly <m>s</m> roots <m>\not\equiv 0</m> if one and the same linear homogeneous congruence holds between every set of <m>p-s</m> (but not fewer) successive terms of the periodic series <m>c_0, c_1, \dots, c_{p-2}, c_0, c_1, \dots</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 27 --><fn xml:id="ch8-fn-27"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 95, II, 1887, 165<ndash/>9, 610<ndash/>2.</fn> proved Kronecker's version of König's theorem.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 28 --><fn xml:id="ch8-fn-28"><em>Ibid.</em>, 98, IIa, 1889, p. 32, foot-note. Cf. Gegenbauer.<xref ref="ch8-fn-35" text="custom"><m>{}^{35}</m></xref></fn> noted that Kronecker's theorems imply the corollary:
+<!-- page 227 (PDF 245) -->
+There exist exactly <m>p-m-2</m> roots of <xref ref="ch8-eq-2" text="custom">(2)</xref>, distinct from one another and from zero, if and only if there exist exactly <m>p-m-2</m> distinct linear homogeneous functions
+<md>
+<mrow>\sum_{h=0}^{p-2}a_{k, h}a_h \qquad (k=1, \dots, p-m-2)</mrow>
+</md>
+which remain divisible by <m>p</m> after applying all cyclic permutations of the <m>a_h</m>, so that
+<md>
+<mrow>\sum_{h=0}^{p-2}a_{k, h}a_{i+h}\equiv 0 \pmod{p} \qquad \begin{pmatrix}k=1, \dots, p-m-2\\ i=0, 1, \dots, p-2\end{pmatrix}.</mrow>
+</md>
+A simple proof of this corollary is given.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 29 --><fn xml:id="ch8-fn-29"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle> (Math.), 98, IIa, 1889, 28<ndash/>36.</fn> noted that the number of roots of <m>f(x)\equiv 0 \pmod{k}</m> is
+<md>
+<mrow>\{f(x), k\}=\sum_{x=0}^{k-1}D(k), \qquad D(k)=\left[\frac{|f(x)|}{k}\right]-\left[\frac{|f(x)|-1}{k}\right],</mrow>
+</md>
+since <m>D(k)=1</m> or 0 according as <m>f(x)</m> is divisible by <m>k</m> or not. Let <m>k_1, \dots, k_\delta</m> be a series of increasing positive integers and <m>g(x)</m> any function. In the first equation take <m>k=k_l</m>, multiply by <m>g(k_l)</m> and sum for <m>l=1, \dots, \delta</m>. Reversing the order of the summation indices <m>l</m>, <m>x</m> in the new right-hand member, we get
+<md>
+<mrow>\sum_{l=1}^{\delta}\{f(x), k_l\}g(k_l)=\sum_{x=0}^{k_\delta-1}G, \qquad G=\Sigma D(\mu)g(\mu),</mrow>
+</md>
+where in <m>G</m> the summation index <m>\mu</m> takes those of the values <m>k_1, \dots, k_\delta</m> which exceed <m>x</m>. Thus <m>G</m> represents the sum <m>G(f(x); k_1, \dots, k_\delta; x)</m> of the values of <m>f(\mu)</m> when <m>\mu</m> ranges over those of the numbers <m>k_1, \dots, k_\delta</m> which exceed <m>x</m> and are divisors of <m>f(x)</m>. In particular, if <m>g(x)=1</m>, <m>G</m> becomes the number <m>\psi</m> of the <m>k</m>'s which exceed <m>x</m> and divide <m>f(x)</m>.
+</p>
+
+<p>
+Let <m>f(x)=m\pm nx</m>. Then <m>f(x)\equiv 0 \pmod{k}</m> has <m>(k, n)</m> roots or no root according as <m>m</m> is or is not divisible by the g. c. d. <m>(k, n)</m> of <m>k</m> and <m>n</m>; let <m>(k, n; m)</m> denote <m>(k, n)</m> or 0 in the respective cases. Then
+<md>
+<mrow>\sum_{l=1}^{\delta}(k_l, n; m)\,g(k_l)=\sum_{x=0}^{k_\delta-1}G(m\pm nx; k_1, \dots, k_\delta; x).</mrow>
+</md>
+</p>
+
+<p>
+Let <m>G(a, b)</m> denote the sum of the values of <m>g(\mu)</m> when <m>\mu</m> ranges over all the divisors <m>\gt b</m> of <m>a</m>; <m>\psi(a, b)</m> the number of divisors <m>\gt b</m> of <m>a</m>. Taking <m>k_l=l</m> for <m>l=1, \dots, \delta</m>, we deduce
+<md>
+<mrow>\sum_{l=1}^{\delta}(l, n; m)g(l)=\sum_{x=0}^{\delta-1}\{G(m\pm nx, x)-G(m\pm nx, \delta)\}.</mrow>
+</md>
+For <m>g(l)=1</m>, this reduces to Lerch's<xref ref="ch10-fn-100" text="custom"><m>{}^{100}</m></xref> relation <xref ref="ch10-eq-16" text="custom">(16)</xref> in <xref ref="ch10" text="custom">Ch. X</xref>. Again,
+<md>
+<mrow>\sum_{x=1}^{a}\{G(m+nx, x-1)-G(m+nx, b+x)\}=\sum_{\mu=0}^{b}\{G(m-n\mu, \mu)-G(m-n\mu, \mu+a)\},</mrow>
+</md>
+<!-- page 228 (PDF 246) -->
+which for <m>g(x)=1</m> yields the first formula of Lerch. Next, if the <m>k</m>'s are primes and <m>q</m> is a prime distinct from them,
+<md>
+<mrow>\sum_{x=0}^{k_\delta-1}G(x^n-q; k_1, \dots, k_\delta; x)=\sum_{l=1}^{\delta}(k_l-1, n; q)g(k_l).</mrow>
+</md>
+Finally, he treated <m>f(x)</m> of degree <m>d=k_\delta-2</m>, whose constant term is prime to each <m>k_i</m> and coefficient of <m>x^{d-i}</m> is divisible by the prime <m>k_\mu</m> if <m>i\lt k_\delta-k_\mu</m>.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 30 --><fn xml:id="ch8-fn-30"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 98, IIa, 1889, 652-72.</fn><!-- As printed: "652-72" with a short hyphen. --> noted that, if <m>p-1-\mu</m> is the rank of the system <xref ref="ch8-eq-3" text="custom">(3)</xref> modulo <m>p</m>, the congruence, satisfied by the distinct roots <m>\not\equiv 0</m> of <xref ref="ch8-eq-2" text="custom">(2)</xref> and by these only, is given symbolically by
+<md>
+<mrow>\left(\frac{\partial}{\partial a_1}x-\frac{\partial}{\partial a_0}\right)^\mu\ |\ a_{i+k}\ |\equiv 0 \pmod{p} \qquad (i, k=0, \dots, p-2).</mrow>
+</md>
+He obtained easily Kronecker's<xref ref="ch8-fn-25" text="custom"><m>{}^{25}</m></xref> form of the last congruence. He gave necessary and sufficient conditions, expressed in terms of a complicated determinant and its <m>\mu-1</m> successive derivatives with respect to <m>a_{p-2}</m>, in order that <xref ref="ch8-eq-2" text="custom">(2)</xref> and a second congruence of degree <m>p-2</m> shall have <m>\mu</m> common roots <m>\not\equiv 0</m>, and found the congruence satisfied by these <m>\mu</m> common roots. He deduced determinantal expressions for the sum <m>\sigma_r</m> of the <m>r</m>th powers of the roots of <xref ref="ch8-eq-2" text="custom">(2)</xref>, and for the coefficients in terms of the <m>\sigma</m>'s.
+</p>
+
+<p>
+Michael Demeczky<!-- Original: footnote 31 --><fn xml:id="ch8-fn-31"><pubtitle>Math. u. Naturw. Berichte aus Ungarn</pubtitle>, 8, 1889<ndash/>90, 50<ndash/>59. <pubtitle>Math. és Termés Ertesitö</pubtitle>, 7, 1889, 131<ndash/>8.</fn> would employ Euclid's process to find the g. c. d. <m>G(x)</m> modulo <m>p</m> of <xref ref="ch8-eq-2" text="custom">(2)</xref> and <m>x^p-x</m>. If <m>G(x)\equiv 0 \pmod{p}</m> is of degree <m>\nu</m> it has <m>\nu</m> real roots and these give all the real roots of <xref ref="ch8-eq-2" text="custom">(2)</xref>. Multiple roots are then treated. The case of any composite modulus is known to reduce to the case of <m>p^\pi</m>, <m>p</m> a prime. If <xref ref="ch8-eq-2" text="custom">(2)</xref> has <m>\lambda</m> distinct real roots, not multiple roots, we can derive <m>\lambda</m> real roots of <m>f(x)\equiv 0 \pmod{p^\pi}</m>. If <m>p_1, \dots, p_n</m> are distinct primes and if <m>f(x)\equiv 0 \pmod{p_i}</m> has <m>\lambda_i</m> real roots, then <m>f(x)\equiv 0 \pmod{p_1\dots p_n}</m> has <m>\lambda_1\dots\lambda_n</m> real roots, and is satisfied by every integer <m>x</m> if the former are. Various sets of necessary and sufficient conditions are found that <m>f(x)\equiv 0 \pmod{m=\Pi p_i^{\pi_i}}</m> shall have <m>m</m> distinct real roots; one set is that <m>f(x)\equiv 0 \pmod{p_i^{\pi_i}}</m> identically for each <m>i</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 32 --><fn xml:id="ch8-fn-32"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 99, IIa, 1890, 799<ndash/>813.</fn> proved that a congruence modulo <m>p</m>, a prime, of degree <m>p-2</m> in each of <m>n</m> variables has a set of solutions each <m>\not\equiv 0</m> if and only if <m>p</m> divides the determinant of a cyclic matrix
+<md>
+<mrow>\begin{pmatrix} A^0 \amp A^1 \amp \dots \amp A^{r-1}\\ A^{r-1} \amp A^0 \amp \dots \amp A^{r-2}\\ \dots \amp \dots \amp \dots \amp \dots\\ A^1 \amp A^2 \amp \dots \amp A^0 \end{pmatrix},</mrow>
+</md>
+where <m>A^\mu</m> is itself a cyclic matrix in <m>B^0, \dots, B^{r_1-1}</m>; etc., until we reach matrices in the coefficients of the congruence. An upper limit is found for
+<!-- page 229 (PDF 247) -->
+the number of sets of solutions each not divisible by <m>p</m>. He proved that
+<md>
+<mrow>\sum_{j=1}^{s}a_jx_j^{\frac{p-1}{2}}+\sum_{j=1}^{n}a_{s+j}x_{s+j}+b\equiv 0 \pmod{p}</mrow>
+</md>
+has <m>p^{n+s-1}</m> sets of solutions. Of these,
+<md>
+<mrow>\frac{1}{p}\left(\frac{p-1}{2}\right)^s\{2^s[(p-1)^n-(-1)^n]-(-1)^{n-1}pr\}</mrow>
+</md>
+have each <m>x\not\equiv 0</m>, where <m>r</m> is the number of the <m>2^s</m> integers
+<md>
+<mrow>b\pm a_1\pm a_2\pm\dots\pm a_s</mrow>
+</md>
+which are divisible by <m>p</m>. The number of sets of solutions of
+<md>
+<mrow>\sum_{j=1}^{s}a_jx_j^{\frac{p-1}{2}}+\sum_{j=1}^{n}a_{s+j}x_{s+j}^2+b\equiv 0 \pmod{p}</mrow>
+</md>
+is expressed in terms of the functions used for quadratic congruences.
+</p>
+
+<p>
+*E. Snopek<!-- Original: footnote 33 --><fn xml:id="ch8-fn-33"><pubtitle>Prace Mat. Fiz.</pubtitle>, Warsaw, 4, 1893, 63<ndash/>70 (in Polish).</fn> gave a generalization of König's criterion for the solvability of a congruence modulo <m>p</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 34 --><fn xml:id="ch8-fn-34"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 102, IIa, 1893, 549<ndash/>64.</fn> proved that if the <m>\rho</m> congruences
+<md>
+<mrow>\sum_{k=0}^{p-2}z_{k\lambda}x^{p-2-k}\equiv 0 \pmod{p} \qquad (\lambda=0, 1, \dots, \rho-1)</mrow>
+</md>
+have in common at least <m>p-\rho</m> distinct roots not divisible by <m>p</m> then all <m>\rho</m>-rowed determinants in the matrix <m>(z_{k\lambda})</m> are divisible by <m>p</m>. The converse is proved when a certain condition holds. By specialization, König's theorem is obtained.
+</p>
+
+<p>
+Gegenbauer<!-- Original: footnote 35 --><fn xml:id="ch8-fn-35"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 5, 1894, 230<ndash/>2. Cf. Gegenbauer.<xref ref="ch8-fn-28" text="custom"><m>{}^{28}</m></xref></fn> proved that, if <m>r</m> is less than the prime <m>p</m> and if <m>z_0, \dots, z_{r-1}</m> are incongruent and not divisible by <m>p</m>, the system of linear congruences
+<!-- Original: (4) -->
+<md>
+<mrow xml:id="ch8-eq-4" number="yes">\sum_{k=0}^{p-2}b_{k+\rho}y_k\equiv 0 \pmod{p} \qquad (\rho=0, 1, \dots, p-2)</mrow>
+</md>
+has all its sets of solutions of the form
+<!-- Original: (5) -->
+<md>
+<mrow xml:id="ch8-eq-5" number="yes">y_k\equiv\sum_{\lambda=0}^{r-1}a_rz_\lambda^k \qquad (k=0, 1, \dots, p-2)</mrow>
+</md><!-- As printed (600 dpi): the coefficient's subscript is r, not lambda. -->
+or not, according as the matrix <m>(b_{k+\rho})</m>, <m>k=r, r+1, \dots, p-2</m>; <m>\rho=0, \dots, p-2</m>, has a <m>p-r-1</m> rowed determinant prime to <m>p</m> or not. Next, if
+<!-- Original: (6) -->
+<md>
+<mrow xml:id="ch8-eq-6" number="yes">\sum_{k=0}^{p-2}b_kx^k\equiv 0 \pmod{p}</mrow>
+</md>
+has exactly <m>r</m> distinct roots <m>z_0, \dots, z_{r-1}</m> each not divisible by <m>p</m>, every system of solutions of <xref ref="ch8-eq-4" text="custom">(4)</xref> is given by <xref ref="ch8-eq-5" text="custom">(5)</xref>, and conversely. By combining this theorem of Kronecker's with the former, we obtain Kronecker's form of König's theorem.
+</p>
+
+<!-- page 230 (PDF 248) -->
+<p>
+K. Zsigmondy<!-- Original: footnote 36 --><fn xml:id="ch8-fn-36"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 103, IIa, 1894, 135<ndash/>144.</fn> proved that, if <m>p</m> is a prime, there are exactly
+<md>
+<mrow>\psi(n, k)=p^n-\binom{k}{1}p^{n-1}+\binom{k}{2}p^{n-2}-\dots+(-1)^n\binom{k}{n}</mrow>
+</md>
+congruences <m>x^n+\dots\equiv 0 \pmod{p}</m> not having as roots <m>k</m> given distinct numbers. Also,
+<md>
+<mrow>\psi(n, k)=p\psi(n-1, k)+(-1)^n\binom{k}{n}, \qquad \psi(n, k+1)=\psi(n, k)-\psi(n-1, k).</mrow>
+</md>
+If <m>n\geqq k</m>, <m>\psi(n, k)=p^{n-k}(p-1)^k</m>. For <m>n=k</m>, <m>\psi(n, k)</m> is the number <m>\psi(n)</m> of congruences of degree <m>n</m> with no root. The number with exactly <m>i</m> roots is <m>\binom{p}{i}\psi(n-i)</m>. There are <m>\binom{p-1}{i}\psi(i-r)</m> distinct matrices <xref ref="ch8-eq-3" text="custom">(3)</xref> of rank <m>i</m> such that <m>a_{r-1}</m> is the first one of <m>a_0, a_1, \dots</m> not divisible by <m>p</m>.
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 37 --><fn xml:id="ch8-fn-37"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 192<ndash/>3.</fn> considered a function <m>\Phi(f)</m> of a polynomial <m>f(x)</m> such that <m>\Phi</m> is unaltered when the coefficients of <m>f(x)</m> are increased by integral multiples of the prime <m>p</m>. Let <m>f_k^{(i)}(x)</m>, <m>i=1, \dots, p^k</m>, denote the polynomials of degree <m>k</m> which are distinct modulo <m>p</m> and have unity as the coefficient of <m>x^k</m>. It is stated that
+<md>
+<mrow>\sum_{\alpha}\Phi\{f^{(\alpha)}_n(x)\}=\sum_{j=1}^{p^n}\Phi\{f^{(j)}_n(x)\}-\sum_{i}\sum_{j=1}^{p^{n-1}}\Phi\{(x-\alpha_i)f^{(j)}_{n-1}(x)\}</mrow>
+<mrow>\qquad +\sum_{i, i'}\sum_{j=1}^{p^{n-2}}\Phi\{(x-\alpha_i)(x-\alpha_{i'})f^{(j)}_{n-2}(x)\}-\dots,</mrow>
+</md>
+where <m>\alpha</m> takes those values <m>1, 2, \dots, p^n</m> for which <m>f^{(\alpha)}_n(x)\equiv 0 \pmod{p}</m> does not have as a root one of the given incongruent numbers <m>\alpha_1, \dots, \alpha_s</m>; while, in the outer sums on the right, <m>i, i', \dots</m> range over the combinations of <m>1, \dots, s</m> without repetitions.
+</p>
+
+<p>
+Zsigmondy<!-- Original: footnote 38 --><fn xml:id="ch8-fn-38"><pubtitle>Jahresbericht d. Deutschen Math. Verein.</pubtitle>, 4, 1894<ndash/>5, 109<ndash/>111.</fn> had earlier given the preceding formula for the case in which <m>\alpha_1, \dots, \alpha_s</m> denote <m>0, 1, \dots, p-1</m>. Then taking <m>\Phi(f)=1</m>, we get the number of congruences of degree <m>n</m> with no root (Zsigmondy<xref ref="ch8-fn-36" text="custom"><m>{}^{36}</m></xref>). Taking <m>\Phi(f)=f</m>, we see that the sum of the congruences of degree <m>n</m> with no root is <m>\equiv 0 \pmod{p}</m>, aside from specified exceptions. Taking <m>\Phi(f)=\omega^f</m>, where <m>\omega</m> is a <m>p</m>th root of unity, and <m>n\geqq p</m>, we see that the system <m>f^{(\alpha)}_n(x)</m> takes each of the values <m>1, \dots, p-1 \pmod{p}</m> equally often.
+</p>
+
+<p>
+Zsigmondy<!-- Original: footnote 39 --><fn xml:id="ch8-fn-39"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 8, 1897, 1<ndash/>42.</fn> proved his<xref ref="ch8-fn-36" text="custom"><m>{}^{36,}</m></xref><xref ref="ch8-fn-37" text="custom"><m>{}^{37}</m></xref> earlier formulas, obtained for an integral value of <m>x</m> the number of complete sets of residues modulo <m>p</m> into which fall the values of the <m>f^{(\alpha)}_n(x)</m> not having prescribed roots, and investigated the system <m>B_n</m> of the least positive residues modulo <m>p</m> of the left members of all congruences of degree <m>n</m> having no root. In particular, he found how often the system <m>B_n</m> contains each residue, or non-residue, of a <m>q</m>th power. He investigated (pp. 19<ndash/>36) the number of polynomials in <m>x</m> which take <m>k</m> prescribed residues modulo <m>p</m> for <m>k</m> given values of <m>x</m>.
+</p>
+
+<!-- page 231 (PDF 249) -->
+<p>
+L. Gegenbauer<!-- Original: footnote 40 --><fn xml:id="ch8-fn-40"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 110, IIa, 1901, 140<ndash/>7.</fn> proved that <xref ref="ch8-eq-2" text="custom">(2)</xref> has as a root a quadratic residue or non-residue of the prime <m>p</m> if and only if the respective determinant
+<md>
+<mrow>P=|\ a_{\mu+i}+a_{\mu+i+\pi}\ |, \quad N=|\ a_{\mu+i}-a_{\mu+i+\pi}\ | \qquad (i, \mu=0, \dots, \pi-1)</mrow>
+</md>
+be divisible by <m>p</m>, where <m>\pi=(p-1)/2</m>. From this it is proved that <xref ref="ch8-eq-2" text="custom">(2)</xref> has exactly <m>\pi-r</m> distinct quadratic residues (or non-residues) of <m>p</m> as roots if and only if <m>P</m> (or <m>N</m>) and its <m>\pi-1-r</m> successive derivatives with respect to <m>a_{\pi-1}+a_{p-2}</m> have the factor <m>p</m>, while the derivative of order <m>\pi-r</m> is prime to <m>p</m>. These residues satisfy the congruence
+<md>
+<mrow>\left\{x\frac{\partial}{\partial(a_1+a_{\pi+1})}-\frac{\partial}{\partial(a_0+a_\pi)}\right\}^{(\pi-r)}K\equiv 0 \pmod{p},</mrow>
+</md>
+where <m>K=P</m> or <m>N</m>, while the <m>\nu</m>th power of the sign of differentiation represents the <m>\nu</m>th derivative. A second set of conditions is obtained. Congruence <xref ref="ch8-eq-2" text="custom">(2)</xref> has exactly <m>\pi-1-\kappa</m> distinct quadratic residues as roots if and only if the determinants of type <m>P</m> with now <m>i=0, \dots, \kappa, \kappa+1</m> and <m>\mu=0, \dots, \kappa, \tau</m>, are divisible by <m>p</m> for <m>\tau=\kappa+1, \dots, \pi-1</m>; while <m>p</m> is not a factor of the determinant of type <m>P</m> with now <m>i, \mu=0, \dots, \kappa</m>. These residues are the roots of
+<md>
+<mrow>\sum_{\tau=\kappa}^{\pi}|\ a_{\mu+i}+a_{\mu+i+\pi}\ |\ x^{\pi-1-\tau}\equiv 0 \pmod{p},</mrow>
+</md>
+where <m>i=0, \dots, \kappa</m>, and <m>\mu=0, \dots, \kappa-1, \tau</m> in the determinants. For non-residues we have only to use the differences of <m>a</m>'s in place of sums.
+</p>
+
+<p>
+S. O. Šatunovskij<!-- Original: footnote 41 --><fn xml:id="ch8-fn-41"><pubtitle>Kazanĭ Izv. fiz. mat. Obsc.</pubtitle> (Math. Soc. Kasan), (2), 12, 1902, No. 3, 33<ndash/>49. <pubtitle>Zap. mat. otd. Obsc.</pubtitle>, 20, 1902, I<ndash/>II.</fn> noted that, for a prime modulus <m>p</m>, a congruence of degree <m>n</m> (<m>n\lt p</m>) has <m>n</m> distinct roots if and only if its discriminant is not divisible by <m>p</m> and <m>S_{p+q}\equiv S_{q+1} \pmod{p}</m> for <m>q=1, \dots, n-1</m>, where <m>S_k</m> is the sum of the <m>k</m>th powers of the <m>n</m> roots.
+</p>
+
+<p>
+A. Hurwitz<!-- Original: footnote 42 --><fn xml:id="ch8-fn-42"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 5, 1903, 17<ndash/>27.</fn> gave an expression for the number <m>N</m> of real roots of
+<md>
+<mrow>f(x)=a_0+a_1x+\dots+a_rx^r\equiv 0 \pmod{p},</mrow>
+</md>
+where <m>p</m> is a prime. By Fermat's theorem,
+<md>
+<mrow>N\equiv\sum_{x=1}^{p-1}\{1-f(x)^{p-1}\} \pmod{p}.</mrow>
+</md>
+Let <m>f(x)^{p-1}=C_0+C_1x+\dots</m>. Then <m>N</m> is determined by
+<md>
+<mrow>N+1\equiv C_0+C_{p-1}+C_{2(p-1)}+\dots \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+Let <m>f(x_1, x_2)</m> be the homogeneous form of <m>f(x)</m>. Let <m>A</m> be the number of sets of solutions of <m>f(x_1, x_2)\equiv 0 \pmod{p}</m>, regarding <m>(x_1, x_2)</m> and <m>(x_1', x_2')</m> as the same solution if <m>x_1'\equiv\rho x_1</m>, <m>x_2'\equiv\rho x_2 \pmod{p}</m> for an integer <m>\rho</m>. Then
+<md>
+<mrow>A-1\equiv -a_0^{p-1}-a_r^{p-1}+\Sigma\frac{(p-1)!}{\alpha_0!\dots\alpha_r!}a_0^{\alpha_0}\dots a_r^{\alpha_r} \pmod{p},</mrow>
+</md>
+<!-- page 232 (PDF 250) -->
+where the summation extends over the sets of solutions <m>\geqq 0</m> of
+<md>
+<mrow>\alpha_0+\alpha_1+\dots+\alpha_r=p-1, \qquad \alpha_1+2\alpha_2+\dots+r\alpha_r\equiv 0 \pmod{p-1}.</mrow>
+</md>
+The right member is an invariant modulo <m>p</m> of <m>f(x_1, x_2)</m> with respect to all linear homogeneous transformations on <m>x_1</m>, <m>x_2</m> with integral coefficients whose determinant is not divisible by <m>p</m>. The final sum in the expression for <m>A-1</m> is congruent to <m>N+1</m>. If <m>r=2</m>, <m>p\gt 2</m>, the invariant is congruent to the power <m>(p-1)/2</m> of the discriminant <m>a_1^2-4a_0a_2</m> of <m>f</m>.
+</p>
+
+<p>
+*E. Stephan<!-- Original: footnote 43 --><fn xml:id="ch8-fn-43"><pubtitle>Jahresber. Staatsoberrealsch. Steyer</pubtitle>, 34, 1903<ndash/>4, 3<ndash/>40.</fn> investigated the number of roots of linear congruences and systems of congruences.
+</p>
+
+<p>
+H. Kühne<!-- Original: footnote 44 --><fn xml:id="ch8-fn-44"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 6, 1904, 174<ndash/>6.</fn> considered <m>f(x)=x^m+\dots+a_m</m> with no multiple irreducible factor and with <m>a_m</m> not a multiple of the prime <m>p</m>. For <m>n\lt m</m>, let <m>g=x^n+\dots+b_n</m> have arbitrary coefficients. The resultant <m>R(f, g)</m> is zero modulo <m>p</m> if and only if <m>f</m> and <m>g</m> have a common factor modulo <m>p</m>. Thus the number of all <m>g</m>'s of degree <m>n</m> which have no common factor with <m>f</m> modulo <m>p</m> is <m>\rho_n</m>, where
+<md>
+<mrow>\rho_n\equiv\Sigma\{R(f, g)\}^\omega \pmod{p^n}, \qquad \omega=p^{n-1}(p-1),</mrow>
+</md>
+the summation extending over the <m>p^n</m> possible <m>g</m>'s. He expressed <m>\rho_n</m> as a sum of binomial coefficients. For any two binary forms <m>\phi</m>, <m>\psi</m> of degrees <m>m</m>, <m>n</m>, it is shown that
+<md>
+<mrow>J_n=\sum_{\psi}\{R(\phi, \psi)\}^\omega</mrow>
+</md>
+is invariant modulo <m>p^n</m> under linear transformations with integral coefficients of determinant prime to <m>p</m>; <m>J_1</m> is Hurwitz's<xref ref="ch8-fn-42" text="custom"><m>{}^{42}</m></xref> invariant.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 45 --><fn xml:id="ch8-fn-45"><pubtitle>Periodico di Mat.</pubtitle>, 22, 1907, 36<ndash/>41.</fn> used the method of Hurwitz<xref ref="ch8-fn-42" text="custom"><m>{}^{42}</m></xref> to find the sum of the <m>k</m>th powers of the roots of a congruence, and extended the method to show that the number of common roots of <m>f(x)\equiv 0</m>, <m>g(x)\equiv 0 \pmod{p}</m>, of degrees <m>r</m>, <m>s</m>, is congruent to <m>-\Sigma C_jK_i</m>, where <m>i</m>, <m>j</m> take the values for which
+<md>
+<mrow>0\lt i\leqq s(p-1), \qquad 0\lt j\leqq r(p-1), \qquad i+j\equiv 0 \pmod{p},</mrow>
+</md>
+the <m>C</m>'s being as with Hurwitz, and similarly
+<md>
+<mrow>g(x)^{p-1}=K_0+K_1x+\dots.</mrow>
+</md>
+The number of roots common to <m>n</m> congruences is given by a sum.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 46 --><fn xml:id="ch8-fn-46"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 14, 1907<ndash/>8, 313.</fn> gave a two-fold generalization of Hurwitz's<xref ref="ch8-fn-42" text="custom"><m>{}^{42}</m></xref> formula for the number of integral roots of <m>f(x)\equiv 0 \pmod{p}</m>. The first generalization is to the residue modulo <m>p</m> of the number of roots which are rational in a root of an irreducible congruence of a given degree. A further generalization is obtained by taking the coefficients <m>a_i</m> of <m>f(x)</m> to be elements in the Galois field of order <m>p^n</m> (cf. Galois<xref ref="ch8-fn-62" text="custom"><m>{}^{62}</m></xref>, etc.). Then let <m>N</m> be the number of roots of <m>f(x)=0</m> which belong to the Galois field of order <m>P=p^{nm}</m>. Then
+<!-- page 233 (PDF 251) -->
+<m>N\equiv N^* \pmod{p}</m>, where <m>N^*+1</m> is derived from either of Hurwitz's two sums for <m>N+1</m> by replacing <m>p</m> by <m>P</m>. The same replacement in Hurwitz's expression for <m>A-1</m> leads to the invariant <m>A^*-1</m>, where <m>A^*</m> is congruent modulo <m>p</m> to the number of distinct sets of solutions in the Galois field of order <m>p^{nm}</m> of the equation <m>f(x_1, x_2)=0</m>.
+</p>
+
+<p>
+G. Rados<!-- Original: footnote 47 --><fn xml:id="ch8-fn-47"><pubtitle>Ann. Sc. École Normale Sup.</pubtitle>, (3), 27, 1910, 217<ndash/>231. <pubtitle>Math. és Termés Értesitö</pubtitle> (Report of Hungarian Ac.), Budapest, 27, 1909, 255<ndash/>272.</fn> considered the sets of solutions of
+<md>
+<mrow>f(x, y)=\sum_{k=0}^{p-2}(a_0^{(k)}\,x^{p-2}+a_1^{(k)}\,x^{p-3}+\dots+a_{p-2}^{(k)})y^{p-k-2}\equiv 0 \pmod{p}</mrow>
+</md>
+for a prime <m>p</m>. Let <m>A_k</m> denote the matrix of <m>D</m>, in <xref ref="ch8-eq-3" text="custom">(3)</xref>, with <m>a_i</m> replaced by <m>a_i^{(k)}</m>. Let <m>C</m> denote the determinant of order <m>(p-1)^2</m> obtained from <m>D</m> by replacing <m>a_k</m> by matrix <m>A_k</m>. Then <m>f\equiv 0</m> has a solution other than <m>x\equiv y\equiv 0</m> if and only if <m>C</m> is divisible by <m>p</m>; it has exactly <m>r</m> sets of solutions other than <m>x\equiv y\equiv 0</m> if and only if <m>C</m> is of rank <m>(p-1)^2-r</m>.
+</p>
+
+<p>
+To obtain theorems including the possible solution <m>x\equiv y\equiv 0</m>, use
+<md>
+<mrow>\phi(x, y)=\sum_{k=0}^{p-1}(a_0^{(k)}\,x^{p-1}+a_1^{(k)}x^{p-2}+\dots+a_{p-1}^{(k)})y^{p-k-1}\equiv 0 \pmod{p},</mrow>
+</md>
+<md>
+<mrow>\alpha=\begin{pmatrix} a_0 \amp a_1 \amp \dots \amp a_{p-3} \amp a_{p-2} \amp a_{p-1}\\ a_1 \amp a_2 \amp \dots \amp a_{p-2} \amp a_{p-1}+a_0 \amp 0\\ a_2 \amp a_3 \amp \dots \amp a_{p-1}+a_0 \amp a_1 \amp 0\\ \dots \amp \dots \amp \dots \amp \dots \amp \dots \amp \dots\\ a_{p-1}+a_0 \amp a_1 \amp \dots \amp a_{p-3} \amp a_{p-2} \amp 0 \end{pmatrix},</mrow>
+</md>
+and <m>\alpha_k</m> derived from <m>\alpha</m> by replacing <m>a_i</m> by <m>a_i^{(k)}</m>. Let <m>\gamma</m> be the determinant derived from <m>|\alpha|</m> by replacing <m>a_k</m> by matrix <m>\alpha_k</m> and 0 by a matrix whose <m>p^2</m> elements are zeros. Then <m>\phi\equiv 0</m> has a set of real solutions if and only if <m>\gamma\equiv 0 \pmod{p}</m>; it has <m>r</m> sets of solutions if and only if <m>\gamma</m> is of rank <m>p^2-r</m>.
+</p>
+
+<p>
+*P. B. Schwacha<!-- Original: footnote 48 --><fn xml:id="ch8-fn-48"><pubtitle>Ueber die Existenz und Anzahl der Wurzeln der Kongruenz <m>\Sigma c_ix^i\equiv 0 \pmod{m}</m></pubtitle>, Progr. Wilhering, 1911, 30 pp.</fn> discussed the number of roots of congruences.
+</p>
+
+<p>
+*G. Rados<!-- Original: footnote 49 --><fn xml:id="ch8-fn-49"><pubtitle>Math. és Termés Ertesitö</pubtitle>, Budapest, 29, 1911, 810<ndash/>826.</fn> treated higher congruences.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<!-- The footnote numbers pass from 49 to 60 here: no footnotes 50 to 59 are printed. -->
+<section xml:id="ch8-section-galois-imaginaries">
+<title>Theory of Higher Congruences, Galois Imaginaries</title>
+
+<p>
+C. F. Gauss,<!-- Original: footnote 60 --><fn xml:id="ch8-fn-60"><pubtitle>Werke</pubtitle>, 2, 1863, 212<ndash/>240. Maser's German translation of Gauss' <pubtitle>Disq. Arith.</pubtitle>, etc., 1889, 604<ndash/>629.</fn> in a posthumous paper, remarked that <q>the solution of congruences is only a part of a much higher investigation, viz., that of the factorization of functions modulo <m>p</m>. Even when <m>\xi(x)\equiv 0</m> has no real root, <m>\xi</m> may be a product of factors of degrees <m>\geqq 2</m>, each of which could be said to have imaginary roots. If use had been made of a similar freedom which younger mathematicians have permitted themselves, and such imaginary roots had been introduced, the following investigation could be greatly condensed.</q> As the later work of Serret<xref ref="ch8-fn-74" text="custom"><m>{}^{74}</m></xref> shows, such imaginaries can be
+<!-- page 234 (PDF 252) -->
+introduced in a way free from any logical objections. Avoiding their use, Gauss began his investigation by showing that two polynomials in <m>x</m> with integral coefficients have a greatest common divisor modulo <m>p</m>, which can be found by Euclid's process. It is understood throughout that <m>p</m> is a prime (cf. Maser, p. 627). Hence if <m>A</m> and <m>B</m> are relatively prime polynomials modulo <m>p</m>, there exist two polynomials <m>P</m> and <m>Q</m> such that
+<md>
+<mrow>PA+QB\equiv 1 \pmod{p}.</mrow>
+</md>
+Thus if <m>A</m> has no factor in common with <m>B</m> or <m>C</m> modulo <m>p</m>, we find by multiplying the preceding congruence by <m>C</m> that <m>A</m> has no factor in common with the product <m>BC</m> modulo <m>p</m>. If a polynomial is divisible by <m>A, B, C, \dots</m>, no two of which have a common factor modulo <m>p</m>, it is divisible by their product.
+</p>
+
+<p>
+A polynomial is called prime modulo <m>p</m> if it has no factor of lower degree modulo <m>p</m>. Any polynomial is either prime or is expressible in a single way as a product of prime polynomials modulo <m>p</m>. The number of distinct polynomials <m>x^n+ax^{n-1}+\dots</m> modulo <m>p</m> is evidently <m>p^n</m>. Let <m>(n)</m> of these be prime functions. Then <m>p^n=\Sigma d(d)</m>, where <m>d</m> ranges over all the divisors of <m>n</m> (only a fragment of the proof is preserved). It is said to follow easily from this relation that, if <m>n</m> is a product of powers of the distinct primes <m>a, b, \dots</m>, then
+<md>
+<mrow>n(n)=p^n-\Sigma p^{n/a}+\Sigma p^{n/ab}-\dots.</mrow>
+</md>
+</p>
+
+<p>
+The <m>\tau</m>th powers of the roots of an equation <m>P=0</m> with integral coefficients are the roots of an equation <m>P_\tau=0</m> of the same degree with integral coefficients. If <m>\tau</m> is a prime, <m>P_\tau\equiv P \pmod{\tau}</m>.
+</p>
+
+<p>
+A prime function <m>P</m> of degree <m>m</m>, other than <m>x</m> itself, divides <m>x^\nu-1</m> for some value of <m>\nu\lt p^m</m>. If <m>\nu</m> is the least such integer, <m>\nu</m> is a divisor of <m>p^m-1</m>. Hence <m>P</m> divides
+<!-- Original: (1) -->
+<md>
+<mrow xml:id="ch8-eq-gauss-1" number="yes">x^{p^m-1}-1.</mrow>
+</md>
+The latter is congruent modulo <m>p</m> to the product of the prime functions, other than <m>x</m>, whose degrees are the various divisors of <m>m</m>.
+</p>
+
+<p>
+If <m>P=x^m-Ax^{m-1}+Bx^{m-2}-\dots</m> is a prime function modulo <m>p</m>, the remainders by dividing the sum, the sum of the products by twos, etc., of
+<md>
+<mrow>x, x^p, x^{p^2}, \dots, x^{p^{m-1}}</mrow>
+</md>
+by <m>P</m> are congruent to <m>A, B</m>, etc., respectively.
+</p>
+
+<p>
+If <m>\nu</m> is not divisible by <m>p</m> and if <m>m</m> is the least positive integer for which <m>p^m\equiv 1 \pmod{\nu}</m>, each prime function dividing <m>x^\nu-1</m> modulo <m>p</m> is a divisor of <xref ref="ch8-eq-gauss-1" text="custom">(1)</xref> and its degree is therefore a divisor of <m>m</m>. Let <m>\delta</m> be a divisor of <m>m</m>, and <m>\delta', \delta'', \dots</m> the divisors <m>\lt\delta</m> of <m>\delta</m>; let <m>\mu</m> be the g. c. d. of <m>\nu</m> and <m>p^\delta-1</m>, <m>\mu'</m> the g. c. d. of <m>\nu</m> and <m>p^{\delta'}-1, \dots</m> and set <m>\lambda'=\mu/\mu'</m>, <m>\lambda''=\mu/\mu'', \dots</m>. Then the number of prime divisors modulo <m>p</m> of degree <m>\delta</m> of <m>x^\nu-1</m> is <m>N/\delta</m>, if <m>N</m> is the number of integers <m>\lt\mu</m> which are divisible by no one of <m>\lambda', \lambda'', \dots</m>. A method of finding all prime functions dividing <m>x^\nu-1</m> is based on periods of powers of <m>x</m> with exponents <m>\lt\nu</m> and prime to <m>\nu</m> (pp. 620<ndash/>2).
+</p>
+
+<!-- page 235 (PDF 253) -->
+<p>
+If <m>X</m> has been expressed as a product of relatively prime factors modulo <m>p</m>, we can express <m>X</m> as a product of a like number of factors mod <m>p^n</m> congruent to the former factors modulo <m>p</m>. There is a fragment on the case of multiple factors.
+</p>
+
+<p>
+C. G. J. Jacobi<!-- Original: footnote 61 --><fn xml:id="ch8-fn-61"><pubtitle>Jour. für Math.</pubtitle>, 2, 1827, 67; <pubtitle>Werke</pubtitle>, 6, 235.</fn> noted that, if <m>q</m> is a prime <m>6n-1</m>, <m>x^{q+1}\equiv 1 \pmod{q}</m> has <m>q-1</m> imaginary roots <m>a+b\sqrt{-3}</m>, where <m>a^2+3b^2\equiv 1 \pmod{q}</m><!-- UNREADABLE: PDF page 253, the exponent of a: the page shows a gap after a and no visible 2 (broken type); a^2 is supplied as the norm of a+b sqrt(-3) requires. -->, besides the roots <m>\pm 1</m>.
+</p>
+
+<p>
+E. Galois<!-- Original: footnote 62 --><fn xml:id="ch8-fn-62">Sur la théorie des nombres, <pubtitle>Bulletin des Sciences Mathématiques de M. Férussac</pubtitle>, 13, 1830, 428. Reprinted in <pubtitle>Jour. de Mathématiques</pubtitle>, 11, 1846, 381; <pubtitle>Oeuvres Math. d'Evariste Galois</pubtitle>, Paris, 1897, 15<ndash/>23; <pubtitle>Abhand. Alg. Gleich. Abel u. Galois</pubtitle>, Maser, 1889, 100.</fn> employed imaginary roots of any irreducible congruence <m>F(x)\equiv 0 \pmod{p}</m>, where <m>p</m> is a prime. Let <m>i</m> be one imaginary root of this congruence of degree <m>\nu</m>. Let <m>\alpha</m> be one of the <m>p^\nu-1</m> expressions
+<md>
+<mrow>a+a_1i+a_2i^2+\dots+a_{\nu-1}i^{\nu-1}</mrow>
+</md>
+in which the <m>a</m>'s are integers <m>\lt p</m>, not all zero. Since each power of <m>\alpha</m> can be expressed as such a polynomial, we have <m>\alpha^n=1</m> for some positive integer <m>n</m>. Let <m>n</m> be a minimum. Then <m>1, \alpha, \dots, \alpha^{n-1}</m> are distinct. Multiply them by a new polynomial <m>\beta</m> in <m>i</m>; we get <m>n</m> products distinct from each other and from the preceding powers of <m>\alpha</m>. If <m>2n\lt p^\nu-1</m>, we use a new multiplier, etc. Hence <m>n</m> divides <m>p^\nu-1</m>, and
+<!-- Original: (2) -->
+<md>
+<mrow xml:id="ch8-eq-galois-2" number="yes">\alpha^{p^\nu-1}=1.</mrow>
+</md>
+[This is known as Galois's generalization of Fermat's theorem.] It follows that there exist primitive roots <m>\alpha</m> such that <m>\alpha^e\neq 1</m> if <m>e\lt p^\nu-1</m>. Any primitive root satisfies a congruence of degree <m>\nu</m> irreducible modulo <m>p</m>.
+</p>
+
+<p>
+Every irreducible function <m>F(x)</m><!-- A small mark above the F on the page is a speck, not an accent. --> of degree <m>\nu</m> divides <m>x^{p^\nu}-x</m> modulo <m>p</m>. Since <m>\{F(x)\}^{p^n}\equiv F(x^{p^n})</m> modulo <m>p</m>, the roots of <m>F(x)\equiv 0</m> are
+<md>
+<mrow>i, i^p, i^{p^2}, \dots, i^{p^{\nu-1}}.</mrow>
+</md>
+</p>
+
+<p>
+All the roots of <m>x^{p^\nu}=x</m> are polynomials in a certain root <m>i</m>, which satisfies an irreducible congruence of degree <m>\nu</m>. To find all irreducible congruences of degree <m>\nu</m> modulo <m>p</m>, delete from <m>x^{p^\nu}-x</m> all factors which it has in common with <m>x^{p^\mu}-x</m>, <m>\mu\lt\nu</m>. The resulting congruence is the product of the desired ones; the factors may be obtained by the method of Gauss, since each of their roots is expressible in terms of a single root. In practice, we find by trial one irreducible congruence of degree <m>\nu</m>, and then a primitive root of <xref ref="ch8-eq-galois-2" text="custom">(2)</xref>; this is done for <m>p=7</m>, <m>\nu=3</m>.
+</p>
+
+<p>
+Any congruence of degree <m>n</m> has <m>n</m> real or imaginary roots. To find them, we may assume that there is no multiple root. The integral roots are found from the g. c. d. of <m>F(x)</m> and <m>x^{p-1}-1</m>. The imaginary roots of the second degree are found from the g. c. d. of <m>F(x)</m> and <m>x^{p^2-1}-1</m>; etc.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 63 --><fn xml:id="ch8-fn-63"><pubtitle>Jour. de Mathématiques</pubtitle>, 4, 1839, 9<ndash/>12.</fn> noted that, if <m>p</m> is a prime, the roots of all quadratic
+<!-- page 236 (PDF 254) -->
+congruences modulo <m>p</m> are of the form <m>a+b\sqrt{n}</m>, where <m>n</m> is a fixed quadratic non-residue of <m>p</m>, while <m>a</m>, <m>b</m> are integers. But the cube root of a non-cubic residue is not reducible to this form <m>a+b\sqrt{n}</m>. The <m>p+1</m> sets of integral solutions of <m>y^2-nz^2\equiv a \pmod{p}</m> yield the <m>p+1</m> real or imaginary roots <m>x=y+z\sqrt{n}</m> of <m>x^{p+1}\equiv a \pmod{p}</m>. The latter congruence has primitive roots if <m>a=1</m>.
+</p>
+
+<p>
+Th. Schönemann<!-- Original: footnote 64 --><fn xml:id="ch8-fn-64">Grundzüge einer allgemeinen Theorie der höhern Congruenzen, deren Modul eine reelle Primzahl ist, Progr., Brandenburg, 1844. Same in <pubtitle>Jour. für Math.</pubtitle>, 31, 1846, 269<ndash/>325.</fn> built a theory of congruences without the use of Euclid's g. c. d. process. He began with a proof by induction that if a function is irreducible modulo <m>p</m> and divides a product <m>AB</m> modulo <m>p</m>, it divides <m>A</m> or <m>B</m>. Much use is made of the concept norm <m>Nf_\phi</m> of <m>f(x)</m> with respect to <m>\phi(x)</m>, i. e., the product <m>f(\beta_1)\dots f(\beta_m)</m>, where <m>\beta_1, \dots, \beta_m</m> are the roots of <m>\phi(x)=0</m>; the norm is thus essentially the resultant of <m>f</m> and <m>\phi</m>. The norm of an irreducible function with respect to a function of lower degree is shown by induction to be not divisible by <m>p</m>. Hence if <m>f</m> is irreducible and <m>Nf_\phi\equiv 0 \pmod{p}</m>, then <m>f</m> is a divisor of <m>\phi</m> modulo <m>p</m>. A long discussion shows that if <m>\alpha_1, \dots, \alpha_n</m> are the roots of an algebraic equation <m>f(x)=x^n+\dots=0</m> and if <m>f(x)</m> is irreducible modulo <m>p</m>, then <m>\Pi_{i=1}^{i=n}\{z-\phi(\alpha_i)\}</m> is a power of an irreducible function modulo <m>p</m>.
+</p>
+
+<p>
+If <m>\alpha</m> is a root of <m>f(x)</m> and <m>f(x)</m> is irreducible modulo <m>p</m>, and if <m>\phi(\alpha)=\psi(\alpha)+pR(\alpha)</m>, we write <m>\phi\equiv\psi \pmod{p, \alpha}</m>; then <m>\phi(x)-\psi(x)</m> is divisible by <m>f(x)</m> modulo <m>p</m>. If the product of two functions of <m>\alpha</m> is <m>\equiv 0 \pmod{p, \alpha}</m>, one of the functions is <m>\equiv 0</m>.
+</p>
+
+<p>
+If <m>f(x)=x^n+\dots</m> is irreducible modulo <m>p</m> and if <m>f(\alpha)=0</m>, then
+<md>
+<mrow>f(x)\equiv(x-\alpha)(x-\alpha^p)\dots(x-\alpha^{p^{n-1}}), \qquad \alpha^{p^n-1}\equiv 1 \pmod{p, \alpha},</mrow>
+<mrow>x^{p^n-1}-1=\prod_{i=1}^{p^n-1}\{x-\phi_i(\alpha)\} \pmod{p, \alpha},</mrow>
+</md>
+where <m>\phi_i</m> is a polynomial of degree <m>n-1</m> in <m>\alpha</m> with coefficients chosen from <m>0, 1, \dots, p-1</m>, such that not all are zero. There exist <m>\phi(p^n-1)</m> primitive roots modulis <m>p</m>, <m>\alpha</m>, i. e., functions of <m>\alpha</m> belonging to the exponent <m>p^n-1</m>.
+</p>
+
+<p>
+Let <m>F(x)</m> be irreducible modulis <m>p</m>, <m>\alpha</m>, i. e., have no divisor of degree <m>\geqq 1</m> modulis <m>p</m>, <m>\alpha</m>. Let <m>F(\beta)=0</m>, algebraically. Two functions of <m>\beta</m> with coefficients involving <m>\alpha</m> are called congruent modulis <m>p</m>, <m>\alpha</m>, <m>\beta</m> if their difference is the product of <m>p</m> by a polynomial in <m>\alpha</m>, <m>\beta</m>. It is proved that
+<md>
+<mrow>F(x)\equiv(x-\beta)(x-\beta^{p^n})\dots(x-\beta^{p^{(m-1)n}}), \qquad \beta^{p^{mn}}\equiv 1 \pmod{p, \alpha, \beta}.</mrow>
+</md>
+</p>
+
+<p>
+If <m>\nu\lt n</m>, <m>n</m> being the degree of <m>f(x)</m>, and if the function whose roots are the <m>(p^\nu-1)</m>th powers of the roots of <m>f(x)</m> is <m>\not\equiv 0 \pmod{p}</m> for <m>x=1</m>, then <m>f(x)</m> is irreducible modulo <m>p</m>. Hence if <m>m</m> is a divisor of <m>p-1</m> and if <m>g</m> is a primitive root of <m>p</m>, and if <m>k</m> is prime to <m>m</m>, then <m>x^m-g^k</m> is irreducible modulo <m>p</m>.
+</p>
+
+<p>
+If <m>\nu\lt m</m>, <m>m</m> being the degree of <m>F(x)</m>, and if the function whose roots are the <m>(p^{\nu n}-1)</m>th<!-- The exponent is read nu n at 1200 dpi; m cannot be excluded entirely. --> powers of the roots of <m>F(x)</m> is <m>\not\equiv 0 \pmod{p, \alpha}</m> for <m>x=1</m>, then
+<!-- page 237 (PDF 255) -->
+<m>F(x)</m> is irreducible modulis <m>p</m>, <m>\alpha</m>. Hence if <m>m</m> is a divisor of <m>p^n-1</m>, and if <m>g(\alpha)</m> is a primitive root of
+<md>
+<mrow>x^{p^n-1}\equiv 1 \pmod{p, \alpha},</mrow>
+</md>
+and if <m>k</m> is prime to <m>m</m>, then <m>x^m-g^k</m> is irreducible modulis <m>p</m>, <m>\alpha</m>.
+</p>
+
+<p>
+If <m>F(x, \alpha)</m> is irreducible modulis <m>p</m>, <m>\alpha</m>, and if at least one coefficient satisfies
+<md>
+<mrow>x^{p^\nu-1}\equiv 1 \pmod{p, \alpha}</mrow>
+</md>
+if and only if <m>\nu</m> is a multiple of <m>n</m>, then
+<md>
+<mrow>\psi(x)\equiv\prod_{j=0}^{n-1}F(x, \alpha^{p^j}) \pmod{p, \alpha}</mrow>
+</md>
+has integral coefficients and is irreducible modulo <m>p</m>.
+</p>
+
+<p>
+If <m>G(x)</m> is of degree <m>mn</m> and is irreducible modulo <m>p</m>, and <m>G(\alpha)=0</m>, algebraically, and if <m>r(\alpha)</m> is a primitive root of <m>x^{p^{mn}}\equiv 1 \pmod{p, \alpha}</m>, then
+<md>
+<mrow>\chi(x)\equiv\prod_{j=0}^{m-1}(x-t^{p^j}), \qquad t=r^e, \quad e=\frac{p^{mn}-1}{p^m-1},</mrow>
+</md>
+has integral coefficients and is irreducible modulo <m>p</m>.
+</p>
+
+<p>
+The last two theorems enable us to prove the existence of irreducible congruences modulo <m>p</m> of any degree. First,
+<md>
+<mrow>(x^{p^{p^n}-1}-1)/(x^{p^{p^{n-1}}-1}-1)</mrow>
+</md>
+is the product of the irreducible functions of degree <m>p^n</m> modulo <m>p</m>. To prove the existence of an irreducible function of degree <m>lp^n</m>, where <m>l</m> is any integer prime to <m>p</m>, assume that there exists an irreducible function of each degree <m>\lt lp^n</m>, and hence for the degree <m>a=Ap^n</m>, where <m>A=\phi(l)\lt l</m>. Let <m>\alpha</m> be a root of the latter, and <m>r</m> a primitive root of <m>x^{P-1}\equiv 1 \pmod{p, \alpha}</m>, where <m>P=p^a</m>. Since <m>l</m> divides <m>P-1</m> by Euler's generalization of Fermat's theorem, <m>x^l-r</m> is irreducible modulis <m>p</m>, <m>\alpha</m>. Hence by the theorem preceding the last, <m>\Pi_{j=0}^{j=a}(x^l-r^{p^j})</m> is irreducible modulo <m>p</m>. Since its degree is <m>lp^nA</m>, the last theorem gives an irreducible congruence of degree <m>lp^n</m>.
+</p>
+
+<p>
+Every irreducible factor modulo <m>p</m> of <m>x^{p^n-1}-1</m> is of degree a divisor of <m>n</m>. Conversely, every irreducible function of degree a divisor of <m>n</m> is a factor of that binomial. If <m>n</m> is a prime, the number of irreducible functions modulo <m>p</m> of degree <m>n^\nu</m> is <m>(p^{n^\nu}-p^{n^{\nu-1}})/n^\nu</m>. If <m>n</m> is a product of powers of distinct primes <m>A, B, \dots</m>, say four, the number of irreducible congruences of degree <m>n</m> modulo <m>p</m> is
+<md>
+<mrow>\frac{1}{n}\{P^{ABCD}-P^{ABC}-\dots-P^{BCD}+P^{AB}+\dots+P^{CD}-P^A-\dots-P^D\},</mrow>
+</md>
+where <m>P=p^{n/(ABCD)}</m>. Replacing <m>p</m> by <m>p^m</m>, we get the number of irreducible congruences of degree <m>n</m> modulis <m>p</m>, <m>\alpha</m>, where <m>\alpha</m> is a root of an irreducible congruence of degree <m>m</m>.
+</p>
+
+<p>
+If <m>n</m> is a prime and <m>p</m> belongs to the exponent <m>e</m> modulo <m>n</m>, <m>f=(x^n-1)/(x-1)</m> is congruent modulo <m>p</m> to the product of <m>(n-1)/e</m> irreducible functions of
+<!-- page 238 (PDF 256) -->
+degree <m>e</m> modulo <m>p</m>. Hence if <m>p</m> is a primitive root of <m>n</m>, <m>f</m> is irreducible modulo <m>p</m>, and therefore with respect to each of the infinitude of primes <m>p+\gamma n</m>. Thus <m>f</m> is algebraically irreducible.
+</p>
+
+<p>
+Schönemann<!-- Original: footnote 65 --><fn xml:id="ch8-fn-65"><pubtitle>Jour. für Math.</pubtitle>, 32, 1846, 93<ndash/>105.</fn> considered congruences modulo <m>p^m</m>. If <m>g(x)</m> is not divisible by <m>p</m>, and <m>f=x^n+\dots</m> is irreducible modulo <m>p^m</m> and if <m>A(x)</m> is not divisible by <m>f</m> modulo <m>p</m>, then <m>fg\equiv AB \pmod{p^m}</m> implies that <m>B(x)</m> is divisible by <m>f</m> modulo <m>p^m</m>. If <m>f\equiv f_1</m>, <m>g\equiv g_1 \pmod{p}</m> and the leading coefficients of the four functions are unity, while <m>f</m> and <m>g</m> have no common factor modulo <m>p</m>, then <m>fg\equiv f_1g_1 \pmod{p^m}</m> implies <m>f\equiv f_1</m>, <m>g\equiv g_1 \pmod{p^m}</m>. He proved the final theorem of Gauss.<xref ref="ch8-fn-60" text="custom"><m>{}^{60}</m></xref> Next, <m>(x-a)^n+pF(x)</m> is irreducible modulo <m>p^2</m> if and only if <m>F(a)\not\equiv 0 \pmod{p}</m>; an example is
+<md>
+<mrow>\frac{x^p-1}{x-1}=(x-1)^{p-1}+pF(x), \qquad F(1)=1.</mrow>
+</md>
+Henceforth, let <m>f(x)</m> be irreducible modulo <m>p</m> and of degree <m>n</m>. If <m>f(x)^n+pF(x)</m> is reducible modulo <m>p^2</m>, then (p. 101) <m>f(x)</m> is a factor of <m>F(x)</m> modulo <m>p</m>. If <m>f(\alpha)=0</m> and <m>g(\alpha)\not\equiv 0 \pmod{p, \alpha}</m>, then <m>g^e\equiv 1 \pmod{p^m, \alpha}</m>, where <m>e=p^{m-1}(p^n-1)</m>. If the roots of <m>G(z)</m> are the <m>(p^{m-1})</m>th powers of the roots of <m>f(x)</m>, then
+<md>
+<mrow>G(z)\equiv(z-\beta)(z-\beta^p)\dots(z-\beta^{p^{n-1}}) \pmod{p^m, \alpha}.</mrow>
+</md>
+</p>
+
+<p>
+If <m>M</m> is any integer and if <m>F(x)</m> has the leading coefficient unity, we can find <m>z</m> and <m>w</m> such that <m>(x^z-1)^w</m> is divisible by <m>F(x)</m> modulo <m>M</m>.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 66 --><fn xml:id="ch8-fn-66"><pubtitle>Comptes Rendus Paris</pubtitle>, 24, 1847, 1117; <pubtitle>Oeuvres</pubtitle>, (1). 10, 308<ndash/>12.</fn><!-- As printed: "(1). 10" with a period. --> noted the uniqueness of the factorization of a function <m>f(x)</m> with integral coefficients into irreducible factors modulo <m>p</m>, a prime. An irreducible function divides a product only when it divides one factor modulo <m>p</m>. A common divisor of two functions divides their g. c. d. modulo <m>p</m>.
+</p>
+
+<p>
+Cauchy<!-- Original: footnote 67 --><fn xml:id="ch8-fn-67"><pubtitle>Comptes Rendus Paris</pubtitle>, 24, 1847, 1120; <pubtitle>Oeuvres</pubtitle>, (1), 10, 312<ndash/>23.</fn> employed an indeterminate quantity or symbol <m>i</m> and defined <m>f(i)</m> to be not the value of the polynomial <m>f(x)</m> for <m>x=i</m>, but to be <m>a+bi</m> if <m>a+bx</m> is the remainder obtained by dividing <m>f(x)</m> by <m>x^2+1</m>. In particular, if <m>f(x)</m> is <m>x^2+1</m> itself, we have <m>i^2+1=0</m>.
+</p>
+
+<p>
+Similarly, if <m>\omega(x)\equiv 0</m> is an irreducible congruence modulo <m>p</m>, a prime, let <m>i</m> denote a symbolic root. Then <m>\phi(i)\psi(i)\equiv 0</m> implies either <m>\phi(i)\equiv 0</m> or <m>\psi(i)\equiv 0 \pmod{p}</m>. At most <m>n</m> integral functions of <m>i</m> satisfy <m>f(x, i)\equiv 0 \pmod{p}</m>, if the degree of <m>f</m> in <m>x</m> is <m>n\lt p</m>. If our <m>\omega(x)</m> divides <m>x^n-1</m>, but not <m>x^m-1</m>, <m>m\lt n</m>, modulo <m>p</m>, where <m>n</m> is not a divisor of <m>p-1</m>, call <m>i</m> a symbolic primitive root of <m>x^n\equiv 1 \pmod{p}</m>. Then <m>x^n-1\equiv(x-1)(x-i)\dots(x-i^{n-1}.)</m> If <m>s</m> is a primitive root of <m>n</m> and if <m>n-1=gh</m>, and <m>p^g\equiv 1 \pmod{n}</m>,
+<md>
+<mrow>\prod_{j=0}^{g-1}(x-i^{s^{k+jh}})</mrow>
+</md>
+equals a function of <m>x</m> with integral coefficients, while every factor of <m>x^n-1</m> modulo <m>p</m> with integral coefficients equals such a product.
+</p>
+
+<!-- page 239 (PDF 257) -->
+<p>
+G. Eisenstein<!-- Original: footnote 68 --><fn xml:id="ch8-fn-68"><pubtitle>Jour. für Math.</pubtitle>, 39, 1850, 182.</fn> stated that if <m>f(x)\equiv 0</m> is irreducible modulo <m>p</m>, and <m>\alpha</m> is a root of the equation <m>f(x)=0</m> of degree <m>n</m>, and if <m>a_0, a_1, \dots</m> are any integers,
+<md>
+<mrow>K=a_0+a_1\alpha+\dots+a_{n-1}\alpha^{n-1}</mrow>
+</md>
+is congruent modulis <m>p</m>, <m>\alpha</m> to one and but one expression
+<md>
+<mrow>B=b_0\beta+b_1\beta^p+b_2\beta^{p^2}+\dots+b_{n-1}\beta^{p^{n-1}},</mrow>
+</md>
+where the <m>b</m>'s are integers and <m>\beta</m> is a suitably chosen function of <m>\alpha</m>. Hence the <m>p^n</m> numbers <m>B</m> form a complete set of residues modulis <m>p</m>, <m>\alpha</m>. If <m>\omega</m> is a primitive <m>n</m>th root of unity, and if
+<md>
+<mrow>\phi(\lambda)=\alpha+\omega^\lambda\alpha^p+\omega^{2\lambda}\alpha^{p^2}+\dots+\omega^{(n-1)\lambda}\alpha^{p^{n-1}},</mrow>
+</md>
+the product <m>\phi(\lambda)\phi(\lambda')\dots</m> is independent of <m>\alpha</m> if <m>\lambda+\lambda'+\dots</m> is divisible by <m>n</m>.
+</p>
+
+<p>
+Th. Schönemann<!-- Original: footnote 69 --><fn xml:id="ch8-fn-69"><pubtitle>Jour. für Math.</pubtitle>, 40, 1850, 185<ndash/>7.</fn> proved the last statement in case <m>n</m> is not divisible by <m>p</m>. To make <m>K\equiv B</m>, raise it to the powers <m>p, p^2, \dots, p^{n-1}</m> and reduce by <m>\beta^{p^n}\equiv\beta \pmod{p, \alpha}</m>. This system of <m>n</m> congruences determines <m>\beta</m> uniquely if the cyclic determinant of order <m>n</m> with the elements <m>b_i</m> is not divisible by <m>p</m>; in the contrary case there may not exist a <m>\beta</m>. The statement that the expressions <m>B</m> form <m>p^n</m> distinct residues is false if <m>\beta</m> is a root of a congruence of degree <m>\lt n</m> irreducible modulo <m>p</m>; it is true if <m>\beta</m> is a root of such a congruence of degree <m>n</m> and if
+<md>
+<mrow>\beta+\beta^p+\dots+\beta^{p^{n-1}}\not\equiv 0 \pmod{p, \alpha}.</mrow>
+</md>
+</p>
+
+<p>
+J. A. Serret<!-- Original: footnote 70 --><fn xml:id="ch8-fn-70"><pubtitle>Cours d'algèbre supérieure</pubtitle>, ed. 2, Paris, 1854, 343<ndash/>370.</fn> made use of the g. c. d. process to prove that if an irreducible function <m>F(x)</m> divides a product modulo <m>p</m>, a prime, it divides one factor modulo <m>p</m>. Then, following Galois, he introduced an imaginary quantity <m>i</m> verifying the congruence <m>F(i)\equiv 0 \pmod{p}</m> of degree <m>\nu\gt 1</m>, but gave no formal justification of their use, such as he gave in his later writings. However, he recognized the interpretation that may be given to results obtained from their use. For example, after proving that any polynomial <m>\alpha(i)</m> with integral coefficients is a root of <m>\alpha^{p^\nu}\equiv\alpha \pmod{p}</m>, he noted that this result, for the case <m>\alpha=i</m>, may be translated into the following theorem, free from the consideration of imaginaries: If <m>F(x)</m> is of degree <m>\nu</m>, has integral coefficients, and is irreducible modulo <m>p</m>, there exist polynomials <m>f(x)</m> and <m>\chi(x)</m> with integral coefficients such that
+<md>
+<mrow>x^{p^\nu}-x=f(x)F(x)+p\chi(x).</mrow>
+</md>
+</p>
+
+<p>
+The existence of an irreducible congruence of any given degree and any prime modulus is called the chief theorem of the subject. After remarking that Galois had given no satisfactory proof, Serret gave a simple and ingenious argument; but as he made use of imaginary roots of congruences without giving an adequate basis to their theory, the proof is not conclusive.
+</p>
+
+<!-- page 240 (PDF 258) -->
+<p>
+R. Dedekind<!-- Original: footnote 71 --><fn xml:id="ch8-fn-71"><pubtitle>Jour. für Math.</pubtitle>, 54, 1857, 1<ndash/>26.</fn> developed the subject of higher congruences by the methods of elementary number theory without the use of algebraic principles. As by Gauss<xref ref="ch8-fn-60" text="custom"><m>{}^{60}</m></xref> he developed the theory of the g. c. d. of functions modulo <m>p</m>, a prime, and their unique factorization into prime (or irreducible) functions, apart from integral factors. Two functions <m>A</m> and <m>B</m> are called congruent modulis <m>p</m>, <m>M</m>, if <m>A-B</m> is divisible by the function <m>M</m> modulo <m>p</m>. We may add or multiply such congruences. If the g. c. d. of <m>A</m> and <m>B</m> is of degree <m>d</m>, <m>Ay\equiv B \pmod{p, M}</m> has <m>p^d</m> incongruent roots <m>y(x)</m> modulis <m>p</m>, <m>M</m>.
+</p>
+
+<p>
+Let <m>\phi(M)</m> denote the number of functions which are prime to <m>M</m> modulo <m>p</m> and are incongruent modulis <m>p</m>, <m>M</m>. Let <m>\mu</m> be the degree of <m>M</m>. A primary function of degree <m>\alpha</m> is one in which the coefficient of <m>x^\alpha</m> is <m>\equiv 1 \pmod{p}</m>. If <m>D</m> ranges over the incongruent primary divisors of <m>M</m>, then <m>\Sigma\phi(D)=p^\mu</m>. If <m>M</m> and <m>N</m> are relatively prime modulo <m>p</m>, then <m>\phi(MN)=\phi(M)\phi(N)</m>. If <m>A</m> is a prime function of degree <m>\alpha</m>, <m>\phi(A^a)=p^{\alpha a}(1-1/p^\alpha)</m>. If <m>M</m> is a product of powers of incongruent primary prime functions <m>\alpha, \dots, \rho</m>,
+<md>
+<mrow>\phi(M)=p^\mu\left(1-\frac{1}{p^\alpha}\right)\dots\left(1-\frac{1}{p^\rho}\right).</mrow>
+</md>
+If <m>F</m> is prime to <m>M</m> modulo <m>p</m>, <m>F^{\phi(M)}\equiv 1 \pmod{p, M}</m><!-- The page sets this phi, and the one in BA^{phi-1} below, in the open form; written \phi by the book's convention. -->, which is the generalization of Fermat's theorem. Hence if <m>A</m> is prime to <m>M</m>, the above linear congruence has the solution <m>y\equiv BA^{\phi-1}</m>.
+</p>
+
+<p>
+If <m>P</m> is a prime function of degree <m>\pi</m>, a congruence of degree <m>n</m> modulis <m>p</m>, <m>P</m> has at most <m>n</m> incongruent roots. Also
+<!-- Original: (3) -->
+<md>
+<mrow xml:id="ch8-eq-dedekind-3" number="yes">y^{p^\pi-1}-1\equiv\Pi(y-F) \pmod{p, P},</mrow>
+</md>
+identically in <m>y</m>, where <m>F</m> ranges over a complete set of functions incongruent modulis <m>p</m>, <m>P</m> and not divisible by <m>P</m>. In particular, <m>1+\Pi F\equiv 0 \pmod{p, P}</m>, the generalization of Wilson's theorem.
+</p>
+
+<p>
+There are <m>\phi(p^\pi-1)</m> primitive roots modulis <m>p</m>, <m>P</m>. Hence we may employ indices in the usual manner, and obtain the condition for solutions of <m>y^n\equiv A \pmod{p, P}</m>, where <m>A</m> is not divisible by <m>P</m>. In particular, <m>A</m> is a quadratic residue or non-residue of <m>P</m> according as
+<md>
+<mrow>A^{(p^\pi-1)/2}\equiv +1 \text{ or } -1 \pmod{p, P}.</mrow>
+</md>
+His extension of the quadratic reciprocity law will be cited under that topic.
+</p>
+
+<p>
+A function <m>A</m> belongs to the exponent <m>\rho</m> with respect to the prime function <m>P</m> of degree <m>\pi</m> if <m>\rho</m> is the least positive integer for which <m>A^{p^\rho}\equiv A \pmod{p, P}</m>. Evidently <m>\rho</m> is a divisor of <m>\pi</m>. Let <m>N(\rho)</m> be the number of incongruent functions which belong to an exponent <m>\rho</m> which divides <m>\pi</m>. Then <m>p^\rho=\Sigma N(d)</m>, where <m>d</m> ranges over the divisors of <m>\rho</m>. By the principle of inversion (<xref ref="ch19" text="custom">Ch. XIX</xref>),
+<md>
+<mrow>N(\rho)=p^\rho-\Sigma p^{\rho/a}+\Sigma p^{\rho/ab}-\Sigma p^{\rho/abc}+\dots,</mrow>
+</md>
+where <m>a, b, \dots</m> are the distinct primes dividing <m>\rho</m>. Since the quotient of this sum by its last term is not divisible by <m>p</m>, we have <m>N(\rho)\gt 0</m>.
+</p>
+
+<!-- page 241 (PDF 259) -->
+<p>
+The product of the incongruent primary prime functions modulo <m>p</m> whose degree divides <m>\pi</m> is congruent modulo <m>p</m> to
+<md>
+<mrow>\{\pi\}=x^{p^\pi}-x.</mrow>
+</md>
+Then, if <m>\psi(\rho)</m> is the number of primary prime functions of any degree <m>\rho</m>, <m>\Sigma d\psi(d)=p^\pi</m>, where the summation extends over all divisors <m>d</m> of <m>\pi</m>. A comparison of this with <m>\Sigma N(d)=p^\rho</m> above shows that <m>N(\rho)=\rho\psi(\rho)</m>. Another proof is based on the fact that
+<md>
+<mrow>(y-A)(y-A^p)\dots(y-A^{p^{\rho-1}})</mrow>
+</md>
+is congruent modulis <m>p</m>, <m>P</m> to a polynomial in <m>y</m> with integral coefficients which is a prime function. Moreover, if in <xref ref="ch8-eq-dedekind-3" text="custom">(3)</xref> we associate the linear factors in which the <m>F</m>'s belong to the same exponent, we obtain a factor of the left member which is irreducible modulo <m>p</m>.
+</p>
+
+<p>
+The product of the incongruent primary prime functions of degree <m>m</m> (<m>m</m> being divisible by no primes other than <m>a, b, \dots</m>) is congruent modulo <m>p</m> to
+<md>
+<mrow>\frac{\{m\}\cdot\Pi\{m/ab\}\dots}{\Pi\{m/a\}\cdot\Pi\{m/abc\}\dots}.</mrow>
+</md>
+</p>
+
+<p>
+H. J. S. Smith<!-- Original: footnote 72 --><fn xml:id="ch8-fn-72"><pubtitle>British Assoc. Reports</pubtitle>, 1860, 120, §§69<ndash/>71; <pubtitle>Coll. M. Papers</pubtitle>, 1, 149<ndash/>155.</fn> gave an exposition of the theory.
+</p>
+
+<p>
+E. Mathieu,<!-- Original: footnote 73 --><fn xml:id="ch8-fn-73"><pubtitle>Jour. de Mathématiques</pubtitle>, (2), 6, 1861, 241<ndash/>323.</fn> in his famous paper on multiply transitive groups, gave without proof the factorization (p. 301; for <m>m=1</m>, p. 275)
+<md>
+<mrow>h(z^{p^{mn}}-z)\equiv\prod_{\alpha}\{(hz)^{p^{m(n-1)}}+(hz)^{p^{m(n-2)}}+\dots+(hz)^{p^m}+hz+\alpha\},</mrow>
+</md>
+where <m>\alpha</m> ranges over the roots of <m>\alpha^{p^m}\equiv\alpha</m>, while <m>h^{p^{mn}}\equiv h</m>; and (p. 302; for <m>m=1</m>, p. 280)
+<md>
+<mrow>h(z^{p^{mn}}-z)\equiv\prod_{\beta}(h^{p^m}z^{p^m}-hz-\beta),</mrow>
+</md>
+where <m>\beta</m> ranges over the roots of
+<md>
+<mrow>z^{p^{m(n-1)}}+z^{p^{m(n-2)}}+\dots+z^{p^m}+z\equiv 0.</mrow>
+</md>
+</p>
+
+<p>
+If <m>\Omega</m> is a root of a congruence of degree <m>n</m> whose coefficients are roots of <m>z^{p^m}\equiv z</m> and whose first member is prime to <m>z^{p^m}-z</m>, then (p. 303) all the roots of <m>z^{p^{mn}}\equiv z</m> are given by <m>A_0+A_1\Omega+\dots+A_{n-1}\Omega^{n-1}</m>, where the <m>A</m>'s satisfy <m>z^{p^m}\equiv z</m>.
+</p>
+
+<p>
+J. A. Serret,<!-- Original: footnote 74 --><fn xml:id="ch8-fn-74"><pubtitle>Mém. Ac. Sc. de l'Institut de France</pubtitle>, 35, 1866, 617<ndash/>688. Same in <pubtitle>Cours d'algèbre supérieure</pubtitle>, ed. 4, vol. 2, 1879, 122<ndash/>189; ed. 5, 1885.</fn> in contrast to his<xref ref="ch8-fn-70" text="custom"><m>{}^{70}</m></xref> earlier exposition, here avoided at the outset the use of Galois imaginaries. An irreducible function of degree <m>\nu</m> modulo <m>p</m> divides <m>x^{p^\mu}-x</m> modulo <m>p</m> if and only if <m>\nu</m> divides <m>\mu</m>. A simple
+<!-- page 242 (PDF 260) -->
+proof is given for Dedekind's<xref ref="ch8-fn-71" text="custom"><m>{}^{71}</m></xref> final theorem on the product of all irreducible functions of degree <m>m</m> modulo <m>p</m>.
+</p>
+
+<p>
+A function <m>F(x)</m> of degree <m>\nu</m>, irreducible modulo <m>p</m>, is said to belong to the exponent <m>n</m> if <m>n</m> is the least positive integer such that <m>x^n-1</m> is divisible by <m>F(x)</m> modulo <m>p</m>. Then <m>n</m> is a divisor of <m>p^\nu-1</m>, and a proper divisor of it, since it does not divide <m>p^\mu-1</m> for <m>\mu\lt\nu</m>. Let <m>n</m> be a product of powers of the distinct primes <m>a, b, \dots</m>. Then the product of all functions of degree <m>\nu</m>, irreducible modulo <m>p</m>, which belong to an exponent <m>n</m> which is a proper divisor of <m>p^\nu-1</m>, is congruent modulo <m>p</m> to
+<md>
+<mrow>\frac{(x^n-1)\cdot\Pi(x^{n/ab}-1)\dots}{\Pi(x^{n/a}-1)\cdot\Pi(x^{n/abc}-1)\dots}</mrow>
+</md>
+and their number is therefore <m>\phi(n)/\nu</m>.
+</p>
+
+<p>
+By a skillful analysis, Serret obtained theorems of practical importance for the determination of irreducible congruences of given degrees. If we know the <m>N</m> irreducible functions of degree <m>\mu</m> modulo <m>p</m>, which belong to the exponent <m>l=(p^\mu-1)/d</m>, then if we replace <m>x</m> by <m>x^\lambda</m>, where <m>\lambda</m> is prime to <m>d</m> and has no prime factor different from those which divide <m>p^\mu-1</m>, we obtain the <m>N</m> irreducible functions of degree <m>\lambda\mu</m> which belong to the exponent <m>\lambda l</m>, exception being made of the case when <m>p</m> is of the form <m>4h-1</m>, <m>\mu</m> is odd, and <m>\lambda</m> is divisible by 4. In this exceptional case, we may set <m>p=2^it-1</m>, <m>i\geqq 2</m>, <m>t</m> odd; <m>\lambda=2^js</m>, <m>j\geqq 2</m>, <m>s</m> odd. Let <m>k</m> be the least of <m>i</m>, <m>j</m>. Then if we know the <m>N/2^{k-1}</m> irreducible functions of odd degree <m>\mu</m> modulo <m>p</m> which belong to the exponent <m>l</m> and if we replace <m>x</m> by <m>x^\lambda</m>, where <m>\lambda</m> is of the form indicated, is prime to <m>d</m> and contains only primes dividing <m>p^\mu-1</m>, we obtain <m>N/2^{k-1}</m> functions of degree <m>\lambda\mu</m> each decomposable into <m>2^{k-1}</m> irreducible factors, thus giving <m>N</m> irreducible functions of degree <m>\lambda\mu/2^{k-1}</m> which belong to the exponent <m>\lambda l</m>. Apply these theorems to <m>x-g^e</m>, which belongs to the exponent <m>(p-1)/d</m> if <m>g</m> is a primitive root of <m>p</m> and if <m>d</m> is the g. c. d. of <m>e</m> and <m>p-1</m>; we see that <m>x^\lambda-g^e</m> is irreducible unless the exceptional case arises, and is then a product of <m>2^{k-1}</m> irreducible functions. In that case, irreducible trinomials of degree <m>\lambda</m> are found by decomposing <m>x^\nu-g^e</m>, where <m>\nu=2^{i-1}\lambda</m>.
+</p>
+
+<p>
+If <m>a</m> is not divisible by <m>p</m>, <m>x^p-x-a</m> is irreducible modulo <m>p</m>.
+</p>
+
+<p>
+There is a development of Dedekind's theory of functions modulis <m>p</m> and <m>F(x)</m>, where <m>F(x)</m> is irreducible modulo <m>p</m>. Finally, that theory is considered from the point of view of Galois. Just as in the theory of congruences of integers modulo <m>p</m> we treat all multiples of <m>p</m> as if they were zero, so in congruences in the unknown <m>X</m>,
+<md>
+<mrow>G(X, x)\equiv 0 \pmod{p, F(x)},</mrow>
+</md>
+we operate as if all multiples of <m>F(x)</m> vanish. There is here an indeterminate <m>x</m> which we can make use of to cause the multiples of <m>F(x)</m> to vanish if we agree that this indeterminate <m>x</m> is an imaginary root <m>i</m> of the irreducible congruence <m>F(x)\equiv 0 \pmod{p}</m>. From the theorems of the theory of functions modulis <m>p</m>, <m>F(x)</m>, we may read off briefer theorems involving <m>i</m> (cf. Galois<xref ref="ch8-fn-62" text="custom"><m>{}^{62}</m></xref>).
+</p>
+
+<!-- page 243 (PDF 261) -->
+<p>
+Harald Schütz<!-- Original: footnote 75 --><fn xml:id="ch8-fn-75"><pubtitle>Untersuchungen über Functionale Congruenzen</pubtitle>, Diss. Göttingen, Frankfurt, 1867.</fn> considered a congruence
+<md>
+<mrow>X^n+a_1X^{n-1}+\dots+a_n\equiv 0 \pmod{M(x)}</mrow>
+</md>
+in which the <m>a</m>'s and the coefficients of <m>M</m> are any complex integers (cf. Cauchy,<xref ref="ch8-fn-67" text="custom"><m>{}^{67}</m></xref> for real coefficients). Let <m>\alpha_1, \dots, \alpha_n</m> be the roots of the corresponding algebraic equation. Let <m>M=0</m> have the distinct roots <m>\mu_1, \dots, \mu_m</m>. Then the congruence has <m>n^m</m> distinct roots. For, let <m>X-\alpha_p=f_i(x)</m> have the factor <m>x-\mu_i</m>, for <m>i=1, \dots, m</m>. Taking <m>i\gt 1</m>, we have
+<md>
+<mrow>f_i(x)=f_1(x)+\alpha_{p_1}-\alpha_{p_i}.</mrow>
+</md>
+Set <m>x=\mu_i</m>. Then the right member must vanish. Using these and <m>f_1(\mu_1)=0</m>, we have <m>m</m> independent linear relations for the coefficients of <m>f_1(x)</m>.
+</p>
+
+<p>
+C. Jordan<!-- Original: footnote 76 --><fn xml:id="ch8-fn-76"><pubtitle>Traité des substitutions</pubtitle>, 1870, 14<ndash/>18.</fn> followed Galois in employing from the outset a symbol for an imaginary root of an irreducible congruence, proved the theorems of Galois, and that, if <m>j, j_1, \dots</m> are roots of irreducible congruences of degrees <m>p^\alpha, q^\beta, \dots</m> where <m>p, q, \dots</m> are distinct primes, their product <m>jj_1\dots</m> is a root of an irreducible congruence of degree <m>p^\alpha q^\beta\dots</m>.
+</p>
+
+<p>
+A. E. Pellet<!-- Original: footnote 77 --><fn xml:id="ch8-fn-77"><pubtitle>Comptes Rendus Paris</pubtitle>, 70, 1870, 328<ndash/>330.</fn> stated that, if <m>i</m> is a root of an irreducible congruence of degree <m>\nu</m> modulo <m>p</m>, a prime, the number of irreducible congruences of degree <m>\nu_1</m> whose coefficients are polynomials in <m>i</m> is
+<md>
+<mrow>\frac{1}{\nu_1}\{p^{\nu\nu_1}-\Sigma p^{\nu\nu_1/q_1}+\Sigma p^{\nu\nu_1/q_1q_2}-\dots+(-1)^mp^{\nu\nu_1/q_1\dots q_m}\}</mrow>
+</md>
+if <m>q_1, \dots, q_m</m> are the distinct primes dividing <m>\nu_1</m>. Of these congruences, <m>\phi(n)/\nu_1</m> belong to the exponent <m>n</m> if <m>n</m> is a proper divisor of <m>(p^\nu)^{\nu_1}-1</m>.
+</p>
+
+<p>
+Any irreducible function of degree <m>\mu</m> modulo <m>p</m> with integral coefficients is a product of <m>\delta</m> irreducible factors of degree <m>\mu/\delta</m> with coefficients rational in <m>i</m>, where <m>\delta</m> is the g. c. d. of <m>\mu</m>, <m>\nu</m>.
+</p>
+
+<p>
+In an irreducible function of degree <m>\nu_1</m> and belonging to the exponent <m>n</m> and having as coefficients rational functions of <m>i</m>, replace <m>x</m> by <m>x^\lambda</m>, where <m>\lambda</m> contains only prime factors dividing <m>n</m>; the resulting function is a product of <m>2^{k-1}D/n</m> irreducible functions of degree <m>\lambda n\nu_1/(2^{k-1}D)</m> belonging to the exponent <m>\lambda n</m>, where <m>D</m> is the g. c. d. of <m>\lambda n</m> and <m>p^{\nu\nu_1}-1</m>, and <m>2^{k-1}</m> is the highest power of 2 dividing the numerators of each of the fractions <m>(p^{\nu\nu_1}+1)/2</m> and <m>\lambda n/(2D)</m> when reduced to their lowest terms.
+</p>
+
+<p>
+Let <m>g</m> be a rational function of <m>i</m>, and <m>m</m> the number of distinct values among <m>g, g^p, g^{p^2}, \dots</m>. If neither <m>g+g^p+\dots+g^{p^{m-1}}</m> nor <m>\nu/m</m> is divisible by <m>p</m>, then <m>x^p-x-g</m> is irreducible; in the contrary case it is a product of linear functions.
+</p>
+
+<p>
+Hence if we replace <m>x</m> by <m>x^p-x</m> in an irreducible function of degree <m>\mu</m> having as coefficients rational functions of <m>i</m>, we get a new irreducible function provided the coefficient of <m>x^{\mu-1}</m> in the given function is not zero.
+<!-- page 244 (PDF 262) -->
+[Proof in Pellet.<xref ref="ch8-fn-88" text="custom"><m>{}^{88}</m></xref>] In particular, if <m>p</m> is a primitive root of a prime <m>n</m>, we have the irreducible function, modulo <m>p</m>,
+<md>
+<mrow>\frac{(x^p-x)^n-1}{x^p-x-1}.</mrow>
+</md>
+</p>
+
+<p>
+C. Jordan<!-- Original: footnote 78 --><fn xml:id="ch8-fn-78"><pubtitle>Comptes Rendus Paris</pubtitle>, 72, 1871, 283<ndash/>290.</fn> listed irreducible functions [errata, Dickson,<xref ref="ch8-fn-102" text="custom"><m>{}^{102}</m></xref> p. 44].
+</p>
+
+<p>
+J. A. Serret<!-- Original: footnote 79 --><fn xml:id="ch8-fn-79"><pubtitle>Jour. de Mathématiques</pubtitle>, (2), 18, 1873, 301<ndash/>4, 437<ndash/>451. Same as in <pubtitle>Cours d'algèbre supérieure</pubtitle>, ed. 4, vol. 2, 1879, 190<ndash/>211.</fn> determined the product <m>V_n</m> of all functions of degree <m>p^n</m> irreducible modulo <m>p</m>, a prime. In the expansion of <m>(\xi-1)^\mu</m> replace each power <m>\xi^k</m> by <m>x^{p^k}</m>; denote the resulting polynomial in <m>x</m> by <m>X_\mu</m>. Then
+<md>
+<mrow>X_{\nu p^m}\equiv\{(\xi-1)^{p^m}\}^\nu\equiv(\xi^{p^m}-1)^\nu, \qquad X_{p^m}\equiv x^{p^{p^m}}-x \pmod{p}.</mrow>
+</md>
+Hence <m>V_n=X_{p^n}/X_{p^{n-1}}</m>. Moreover,
+<md>
+<mrow>X_{\mu+1}=(\xi-1)^{\mu+1}=\xi(\xi-1)^\mu-(\xi-1)^\mu\equiv X_\mu^{\ p}-X_\mu \pmod{p}.</mrow>
+</md>
+Multiply this by the relations obtained by replacing <m>\mu</m> by <m>\mu+1, \dots, \mu+\nu-1</m>. Thus
+<md>
+<mrow>X_{\mu+\nu}\equiv X_\mu(X_\mu^{\ p-1}-1)(X_{\mu+1}^{p-1}-1)\dots(X_{\mu+\nu-1}^{p-1}-1) \pmod{p}.</mrow>
+</md>
+Take <m>\mu=p^{n-1}</m>, <m>\mu+\nu=p^n</m>. Hence
+<md>
+<mrow>V_n\equiv\prod_{\lambda=1}^{p^n-p^{n-1}}f_\lambda \pmod{p}, \qquad f_\lambda=X_{p^{n-1}+\lambda-1}^{p-1}-1.</mrow>
+</md>
+Each <m>f_\lambda</m> decomposes into <m>p-1</m> factors <m>X-g</m> where <m>g=1, \dots, p-1</m>. The irreducible functions of degree <m>p^n</m> whose product is <m>f_\lambda</m> are said to belong to the <m>\lambda</m>th class. When <m>x</m> is replaced by <m>x^p-x</m>, <m>X_\mu</m> is replaced by <m>X_{\mu+1}</m> since <m>\xi^i</m> is replaced by <m>\xi^i(\xi-1)</m> and hence <m>(\xi-1)^\mu</m> by <m>(\xi-1)^{\mu+1}</m>; thus <m>f_\lambda</m> is replaced by <m>f_{\lambda+1}</m>, while the last factor in <m>V_n=\Pi f_\lambda</m> is replaced by <m>X_{p^n}^{p-1}-1</m>, which is the first factor in <m>V_{n+1}</m>. Hence if <m>F(x)</m> is of degree <m>p^n</m> and is irreducible modulo <m>p</m> and belongs to the <m>\lambda</m>th class, <m>F(x^p-x)</m> is irreducible or the product of <m>p</m> irreducible functions of degree <m>p^n</m> according as <m>\lambda=</m> or <m>\lt p^n-p^{n-1}</m>.
+</p>
+
+<p>
+For <m>n=1</m>, the irreducible functions of the <m>\lambda</m>th class have as roots polynomials of degree <m>\lambda</m> in a root of <m>i^p-i\equiv 1</m>, which is irreducible modulo <m>p</m>. Hence if we eliminate <m>i</m> between the latter and <m>f(i)=x</m>, where <m>f(i)</m> is the general polynomial of degree <m>\lambda</m> in <m>i</m>, we obtain the general irreducible function of degree <m>p</m> of the <m>\lambda</m>th class.
+</p>
+
+<p>
+For any <m>n</m>, the determination of the irreducible functions of degree <m>p^n</m> of the first class is made to depend upon a problem of elimination (<pubtitle>Algèbre</pubtitle>, p. 205) and the relation to these of the functions of the <m>\lambda</m>th class, <m>\lambda\gt 1</m>, is investigated.
+</p>
+
+<p>
+G. Bellavitis<!-- Original: footnote 79a --><fn xml:id="ch8-fn-79a"><pubtitle>Atti Accad. Lincei, Mem. Sc. Fis. Mat.</pubtitle>, (3), 1, 1876<ndash/>7, 778<ndash/>800.</fn> tabulated the indices of Galois imaginaries of order 2 for each prime modulus <m>p=4n+3\leqq 63</m>.
+</p>
+
+<p>
+Th. Pepin<!-- Original: footnote 80 --><fn xml:id="ch8-fn-80"><pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 31, 1877<ndash/>8, 43<ndash/>52.</fn> proved that <m>x^2-ny^2\equiv 1 \pmod{p}</m> has <m>p+1</m> sets of solutions
+<!-- page 245 (PDF 263) -->
+<m>x</m>, <m>y</m> selected from <m>0, 1, \dots, p-1</m>, provided <m>n</m> is a quadratic non-residue of the prime <m>p</m>. Then <m>x+y\sqrt{n}</m> is a root of <m>\xi^{p+1}\equiv 1 \pmod{p}</m>, which therefore has <m>p+1</m> complex roots, all a power of one root. There is a table of indices for these roots when <m>p=29</m> and <m>p=41</m>. [Lebesgue.<xref ref="ch8-fn-63" text="custom"><m>{}^{63}</m></xref>]
+</p>
+
+<p>
+A. E. Pellet<!-- Original: footnote 81 --><fn xml:id="ch8-fn-81"><pubtitle>Comptes Rendus Paris</pubtitle>, 86, 1878, 1071<ndash/>2.</fn> considered the product <m>\Delta</m> of the squares of the differences of the roots of a congruence <m>f(x)\equiv 0 \pmod{p}</m> having no equal roots. Then <m>\Delta</m> is a quadratic non-residue of <m>p</m> if <m>f(x)</m> has an odd number of irreducible factors of even degree, a quadratic residue if <m>f(x)</m> has no irreducible factor of even degree or has an even number of them. For, if <m>\delta_1, \dots, \delta_i</m> are the values of <m>\Delta</m> for the various irreducible factors of <m>f(x)</m>, then <m>\Delta\equiv a^2\delta_1\dots\delta_i \pmod{p}</m>, where <m>a</m> is an integer. Hence it suffices to consider an irreducible congruence <m>f(x)\equiv 0 \pmod{p}</m>. Let <m>\nu</m> be its degree and <m>i</m> a root. In
+<md>
+<mrow>y=\prod_{l=1}^{\nu-1}\prod_{k=0}^{l-1}(x^{p^k}-x^{p^l})</mrow>
+</md>
+replace <m>x</m> by the <m>\nu</m> roots; we get two distinct values if <m>\nu</m> is even, one if <m>\nu</m> is odd. In the respective cases, <m>y^2\equiv\Delta \pmod{p}</m> is irreducible or reducible.
+</p>
+
+<p>
+R. Dedekind<!-- Original: footnote 82 --><fn xml:id="ch8-fn-82"><pubtitle>Abhand. K. Gesell. Wiss. Göttingen</pubtitle>, 23, 1878, p. 25. Dirichlet-Dedekind, <pubtitle>Zahlentheorie</pubtitle>, ed. 4, 1894, 571<ndash/>2.</fn> noted that, if <m>P(x)</m> is a prime function of degree <m>f</m> modulo <m>p</m>, a prime, a congruence <m>F(x)\equiv 0 \pmod{p, P}</m> is equivalent to the congruence <m>F(\alpha)\equiv 0 \pmod{\pi}</m>, where <m>\pi</m> is a prime ideal factor of <m>p</m> of norm <m>p^f</m>, and <m>\alpha</m> is a root of <m>P(\alpha)\equiv 0 \pmod{\pi}</m>.
+</p>
+
+<p>
+A. E. Pellet<!-- Original: footnote 83 --><fn xml:id="ch8-fn-83"><pubtitle>Comptes Rendus Paris</pubtitle>, 90, 1880, 1339<ndash/>41.</fn> denoted by <m>f(x)=0</m> the equation of degree <m>\phi(k)</m> having as its roots the primitive <m>k</m>th roots of unity, and by <m>f_1(y)=0</m> the equation derived by setting <m>y=x+1/x</m>. If <m>p</m> is a prime not dividing <m>k</m>, <m>f(x)</m> is congruent modulo <m>p</m> to a product of <m>\phi(k)/\nu</m> irreducible factors whose degree <m>\nu</m> is the least integer for which <m>p^\nu-1</m> is divisible by <m>k</m>. If <m>f_1(y)\equiv 0 \pmod{p}</m> has an integral root <m>a</m>, <m>f(x)</m> is divisible modulo <m>p</m> by <m>x^2-2ax+1</m>. Either the latter has two real roots and <m>f(x)</m> and <m>f_1(y)</m> have all their roots real and <m>p-1</m> is divisible by <m>k</m>, or it is irreducible and <m>f(x)</m> is a product of quadratic factors modulo <m>p</m> and the roots of <m>f_1(y)</m> are all real and <m>p+1</m> is divisible by <m>k</m>. If <m>k</m> divides neither <m>p+1</m> nor <m>p-1</m>, <m>f_1(y)</m> is a product of factors of equal degree modulo <m>p</m>. [Cf. Sylvester,<xref ref="ch16-fn-29" text="custom"><m>{}^{29}</m></xref> etc., <xref ref="ch16" text="custom">Ch. XVI</xref>.]
+</p>
+
+<p>
+Let <m>k</m> be a divisor <m>\neq 2</m> of <m>p+1</m>. Let <m>\lambda</m> be an odd number divisible by no prime not a factor of <m>k</m>, and relatively prime to <m>(p+1)/k</m>. Then <m>x^{2\lambda}-2ax^\lambda+1</m> is irreducible modulo <m>p</m> [Serret,<xref ref="ch8-fn-74" text="custom"><m>{}^{74}</m></xref> No. 355]. Also, if <m>b</m> is not divisible by <m>p</m>
+<md>
+<mrow>F=(x+b)^{2\lambda}-2a(x^2-b^2)^\lambda+(x-b)^{2\lambda}</mrow>
+</md>
+is irreducible modulo <m>p</m>; replacing <m>x^2</m> by <m>y</m>, we obtain a function of degree <m>\lambda</m> irreducible modulo <m>p</m>. If <m>k</m> is a divisor <m>\neq 2</m> of <m>p-1</m> and if <m>\lambda</m> is odd, prime to <m>(p-1)/k</m> and divisible by no prime not a factor of <m>k</m>, <m>F</m> decomposes modulo <m>p</m> into two irreducible functions of degree <m>\lambda</m>.
+</p>
+
+<p>
+The function <m>f(x^2)</m> is either irreducible or the product of two irreducible factors of degree <m>\nu</m>. In the respective cases, the product <m>\Delta</m> of the squares of
+<!-- page 246 (PDF 264) -->
+the differences of the roots of <m>f(x^2)\equiv 0</m> is a quadratic non-residue or residue of <m>p</m> [Pellet<xref ref="ch8-fn-81" text="custom"><m>{}^{81}</m></xref>]. Let <m>\Delta_1</m> be the like product for <m>f(x)</m>. Then <m>\Delta=(-1)^\nu 2^{2\nu}f(0)\Delta_1^{\ 2}</m>. Hence <m>f(ax^2+b)</m> is irreducible if <m>(-1)^\nu f(b)/a^\nu</m> is a quadratic non-residue and then <m>f(ax^{2^i}+b)</m> is irreducible modulo <m>p</m> for every <m>i</m> and even <m>\nu</m>.
+</p>
+
+<p>
+O. H. Mitchell<!-- Original: footnote 84 --><fn xml:id="ch8-fn-84"><pubtitle>Johns Hopkins University Circulars</pubtitle>, 1, 1880<ndash/>1, 132.</fn> gave analogues of Fermat's and Wilson's theorems modulis <m>p</m> (a prime) and a function of <m>x</m>.
+</p>
+
+<p>
+A. E. Pellet<!-- Original: footnote 85 --><fn xml:id="ch8-fn-85"><pubtitle>Comptes Rendus Paris</pubtitle>, 93, 1881, 1065<ndash/>6. Cf. Pellet.<xref ref="ch8-fn-88" text="custom"><m>{}^{88}</m></xref></fn> considered the exponent <m>n</m> to which belongs the product <m>P</m> of the roots of a congruence <m>F(x)\equiv 0</m> of degree <m>\nu</m> irreducible modulo <m>p</m>. If <m>q</m> is a prime factor of <m>n</m>, <m>F(x^q)</m> is irreducible or the product of <m>q</m> irreducible factors of degree <m>\nu</m> modulo <m>p</m> according as <m>q</m> is not or is a divisor of <m>(p-1)/n</m>. In particular, <m>F(x^\lambda)</m> is irreducible modulo <m>p</m> if, for <m>\nu</m> even, <m>\lambda</m> contains only prime factors of <m>n</m> not dividing <m>(p-1)/n</m>; for <m>\nu</m> odd, we can use the factor 2 in <m>\lambda</m> only once if <m>p=4m+1</m>. Let <m>i</m> be a root of <m>F(x)\equiv 0</m>, <m>i_1</m> a root of an irreducible congruence <m>F_1(x)\equiv 0 \pmod{p}</m> of degree <m>\nu_1</m> prime to <m>\nu</m>. Then <m>ii_1</m> is a root of an irreducible congruence <m>G(x)\equiv 0 \pmod{p}</m> of degree <m>\nu\nu_1</m>. <m>F(x)</m> belongs to the exponent <m>Nn</m> modulo <m>p</m>, where <m>n</m> is prime to <m>(p^\nu-1)\div\{(p-1)N\}</m>. Let <m>q_1</m> be a prime factor of <m>N</m> not dividing <m>p-1</m>. Then <m>G(x^{q_1})</m> is irreducible or decomposes into <m>q_1</m> irreducible factors of degree <m>\nu\nu_1</m> according as <m>q_1</m> is not or is a divisor of <m>(p^\nu-1)/N</m>. Thus <m>G(x^\lambda)</m> is irreducible if <m>\lambda</m> contains only prime factors of <m>N</m> dividing neither <m>p-1</m> nor <m>(p^\nu-1)/N</m>.
+</p>
+
+<p>
+O. H. Mitchell<!-- Original: footnote 86 --><fn xml:id="ch8-fn-86"><pubtitle>Amer. Jour. Math.</pubtitle>, 4, 1881, 25<ndash/>38.</fn> defined the prime totient of <m>f(x)</m> to mean the number of polynomials in <m>x</m>, incongruent modulo <m>p</m>, of degree less than the degree of <m>(x)</m><!-- As printed (600 dpi): "(x)" with no f before it. --> and having no factor in common with <m>f</m> modulo <m>p</m>. Those which contain <m>S</m>, but no prime factor of <m>f</m> not contained in <m>S</m>, are called <m>S</m>-totitives of <m>f</m>.
+</p>
+
+<p>
+C. Dina<!-- Original: footnote 87 --><fn xml:id="ch8-fn-87"><pubtitle>Giornale di Mat.</pubtitle>, 21, 1883, 234<ndash/>263. For comments on 263<ndash/>9, see the chapter on quadratic reciprocity law.</fn> proved known results on congruences modulis <m>p</m> and <m>F(x)</m>.
+</p>
+
+<p>
+A. E. Pellet<!-- Original: footnote 88 --><fn xml:id="ch8-fn-88"><pubtitle>Bull. Soc. Math. France</pubtitle>, 17, 1888<ndash/>9, 156<ndash/>167.</fn> proved that, if <m>\mu</m> distinct values are obtained from a rational function of <m>x</m> with integral coefficients by replacing <m>x</m> successively by the <m>m</m> roots of an irreducible congruence modulo <m>p</m>, then <m>\mu</m> is a divisor of <m>m</m> and these <m>\mu</m> values are the roots of an irreducible congruence. Thus if <m>A</m> is a rational function of any number of roots of congruences irreducible modulo <m>p</m>, and <m>\nu</m> is the number of distinct values among <m>A, A^p, A^{p^2}, \dots</m>, these values satisfy an irreducible congruence modulo <m>p</m>. If <m>A</m> belongs to the exponent <m>n</m> modulo <m>p</m>, then <m>\nu</m> is the least positive integer for which <m>p^\nu\equiv 1 \pmod{n}</m>. He proved a result of Serret's<xref ref="ch8-fn-74" text="custom"><m>{}^{74}</m></xref> stated in the following form: If, in an irreducible function <m>F(x)</m> modulo <m>p</m> of degree <m>\nu</m> and exponent <m>n</m>, <m>x</m> is replaced by <m>x^\lambda</m>, where <m>\lambda</m> contains only primes dividing <m>n</m>, then <m>F(x^\lambda)</m> is a product of irreducible factors of degree <m>\nu q</m> and exponent <m>n\lambda</m>, where <m>q</m> is the least integer for which <m>p^{\nu q}\equiv 1 \pmod{n\lambda}</m>. He proved the first theorem of Pellet<xref ref="ch8-fn-85" text="custom"><m>{}^{85}</m></xref> and the last one of Pellet.<xref ref="ch8-fn-77" text="custom"><m>{}^{77}</m></xref>
+</p>
+
+<!-- page 247 (PDF 265) -->
+<p>
+E. H. Moore<!-- Original: footnote 89 --><fn xml:id="ch8-fn-89"><pubtitle>Bull. New York Math. Soc.</pubtitle>, 3, 1893<ndash/>4, 73<ndash/>8.</fn> stated that every finite field (Körper) is, apart from notations, a Galois field composed of the <m>p^n</m> polynomials in a root of an irreducible congruence of degree <m>n</m> modulo <m>p</m>, a prime.
+</p>
+
+<p>
+E. H. Moore<!-- Original: footnote 90 --><fn xml:id="ch8-fn-90"><pubtitle>Math. Papers Chicago Congress of 1893</pubtitle>, 1896, 208<ndash/>226; <pubtitle>University of Chicago Decennial Publications</pubtitle>, (1), 9, 1904, 7<ndash/>19.</fn> proved the last theorem and others on finite fields.
+</p>
+
+<p>
+K. Zsigmondy<xref ref="ch8-fn-36" text="custom"><m>{}^{36}</m></xref> noted that the number of congruences of degree <m>n</m> modulo <m>p</m>, having no irreducible factor of degree <m>i</m>, is
+<md>
+<mrow>p^n-\binom{I}{1}p^{n-i}+\binom{I}{2}p^{n-2i}-\dots,</mrow>
+</md>
+where <m>I</m> is the number of functions of degree <m>i</m> irreducible modulo <m>p</m>.
+</p>
+
+<p>
+G. Cordone<!-- Original: footnote 91 --><fn xml:id="ch8-fn-91"><pubtitle>El Progreso Matemático</pubtitle>, 4, 1894, 265<ndash/>9.</fn> noted that if a function is prime to each of its derivatives with respect to each prime modulus <m>p_1, \dots, p_n</m> and is irreducible modulo <m>M=p_1^{e_1}\dots p_n^{e_n}</m>, it is irreducible with respect to at least one of <m>p_1, \dots, p_n</m>. If <m>F(x)</m> is not identically <m>\equiv 0</m> modulo <m>p_1</m>, nor modulo <m>p_2</m>, etc., and if it divides a product modulo <m>M</m> and is prime to one factor according to each modulus <m>p_1, \dots, p_n</m>, then <m>F(x)</m> divides the other factor modulo <m>M</m>.
+</p>
+
+<p>
+Let <m>F(x)</m> be a function of degree <m>r</m> irreducible with respect to each prime <m>p_1, \dots, p_n</m>, while <m>f(x)</m> is not divisible by <m>F(x)</m> with respect to any one of the <m>p</m>'s, then (pp. 281<ndash/>8)
+<md>
+<mrow>\{f(x)\}^{\phi_r(M)}\equiv 1 \pmod{M, F(x)}, \qquad \phi_r(M)=M^r\left(1-\frac{1}{p_1^{\ r}}\right)\dots\left(1-\frac{1}{p_n^{\ r}}\right),</mrow>
+</md><!-- The page sets the phi in the exponent in the open form; written \phi by the book's convention. -->
+<m>\phi_r(M)</m> being the number of functions <m>c_1x^{r-1}+\dots+c_r</m>, in which the <m>c</m>'s take such values <m>0, 1, \dots, M-1</m> whose g. c. d. is prime to <m>M</m>. Let <m>A</m> be the product of these reduced functions modulis <m>M</m>, <m>F(x)</m>. Then (pp. 316<ndash/>8), <m>A\equiv -1 \pmod{M, F}</m> if <m>M=p^k</m>, <m>2p^k</m> or 4, where <m>p</m> is an odd prime, while <m>A\equiv +1</m> in all other cases.
+</p>
+
+<p>
+Borel and Drach<!-- Original: footnote 92 --><fn xml:id="ch8-fn-92"><pubtitle>Introd. théorie des nombres</pubtitle>, 1895, 42<ndash/>50, 58<ndash/>62, 343<ndash/>350.</fn> gave an exposition of the theory of Galois imaginaries from the standpoint of Galois himself.
+</p>
+
+<p>
+H. Weber<!-- Original: footnote 93 --><fn xml:id="ch8-fn-93"><pubtitle>Lehrbuch der Algebra</pubtitle>, II, 1896, 242<ndash/>50, 259<ndash/>261; ed. 2, 1899, 302<ndash/>10, 320<ndash/>2.</fn> considered the finite field (Congruenz Körper) formed of the <m>p^n</m> classes of residues modulo <m>p</m> of the polynomials, with integral coefficients, in a root of an irreducible equation of degree <m>n</m>. He proved the generalization of Fermat's theorem, the existence of primitive roots, and the fact that every element is a square or a sum of the squares of two elements.
+</p>
+
+<p>
+Ivar Damm<!-- Original: footnote 94 --><fn xml:id="ch8-fn-94"><pubtitle>Bidrag till Läran om Kongruenser med Primtalsmodyl</pubtitle>, Diss., Upsala, 1896, 86 pp.</fn> gave known facts about the roots of congruences modulis <m>p</m>, <m>f(x)</m>, where <m>f(x)</m> is irreducible modulo <m>p</m>, without exhibiting the second modulus and without making it clear that it is not a question of ordinary congruences modulo <m>p</m>. Let <m>e</m> be a fixed primitive root of the prime <m>p</m>. Then the roots of every irreducible quadratic congruence are of the form <m>a\pm b\omega</m>, where <m>\omega^2=e</m>. Let <m>k^{p+1}=e</m>, <m>k_1=k^p</m>.
+<!-- page 248 (PDF 266) -->
+</p>
+
+<p>
+Analogous to the definition of trigonometric functions in terms of exponentials, he defined quasi cosines and sines by
+<md>
+<mrow>Cqx=\frac{1}{2}(k^x+k_1^{\ x}), \qquad Sqx=\frac{1}{2\omega}(k^x-k_1^{\ x}),</mrow>
+</md>
+and <m>Tqx</m> as their quotient. Their relations are discussed. He defined pseudo cosines and sines by
+<md>
+<mrow>Cpx=Cq[(p-1)x]=e^{-x}Cq2x, \qquad Spx=-e^{-x}Sq2x.</mrow>
+</md>
+For each prime <m>p\lt 100</m>, he gave (pp. 65<ndash/>86) the (integral) values of
+<md>
+<mrow>e^x, \text{ ind } x, Cqx, Sqx, Tqx, Cpx, Spx</mrow>
+</md>
+for <m>x=1, 2, \dots, p+1</m>.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 95 --><fn xml:id="ch8-fn-95"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 3, 1896<ndash/>7, 381<ndash/>9.</fn> extended the results of Serret<xref ref="ch8-fn-74" text="custom"><m>{}^{74}</m></xref> to the more general case in which the coefficients of the functions are polynomials in a given Galois imaginary (i. e., are in a Galois field of order <m>p^n</m>). For the corresponding generalization of the results of Serret<xref ref="ch8-fn-79" text="custom"><m>{}^{79}</m></xref> on irreducible congruences modulo <m>p</m> of degree a power of <m>p</m>, additional developments were necessary. To obtain the irreducible functions of degree <m>p</m> in the <m>GF[p^n]</m> which are of the first class, we need the complete factorization, in the field,
+<md>
+<mrow>h(z^{p^n}-z-\nu)=\Pi(h^pz^p-hz-\beta)</mrow>
+</md>
+where <m>h\nu</m> is an integer and <m>\beta</m> ranges over the roots of
+<md>
+<mrow>B=\beta^{p^{n-1}}+\beta^{p^{n-2}}+\dots+\beta^p+\beta=h\nu,</mrow>
+</md>
+all of whose roots are in the field. For the case <m>\nu=0</m> this factorization is due to Mathieu.<xref ref="ch8-fn-73" text="custom"><m>{}^{73}</m></xref> Thus <m>h^pz^p-hz-\beta</m> is irreducible in the field if and only if <m>B\neq 0</m>. In particular, if <m>\beta</m> is an integer not divisible by <m>p</m>, <m>z^p-z-\beta</m> is irreducible in the <m>GF[p^n]</m> if and only if <m>n</m> is not divisible by <m>p</m>.
+</p>
+
+<p>
+R. Le Vavasseur<!-- Original: footnote 96 --><fn xml:id="ch8-fn-96"><pubtitle>Mém. Ac. Sc. Toulouse</pubtitle>, (9), 9, 1897, 247-256.</fn><!-- As printed: "247-256" with a short hyphen. --> employed Galois imaginaries to express in brief notation the groups of isomorphisms of certain types of groups, for example, that of the abelian group <m>G</m> generated by <m>n</m> independent operators <m>a_1, \dots, a_n</m>, each of period a prime <m>p</m>. If <m>i</m> is a root of an irreducible congruence of degree <m>n</m> modulo <m>p</m>, and if <m>j=\alpha_1+i\alpha_2+\dots+i^{n-1}\alpha_n</m>, he defined <m>a^j</m> to be <m>a_1^{\alpha_1}\dots a_n^{\alpha_n}</m>. Then the operators of <m>G</m> are represented by the real and imaginary powers of <m>a</m>.
+</p>
+
+<p>
+A. Guldberg<!-- Original: footnote 97 --><fn xml:id="ch8-fn-97"><pubtitle>Comptes Rendus Paris</pubtitle>, 125, 1897, 489.</fn> considered linear differential forms
+<md>
+<mrow>Ay=a_k\frac{d^ky}{dx^k}+\dots+a_1\frac{dy}{dx}+a_0y,</mrow>
+</md>
+with integral coefficients. The product of two such forms is defined by Boole's symbolic method to be
+<md>
+<mrow>Ay\cdot By=(a_k\frac{d^k}{dx^k}+\dots+a_0)(b_l\frac{d^l}{dx^l}+\dots+b_1\frac{d}{dx}+b_0)y.</mrow>
+</md>
+<!-- page 249 (PDF 267) -->
+If the product is <m>\equiv Cy \pmod{p}</m>, <m>Ay</m> and <m>By</m> are called divisors modulo <m>p</m> of <m>Cy</m>. Let <m>\Delta y</m><!-- As printed: Delta y here and in the next lines, where the forms are called Ay above. --> be of order <m>n</m> and irreducible modulo <m>p</m>. Then <m>Ay</m> is congruent modulis <m>p</m>, <m>\Delta y</m> to one and but one of the <m>p^n</m> forms
+<!-- Original: (4) -->
+<md>
+<mrow xml:id="ch8-eq-guldberg-4" number="yes">\sum_{i=0}^{n-1}c_i\frac{d^iy}{dx_i} \qquad (c_i=0, 1, \dots, p-1).</mrow>
+</md><!-- As printed (600 dpi): dx_i with a subscript i. -->
+If <m>u</m> is any one of these forms <xref ref="ch8-eq-guldberg-4" text="custom">(4)</xref> and if <m>e=p^n-1</m>, Guldberg stated the analogue of Fermat's theorem
+<md>
+<mrow>\frac{d^eu}{dx^e}\equiv u \pmod{p, \Delta y},</mrow>
+</md>
+but incorrectly gave the right member to be unity [cf. Epsteen,<xref ref="ch8-fn-106" text="custom"><m>{}^{106}</m></xref>, Dickson<xref ref="ch8-fn-107" text="custom"><m>{}^{107}</m></xref>].
+</p>
+
+<p>
+L. Stickelberger<!-- Original: footnote 98 --><fn xml:id="ch8-fn-98"><pubtitle>Verhand. I. Internat. Math. Kongress</pubtitle>, 1897, 186.</fn> considered <m>F(x)=x^n+a_1x^{n-1}+\dots</m> with integral coefficients, such that the product <m>D</m> of the squares of the differences of the roots is not zero. Let <m>p</m> be any prime not dividing <m>D</m>. Let <m>\nu</m> be the number of factors of <m>F(x)</m> which are irreducible modulo <m>p</m>. He proved by the use of prime ideals that
+<md>
+<mrow>\left(\frac{D}{p}\right)=(-1)^{n-\nu},</mrow>
+</md>
+where the symbol in the left member is that of Legendre [see quadratic residues].
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 99 --><fn xml:id="ch8-fn-99"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 6, 1900, 203<ndash/>4.</fn> proved the existence of the Galois field <m>GF[p^r]</m> of order <m>p^r</m> by induction from <m>r=n</m> to <m>r=qn</m>, by showing that
+<md>
+<mrow>(x^{p^{nq}}-x)/(x^{p^n}-x)</mrow>
+</md>
+is a product of factors of degree <m>q</m> belonging to and irreducible in the <m>GF[p^n]</m>. Any such factor defines the <m>GF[p^{nq}]</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 100 --><fn xml:id="ch8-fn-100"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 212<ndash/>225 (expanded by Hensel, p. 506).</fn> treated congruences modulis <m>p</m>, <m>P(x)</m> from the standpoint of modular systems.
+</p>
+
+<p>
+F. S. Carey<!-- Original: footnote 101 --><fn xml:id="ch8-fn-101"><pubtitle>Proc. London Math. Soc.</pubtitle>, 33, 1900<ndash/>1, 294<ndash/>310.</fn> gave for each prime <m>p\lt 100</m> a table of the residues of the first <m>p+1</m> powers of a primitive root <m>a+bj</m> of <m>z^{p^2-1}\equiv 1 \pmod{p}</m> where <m>j^2\equiv\nu \pmod{p}</m>, <m>\nu</m> being an integral quadratic non-residue of <m>p</m>. The higher powers are readily derived. While only the single modulus <m>p</m> is exhibited, it is really a question of a double modulus <m>p</m> and <m>x^2-\nu</m>. Methods of <q>solving</q> <m>z^{p^n-1}\equiv 1</m> are discussed. In particular, for <m>n=3</m>, there is given a primitive root for each prime <m>p\lt 100</m>.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 102 --><fn xml:id="ch8-fn-102"><pubtitle>Linear groups with an exposition of the Galois field theory</pubtitle>, Leipzig, 1901, pp. 1<ndash/>71.</fn> gave a systematic introductory exposition of the theory, with generalizations and extensions.
+</p>
+
+<p>
+M. Bauer<!-- Original: footnote 103 --><fn xml:id="ch8-fn-103"><pubtitle>Math. Naturw. Berichte aus Ungarn</pubtitle>, 20, 1902, 39<ndash/>42; <pubtitle>Math. és Phys. Lapok</pubtitle>, 10, 1902, 28<ndash/>33.</fn> proved that, if <m>f(x)=0</m> is an irreducible equation with integral coefficients and leading coefficient unity, <m>w</m> a root, <m>D</m> its discriminant, <m>d=D/k^2</m> that of the domain defined by <m>w</m>, <m>p</m> a prime not dividing <m>k</m>, <m>x\gt 1</m>,<!-- As printed (600 dpi): an italic x, though the exponent of the modulus below is a different letter. -->
+<!-- page 250 (PDF 268) -->
+then <m>f(x)</m> is congruent modulo <m>p^\alpha</m><!-- The exponent (here and in "irreducible modulo p^alpha") is small and could be read as a or alpha; read as alpha by its shape at 1200 dpi. --> to a product of <m>F_1(x), \dots, F_s(x)</m>, each irreducible modulo <m>p^\alpha</m>, such that <m>F_i(x)\equiv f_i(x)^{e_i} \pmod{p}</m>, where <m>f(x)\equiv\Pi f_i(x)^{e_i} \pmod{p}</m>, and <m>f_i(x)</m> is irreducible modulo <m>p</m>. There is an example of an irreducible cyclotomic function reducible with respect to every prime power modulus.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 104 --><fn xml:id="ch8-fn-104"><pubtitle>Niedere Zahlentheorie</pubtitle>, 1, 1902, 363<ndash/>399.</fn> gave an exposition of the general theory.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 105 --><fn xml:id="ch8-fn-105"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 31, 1902, II, 202<ndash/>227.</fn> exhibited in the form of tables the work of finding a primitive root of the <m>GF[7^3]</m> and of the <m>GF[5^4]</m>, and tabulated the reducible and irreducible congruences of degrees 1, 2, 3, modulo 5.
+</p>
+
+<p>
+S. Epsteen<!-- Original: footnote 106 --><fn xml:id="ch8-fn-106"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 10, 1903<ndash/>4, 23<ndash/>30.</fn> proved the result of Guldberg,<xref ref="ch8-fn-97" text="custom"><m>{}^{97}</m></xref> and developed the theory of residues of linear differential forms parallel to the theory of finite fields, as presented by Dickson.<xref ref="ch8-fn-102" text="custom"><m>{}^{102}</m></xref>
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 107 --><fn xml:id="ch8-fn-107"><em>Ibid.</em>, pp. 30<ndash/>1.</fn> noted that the last mentioned subjects are identical abstractly. Let the irreducible form <m>\Delta y</m> be
+<md>
+<mrow>\delta_n\frac{d^ny}{dx^n}+\dots+\delta_1\frac{dy}{dx}+\delta_0y.</mrow>
+</md>
+To the element <xref ref="ch8-eq-guldberg-4" text="custom">(4)</xref> we make correspond the element <m>\Sigma c_iz^i</m> of the Galois field of order <m>p^n</m>, where <m>z</m> is a root of the irreducible congruence
+<md>
+<mrow>\delta_nz^n+\dots+\delta_1z+\delta_0\equiv 0 \pmod{p}.</mrow>
+</md>
+Since product relations are preserved by this correspondence, the <m>p^n</m> residues <xref ref="ch8-eq-guldberg-4" text="custom">(4)</xref> define a field abstractly identical with our Galois field.
+</p>
+
+<p>
+Dickson<!-- Original: footnote 107a --><fn xml:id="ch8-fn-107a"><pubtitle>Amer. Math. Monthly</pubtitle>, 11, 1904, 39<ndash/>40.</fn> proved that <m>x^m\equiv x \pmod{m=p^n}</m> has <m>p</m> and only <m>p</m> roots if <m>p</m> is a prime and hence does not define the Galois field of order <m>m</m> as occasionally stated.
+</p>
+
+<p>
+A. Guldberg<!-- Original: footnote 107b --><fn xml:id="ch8-fn-107b"><pubtitle>Annali di Mat.</pubtitle>, (3), 10, 1904, 201<ndash/>9.</fn> employed the notation of finite differences and wrote
+<md>
+<mrow>Fy_x=\sum_{i=0}^{n}a_i\theta^iy_x, \quad Gy_x=\sum_{i=0}^{m}b_i\theta^iy_x, \quad Fy_x.Gy_x=\sum_{i=0}^{n}a_i\theta^i.\sum_{i=0}^{m}b_i\theta^iy_x,</mrow>
+</md>
+where <m>\theta y_x=y_{x+1}</m>, <m>\theta^2y_x=y_{x+2}, \dots</m>, symbolically. To these linear forms with integral coefficients taken modulo <m>p</m>, a prime, we may apply Euclid's g. c. d. process and prove that factorization is unique. Next, let <m>b_m</m> be not divisible by <m>p</m>, so that <m>Gy_x</m> is of order <m>m</m>. With respect to the two moduli <m>p</m>, <m>Gy_x</m>, a complete set of <m>p^m</m> residues of linear forms is <m>a_{m-1}y_{x+m-1}+\dots+a_0y_x</m> (<m>a_i=0, 1, \dots, p-1</m>). Amongst these occur <m>\phi(Gy_x)=p^m(1-1/p^{m_1})\dots(1-1/p^{m_q})</m> forms <m>Fy_x</m> prime to <m>Gy_x</m> if <m>m_1, \dots, m_q</m> are the orders of the irreducible factors of <m>Gy_x</m> modulo <m>p</m>, and
+<md>
+<mrow>Fy_x^{\ \phi(Gy_x)}\equiv y_x \pmod{p, Gy_x}</mrow>
+</md>
+In particular, if <m>Gy_x</m> is irreducible and of order <m>m</m>,
+<md>
+<mrow>Fy_x^{\ p^m-1}\equiv y_x \pmod{p, Gy_x}.</mrow>
+</md>
+<!-- page 251 (PDF 269) -->
+</p>
+
+<p>
+W. H. Bussey<!-- Original: footnote 108 --><fn xml:id="ch8-fn-108"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 12, 1905, 21<ndash/>38; 16, 1909<ndash/>10, 188<ndash/>206.</fn> gave for each Galois field of order <m>\lt 1000</m> companion tables showing the residues of the successive powers of a primitive root, and the powers corresponding to the residues arranged in a natural order. These tables serve the same purposes in computations with Galois fields that tables of indices serve in computations with integers modulo <m>p^n</m>, where <m>p</m> is a prime.
+</p>
+
+<p>
+G. Voronoï<!-- Original: footnote 109 --><fn xml:id="ch8-fn-109"><pubtitle>Verhand. III. Internat. Math. Kongress</pubtitle>, 1905, 186<ndash/>9.</fn> proved the theorem of Stickelberger.<xref ref="ch8-fn-98" text="custom"><m>{}^{98}</m></xref> Thus, for <m>n=3</m>, <m>(D/p)=-1</m> only when <m>\nu=2</m>. Hence a cubic congruence has a single root if <m>(D/p)=-1</m>, and three real roots or none if <m>(D/p)=+1</m>.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 110 --><fn xml:id="ch8-fn-110"><pubtitle>Allgemeine Arith. d. Zahlenkörper</pubtitle>, 1905, 81<ndash/>111.</fn> developed the general theory from the standpoint of Kronecker's modular systems and considered its relation to ideals (p. 241).
+</p>
+
+<p>
+M. Bauer<!-- Original: footnote 111 --><fn xml:id="ch8-fn-111"><pubtitle>Jour. für Math.</pubtitle>, 128, 1905, 87<ndash/>9.</fn> employed a polynomial <m>f(z)</m> of degree <m>n</m> irreducible modulo <m>p</m>, and another one <m>M(z)</m> of degree less than that of <m>f^t(z)</m> and not divisible by <m>f(z)</m> modulo <m>p</m>. Then if <m>(t, \alpha)=1</m>, the equation
+<md>
+<mrow>f^t(z)+p^\alpha M(z)=0</mrow>
+</md>
+is irreducible. The case <m>\alpha=1</m> is due to Schönemann<xref ref="ch8-fn-65" text="custom"><m>{}^{65}</m></xref> (p. 101).
+</p>
+
+<p>
+G. Arnoux,<!-- Original: footnote 112 --><fn xml:id="ch8-fn-112"><pubtitle>Arithmétique Graphique, Fonctions Arith.</pubtitle>, 1906, 91<ndash/>5.</fn> starting with any prime <m>m</m> and integer <m>n</m>, introduced a symbol <m>i</m> such that <m>i^s\equiv 1 \pmod{m}</m> and such that <m>i, i^2, \dots, i^s</m> are distinct, where <m>s=m^n-1</m>, without attempting a logical foundation. If <m>f(x)</m> is irreducible modulo <m>m</m> and of degree <m>n</m>, there is only a finite number of distinct residues of powers of <m>x</m> modulis <m>f(x)</m>, <m>m</m>; let <m>x^k</m> and <m>x^{k+p}</m> have the same residue. Thus <m>x^p-1</m> is divisible by <m>f(x)</m> modulo <m>m</m>. It is stated (p. 95) without proof that <m>p</m> divides <m>s</m>. <q>Call <m>\alpha</m> a root of <m>f(x)\equiv 0</m>. To make <m>\alpha</m> coincide with the primitive root <m>i</m> of <m>x^s=1</m>, we must take <m>p=s</m>, whence every such primitive root is a root of an irreducible congruence of degree <m>n</m> modulo <m>m</m>.</q> Following this inadequate basis is an exposition (pp. 117<ndash/>136) of known properties of Galois imaginaries.
+</p>
+
+<p>
+L. I. Neikirk<!-- Original: footnote 113 --><fn xml:id="ch8-fn-113"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 14, 1907<ndash/>8, 323<ndash/>5.</fn> represented geometrically the elements of the Galois field of order <m>p^n</m> defined by an irreducible congruence
+<md>
+<mrow>f(x)=x^n+a_1x^{n-1}+\dots+a_n\equiv 0 \pmod{p}.</mrow>
+</md>
+Let <m>j</m> be a root of the equation <m>f(x)=0</m> and represent
+<md>
+<mrow>c_1j^{n-1}+\dots+c_{n-1}j+c_n \qquad (c\text{'s integers})</mrow>
+</md>
+by a point in the complex plane. The <m>p^n</m> points for which the <m>c</m>'s are chosen from <m>0, 1, \dots, p-1</m> represent the elements of the Galois field.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 114 --><fn xml:id="ch8-fn-114"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 15, 1909<ndash/>10, 115<ndash/>121.</fn> listed all possible modular systems <m>p</m>, <m>\phi(x)</m>, where <m>p</m> is a prime and the coefficient of the highest power of <m>x</m> is unity, in regard to which a complete set of prime residues forms a group of order <m>\leqq 12</m>. If <m>\phi(x)</m> is the product of <m>k</m> distinct irreducible functions <m>\phi_1, \dots, \phi_k</m> modulo <m>p</m>,
+<!-- page 252 (PDF 270) -->
+the residues prime to <m>p</m>, <m>\phi(x)</m> constitute the direct product of the groups with respect to the various <m>p</m>, <m>\phi_i(x)</m>. Not every abelian group can be represented as a congruence group composed of a complete set of prime residues with respect to <m>F_1, \dots, F_\lambda</m>, where the <m>F</m>'s are functions of a single variable.
+</p>
+
+<p>
+Mildred Sanderson<!-- Original: footnote 115 --><fn xml:id="ch8-fn-115"><pubtitle>Annals of Math.</pubtitle>, (2), 13, 1911, 36<ndash/>9.</fn> employed two moduli <m>m</m> and <m>P(y)</m>, the first being any integer and the second any polynomial in <m>y</m> with integral coefficients. Such a polynomial <m>f(y)</m> is said to have an inverse <m>f_1(y)</m> if <m>ff_1\equiv 1 \pmod{m, P}</m>. If <m>P(y)</m> is of degree <m>r</m> and is irreducible with respect to each prime factor of <m>m</m>, a function <m>f(y)</m>, whose degree is <m>\lt r</m>, has an inverse modulis <m>m</m>, <m>P(y)</m>, if and only if the g. c. d. of the coefficients of <m>f(y)</m> is prime to <m>m</m>. For such an <m>f</m>, <m>f^n\equiv 1 \pmod{m, P}</m>, where <m>n</m> is Jordan's function <m>J_r(m)</m> [Jordan,<m>{}^{200}</m><!-- XREF: ch5, footnote 200 --> <xref ref="ch5" text="custom">Ch. V</xref>]. In case <m>m</m> is a prime, this result becomes Galois'<xref ref="ch8-fn-62" text="custom"><m>{}^{62}</m></xref> generalization of Fermat's theorem. The product of the <m>n</m> distinct residues having inverses modulis <m>m</m>, <m>P(y)</m>, is congruent to <m>-1</m> when <m>m</m> is a power of an odd prime or the double of such a power or when <m>r=1</m>, <m>m=4</m>; but congruent to <m>+1</m> in all other cases<mdash/>a two-fold generalization of Wilson's theorem. There exists a polynomial <m>P(y)</m> of degree <m>r</m> which is irreducible with respect to each prime factor of <m>m</m>. Then if <m>A(y)</m>, <m>B(y)</m> are of degrees <m>\lt r</m> and their coefficients are not all divisible by a factor of <m>m</m>, there exist polynomials <m>\alpha(y)</m>, <m>\beta(y)</m>, such that <m>\alpha A+\beta B\equiv 1 \pmod{m, P}</m>.
+</p>
+
+<p>
+Several writers<!-- Original: footnote 116 --><fn xml:id="ch8-fn-116"><pubtitle>L'intermédiaire des math.</pubtitle>, 18, 1911, 195, 246; 19, 1912, 61<ndash/>69, 95<ndash/>6; 21, 1914, 158<ndash/>161; 22, 1915, 77<ndash/>8. <pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 2<ndash/>3.</fn> discussed the irreducible quadratic factors modulo <m>p</m> of <m>(x^a-1)/(x^k-1)</m>, where <m>k=1</m> or 2, <m>p</m> is a prime, <m>a</m> a divisor of <m>p+1</m>.
+</p>
+
+<p>
+G. Tarry<!-- Original: footnote 117 --><fn xml:id="ch8-fn-117"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 40, 1911, 12<ndash/>24.</fn> noted that, if <m>j^2\equiv q \pmod{m}</m>, where <m>q</m> is a quadratic non-residue of the prime <m>m</m>, the Galois imaginary <m>a+bj</m> is a primitive root if its norm <m>(a+bj)(a-bj)</m> is a primitive root of <m>m</m> and if the ratio <m>a:b</m> and the analogous ratios of the coordinates of the first <m>m</m> powers of <m>a+bj</m> are incongruent.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 118 --><fn xml:id="ch8-fn-118"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, (2), 17, 1911, 293<ndash/>4.</fn> proved that two polynomials in two variables with integral coefficients have a unique g. c. d. modulo <m>p</m>, a prime. Thus the unique factorization theorem holds.
+</p>
+
+<p>
+G. Tarry<!-- Original: footnote 119 --><fn xml:id="ch8-fn-119"><pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 43<ndash/>4, 49<ndash/>50.</fn> stated that <m>A\rho</m> is a primitive root of the <m>GF[p^2]</m> if the norm of <m>A=a+bj</m> is a primitive root of <m>p</m> and if the imaginary <m>\rho</m> belongs to the exponent <m>p+1</m>. The <m>\phi(p+1)</m> numbers <m>\rho</m> are found by the usual process to obtain the primitive roots of a prime.
+</p>
+
+<p>
+U. Scarpis<!-- Original: footnote 120 --><fn xml:id="ch8-fn-120"><pubtitle>Annali di Mat.</pubtitle>, (3), 23, 1914, 45.</fn> proved that an equation of degree <m>\nu</m> irreducible in the Galois field of order <m>p^n</m> has in the field of order <m>p^{mn}</m> either <m>\nu</m> roots or no root according as <m>\nu</m> is or is not a divisor of <m>m</m> [Dickson<xref ref="ch8-fn-102" text="custom"><m>{}^{102}</m></xref>, p. 19, lines 7<ndash/>9].
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<!-- The footnote numbers pass from 120 to 130 here: no footnotes 121 to 129 are printed. -->
+<section xml:id="ch8-section-cubic-congruences">
+<title>Cubic Congruences</title>
+
+<p>
+A. Cauchy<!-- Original: footnote 130 --><fn xml:id="ch8-fn-130"><pubtitle>Exercices de Math.</pubtitle>, 4, 1829, 279<ndash/>292; <pubtitle>Oeuvres</pubtitle>, (2), 9, 326<ndash/>333.</fn> solved <m>y^3+By+C\equiv 0 \pmod{p}</m> when it has three distinct
+<!-- page 253 (PDF 271) -->
+integral roots <m>y_1, y_2, y_3</m>, and <m>p</m> is a prime <m>\equiv 1 \pmod{3}</m>, and <m>B\not\equiv 0 \pmod{p}</m>. Set
+<md>
+<mrow>3v_1=y_1+ry_2+r^2y_3, \qquad 3v_2=y_1+r^2y_2+ry_3, \qquad r^2+r+1\equiv 0 \pmod{p}.</mrow>
+</md>
+The roots of <m>u^2+Cu-B^3/27\equiv 0 \pmod{p}</m> are <m>u_1=v_1^{\ 3}</m>, <m>u_2=v_2^{\ 3}</m>. After finding <m>v_1</m> from <m>v_1^{\ 3}\equiv u_1 \pmod{p}</m>, we get <m>v_2\equiv -B/(3v_1)</m>, and determine the <m>y</m>'s from <m>\Sigma y_i\equiv 0</m> and the expressions for <m>3v_1</m>, <m>3v_2</m>. Thus
+<md>
+<mrow>y_1\equiv v_1+v_2, \qquad y_2\equiv r^2v_1+rv_2, \qquad y_3\equiv rv_1+r^2v_2 \pmod{p}.</mrow>
+</md>
+Since by hypothesis the cubic congruence has three distinct integral roots, the quadratic has two distinct integral roots, whence
+<md>
+<mrow>u_i^{\frac{p-1}{3}}\equiv 1, \qquad D^{\frac{p-1}{2}}\equiv 1 \pmod{p}, \qquad D=\frac{C^2}{4}+\frac{B^3}{27},</mrow>
+<mrow>\left(-\frac{C}{2}-D^{\frac{1}{2}}\right)^{\frac{p-1}{3}}+\left(-\frac{C}{2}+D^{\frac{1}{2}}\right)^{\frac{p-1}{3}}\equiv 2, \qquad D^{\frac{p-1}{2}}\equiv 1 \pmod{p}.</mrow>
+</md>
+Conversely, if the last two conditions are satisfied, the cubic congruence has three distinct real roots provided <m>p\equiv 1 \pmod{3}</m>, <m>B\not\equiv 0 \pmod{p}</m>.
+</p>
+
+<p>
+G. Oltramare<!-- Original: footnote 131 --><fn xml:id="ch8-fn-131"><pubtitle>Jour. für Math.</pubtitle>, 45, 1853, 314<ndash/>339.</fn> found the conditions that one or all of the roots of <m>x^3+3px+2q\equiv 0 \pmod{\mu}</m> given by Cardan's formula become integral modulo <m>\mu</m>, a prime. Set
+<md>
+<mrow>D=q^2+p^3, \qquad \sigma=-q+\sqrt{D}, \qquad \tau=-q-\sqrt{D},</mrow>
+</md>
+</p>
+
+<p>
+First, let <m>\mu</m> be a prime <m>6n-1</m>. If <m>D</m> is a quadratic residue of <m>\mu</m>, there is a single rational root <m>-2q/(p+\sigma^{2n}+\tau^{2n})</m>. If <m>D</m> is a quadratic non-residue of <m>\mu</m>, there are three rational roots or no root according as the rational part <m>M</m> of the development of <m>\sigma^{2n-1}</m> by the binomial theorem satisfies or does not satisfy <m>Mp^2+q\equiv 0 \pmod{\mu}</m>; if also <m>\mu=18m+11</m> and there are three rational roots, they are
+<md>
+<mrow>2M\sqrt[3]{p^2}, \qquad -\sqrt[3]{p^2}(M\pm N\sqrt{-3D}),</mrow>
+</md>
+if <m>\sigma^{2m+1}=M+N\sqrt{D}</m>; with a like result when <m>\mu=18m+5</m>.
+</p>
+
+<p>
+Next, let <m>\mu=6n+1</m>. If <m>D</m> is a quadratic non-residue of <m>\mu</m>, there is one rational root or none according as the rational part <m>M</m> of the development of <m>\sigma^{2n}</m> is or is not such that
+<md>
+<mrow>(2M-1)^2(M+1)\equiv -2q^2/p^3 \pmod{\mu},</mrow>
+</md>
+and if a rational root exists it is <m>2q/\{p(2M-1)\}</m>. If <m>D</m> is a quadratic residue of <m>\mu</m>, there are three rational roots or none according as <m>\sigma^{2n}\equiv 1 \pmod{\mu}</m> or not. When there are three, they are given explicitly if <m>\mu=18m+7</m> or <m>18m+13</m>, while if <m>\mu=18m+1</m> there are sub-cases treated only partially.
+</p>
+
+<p>
+G. T. Woronoj<!-- Original: footnote 132 --><fn xml:id="ch8-fn-132">Integral algebraic numbers depending on a root of a cubic equation (in Russian), St. Petersburg, 1894, Ch. I. Cf. <pubtitle>Fortschritte Math.</pubtitle>, 25, 1893<ndash/>4, 302<ndash/>3. Cf. Voronoï.<xref ref="ch8-fn-109" text="custom"><m>{}^{109}</m></xref></fn> (or Voronoï) employed Galois imaginaries <m>a+bi</m>, where <m>i^2-N\equiv 0 \pmod{p}</m> is irreducible, <m>p</m> being an odd prime, to treat the solution of
+<md>
+<mrow>x^3-rx-s\equiv 0 \pmod{p}.</mrow>
+</md>
+<!-- page 254 (PDF 272) -->
+If <m>4r^3-27s^2</m> is a quadratic non-residue of <m>p</m>, the congruence has one and only one root; but if it is a residue, there are three roots or no root.
+</p>
+
+<p>
+G. Cordone<!-- Original: footnote 133 --><fn xml:id="ch8-fn-133"><pubtitle>Rendiconti Circolo Mat. di Palermo</pubtitle>, 9, 1895, 221<ndash/>36.</fn> gave simpler proofs of Oltramare's<xref ref="ch8-fn-131" text="custom"><m>{}^{131}</m></xref> theorem II on the case <m>\mu=6n-1</m>, gave theorems to replace VII and VIII, and proved that the condition in IX is sufficient as well as necessary.
+</p>
+
+<p>
+Ivar Damm<xref ref="ch8-fn-94" text="custom"><m>{}^{94}</m></xref> found when Cardan's formula gives three real roots, one or no real root of a cubic congruence, and expressed the roots by use of his quasi sine and cosine functions. For the prime modulus <m>p=3n+1</m>, <m>f=x^3+ax+b</m> is irreducible if
+<md>
+<mrow>c=\sqrt{\frac{b^2}{4}+\frac{a^3}{27}} \text{ is real, } \left(-\frac{b}{2}+c\right)^{\frac{p-1}{6}}\equiv\pm 1.</mrow>
+</md>
+If <m>p=3n-1</m>, it is irreducible if <m>c</m> and <m>(-b/2+c)^n</m> are both imaginary. There are given (p. 52) explicit expressions for <m>b</m> such that <m>f</m> is irreducible.
+</p>
+
+<p>
+J. Iwanow<!-- Original: footnote 134 --><fn xml:id="ch8-fn-134"><pubtitle>Bull. Ac. Sc. St. Petersburg</pubtitle>, 5, 1896, 137<ndash/>142 (in Russian).</fn> gave another proof of the theorem of Woronoj.<xref ref="ch8-fn-132" text="custom"><m>{}^{132}</m></xref>
+</p>
+
+<p>
+Woronoj<!-- Original: footnote 135 --><fn xml:id="ch8-fn-135"><pubtitle>Natural Sc.</pubtitle> (Russian), 10, 1898, 329; cf. <pubtitle>Fortschritte Math.</pubtitle>, 29, 1898, 156.</fn> gave another proof of the same theorem and stated that the congruence has the same number of roots for all primes representable by a binary quadratic form whose determinant equals <m>-4r^3+27s^2</m>.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 136 --><fn xml:id="ch8-fn-136"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 30, 1901, II, 31<ndash/>50, 51<ndash/>73; corrections, 31, 1902, II, 202.</fn> gave double-entry tables of the roots of the congruences <m>x^r+bx^s+a\equiv 0 \pmod{m}</m>, and solved numerical cubic congruences by interpreting Cardan's formulas.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 137 --><fn xml:id="ch8-fn-137"><pubtitle>Assoc. franç. av. sc.</pubtitle>, 33, 1904, 199<ndash/>230 [182<ndash/>199], and Arnoux<xref ref="ch8-fn-112" text="custom"><m>{}^{112}</m></xref>, 166<ndash/>202.</fn> treated <m>x^3+bx+a\equiv 0 \pmod{m}</m> by use of Cardan's formula. For <m>m=11</m>, he gave a table of the real roots for <m>a\leqq 10</m>, <m>b\leqq 10</m>, and the residues of
+<md>
+<mrow>R=\frac{a^2}{4}+\frac{b^3}{27}.</mrow>
+</md>
+When <m>R</m> is a quadratic residue, the cube roots of <m>-a/2\pm\sqrt{R}</m> are found by use of a table for the Galois field of order <m>11^2</m> defined by <m>i^2\equiv 2 \pmod{11}</m>, and the cubic is seen to have a real and two imaginary roots involving <m>i</m>. If <m>R</m> is a quadratic non-residue, there are three real roots or none. Like results are said to hold when <m>m-1</m> is not divisible by 3. If <m>m\equiv 1 \pmod{3}</m>, there is a single real root if <m>R</m> is a quadratic non-residue; three real or three imaginary roots of the third order if <m>R</m> is a residue.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 138 --><fn xml:id="ch8-fn-138"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 13, 1906, 1<ndash/>8.</fn> proved that, if <m>p</m> is a prime <m>\gt 3</m>, <m>x^3+\beta x+b\equiv 0 \pmod{p}</m> has no integral root if and only if <m>-4\beta^3-27b^2</m> is a quadratic residue of <m>p</m>, say <m>\equiv 81\mu^2</m>, and if <m>\frac{1}{2}(-b+\mu\sqrt{-3})</m> is not congruent to the cube of any <m>y+z\sqrt{-3}</m>, where <m>y</m> and <m>z</m> are integers. The reducible and irreducible cubic congruences are given explicitly. Necessary and sufficient conditions for the irreducibility of a quartic congruence are proved.
+</p>
+
+<!-- page 255 (PDF 273) -->
+<p>
+D. Mirimanoff<!-- Original: footnote 139 --><fn xml:id="ch8-fn-139"><pubtitle>L'enseignement math.</pubtitle>, 9, 1907, 381<ndash/>4.</fn> noted that the results by Arnoux<xref ref="ch8-fn-112" text="custom"><m>{}^{112,}</m></xref><xref ref="ch8-fn-137" text="custom"><m>{}^{137}</m></xref> may be combined by use of the discriminant <m>D=-4b^3-27a^2=-3\cdot 6^2R</m> in place of <m>R</m>, since <m>-3</m> is a quadratic residue of a prime <m>p=3k+1</m>, non-residue of <m>p=3k-1</m>, and we obtain the result as stated by Voronoï.<xref ref="ch8-fn-132" text="custom"><m>{}^{132}</m></xref>
+</p>
+
+<p>
+To find which of the values 1 or 3 is taken by <m>\nu</m> when <m>D</m> is a quadratic residue, apply the theorem that if <m>f(x)\equiv 0 \pmod{p}</m> is an irreducible congruence of degree <m>n</m> and if <m>x_0</m> is one of its imaginary roots (say one of the roots of the equation <m>f(x)=0</m>), the roots are
+<md>
+<mrow>x_0, \qquad x_1=x_0^{\ p}, \dots, \qquad x_{n-1}=x_0^{\ p^{n-1}}.</mrow>
+</md>
+Hence a function unaltered by the cyclic substitution <m>(x_0x_1\dots x_{n-1})</m> has an integral value modulo <m>p</m>. Take <m>n=3</m>, <m>D\equiv d^2</m>, <m>\alpha</m> a root <m>\not\equiv 1</m> of <m>z^3\equiv 1 \pmod{p}</m>, and let
+<md>
+<mrow>M=(x_0+\alpha x_1+\alpha^2x_2)^3.</mrow>
+</md>
+If <m>p\equiv 1 \pmod{3}</m>, <m>\alpha</m> is an integer, and <m>M</m> is an integer if <m>\nu=1</m>, while <m>M</m> is the cube of an integer if <m>\nu=3</m>. Thus we have Arnoux's criterion:<xref ref="ch8-fn-112" text="custom"><m>{}^{112}</m></xref> <m>\nu=3</m> if <m>M</m> or <m>\frac{3}{2}(-9a+\sqrt{-3}d)</m> is a cubic residue modulo <m>p</m>. If <m>p\equiv -1 \pmod{3}</m> <m>\nu=3</m> if and only if <m>M^k\equiv 1 \pmod{p}</m>, where <m>k=(p^2-1)/3</m>.
+</p>
+
+<p>
+For quartic congruences, we can use <m>(x_0-x_1+x_2-x_3)^2</m>.
+</p>
+
+<p>
+R. D. von Sterneck<!-- Original: footnote 140 --><fn xml:id="ch8-fn-140"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 116, 1907, IIa, 895<ndash/>904.</fn> noted that if <m>p</m> is a prime <m>\gt 3</m> not dividing <m>A</m>, and if <m>k=3AC-B^2\not\equiv 0 \pmod{p}</m>, then the number of incongruent values taken by <m>Ax^3+Bx^2+Cx+D</m> is <m>\frac{1}{3}\{2p+(-3/p)\}</m>; but, if <m>k\equiv 0</m>, the number is <m>p</m> if <m>p=3n-1</m>, <m>(p+2)/3</m> if <m>p=3n+1</m>. Generalization by Kantor.<xref ref="ch8-fn-181" text="custom"><m>{}^{181}</m></xref>
+</p>
+
+<p>
+C. Cailler<!-- Original: footnote 141 --><fn xml:id="ch8-fn-141"><pubtitle>L'enseignement math.</pubtitle>, 10, 1908, 474<ndash/>487.</fn> treated <m>x^3+px+q\equiv 0 \pmod{l}</m>, where <m>l</m> is a prime <m>\gt 3</m>. By the algebraic method leading to Cardan's formula, we write the congruence in the form
+<!-- Original: (1) -->
+<md>
+<mrow xml:id="ch8-eq-cailler-1" number="yes">x^3-3abx+ab(a+b)\equiv 0 \pmod{l},</mrow>
+</md>
+where <m>a</m>, <m>b</m> are the roots of <m>z^2+3qz/p-p/3\equiv 0 \pmod{l}</m>, whence
+<md>
+<mrow>z\equiv(x_0+\alpha x_1+\alpha^2x_2)^3/(9p), \qquad \alpha^2+\alpha+1\equiv 0 \pmod{l}.</mrow>
+</md>
+Let <m>\Delta=4p^3+27q^2</m>. If <m>3\Delta</m> is a quadratic residue of <m>l</m>, <m>a</m> and <m>b</m> are distinct and real. If <m>3\Delta</m> is a non-residue, <m>a</m> and <m>b</m> are Galois imaginaries <m>r\pm s\sqrt{N}</m>, where <m>N</m> is any non-residue. For a root <m>x</m> of <xref ref="ch8-eq-cailler-1" text="custom">(1)</xref>,
+<md>
+<mrow>y^3\equiv\frac{a}{b} \pmod{l}, \qquad y=\frac{x-a}{x-b}.</mrow>
+</md>
+Use is made of a recurring series <m>S</m> with the scale of relation <m>[a+b, -ab]</m> to get <m>y_0, y_1, \dots</m>. Write <m>Q=(3\Delta/l)</m>. If <m>l=3m-1</m>, <m>Q=1</m>, then
+<md>
+<mrow>y\equiv(b/a)^{m-1}, \qquad x\equiv\frac{a^m-b^m}{a^{m-1}-b^{m-1}}=\frac{y_m}{y_{m-1}}.</mrow>
+</md>
+If <m>l=3m+1</m>, <m>Q=1</m>, the congruence is possible only when the real number <m>a/b</m> is a cubic residue, i. e., if <m>y_m\equiv 0</m> in <m>S</m>; let <m>a/b</m> belong to the exponent <m>3\mu\mp 1</m> modulo <m>l</m>, whence
+<!-- page 256 (PDF 274) -->
+<md>
+<mrow>y\equiv\left(\frac{a}{b}\right)^{\pm\mu}, \qquad x\equiv\frac{y_{2\mu}}{y_{2\mu-1}} \text{ or } \frac{y_{\mu+1}}{y_\mu},</mrow>
+</md>
+according as the upper or lower sign holds. If <m>l=3m+1</m>, <m>Q=-1</m>, then
+<md>
+<mrow>y_{3m+2}\equiv 0, \qquad \left(\frac{a}{b}\right)^{3m+3}\equiv\frac{a}{b}, \qquad \text{real } x\equiv\frac{y_{2m+2}}{y_{2m+1}}.</mrow>
+</md>
+If <m>l=3m-1</m>, <m>Q=-1</m>, there are three real roots if and only if <m>a/b</m> is a cubic residue of <m>l</m>, viz., <m>y_m\equiv 0</m>; when real, the roots may be found as in the second case.
+</p>
+
+<p>
+Cailler<!-- Original: footnote 142 --><fn xml:id="ch8-fn-142"><pubtitle>L'intermédiaire des math.</pubtitle>, 16, 1909, 185<ndash/>7.</fn> noted that a cubic equation <m>X=0</m> has its roots expressible rationally in one root and <m>\sqrt{\Delta}</m>, where <m>\Delta</m> is the discriminant (Serret's <pubtitle>Algèbre</pubtitle>, ed. 5, vol. 2, 466<ndash/>8). Hence, if <m>p</m> is a prime, <m>X\equiv 0 \pmod{p}</m> has three real roots if one, when and only when <m>\Delta</m> is a quadratic residue of <m>p</m>. If <m>p=9m\pm 1</m>, his<xref ref="ch8-fn-141" text="custom"><m>{}^{141}</m></xref> test shows that <m>x^3-3x+1\equiv 0 \pmod{p}</m> has three real roots, but no real root for other prime moduli <m>\neq 3</m>. The function <m>F(x)=x^3+x^2-2x-1</m> for the three periods of the seventh roots of unity is divisible by the primes <m>7m\pm 1</m> (then 3 real roots, Gauss<xref ref="ch8-fn-60" text="custom"><m>{}^{60}</m></xref>, p. 624) and 7, but by no other primes.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 143 --><fn xml:id="ch8-fn-143"><pubtitle>Annals of Math.</pubtitle>, (2), 11, 1909<ndash/>10, 86<ndash/>92.</fn> noted that the equation <m>F(x)=0</m> last mentioned has the roots <m>\alpha</m>, <m>\beta=\alpha^2-2</m>, <m>\gamma=\beta^2-2</m>, so that <m>F(x)\equiv 0 \pmod{p}</m> has three real roots if one real root. To find the most general irreducible cubic equation with roots <m>\alpha, \beta, \gamma</m> such that
+<md>
+<mrow>\beta=f(\alpha), \quad \gamma=f(\beta), \quad \alpha=f(\gamma),</mrow>
+</md>
+we may assume that <m>f(x)</m> is of degree 2. For <m>f(\alpha)=\alpha^2-n</m>, we get
+<!-- Original: (2) -->
+<md>
+<mrow xml:id="ch8-eq-escott-2" number="yes">x^3+ax^2-(a^2-2a+3)x-(a^3-2a^2+3a-1)=0,</mrow>
+</md>
+with <m>\beta=\alpha^2-c</m>, <m>\gamma=\beta^2-c</m>, <m>\alpha=\gamma^2-c</m>, <m>c=a^2-a+2</m>. The corresponding congruence has three real roots if one. To treat <m>f(\alpha)=\alpha^2+k\alpha+l</m>, add <m>k/2</m> to each root. For the new roots, <m>\beta'=\alpha'^2-n</m>, as in the former case. To treat <m>f(\alpha)=t\alpha^2+g\alpha+h</m>, the products of the roots by <m>t</m> satisfy the preceding relation.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 144 --><fn xml:id="ch8-fn-144"><em>Ibid.</em>, (2), 12, 1910<ndash/>11, 149<ndash/>152.</fn> determined the values of <m>a</m> for which the congruence corresponding to <xref ref="ch8-eq-escott-2" text="custom">(2)</xref> has three integral roots. Replace <m>x</m> by <m>z-a</m>; we get
+<md>
+<mrow>z^3-2az^2+(2a-3)z+1\equiv 0 \pmod{p}.</mrow>
+</md>
+If one root is <m>z</m>, the others are <m>1-1/z</m> and <m>1/(1-z)</m>. Evidently <m>a</m> is rational in <m>z</m>. If <m>-3</m> is a quadratic non-residue of <m>p</m>, there are exactly <m>(p-2)/3</m> values of <m>a</m> for which the congruence has three distinct integral roots. If <m>-3</m> is a residue, the number is <m>(p+2)/3</m>. A second method, yielding an explicit congruence for these values of <m>a</m>, is a direct application of his<xref ref="ch8-fn-138" text="custom"><m>{}^{138}</m></xref> general criteria for the nature of the roots of a cubic congruence.
+</p>
+
+<p>
+T. Hayashi<!-- Original: footnote 145 --><fn xml:id="ch8-fn-145"><em>Ibid.</em>, 189<ndash/>192.</fn> treated cyclotomic cubic equations with three real roots by use of Escott's<xref ref="ch8-fn-143" text="custom"><m>{}^{143}</m></xref> results.
+</p>
+</section>
+
+<!-- page 257 (PDF 275) -->
+<!-- Original: unnumbered section, small capitals -->
+<!-- The footnote numbers pass from 145 to 148 here: no footnotes 146, 147 are printed. -->
+<section xml:id="ch8-section-miscellaneous">
+<title>Miscellaneous Results on Congruences</title>
+
+<p>
+Linear congruences will be treated in Vol. 2 under linear diophantine equations, quadratic congruences in two or more variables, under sums of four squares; <m>ax^n+by^n+cz^n\equiv 0</m>, under Fermat's last theorem.
+</p>
+
+<p>
+Fermat<!-- Original: footnote 148 --><fn xml:id="ch8-fn-148"><pubtitle>Oeuvres</pubtitle>, 2, 209, letter to Frenicle, Oct. 18, 1640.</fn> stated that not every prime <m>p</m> divides one of the numbers <m>a+1, a^2+1, a^3+1, \dots</m>. For, if <m>k</m> is the least value for which <m>a^k-1</m> is divisible by <m>p</m> and if <m>k</m> is odd, no term <m>a^h+1</m> is divisible by <m>p</m>. But if <m>k</m> is even, <m>a^{k/2}+1</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+Fermat<!-- Original: footnote 149 --><fn xml:id="ch8-fn-149"><pubtitle>Oeuvres</pubtitle>, 2, 220, letter to Mersenne, June 15, 1641.</fn> stated that no prime <m>12n\pm 1</m> divides <m>3^x+1</m>, every prime <m>12n\pm 5</m> divides certain <m>3^x+1</m>, no prime <m>10n\pm 1</m> divides <m>5^x+1</m>, every prime <m>10n\pm 3</m> divides certain <m>5^x+1</m>, and intimated that he possessed a rule relating to all primes. See Lipschitz.<xref ref="ch8-fn-166" text="custom"><m>{}^{166}</m></xref>
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 150 --><fn xml:id="ch8-fn-150"><pubtitle>Mém. Ac. Sc. Paris</pubtitle>, 1785, 483.</fn> obtained from a given congruence <m>x^n\equiv ax^{n-1}+\dots \pmod{p}</m>, <m>p</m> an odd prime, one having the same roots, but with no double roots. Express <m>x^{(p-1)/2}</m> in terms of the powers of <m>x</m> with exponents <m>\lt n</m>, and equate the result to <m>+1</m> and to <m>-1</m> in turn. The g. c. d. of each and the given congruence is the required congruence. An exception arises if the proposed congruence is satisfied by <m>0, 1, \dots, p-1</m>.
+</p>
+
+<p>
+Hoëné de Wronski<!-- Original: footnote 151 --><fn xml:id="ch8-fn-151"><pubtitle>Introduction à la Philosophie des Mathématiques et Technie de l'Argorithmie</pubtitle>, Paris, 1811. He used the Hebrew aleph for the <m>A</m> of this report. Cf. Wronski<m>{}^{169}</m><!-- XREF: ch7, footnote 169 --> of <xref ref="ch7" text="custom">Ch. VII</xref>.</fn> developed <m>(n_1+\dots+n_\omega)^m</m>, replaced each multinomial coefficient by unity, and denoted the result by <m>A[n_1+\dots+n_\omega]^m</m>. Thus <m>A[n_1+n_2]^2=n_1^{\ 2}+n_1n_2+n_2^{\ 2}</m>. Set <m>N_\omega=n_1+\dots+n_\omega</m>. Then (pp.65<ndash/>9),
+<!-- Original: (1) -->
+<md>
+<mrow xml:id="ch8-eq-wronski-1" number="yes">A[N_\omega-n_p]^m-A[N_\omega-n_q]^m=(n_q-n_p)A[N_\omega]^{m-1}\equiv 0 \pmod{n_q-n_p}.</mrow>
+</md>
+</p>
+
+<p>
+Let <m>(n_1\dots n_\omega)_m</m> be the sum of the products of <m>n_1, \dots, n_\omega</m> taken <m>m</m> at a time. Then (p. 143), if <m>A[N_\omega]^0=1</m>,
+<!-- Original: (2) -->
+<md>
+<mrow xml:id="ch8-eq-wronski-2" number="yes">A[N_\omega]^\mu=(n_1\dots n_w)_1A[N_\omega]^{\mu-1}-(n_1\dots n_\omega)_2A[N_\omega]^{\mu-2}</mrow>
+<mrow>\qquad +(n_1\dots n_\omega)_3A[N_\omega]^{\mu-3}-\dots+(-1)^{\mu+1}(n_1\dots n_\omega)_\mu A[N_\omega]^0.</mrow>
+</md><!-- As printed (600 dpi): the first subscript is a Latin w, n_w, where the rest have omega. -->
+</p>
+
+<p>
+He discussed (pp. 146<ndash/>151) in an obscure manner the solution of <m>X_1\equiv X_2 \pmod{X}</m>, where the <m>X</m>'s are polynomials in <m>\xi</m> of degree <m>\nu</m>. Set <m>N_\omega=n_1+\dots+n_{\omega-2}+n_p+n_q</m>. Let the negatives of <m>n_1, \dots, n_{\omega-2}, n_p</m> be the roots of <m>P=P_0+P_1x+\dots+P_{\omega-2}x^{\omega-2}+x^{\omega-1}=0</m>; the negatives of <m>n_1, \dots, n_{\omega-2}, n_q</m> the roots of <m>Q=Q_0+\dots+x^{\omega-1}=0</m>. We may add <m>\zeta_1X</m> and <m>\zeta_2X</m> to the members of our congruence. It is stated that the new first member may be taken to be <m>A[N_\omega-n_q]^m</m>, whence by <xref ref="ch8-eq-wronski-2" text="custom">(2)</xref>
+<md>
+<mrow>X_1+\zeta_1X=P_{\omega-2}A[N_\omega-n_q]^{m-1}-P_{\omega-3}A[N_\omega-n_q]^{m-2}+\dots,</mrow>
+</md>
+and the <m>A</m>'s may be expressed in terms of the <m>P</m>'s by <xref ref="ch8-eq-wronski-2" text="custom">(2)</xref>. Similarly, <m>X_2+\zeta_2X</m> may be expressed in terms of the <m>Q</m>'s. By <xref ref="ch8-eq-wronski-1" text="custom">(1)</xref>, <m>X=n_q-n_p=Q_{\omega-2}-P_{\omega-2}</m>. Since <m>P=0</m>, <m>Q=0</m> have <m>\omega-2</m> roots in common, we have further conditions on the coefficients <m>P_i</m>, <m>Q_i</m>. It is argued that <m>\omega-3</m> of the latter
+<!-- page 258 (PDF 276) -->
+remain arbitrary, and that <m>\xi</m> is a function of them and one of the <m>n</m>'s, which has an arbitrary rational value.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 152 --><fn xml:id="ch8-fn-152"><pubtitle>Exercices de Math.</pubtitle>, 1, 1826, 160<ndash/>6; <pubtitle>Bull. Soc. Philomatique</pubtitle>; <pubtitle>Oeuvres</pubtitle>, (2), 6, 202<ndash/>8.</fn> noted that if <m>f</m> and <m>F</m> are polynomials in <m>x</m>, Lagrange's interpolation formula leads to polynomials <m>u</m> and <m>v</m> such that <m>uf+vF=R</m>, where <m>R</m> is a constant [provided <m>f</m> and <m>F</m> have no common factor]. If the coefficients are all integers, <m>R</m> is an integer. Hence <m>R</m> is the greatest of the integers dividing both <m>f</m> and <m>F</m>. For <m>f=x^p-x</m>, we may express <m>R</m> as a product of trigonometric functions. If also <m>F(x)=(x^n+1)/(x+1)</m>, where <m>n</m> and <m>p</m> are primes, <m>R=0</m> or <m>\pm 2</m> according as <m>p</m> is or is not of the form <m>nx+1</m>. Hence the latter primes are the only ones dividing <m>x^n+1</m>, but not <m>x+1</m>.
+</p>
+
+<p>
+Cauchy<!-- Original: footnote 153 --><fn xml:id="ch8-fn-153"><pubtitle>Exercices de Math.</pubtitle>, 4, 1829, 253<ndash/>279; <pubtitle>Oeuvres</pubtitle>, (2), 9, 298<ndash/>326.</fn> proved that a congruence <m>f(x)\equiv 0 \pmod{p}</m> of degree <m>m\lt p</m> is equivalent to <m>(x-r)^i\phi(x)\equiv 0</m>, where <m>\phi</m> is of degree <m>m-i</m>, if and only if
+<md>
+<mrow>f(r)\equiv 0, \qquad f'(r)\equiv 0, \dots, \qquad f^{(i-1)}(r)\equiv 0 \pmod{p},</mrow>
+</md>
+where <m>p</m> is a prime. The theorem fails if <m>m\geqq p</m>. He gave the method of Libri (Mémoires, I) for solving the problem: Given <m>f(x)\equiv 0 \pmod{p}</m> of degree <m>m\leqq p</m> and with exactly <m>m</m> roots, and <m>f_1(x)</m> of degree <m>l\leqq m</m>, to find a polynomial <m>\phi(x)</m>, also with integral coefficients, whose roots are the roots common to <m>f</m> and <m>f_1</m>. He gave the usual theorem on the number of roots of a binomial congruence and noted conditions that a quartic congruence have four roots.
+</p>
+
+<p>
+Cauchy<!-- Original: footnote 154 --><fn xml:id="ch8-fn-154"><pubtitle>Comptes Rendus Paris</pubtitle>, 25, 1847, 37; <pubtitle>Oeuvres</pubtitle>, (1), 10, 324<ndash/>30.</fn> stated that if <m>I</m> is an arbitrary modulus and if <m>r_1, \dots, r_m</m> are roots of <m>f(x)\equiv 0 \pmod{I}</m> such that each difference <m>r_i-r_j</m> is prime to <m>I</m>, then
+<md>
+<mrow>f(x)\equiv(x-r_1)\dots(x-r_m)Q(x) \pmod{I}.</mrow>
+</md>
+If in addition, <m>m</m> exceeds the degree of <m>f(x)</m>, then <m>f(x)\equiv 0 \pmod{I}</m> for every <m>x</m>. A congruence of degree <m>n</m> modulo <m>p^\lambda</m>, where <m>p</m> is a prime, has at most <m>n</m> roots unless every integer is a root. If <m>f(r)\equiv 0 \pmod{I}</m> and if in the irreducible fraction equal to
+<md>
+<mrow>\tau=\frac{f(r)}{If'(r)}</mrow>
+</md>
+the denominator is prime to <m>I</m>, then <m>r-\tau I</m> is a root of <m>f(x)\equiv 0 \pmod{I^2}</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 155 --><fn xml:id="ch8-fn-155"><pubtitle>Nouv. Ann. Math.</pubtitle>, 9, 1850, 436.</fn> wrote <m>a/b\equiv c \pmod{p}</m> if <m>b</m> is prime to <m>p</m> and <m>a\equiv bc \pmod{p}</m>, and <m>a/b\equiv c/d \pmod{p}</m> if <m>b</m>, <m>d</m> are prime to <m>p</m> and <m>ad\equiv bc \pmod{p}</m>.
+</p>
+
+<p>
+J. A. Serret<!-- Original: footnote 156 --><fn xml:id="ch8-fn-156"><pubtitle>Nouv. Ann. Math.</pubtitle>, 13, 1854, 314; 14, 1855, 241<ndash/>5.</fn> stated and A. Genocchi proved that, if <m>p</m> is a prime, the sum of the <m>m</m>th powers of the <m>p^n</m> polynomials in <m>x</m>, of degree <m>n-1</m> and with integral coefficients <m>\lt p</m>, is a multiple of <m>p</m> if <m>m\lt p^n-1</m>, but not if <m>m=p^n-1</m>.
+</p>
+
+<p>
+J. A. Serret<!-- Original: footnote 157 --><fn xml:id="ch8-fn-157"><pubtitle>Cours d'algèbre supérieure</pubtitle>, ed. 2, 1854, 321<ndash/>3.</fn> noted that all the real roots of a congruence <m>f(x)\equiv 0 \pmod{p}</m>, where <m>p</m> is a prime, satisfy <m>\psi(x)\equiv 0</m>, where <m>\psi</m> is the g. c. d. of <m>f(x)</m> and <m>x^{p-1}-1</m>.
+</p>
+
+<!-- page 259 (PDF 277) -->
+<!-- The footnote numbers pass from 157 to 158 here without a gap. -->
+<p>
+N. H. Abel<!-- Original: footnote 158 --><fn xml:id="ch8-fn-158"><pubtitle>Jour. für Math.</pubtitle>, 4, 1829, 131; <pubtitle>Oeuvres</pubtitle>, 1, 114.</fn> proved that we can solve by radicals any abelian equation, i. e., one whose roots are <m>r, \phi(r), \phi^2(r)=\phi[\phi(r)], \dots</m>, where <m>\phi</m> is a rational function. H. J. S. Smith<!-- Original: footnote 159 --><fn xml:id="ch8-fn-159"><pubtitle>Report British Assoc.</pubtitle> 1860, 120 seq., §66: <pubtitle>Coll. M. Papers</pubtitle>, 1, 141<ndash/>5.</fn> concluded that when the roots of a congruence can be similarly expressed modulo <m>p</m>, its solution can evidently be reduced to the solution of binomial congruences, and the expressions for the roots of the corresponding equation may be interpreted as the roots of the congruence. For the special case <m>x^n\equiv 1</m>, this was done by Poinsot in 1813<ndash/>20 in papers discussed in the chapter on primitive roots.
+</p>
+
+<p>
+M. Jenkins<!-- Original: footnote 159a --><fn xml:id="ch8-fn-159a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 6, 1866, 91<ndash/>3.</fn> noted that all solutions of <m>a^x\equiv 1 \pmod{x}</m> are <m>x=U_n=u_1u_2\dots u_n</m>, where <m>u_1</m> is any divisor of any power of <m>a-1</m>; <m>u_2</m> any divisor prime to <m>a-1</m>, of any power of <m>a^{u_1}-1; \dots</m>; <m>u_n</m> any divisor, prime to <m>a^{U_{n-2}}-1</m>, of any power of <m>a^{U_{n-1}}-1</m>. For <m>a^x+1\equiv 0 \pmod{x}</m>, modify the preceding by taking odd factors of <m>a+1</m> instead of factors of <m>a-1</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 160 --><fn xml:id="ch8-fn-160"><pubtitle>Amer. Jour. Math.</pubtitle>, 2, 1879, 360<ndash/>1; <pubtitle>Johns Hopkins University Circulars</pubtitle>, 1, 1881, 131. <pubtitle>Coll. Papers</pubtitle>, 3, 320<ndash/>1.</fn> proved that if <m>p</m> is a prime and the congruence <m>f(x)\equiv 0 \pmod{p}</m> of degree <m>n</m> has <m>n</m> real roots and if the resultant of <m>f(x)</m> and <m>g(x)</m> is divisible by <m>p</m>, then <m>g(x)\equiv 0</m> has at least one root in common with <m>f(x)\equiv 0</m>. There are exactly <m>p-1</m> real roots of <m>x^{p-1}\equiv 1 \pmod{p^j}</m>.
+</p>
+
+<p>
+A. S. Hathaway<!-- Original: footnote 161 --><fn xml:id="ch8-fn-161"><pubtitle>Johns Hopkins Univ. Circulars</pubtitle>, 1, 1881, 97.</fn> noted the known similarity between equations and congruences for a prime modulus. He<!-- Original: footnote 162 --><fn xml:id="ch8-fn-162"><pubtitle>Amer. Jour. Math.</pubtitle>, 6, 1884, 316<ndash/>330.</fn> made abstruse remarks on higher congruences.
+</p>
+
+<p>
+G. Frattini<!-- Original: footnote 163 --><fn xml:id="ch8-fn-163"><pubtitle>Rendiconti Reale Accad. Lincei</pubtitle>, Rome, (4), 1, 1885, 140<ndash/>2.</fn> proved that <m>x^2-Dy^4\equiv\lambda</m> and <m>x^4-Dy^2\equiv\lambda</m> are each solvable when the modulus is a prime <m>p\gt 5</m> and <m>D\not\equiv 0</m>. If <m>d=B^2-AC\not\equiv 0</m>, then <m>Ax^4+2Bx^2y+Cy^2\equiv\lambda \pmod{p}</m> is solvable since <m>dx^4+\lambda C</m> can be made congruent to a square and hence to <m>(Cy+Bx^2)^2</m>. Likewise for <m>ax^2+2bx+c\equiv y^4</m>.
+</p>
+
+<p>
+A. Hurwitz<!-- Original: footnote 164 --><fn xml:id="ch8-fn-164"><pubtitle>Acta Mathematica</pubtitle>, 19, 1895, 356.</fn> discussed the congruence of fractions and the theory of the congruence of infinite series. If <m>\phi(x)=r_0+r_1x+\dots+r_nx^n/n!+\dots</m> and if <m>\psi(x)</m> is a similar series with the coefficients <m>s_n</m>, then <m>\phi</m> and <m>\psi</m> are called congruent modulo <m>m</m> if and only if <m>r_n\equiv s_n \pmod{m}</m> for <m>n=1, 2, \dots</m>.
+</p>
+
+<p>
+G. Cordone<!-- Original: footnote 165 --><fn xml:id="ch8-fn-165"><pubtitle>Rendiconti Circolo Mat. di Palermo</pubtitle> 9, 1895, 209<ndash/>243.</fn> treated the general quartic congruence for a prime modulus <m>\mu</m> by means of a cubic resolvent. The method is similar to Euler's solution of a quartic equation as presented by Giudice in Peano's <pubtitle>Rivista di Matematica</pubtitle>, vol. 2. For the special case <m>x^4+6Hx^2+K\equiv 0 \pmod{\mu}</m>, set <m>t=(\mu-1)/2</m>, <m>r^2=9H^2-K</m>; then if <m>K</m> is a quadratic residue of <m>\mu</m>, there are four rational roots or none according as <m>(-3H+r)^t\equiv +1</m> or not; but if <m>K</m> is a non-residue, there are two rational roots or none according as one of the congruences
+<md>
+<mrow>(-3H+r)^t\equiv +1, \qquad (-3H-r)^t\equiv -1</mrow>
+</md>
+is satisfied or not.
+</p>
+
+<!-- page 260 (PDF 278) -->
+<p>
+R. Lipschitz<!-- Original: footnote 166 --><fn xml:id="ch8-fn-166"><pubtitle>Bull. des Sc. Math.</pubtitle>, (2), 22, I, 1898, 123<ndash/>8. Extract in <pubtitle>Oeuvres de Fermat</pubtitle>, 4, 196<ndash/>7.</fn> examined Fermat's<xref ref="ch8-fn-148" text="custom"><m>{}^{148}</m></xref> statement and proved that the primes <m>p</m> for which <m>a^x+1\equiv 0 \pmod{p}</m> is impossible are those and only those for which a solution <m>u</m> of <m>u^{2^k}\equiv a \pmod{p}</m> is a quadratic non-residue of <m>p</m> and for which <m>\lambda\leqq k</m>, where <m>2^\lambda</m> is the highest power of 2 dividing <m>p-1</m>. Cases when <m>a^x+1\equiv 0</m> is impossible and not embraced by Fermat's rule are <m>a=2</m>, <m>p=89</m>, 337; <m>a=3</m>, <m>p=13</m>; <m>a=-2</m>, <m>p=281</m>; etc.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 167 --><fn xml:id="ch8-fn-167"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 131<ndash/>142.</fn> called <m>f(x)</m> an invariant of the congruence <m>k\equiv k' \pmod{m}</m>, if the latter congruence implies the equality <m>f(k)=f(k')</m>. If also, conversely, the equality implies the congruence, <m>f(x)</m> is called a proper (or characteristic) invariant, an example being the least positive residue of an integer modulo <m>m</m>. It is shown that every invariant of <m>k\equiv k' \pmod{m}</m> can be represented as a symmetric function of all the integers congruent to <m>k</m> modulo <m>m</m>.
+</p>
+
+<p>
+G. Wertheim<!-- Original: footnote 168 --><fn xml:id="ch8-fn-168"><pubtitle>Anfangsgründe der Zahlenlehre</pubtitle>, 1902, 265.</fn> proved that <m>a^x+1\equiv 0 \pmod{p}</m> is impossible if <m>a</m> belongs to an odd exponent modulo <m>p</m> [Fermat<xref ref="ch8-fn-148" text="custom"><m>{}^{148}</m></xref>].
+</p>
+
+<p>
+E. L. Bunitzky<!-- Original: footnote 169 --><fn xml:id="ch8-fn-169"><pubtitle>Zap. mat. otd. Obsc.</pubtitle> (Soc. of natur.), Odessa, 20, 1902, III<ndash/>VIII (in Russian); cf. <pubtitle>Fortschr. Math.</pubtitle>, 33, 1902, p. 205.</fn> (Bunickij) noted that, for any integer <m>M</m>, the congruences
+<md>
+<mrow>f(a+kh)\equiv r_k \pmod{M} \qquad (k=0, 1, \dots, n)</mrow>
+</md>
+hold if and only if the coefficients <m>A_k</m> of <m>f(x)</m> satisfy the conditions
+<md>
+<mrow>k!h^kA_k\equiv\Delta^kr_0 \pmod{M} \qquad (k=1, \dots, n).</mrow>
+</md>
+</p>
+
+<p>
+If <m>k</m> is the least value of <m>x</m> for which <m>x!h^x</m> is divisible by <m>M</m>, and if the g. c. d. of <m>M</m> and <m>h</m> is <m>k\lt m</m>, where <m>m</m> is a divisor of <m>M</m>, then if <m>f(x)\equiv 0 \pmod{M}</m> has the roots <m>a, a+h, \dots, a+(k-1)h</m>, it has also the roots <m>a+jh</m> (<m>j=k, k+1, \dots, m-1</m>).
+</p>
+
+<p>
+G. Biase<!-- Original: footnote 170 --><fn xml:id="ch8-fn-170"><pubtitle>Il Boll. Matematica Gior. Sc. Didat.</pubtitle>, Bologna, 4, 1905, 96.</fn> called <m>a</m> similar to <m>b</m> in the ratio <m>m:n</m> modulo <m>k</m> if the remainders on dividing <m>a</m> and <m>b</m> by <m>k</m> are in the ratio <m>m:n</m>. Two numbers similar to a third in two given ratios modulo <m>k</m> are similar to each other modulo <m>k</m> in a ratio equal to the quotient of the given ratios.
+</p>
+
+<p>
+The problem<!-- Original: footnote 171 --><fn xml:id="ch8-fn-171"><pubtitle>L'intermédiaire des math.</pubtitle>, 1906, 141; 1908, 64; 19, 1912, 130<ndash/>1. <pubtitle>Amer. Math. Monthly</pubtitle>, 13, 1906, 215; 14, 1907, 107<ndash/>8.</fn> to find <m>n</m> numbers whose <m>n^2-n</m> differences are incongruent modulo <m>n^2-n+1</m> is possible for <m>n=6</m>, but not for <m>n=7</m>.
+</p>
+
+<p>
+R. D. von Sterneck<xref ref="ch8-fn-140" text="custom"><m>{}^{140}</m></xref> proved that, if <m>A</m> is not divisible by the odd prime <m>p</m>, <m>Ax^4+Bx^2+C</m> takes <m>\psi(2AB, p)</m> incongruent values (when <m>x</m> ranges over the set <m>0, 1, \dots, p-1</m>) if <m>B</m> is not divisible by <m>p</m>, while if <m>B</m> is divisible by <m>p</m>, it takes <m>(p+3)/4</m> or <m>(p+1)/2</m> values according as <m>p=4n+1</m> or <m>p=4n-1</m>. In terms of Legendre's symbol,
+<md>
+<mrow>\psi(a, p)=\frac{1}{8}\left[3p+4-2\left(\frac{-2a}{p}\right)+\left(\frac{-1}{p}\right)+2\left(\frac{-a}{p}\right)\right].</mrow>
+</md>
+</p>
+
+<!-- page 261 (PDF 279) -->
+<p>
+E. Landau<!-- Original: footnote 172 --><fn xml:id="ch8-fn-172"><pubtitle>Handbuch<ellipsis/>Verteilung der Primzahlen</pubtitle>, 1, 1909, 440.</fn> proved that, if <m>f(x)=0</m> is an equation with integral coefficients and at least one root of odd multiplicity, there exist an infinitude of primes <m>p=4n-1</m> such that <m>f(x)\equiv 0 \pmod{p}</m> has a root.
+</p>
+
+<p>
+R. D. von Sterneck<!-- Original: footnote 173 --><fn xml:id="ch8-fn-173"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 118, 1909, IIa, 119<ndash/>132.</fn> found the number of combinations of the <m>i</m>th class (with or without repetition) of the numbers prime to <m>p</m> of a complete set of residues modulo <m>p^x</m> whose sum is congruent to a given integer modulo <m>p^x</m>, <m>p</m> being a prime.
+</p>
+
+<p>
+E. Piccioli<!-- Original: footnote 174 --><fn xml:id="ch8-fn-174"><pubtitle>Il Pitagora</pubtitle>, Palermo, 16, 1909<ndash/>10, 125<ndash/>7.</fn> gave known theorems on adding and multiplying congruences.
+</p>
+
+<p>
+C. Jordan<!-- Original: footnote 175 --><fn xml:id="ch8-fn-175"><pubtitle>Jour. de Math.</pubtitle>, (6), 7, 1911, 409<ndash/>416.</fn> found the number of sets of integers <m>a_{ik}</m> for which the determinant <m>|a_{ik}|</m> of order <m>n</m> is congruent to a given integer modulo <m>M</m>.
+</p>
+
+<p>
+C. Krediet<!-- Original: footnote 176 --><fn xml:id="ch8-fn-176"><pubtitle>Wiskundig Tijdschrift</pubtitle>, Haarlem, 7, 1911, 193<ndash/>202 (Dutch).</fn> gave theorems on congruences of degree <m>n</m> for a prime modulus analogous to those for an algebraic equation of degree <m>n</m>, including the question of multiple roots. The determination of roots is often simplified by seeking first the roots which are quadratic residues and then those which are non-residues. The exposition is not clear or simple.
+</p>
+
+<p>
+G. Rados<!-- Original: footnote 177 --><fn xml:id="ch8-fn-177"><pubtitle>Ann. sc. école norm. sup.</pubtitle>, (3), 30, 1913, 395<ndash/>412.</fn> proved that, if <m>p</m> is a prime,
+<md>
+<mrow>f(x)=a_0x^{p-2}+\dots+a_{p-2}\equiv 0, \qquad g(x)=b_0x^{p-2}+\dots+b_{p-2}\equiv 0 \pmod{p}</mrow>
+</md>
+have a common root if and only if each <m>R_i\equiv 0 \pmod{p}</m>, where
+<md>
+<mrow>\Phi(u)=R_0u^{p-1}+R_1u^{p-2}+\dots+R_{p-1}</mrow>
+<mrow>=\begin{vmatrix} a_0u+b_0 \amp a_1u+b_1 \amp \dots \amp a_{p-2}u+b_{p-2}\\ a_1u+b_1 \amp a_2u+b_2 \amp \dots \amp a_0u+b_0\\ \dots \amp \dots \amp \dots \amp \dots\\ a_{p-2}u+b_{p-2} \amp a_0u+b_0 \amp \dots \amp a_{p-3}u+b_{p-3} \end{vmatrix}.</mrow>
+</md>
+For <m>g=f'</m>, let <m>\Phi(u)</m> become <m>D_0u^{p-2}+\dots+D_{p-2}</m>; thus <m>f(x)\equiv 0 \pmod{p}</m> has a multiple root if and only if each <m>D_i\equiv 0 \pmod{p}</m>. Each of these theorems is extended to three congruences. Finally, if <m>f(x)</m> and <m>f'(x)</m> are relatively prime algebraically, there is only a finite number of primes <m>p</m> for which the number of roots of <m>f\equiv 0 \pmod{p^k}</m> exceeds the degree of <m>f</m>.
+</p>
+
+<p>
+G. Frattini<!-- Original: footnote 178 --><fn xml:id="ch8-fn-178"><pubtitle>Periodico di Mat.</pubtitle>, 29, 1913, 49<ndash/>53.</fn> proved that if <m>p</m> and <m>q</m> are primes, <m>q</m> a divisor of <m>p-1</m>, every homogeneous symmetric congruence in <m>q</m> variables is solvable modulo <m>p</m> by values of the variables distinct from each other and from zero except when the degree of the congruence is divisible by <m>q</m>.
+</p>
+
+<p>
+C. Grötzsch<!-- Original: footnote 179 --><fn xml:id="ch8-fn-179"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 22, 1914, 49<ndash/>53.</fn> noted that if <m>\alpha</m> is a root of <m>x^x\equiv a \pmod{p}</m>, where <m>a</m> is prime to <m>p</m>, then <m>x\equiv\alpha \pmod{p^2-p}</m> is a root, and proved that if <m>\theta</m> is the g. c. d. of ind <m>a</m> and <m>p-1</m> and if ind <m>a\gt 0</m>, it has exactly
+<!-- page 262 (PDF 280) -->
+<md>
+<mrow>N=\phi(p-1)+\Sigma\delta\phi\left(\frac{p-1}{\delta}\right)</mrow>
+</md>
+roots incongruent modulo <m>p(p-1)</m>, where <m>\delta</m> ranges over all divisors <m>\gt 1</m> of <m>\theta</m>. If ind <m>a=0</m>, the number of such roots is <m>p-1+N</m>, where now <m>\delta</m> ranges over the divisors <m>\gt 1</m> of <m>p-1</m>.
+</p>
+
+<p>
+A. Châtelet<!-- Original: footnote 180 --><fn xml:id="ch8-fn-180"><pubtitle>Comptes Rendus Paris</pubtitle>, 158, 1914, 250<ndash/>3.</fn> noted that divergences between congruences and equations are removed by not limiting attention to the given congruence <m>f(x)\equiv 0</m> of degree <m>n</m>, but considering simultaneously all the polynomials <m>g(x)</m> derived from <m>f(x)</m> by a Tschirnhausen transformation <m>ky=\phi(x)</m>, where <m>k</m> is an integer and <m>\phi</m> has integral coefficients and is of degree <m>n-1</m>.
+</p>
+
+<p>
+*M. Tihanyi<!-- Original: footnote 180a --><fn xml:id="ch8-fn-180a"><pubtitle>Math. és Phys. Lapok</pubtitle>, Budapest, 23, 1914, 57<ndash/>60.</fn> proved a simple congruence.
+</p>
+
+<p>
+R. Kantor<!-- Original: footnote 181 --><fn xml:id="ch8-fn-181"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 26, 1915, 24<ndash/>39.</fn> discussed the number of incongruent values modulo <m>m</m> taken by a polynomial in <m>n</m> variables, and especially for <m>ax^3+\dots+d</m> modulo <m>p^\pi</m>, generalizing von Sterneck.<xref ref="ch8-fn-140" text="custom"><m>{}^{140}</m></xref>
+</p>
+
+<p>
+The solvability of <m>x^3+9x+6\equiv 0</m> and <m>x^3+y(y+1)\equiv 0 \pmod{p}</m> has been treated.<!-- Original: footnote 182 --><fn xml:id="ch8-fn-182"><pubtitle>Wiskundige Opgaven</pubtitle>, 12, 1915, 211<ndash/>2, 215<ndash/>7.</fn>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 183 --><fn xml:id="ch8-fn-183"><pubtitle>Messenger Math.</pubtitle>, 45, 1915<ndash/>6, 69.</fn> announced the completion, in conjunction with Woodall and Creak, of tables of least solutions <m>(x, \alpha)</m> of the congruences
+<md>
+<mrow>r^x\equiv\pm y^\alpha, \quad r^xy^\alpha\equiv\pm 1 \pmod{p^k\lt 10000}, \quad r=2, 10; y=3, 5, 7, 11.</mrow>
+</md>
+</p>
+
+<p>
+T. A. Pierce<!-- Original: footnote 184 --><fn xml:id="ch8-fn-184"><pubtitle>Annals of Math.</pubtitle>, (2), 18, 1916, 53<ndash/>64.</fn> gave two proofs that <m>f(x)\equiv 0 \pmod{p}</m> has a real root if and only if the odd prime <m>p</m> divides <m>\Pi(1-\alpha_i^{\ p-1})</m>, where <m>\alpha_i</m> ranges over the roots of the equation <m>f(x)=0</m>.
+</p>
+
+<p>
+Christie<!-- Original: footnote 185 --><fn xml:id="ch8-fn-185"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 71, 1899, 82<ndash/>3.</fn> stated that <m>t^p(t^p+1)\equiv 1 \pmod{p}</m> if <m>t=2\sin 18^\circ</m> and <m>p</m> is any odd prime. Cunningham gave a proof and a generalization.
+</p>
+
+<p>
+*G. Rados<!-- Original: footnote 186 --><fn xml:id="ch8-fn-186"><pubtitle>Math. és Termés Értesitö</pubtitle>, 33, 1915, 702<ndash/>10.</fn> found the congruence of degree <m>r</m> having as its roots the <m>r</m> distinct roots <m>\not\equiv 0</m> of a given congruence of degree <m>p-2</m> modulo <m>p</m>, a prime.
+</p>
+
+</section>
 </chapter>

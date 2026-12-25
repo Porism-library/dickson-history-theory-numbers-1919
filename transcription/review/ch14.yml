@@ -1,0 +1,11 @@
+entry: ch14
+decisions:
+  - pdf_page: 384
+    pdf_pages: [384, 389, 391]
+    where: "footnote 84 (Klügel) 199-216; footnote 124 (Landry) 185-9; footnote 146 (Barbette) 20-76"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed fn 84: the page prints a plain hyphen in 199-216, clearly shorter than the en dashes in 445–476 and 203–216 just below it. The transcription keeps the printed hyphen, and a comment records it at each of the three places. conventions.md has no rule turning printed hyphens in ranges into en dashes, and the skill's pitfall about dashes covers dashes, not hyphens. The file stays as it is."
+summary: "The one finding (three page ranges printed with a hyphen instead of an en dash) is rejected: the scan shows real hyphens, and the transcription keeps them with comments. No change was made to ch14.ptx."

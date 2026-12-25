@@ -1,0 +1,11 @@
+entry: ch16
+decisions:
+  - pdf_page: 403
+    where: "Sylvester^40 paragraph, 'If m=np^a ... divisible by p^a, but not by p^{a+1}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\alpha", "a"]
+    note: "At the largest zoom all three superscripts show the narrow Latin a with a right-hand stem. They match Fontené's p^a on PDF 408 and not the round, stemless α of 'αp^k+1' on the same page. By the a/α rule in conventions.md they are a. Changed \\alpha to a in all three places and added a comment."
+summary: "The single finding was right: the superscripts in Sylvester's paragraph on PDF 403 are Latin a, not α. They are now set as a, which matches Fontené's p^a on PDF 408. Nothing else was changed."

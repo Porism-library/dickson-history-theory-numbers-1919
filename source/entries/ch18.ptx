@@ -86,7 +86,11 @@ J. Braun<!-- Original: footnote 13a --><fn xml:id="ch18-fn-13a"><pubtitle>Das Fo
 </p>
 
 <p>
-E. Cahen<!-- Original: footnote 14 --><fn xml:id="ch18-fn-14"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 319<ndash/>322.</fn> proved the <q>identity of Euler</q> used by Kronecker.<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref> Störmer<xref ref="ch18-fn-288" text="custom"><m>{}^{288}</m></xref> gave a proof.
+E. Cahen<!-- Original: footnote 14 --><fn xml:id="ch18-fn-14"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 319<ndash/>322.</fn> proved the <q>identity of Euler</q> used by Kronecker.<xref ref="ch18-fn-5" text="custom"><m>{}^{5}</m></xref>
+</p>
+
+<p>
+Störmer<xref ref="ch18-fn-288" text="custom"><m>{}^{288}</m></xref> gave a proof.
 </p>
 
 <p>
@@ -1257,7 +1261,7 @@ E. Landau<xref ref="ch18-fn-47" text="custom"><m>{}^{47}</m></xref> (pp. 89<ndas
 </p>
 
 <p>
-A. Bonolis<!-- Original: footnote 273 --><fn xml:id="ch18-fn-273"><pubtitle>Atti Ac. Sc. Torino</pubtitle>, 47, 1911<ndash/>12, 576<ndash/>585.</fn> proved that,<!-- The mark after "that" looks like a full stop on the page; read as a comma. --> if <m>x\gt 13</m> is a number of <m>p</m> digits and <m>\alpha</m> is the least integer <m>\gt x/\{10(p+1)\}</m>, there exist at least <m>\alpha</m> primes between <m>x</m> and <m>[\frac{3}{2}x-2]</m>, which implies Bertrand's postulate. If <m>x\gt 13</m> is a number of <m>p</m> digits and <m>\beta</m> is the greatest integer <m>\lt x/(3p-3)</m>, there are fewer than <m>\beta</m> primes from <m>x</m> to <m>[\frac{3}{2}x-2]</m>.
+A. Bonolis<!-- Original: footnote 273 --><fn xml:id="ch18-fn-273"><pubtitle>Atti Ac. Sc. Torino</pubtitle>, 47, 1911<ndash/>12, 576<ndash/>585.</fn> proved that.<!-- Misprint kept as printed: the page has a full stop after "that", where a comma is meant. --> if <m>x\gt 13</m> is a number of <m>p</m> digits and <m>\alpha</m> is the least integer <m>\gt x/\{10(p+1)\}</m>, there exist at least <m>\alpha</m> primes between <m>x</m> and <m>[\frac{3}{2}x-2]</m>, which implies Bertrand's postulate. If <m>x\gt 13</m> is a number of <m>p</m> digits and <m>\beta</m> is the greatest integer <m>\lt x/(3p-3)</m>, there are fewer than <m>\beta</m> primes from <m>x</m> to <m>[\frac{3}{2}x-2]</m>.
 </p>
 </section>
 

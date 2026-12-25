@@ -1,8 +1,2124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: V. Euler's φ-function, generalizations, Farey series -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript. -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Euler's φ-function, generalizations, Farey series</title>
-    <p>
-        Not yet transcribed (printed pages 113-158).
-    </p>
+
+<!-- page 113 (PDF 131) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch5-section-number-phi">
+<!-- The heading prints a plain "<" here (checked at 600 dpi), although the text says "not exceeding n". -->
+<title>Number <m>\phi(n)</m> of Integers <m>\lt n</m> and Prime to <m>n</m></title>
+
+<p>
+L. Euler,<!-- Original: footnote 1 --><fn xml:id="ch5-fn-1"><pubtitle>Novi Comm. Ac. Petrop.</pubtitle>, 8, 1760<ndash/>1, 74; <pubtitle>Comm. Arith.</pubtitle>, 1, 274. <pubtitle>Opera postuma</pubtitle>, I, 492<ndash/>3.</fn> in connection with his generalization of Fermat's theorem, investigated the number <m>\phi(n)</m> of positive integers not exceeding <m>n</m> which are relatively prime to <m>n</m>, without then using a functional notation for <m>\phi(n)</m>. He began with the theorem that, if the <m>n</m> terms <m>a, a+d, \dots, a+(n-1)d</m> in arithmetical progression are divided by <m>n</m>, the remainders are <m>0, 1, \dots, n-1</m> in some order, provided <m>d</m> is prime to <m>n</m>; in fact, no two of the terms have the same remainder.
+</p>
+
+<p>
+If <m>p</m> is a prime, <m>\phi(p^m)=p^{m-1}(p-1)</m>, since <m>p, 2p, \dots, p^{m-1}\cdot p</m> are the only ones of the <m>p^m</m> positive integers <m>\leqq p^m</m> not prime to <m>p^m</m>. To prove that
+<md>
+<!-- Original: (1) -->
+<mrow xml:id="ch5-eq-1" number="yes">\phi(AB)=\phi(A)\phi(B) \qquad (A,\ B \text{ relatively prime}),</mrow>
+</md>
+let <m>1, \alpha, \dots, \omega</m> be the integers <m>\lt A</m> and prime to <m>A</m>. Then the integers <m>\lt AB</m> and prime to <m>A</m> are
+<md>
+<mrow>\begin{array}{cccc} 1 &amp; \alpha &amp; \dots &amp; \omega \\ A+1 &amp; A+\alpha &amp; \dots &amp; A+\omega \\ 2A+1 &amp; 2A+\alpha &amp; \dots &amp; 2A+\omega \\ \dots\dots &amp; \dots\dots &amp; \dots &amp; \dots\dots \\ (B-1)A+1 &amp; (B-1)A+\alpha &amp; \dots &amp; (B-1)A+\omega. \end{array}</mrow>
+</md>
+The terms in any column form an arithmetical progression whose difference <m>A</m> is prime to <m>B</m>, and hence include <m>\phi(B)</m> integers prime to <m>B</m>. The number of columns is <m>\phi(A)</m>. Hence there are <m>\phi(A)\phi(B)</m> positive integers <m>\lt AB</m>, prime to both <m>A</m> and <m>B</m>, and hence prime to <m>AB</m>. If <m>p, \dots, s</m> are distinct primes, the two theorems give
+<md>
+<!-- Original: (2) -->
+<mrow xml:id="ch5-eq-2" number="yes">\phi(p^\lambda\dots s^\xi)=p^{\lambda-1}(p-1)\dots s^{\xi-1}(s-1).</mrow>
+</md>
+</p>
+
+<p>
+Euler<!-- Original: footnote 2 --><fn xml:id="ch5-fn-2"><pubtitle>Acta Ac. Petrop.</pubtitle>, 4 II (or 8), 1780 (1755), 18; <pubtitle>Comm. Arith.</pubtitle>, 2, 127<ndash/>133. He took <m>\phi(1)=0</m>.</fn> later used <m>\pi N</m> to denote <m>\phi(N)</m> and gave a different proof of <xref ref="ch5-eq-2" text="custom">(2)</xref>. First, let <m>N=p^nq</m>, where <m>p</m>, <m>q</m> are distinct primes. Among the <m>N-1</m> integers <m>\lt N</m> there are <m>p^n-1</m> multiples of <m>q</m>, and <m>p^{n-1}q-1</m> multiples of <m>p</m>, these sets having in common the <m>p^{n-1}-1</m> multiples of <m>pq</m>. Hence
+<md>
+<mrow>\phi(N)=N-1-(p^n-1)-(p^{n-1}q-1)+p^{n-1}-1=p^{n-1}(p-1)(q-1).</mrow>
+</md>
+A simpler proof is then given for the modified form of <xref ref="ch5-eq-2" text="custom">(2)</xref>:
+<md>
+<!-- Original: (3) -->
+<mrow xml:id="ch5-eq-3" number="yes">\phi(N)=\frac{N(p-1)(q-1)\dots(s-1)}{pq\dots s},</mrow>
+</md>
+where <m>p, q, r, \dots, s</m> are the distinct primes dividing <m>N</m>. There are <m>N/p</m> multiples <m>\lt N</m> of <m>p</m> and hence <m>N'=N(p-1)/p</m> integers <m>\lt N</m> and prime to <m>p</m>. Of these, <m>N'/q</m> are divisible by <m>q</m>; excluding them, we have <m>N''=N'(q-1)/q</m> numbers <m>\lt N</m> and prime to both <m>p</m> and <m>q</m>. The <m>r</m>th part of these are said
+<!-- page 114 (PDF 132) -->
+[cf. Poinsot<xref ref="ch5-fn-16" text="custom"><m>{}^{16}</m></xref>] to be divisible by <m>r</m>; after excluding them we get <m>N''(r-1)/r</m> numbers; etc.
+</p>
+
+<p>
+Euler<!-- Original: footnote 3 --><fn xml:id="ch5-fn-3"><pubtitle>Tractatus de numerorum</pubtitle>, <pubtitle>Comm. Arith.</pubtitle>, 2, 515<ndash/>8. <pubtitle>Opera postuma</pubtitle>, I, 1862, 16<ndash/>17.</fn> noted in a posthumous paper that, if <m>p</m>, <m>q</m>, <m>r</m> are distinct primes, there are <m>r</m> multiples <m>\leqq pqr</m> of <m>pq</m>, and <m>qr</m> multiples of <m>p</m>, and a single multiple of <m>pqr</m>, whence
+<md>
+<mrow>\phi(pqr)=pqr-qr-pr-pq+r+p+q-1=(p-1)(q-1)(r-1).</mrow>
+</md>
+</p>
+
+<p>
+In general, if <m>M</m> is any number not divisible by the prime <m>p</m>, and if <m>\mu</m> denotes the number of integers <m>\leqq M</m> and prime to <m>M</m>, there are <m>M-\mu</m> integers <m>\leqq M</m> and not prime to <m>M</m> and hence <m>p^n(M-\mu)</m> integers <m>\leqq Mp^n</m> and not prime to <m>M</m> and therefore not prime to <m>Mp^n</m>. Of the <m>Mp^{n-1}</m> multiples <m>\leqq Mp^n</m> of <m>p</m>, exclude the <m>p^{n-1}(M-\mu)</m> which are not prime to <m>M</m>; we obtain <m>p^{n-1}\mu</m> multiples of <m>p</m> which are prime to <m>M</m>. Hence
+<md>
+<mrow>\phi(p^nM)=p^nM-p^n(M-\mu)-p^{n-1}\mu=p^{n-1}(p-1)\mu.</mrow>
+</md>
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 4 --><fn xml:id="ch5-fn-4"><pubtitle>Essai sur la théorie des nombres</pubtitle>, 1798, p. 14.</fn> noted that, if <m>\theta, \dots, \omega</m> are any odd primes not dividing <m>A</m>, the number of terms of the progression <m>A+B, 2A+B, \dots, nA+B</m> which are divisible by no one of the primes <m>\theta, \dots, \omega</m> is approximately <m>n(1-1/\theta)\dots(1-1/\omega)</m>, and exactly that number if <m>n</m> is divisible by <m>\theta, \dots, \omega</m>.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 5 --><fn xml:id="ch5-fn-5"><pubtitle>Disquisitiones Arithmeticæ</pubtitle>, 1801, Arts. 38, 39.</fn> introduced the symbol <m>\phi(N)</m>. He expressed Euler's<xref ref="ch5-fn-1" text="custom"><m>{}^{1}</m></xref> proof of <xref ref="ch5-eq-1" text="custom">(1)</xref> in a different form. Let <m>\alpha</m> be any one of the <m>\phi(A)</m> integers <m>\lt A</m> and prime to <m>A</m>, while <m>\beta</m> is any one of the <m>\phi(B)</m> integers <m>\lt B</m> and prime to <m>B</m>. There is one and but one positive integer <m>x\lt AB</m> such that <m>x\equiv\alpha \pmod{A}</m>, <m>x\equiv\beta \pmod{B}</m>. Since this <m>x</m> is prime to <m>A</m> and to <m>B</m>, it is prime to <m>AB</m>.
+</p>
+
+<p>
+Making the agreement that <m>\phi(1)=1</m>, Gauss proved
+<md>
+<!-- Original: (4) -->
+<mrow xml:id="ch5-eq-4" number="yes">\Sigma\phi(d)=N \qquad (d \text{ ranging over the divisors of } N).</mrow>
+</md>
+For each <m>d</m>, multiply the integers <m>\leqq d</m> and prime to <m>d</m> by <m>N/d</m>; we obtain <m>\Sigma\phi(d)</m> integers <m>\leqq N</m>, proved to be distinct and to include <m>1, 2, \dots, N</m>.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 6 --><fn xml:id="ch5-fn-6"><pubtitle>Théorie des nombres</pubtitle>, ed. 2, 1808, 7<ndash/>8; German trans. of ed. 3 by Maser, 8<ndash/>10.</fn> proved <xref ref="ch5-eq-3" text="custom">(3)</xref> as follows: First, let <m>N=pM</m>, where <m>p</m> is a prime which may or may not divide <m>M</m>; then <m>Mp-M</m> of the numbers <m>1, \dots, N</m> are not divisible by <m>p</m>. Second, let <m>N=pqM</m>, where <m>p</m> and <m>q</m> are distinct primes. Then <m>1, \dots, N</m> include <m>M</m> numbers divisible by both <m>p</m> and <m>q</m>; <m>Mp-M</m> numbers divisible by <m>q</m> and not by <m>p</m>; <m>Mq-M</m> numbers divisible by <m>p</m> and not by <m>q</m>. Hence there remain <m>N(1-1/p)(1-1/q)</m> numbers divisible by neither <m>p</m> nor <m>q</m>. Third, a like argument is said to apply to <m>N=pqrM</m>, etc.
+</p>
+
+<p>
+Legendre (p. 412) proved that if <m>A, C</m> are relatively prime and if <m>\theta, \lambda, \mu, \dots, \omega</m> are odd primes not dividing <m>A</m>, the number of terms <m>kA-C</m> <m>(k=1, \dots, n)</m>, which are divisible by no one of <m>\theta, \dots, \omega</m>, is
+<md>
+<mrow>n-\Sigma\left[\frac{n+\theta_0}{\theta}\right]+\Sigma\left[\frac{n+(\theta\lambda)_0}{\theta\lambda}\right]-\Sigma\left[\frac{n+(\theta\lambda\mu)_0}{\theta\lambda\mu}\right]+\dots,</mrow>
+</md>
+<!-- page 115 (PDF 133) -->
+where the summations extend over the combinations of <m>\theta, \dots, \omega</m> taken <m>1, 2, \dots,</m> at a time, while <m>\Delta_0</m> is a positive integer <m>\lt\Delta</m> for which <m>A\Delta_0+C</m> is divisible by <m>\Delta</m>, and <m>[x]</m> is the greatest integer <m>\leqq x</m>. We thus derive the approximation stated by Legendre.<xref ref="ch5-fn-4" text="custom"><m>{}^{4}</m></xref> Taking <m>A=1</m>, <m>C=0</m> (p. 420), we see that the number of integers <m>\leqq n</m>, which are divisible by no one of the distinct primes <m>\theta, \lambda, \dots, \omega</m> is
+<md>
+<!-- Original: (5) -->
+<mrow xml:id="ch5-eq-5" number="yes">n-\Sigma\left[\frac{n}{\theta}\right]+\Sigma\left[\frac{n}{\theta\lambda}\right]-\Sigma\left[\frac{n}{\theta\lambda\mu}\right]+\dots.</mrow>
+</md>
+</p>
+
+<p>
+A. von Ettingshausen<!-- Original: footnote 7 --><fn xml:id="ch5-fn-7"><pubtitle>Zeitschrift für Physik u. Math.</pubtitle> (eds., Baumgartner and Ettingshausen), Wien, 5, 1829, 287<ndash/>292.</fn> reproduced without reference Euler's<xref ref="ch5-fn-2" text="custom"><m>{}^{2}</m></xref> proof of <xref ref="ch5-eq-3" text="custom">(3)</xref> and gave an obscurely expressed proof of <xref ref="ch5-eq-4" text="custom">(4)</xref>. Let <m>N=p^\alpha q^\beta\dots</m>, where <m>p, q, \dots</m> are distinct primes. Consider first only the divisors <m>d=p^\mu q^\nu</m>, where <m>\mu\gt 0</m>, <m>\nu\gt 0</m>, so that <m>d</m> involves the primes <m>p</m> and <m>q</m>, but no others. By <xref ref="ch5-eq-3" text="custom">(3)</xref>,
+<md>
+<mrow>\phi(d)=d\left(1-\frac{1}{p}\right)\left(1-\frac{1}{q}\right), \qquad \sum_{\mu=1}^{\alpha}\sum_{\nu=1}^{\beta}p^\mu q^\nu=(p+p^2+\dots+p^\alpha)(q+\dots+q^\beta),</mrow>
+<mrow>\Sigma\phi(p^\mu q^\nu)=(p^\alpha-1)(q^\beta-1).</mrow>
+</md>
+Similarly, <m>\Sigma\phi(p^\mu)=p^\alpha-1</m>. In this way we treat together the divisors of <m>N</m> which involve the same prime factors. Hence when <m>d</m> ranges over all the divisors of <m>N</m>,
+<md>
+<mrow>\Sigma\phi(d)=1+\sum_p(p^\alpha-1)+\sum_{p,\,q}(p^\alpha-1)(q^\beta-1)+\sum_{p,\,q,\,r}(p^\alpha-1)(q^\beta-1)(r^\gamma-1)+\dots</mrow>
+<mrow>=\prod_p\{1+(p^\alpha-1)\}=\Pi p^\alpha=N,</mrow>
+</md>
+where the summation indices range over the combinations of all the prime factors of <m>N</m> taken <m>1, 2, \dots</m> at a time. [Cf. Sylvester.<xref ref="ch5-fn-32" text="custom"><m>{}^{32}</m></xref>]
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 8 --><fn xml:id="ch5-fn-8"><pubtitle>Abh. Akad. Wiss. Berlin</pubtitle> (Math.), 1832, 37<ndash/>50.</fn> considered the number <m>z_j</m> of integers, chosen from <m>n_1, \dots, n_a</m>, which are divisible by exactly <m>j</m> of the distinct primes <m>p_1, \dots, p_m</m>; and the number <m>s_j</m> of the integers, chosen from <m>n_1, \dots, n_a</m>, which are divisible by at least <m>j</m> of the primes <m>p_i</m>. Then
+<md>
+<mrow>z_1+z_2+\dots+z_m=s_1-s_2+s_3-\dots\pm s_m.</mrow>
+</md>
+Let <m>\nu</m> be the number of the integers <m>n_1, \dots, n_a</m> which are divisible by no one of the primes <m>p_i</m>. Then
+<md>
+<mrow>a=\Sigma z_i+\nu, \qquad \nu=a-s_1+s_2-\dots\mp s_m.</mrow>
+</md>
+In particular, take <m>n_1, \dots, n_a</m> to be <m>1, 2, \dots, N</m>, where <m>N=p^\alpha q^\beta r^\gamma\dots</m>, and take <m>p_1, \dots, p_m</m> to be <m>p, q, r, \dots</m>. Then
+<md>
+<mrow>s_1=\frac{N}{p}+\frac{N}{q}+\dots, \qquad s_2=\frac{N}{pq}+\frac{N}{pr}+\dots, \qquad s_3=\frac{N}{pqr}+\dots,</mrow>
+<mrow>\phi(N)=N-s_1+s_2-\dots=N\left(1-\frac{1}{p}\right)\left(1-\frac{1}{q}\right)\dots.</mrow>
+</md>
+</p>
+
+<p>
+He proved <xref ref="ch5-eq-1" text="custom">(1)</xref> for <m>B=a^\alpha</m>, where <m>a</m> is a prime not dividing <m>A</m> (p. 40). By Euler's<xref ref="ch5-fn-1" text="custom"><m>{}^{1}</m></xref> table there are <m>B\phi(A)</m> integers <m>\lt AB</m> and prime to <m>A</m>. In Euler's
+<!-- page 116 (PDF 134) -->
+notation, <m>a(kA+1), a(kA+\alpha), \dots, a(kA+\omega)</m> give all the numbers between <m>kaA</m> and <m>(k+1)aA</m> which are divisible by <m>a</m> and are prime to <m>A</m>. Taking <m>k=0, 1, \dots, a^{\alpha-1}-1</m>, we see that there are exactly <m>a^{\alpha-1}\phi(A)</m> multiples of <m>a</m> which are <m>\lt AB</m> and prime to <m>A</m>. Hence
+<md>
+<mrow>\phi(a^\alpha A)=a^\alpha\phi(A)-a^{\alpha-1}\phi(A)=\phi(a^\alpha)\phi(A).</mrow>
+</md>
+</p>
+
+<p>
+F. Minding<!-- Original: footnote 9 --><fn xml:id="ch5-fn-9"><pubtitle>Anfangsgründe der Höheren Arith.</pubtitle>, 1832, 13<ndash/>15.</fn> proved Legendre's formula <xref ref="ch5-eq-5" text="custom">(5)</xref>. The number of integers <m>\leqq n</m>, not divisible by the prime <m>\theta</m>, is <m>n-[n/\theta]</m>. To make the general step by induction, let <m>p_1, \dots, p_k</m> be distinct primes, and denote by <m>(B;\ p_1, \dots, p_k)</m> the number of integers <m>\leqq B</m> which are divisible by no one of the primes <m>p_1, \dots, p_k</m>. Then, if <m>p</m> is a new prime,
+<md>
+<mrow>(B;\ p_1, \dots, p_k, p)=(B;\ p_1, \dots, p_k)-([B/p];\ p_1, \dots, p_k).</mrow>
+</md>
+The truth of <xref ref="ch5-eq-4" text="custom">(4)</xref> for the special case <m>N=p-1</m>, where <m>p</m> is a prime, follows (p. 41) from the fact that <m>\phi(d)</m> numbers belong to the exponent <m>d</m> modulo <m>p</m> if <m>d</m> is any divisor of <m>p-1</m>.
+</p>
+
+<p>
+N. Druckenmüller<!-- Original: footnote 10 --><fn xml:id="ch5-fn-10"><pubtitle>Theorie der Kettenreihen<ellipsis/></pubtitle> Trier, 1837, 21.</fn> evaluated <m>\phi(b)</m>, first for the case in which <m>b</m> is a product <m>cd\dots kl</m> of distinct primes. Set <m>b=\beta l</m> and denote by <m>\psi(b)</m> the number of integers <m>\lt b</m> having a factor in common with <m>b</m>. There are <m>l\psi(\beta)</m> numbers <m>\lt b</m> which are divisible by one of the primes <m>c, \dots, k</m>, since there are <m>\psi(\beta)</m> in each of the sets
+<md>
+<mrow>1, 2, \dots, \beta; \quad \beta+1, \dots, 2\beta; \quad \dots; \quad (l-1)\beta+1, \dots, l\beta.</mrow>
+</md>
+Again, <m>l, 2l, \dots, \beta l</m> are the integers <m>\lt b</m> with the factor <m>l</m>. Of these, <m>\phi(\beta)</m> are prime to <m>\beta</m>, while the others have one of the factors <m>c, \dots, k</m> and occur among the above <m>l\psi(\beta)</m>. Hence <m>\psi(b)=l\psi(\beta)+\phi(\beta)</m>. But <m>\psi(\beta)+\phi(\beta)=\beta</m>. Hence
+<md>
+<mrow>\phi(b)=(l-1)\phi(\beta)=(c-1)\dots(l-1).</mrow>
+</md>
+Next, let <m>b</m> be a product of powers of <m>c, d, \dots, l</m>, and set <m>b=L\beta</m>, <m>\beta=cd\dots l</m>. By considering <m>L</m> sets as before, we get
+<md>
+<mrow>\psi(b)=L\psi(\beta), \qquad \phi(b)=L\phi(\beta).</mrow>
+</md>
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 11 --><fn xml:id="ch5-fn-11"><pubtitle>Jour. de Mathématiques</pubtitle>, 4, 1839, 7<ndash/>8.</fn> proved <xref ref="ch5-eq-4" text="custom">(4)</xref> by noting that
+<md>
+<mrow>\Sigma\phi(p^\mu q^\nu\dots)=\Pi\{1+\phi(p)+\dots+\phi(p^\alpha)\}=\Pi p^\alpha=N,</mrow>
+</md>
+where there are as many factors in each product as there are distinct prime factors of <m>N</m>.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 12 --><fn xml:id="ch5-fn-12"><pubtitle>Comptes Rendus Paris</pubtitle>, 12, 1841, 819<ndash/>821; <pubtitle>Exercices d'analyse et de phys. math.</pubtitle>, Paris, 2, 1841, 9; <pubtitle>Oeuvres</pubtitle>, (2), 12.</fn> gave without reference Gauss'<xref ref="ch5-fn-5" text="custom"><m>{}^{5}</m></xref> proof of <xref ref="ch5-eq-1" text="custom">(1)</xref>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 13 --><fn xml:id="ch5-fn-13"><pubtitle>Nouv. Ann. Math.</pubtitle>, 1, 1842, 466<ndash/>7.</fn> evaluated <m>\phi(N)</m> by Euler's<xref ref="ch5-fn-2" text="custom"><m>{}^{2}</m></xref> second method.
+</p>
+
+<p>
+C. F. Arndt<!-- Original: footnote 14 --><fn xml:id="ch5-fn-14"><pubtitle>Archiv Math. Phys.</pubtitle>, 2, 1842, 6<ndash/>7.</fn> gave an obscure proof of <xref ref="ch5-eq-4" text="custom">(4)</xref>, apparently intended for Catalan's.<xref ref="ch5-fn-11" text="custom"><m>{}^{11}</m></xref> It was reproduced by Desmarest, <pubtitle>Théorie des nombres</pubtitle>, 1852, p. 230.
+</p>
+
+<!-- page 117 (PDF 135) -->
+<p>
+J. A. Grunert<!-- Original: footnote 15 --><fn xml:id="ch5-fn-15"><pubtitle>Archiv. Math. Phys.</pubtitle>, 3, 1843, 196<ndash/>203.</fn> examined in a very elementary way the sets
+<md>
+<mrow>jk+1, \quad jk+2, \dots, \quad jk+k-1, \quad (j+1)k \qquad (j=0, 1, \dots, p-1)</mrow>
+</md>
+and proved that <m>\phi(pk)=p\phi(k)</m> if the prime <m>p</m> divides <m>k</m>, while <m>\phi(pk)=(p-1)\phi(k)</m> if the prime <m>p</m> does not divide <m>k</m>. From these results, <xref ref="ch5-eq-2" text="custom">(2)</xref> is easily deduced [cf. Crelle<xref ref="ch5-fn-17" text="custom"><m>{}^{17}</m></xref> on <m>\phi(Z)</m>].
+</p>
+
+<p>
+L. Poinsot<!-- Original: footnote 16 --><fn xml:id="ch5-fn-16"><pubtitle>Jour. de Mathématiques</pubtitle>, 10, 1845, 37<ndash/>43.</fn> gave Catalan's<xref ref="ch5-fn-11" text="custom"><m>{}^{11}</m></xref> proof of <xref ref="ch5-eq-4" text="custom">(4)</xref> and proved the statements made by Euler<xref ref="ch5-fn-2" text="custom"><m>{}^{2}</m></xref> in his proof of <xref ref="ch5-eq-3" text="custom">(3)</xref>. Thus to show that, of the <m>N'=N(1-1/p)</m> integers <m>\lt N</m> and prime to <m>p</m>, exactly <m>N'/q</m> are divisible by <m>q</m>, note that the set <m>1, \dots, N</m> contains <m>N/q</m> multiples of <m>q</m> and the set <m>p, 2p, \dots</m> contains <m>(N/p)/q</m> multiples of <m>q</m>, while the difference is <m>N'/q</m>.
+</p>
+
+<p>
+If <m>P, Q, R, \dots</m> are relatively prime in pairs, any number prime to <m>N=PQR\dots</m> can be expressed in the form
+<md>
+<mrow>pQR\dots+qPR\dots+rPQ\dots+\dots,</mrow>
+</md>
+where <m>p</m> is prime to <m>P</m>, <m>q</m> to <m>Q</m>, etc. If also <m>p\lt P</m>, <m>q\lt Q</m>, etc., no two of these sums are equal. Thus there are <m>\phi(P)\phi(Q)\dots</m> such sums [certain of which may exceed <m>N</m>].
+</p>
+
+<p>
+To prove <xref ref="ch5-eq-4" text="custom">(4)</xref>, take (pp. 70<ndash/>71) a prime <m>p</m> of the form <m>kN+1</m> and any one of the <m>N</m> roots <m>\rho</m> of <m>x^N\equiv 1 \pmod{p}</m>. Then there is a least integer <m>d</m>, a divisor of <m>N</m>, such that <m>\rho^d\equiv 1 \pmod{p}</m>. The latter has <m>\phi(d)</m> such roots. Also <m>\rho</m> is a primitive root of the last congruence and of no other such congruence whose degree is a divisor of <m>N</m>.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 17 --><fn xml:id="ch5-fn-17"><q>Encyklopädie der Zahlentheorie,</q> <pubtitle>Jour. für Math.</pubtitle>, 29, 1845, 58<ndash/>95.</fn> considered the product <m>E=e_1e_2\dots e_n</m> of integers relatively prime in pairs, and set <m>E_j=E/e_j</m>. When <m>x_i</m> ranges over the values <m>1, \dots, e_i</m>, the least positive residue modulo <m>E</m> of <m>E_1x_1+\dots+E_nx_n</m> takes each of the values <m>1, \dots, E</m> once and but once. In case <m>x_i</m> is prime to <m>e_i</m> for <m>i=1, \dots, n</m>, the residue of <m>\Sigma E_ix_i</m> is prime to <m>E</m> and conversely. Let <m>d_{i1}, d_{i2}, \dots</m> be any chosen divisors <m>\gt 1</m> of <m>e_i</m> which are relatively prime in pairs. Let <m>\psi(e_i)</m> denote the number of integers <m>\leqq e_i</m> which are divisible by no one of the <m>d_{i1}, d_{i2}, \dots</m>. Let <m>\psi(E)</m> be the number of integers <m>\leqq E</m> which are divisible by no one of the <m>d_{11}, d_{12}, d_{21}, \dots</m>, including now all the <m>d</m>'s. Then <m>\psi(E)=\psi(e_1)\dots\psi(e_n)</m>. In case <m>d_{i1}, d_{i2}, \dots</m> include all the prime divisors <m>\gt 1</m> of <m>e_i</m>, <m>\psi(e_i)</m> becomes <m>\phi(e_i)</m>. Of the two proofs (pp. 69<ndash/>73), one is based on the first result quoted, while the other is like that by Gauss.<xref ref="ch5-fn-5" text="custom"><m>{}^{5}</m></xref>
+</p>
+
+<p>
+As before, let <m>\psi(y)</m> be the number of integers <m>\leqq y</m> which are divisible by no one of certain chosen relatively prime divisors <m>d_1, \dots, d_m</m> of <m>y</m>. By considering the <m>xy</m> numbers <m>ny+r</m> <m>(0\leqq n\lt x,\ 1\leqq r\leqq y)</m>, it is proved (p. 74) that, when <m>x</m> and <m>y</m> are relatively prime,
+<md>
+<mrow>\psi(xy)=x\psi(y), \qquad \psi_2(xy)=(x-1)\psi(y),</mrow>
+</md>
+where <m>\psi_2(xy)</m> is the number of integers <m>\leqq xy</m> which are divisible neither by <m>x</m> nor by any one of the <m>d</m>'s. These formulas lead (pp. 79<ndash/>83) to the value of <m>\phi(Z)</m>. Set
+<md>
+<mrow>Z=p_1^{e_1}\dots p_\mu^{e_\mu}, \qquad z=p_1\dots p_\mu, \qquad n=Z/z,</mrow>
+</md>
+<!-- page 118 (PDF 136) -->
+where <m>p_1, \dots, p_\mu</m> are distinct primes. For a prime <m>p</m>, not dividing <m>y</m>, we have <m>\phi(py)=(p-1)\phi(y)</m>. Take <m>y=p_1</m>, <m>p=p_2</m>; then
+<md>
+<mrow>\phi(p_1p_2)=(p_1-1)(p_2-1).</mrow>
+</md>
+Next, take <m>y=p_1p_2</m>, <m>p=p_3</m>, and use also the last result; thus
+<md>
+<mrow>\phi(p_1p_2p_3)=(p_1-1)(p_2-1)(p_3-1),</mrow>
+</md>
+and similarly for <m>\phi(z)</m>. When <m>\zeta</m> ranges over the integers <m>\lt z</m> and prime to <m>z</m>, the numbers <m>\nu z+\zeta</m> <m>(\nu=0, 1, \dots, n-1)</m> give without repetition all the integers <m>\lt Z</m> and prime to <m>Z</m>. Hence <m>\phi(Z)=n\phi(z)</m>, which leads to <xref ref="ch5-eq-2" text="custom">(2)</xref>. [Cf. Guilmin,<xref ref="ch5-fn-23" text="custom"><m>{}^{23}</m></xref> Steggall.<xref ref="ch5-fn-78" text="custom"><m>{}^{78}</m></xref>]
+</p>
+
+<p>
+The proofs of <xref ref="ch5-eq-4" text="custom">(4)</xref> by Gauss<xref ref="ch5-fn-5" text="custom"><m>{}^{5}</m></xref> and Catalan<xref ref="ch5-fn-11" text="custom"><m>{}^{11}</m></xref> are reproduced without references (pp. 87<ndash/>90). A third proof is given. Set <m>N=a^\alpha b^\beta c^\gamma\dots</m>, where <m>a, b, c, \dots</m> are distinct primes. Consider any divisor <m>\epsilon=b^{\beta_1}c^{\gamma_1}\dots</m> of <m>N</m> such that <m>\epsilon</m> is not divisible by <m>a</m>. Then
+<md>
+<mrow>\phi(\epsilon a^k)=a^{k-1}(a-1)\phi(\epsilon).</mrow>
+</md>
+Sum for <m>k=0, 1, \dots, \alpha</m>; we get <m>a^\alpha\phi(\epsilon)</m>. When <m>k</m> ranges over its values and <m>\beta_1</m> over the values <m>0, 1, \dots, \beta</m>, and <m>\gamma_1</m> over the values <m>0, 1, \dots, \gamma</m>, etc., <m>\epsilon a^k</m> ranges over all the divisors <m>d</m> of <m>N</m>. Hence <m>\Sigma\phi(d)=a^\alpha\Sigma\phi(\epsilon)</m>. Similarly, if <m>\epsilon_1</m> range over the divisors not divisible by <m>a</m> or <m>b</m>,
+<md>
+<mrow>\Sigma\phi(\epsilon)=b^\beta\Sigma\phi(\epsilon_1), \dots, \qquad \Sigma\phi(d)=a^\alpha b^\beta\dots=N.</mrow>
+</md>
+</p>
+
+<p>
+E. Prouhet<!-- Original: footnote 18 --><fn xml:id="ch5-fn-18"><pubtitle>Nouv. Ann. Math.</pubtitle>, 4, 1845, 75<ndash/>80.</fn> proposed the name indicator and symbol <m>i(N)</m> for <m>\phi(N)</m>. He gave Gauss' proof of <xref ref="ch5-eq-1" text="custom">(1)</xref> and Catalan's proof of <xref ref="ch5-eq-4" text="custom">(4)</xref>. If <m>\delta</m> is the product of the distinct prime factors common to <m>a</m> and <m>b</m>,
+<md>
+<mrow>\phi(ab)=\phi(a)\phi(b)\delta/\phi(\delta).</mrow>
+</md>
+As a generalization, let <m>\delta_i</m> be the product of the distinct primes common to <m>i</m> of the numbers <m>a_1, \dots, a_n</m>; then
+<md>
+<mrow>\phi(a_1\dots a_n)=\phi(a_1)\dots\phi(a_n)\frac{\delta_2}{\phi(\delta_2)}\frac{\delta_3{}^2}{\phi^2(\delta_3)}\cdots\frac{\delta_n{}^{n-1}}{\phi^{n-1}(\delta_n)}.</mrow>
+</md>
+</p>
+
+<p>
+Friderico Arndt<!-- Original: footnote 19 --><fn xml:id="ch5-fn-19"><pubtitle>Jour. für Math.</pubtitle>, 31, 1846, 246<ndash/>8.</fn> proved <xref ref="ch5-eq-1" text="custom">(1)</xref> by showing that, if <m>x</m> ranges over the integers <m>\lt A</m> and prime to <m>A</m>, while <m>y</m> ranges over the integers <m>\lt B</m> and prime to <m>B</m>, then <m>Ay+Bx</m> gives only incongruent residues modulo <m>AB</m>, each prime to <m>AB</m>, and they include every integer <m>\lt AB</m> and prime to <m>AB</m>. [Crelle's<xref ref="ch5-fn-17" text="custom"><m>{}^{17}</m></xref> first theorem for <m>n=2</m>.]
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 20 --><fn xml:id="ch5-fn-20"><pubtitle>Nouv. Ann. Math.</pubtitle>, 8, 1849, 347.</fn> used Euler's<xref ref="ch5-fn-2" text="custom"><m>{}^{2}</m></xref> argument to show that there are
+<md>
+<mrow>\frac{N(p-1)(q-1)\dots(k-1)}{p\cdot q\dots k}</mrow>
+</md>
+integers <m>\lt N</m> and prime to <m>p, q, \dots, k</m>, the latter being certain prime divisors of <m>N</m> [Legendre,<xref ref="ch5-fn-4" text="custom"><m>{}^{4}</m></xref> Minding<xref ref="ch5-fn-9" text="custom"><m>{}^{9}</m></xref>].
+</p>
+
+<!-- page 119 (PDF 137) -->
+<p>
+G. L. Dirichlet<!-- Original: footnote 21 --><fn xml:id="ch5-fn-21"><pubtitle>Abhand. Ak. Wiss. Berlin</pubtitle> (Math.), 1849, 78<ndash/>81; <pubtitle>Werke</pubtitle>, 2, 60<ndash/>64.</fn> added equations <xref ref="ch5-eq-4" text="custom">(4)</xref> for <m>N=n, \dots, 2, 1</m>, noting that, if <m>s\leqq n</m>, <m>\phi(s)</m> occurs in the new left member as often as there are multiples <m>\leqq n</m> of <m>s</m>. Hence
+<md>
+<mrow>\sum_{s=1}^{n}\left[\frac{n}{s}\right]\phi(s)=\tfrac{1}{2}(n^2+n).</mrow>
+</md>
+The left member is proved equal to <m>\Sigma\psi[n/s]</m>, where
+<md>
+<mrow>\psi(x)=\phi(1)+\dots+\phi(x).</mrow>
+</md>
+It is then shown that <m>\psi(n)-3n^2/\pi^2</m> is of an order of magnitude not exceeding that of <m>n^\delta</m>, where <m>2\gt\delta\gt\gamma\gt 1</m>, <m>\gamma</m> being such that
+<md>
+<mrow>\sum_{s=2}\frac{1}{s^\gamma}=1.</mrow>
+</md>
+</p>
+
+<p>
+P. L. Tchebychef<!-- Original: footnote 22 --><fn xml:id="ch5-fn-22"><pubtitle>Theorie der Congruenzen</pubtitle>, 1889, §7; in Russian, 1849.</fn> evaluated <m>\phi(n)</m> by showing that, if <m>p</m> is a prime not dividing <m>A</m>, the ratio of the number of integers <m>\leqq pAN</m> which are prime to <m>A</m> to the number which are prime to both <m>A</m> and <m>p</m> is <m>p:p-1</m>.
+</p>
+
+<p>
+A. Guilmin<!-- Original: footnote 23 --><fn xml:id="ch5-fn-23"><pubtitle>Nouv. Ann. Math.</pubtitle>, 10, 1851, 23.</fn> gave Crelle's<xref ref="ch5-fn-17" text="custom"><m>{}^{17}</m></xref> argument leading to <m>\phi(Z)</m>.
+</p>
+
+<p>
+F. Landry<!-- Original: footnote 24 --><fn xml:id="ch5-fn-24"><pubtitle>Troisième mémoire sur la théorie des nombres</pubtitle>, 1854, 23<ndash/>24.</fn> proved <xref ref="ch5-eq-3" text="custom">(3)</xref>. First, reject from <m>1, \dots, N</m> the <m>N/p</m> multiples of <m>p</m>; there remain <m>N(1-1/p)</m> numbers prime to <m>p</m>. Next, to find how many of the multiples <m>q, 2q, \dots, N</m> of <m>q</m> are prime to <m>p</m>, note that the coefficients <m>1, 2, \dots, N/q</m> contain <m>N/q\cdot(1-1/p)</m> integers prime to <m>p</m> by the first result, applied to the multiple <m>N/q</m> of <m>p</m> in place of <m>N</m>.
+</p>
+
+<p>
+Daniel Augusto da Silva<!-- Original: footnote 25 --><fn xml:id="ch5-fn-25"><pubtitle>Proprietades geraes et resoluçao directa das Congruencias binomias</pubtitle>, Lisbon, 1854. Report on same by C. Alasia, <pubtitle>Rivista di Fisica, Mat. e Sc. Nat.</pubtitle>, Pavia, 4, 1903, 13<ndash/>17; reprinted in <pubtitle>Annaes Scientificos Acad. Polyt. do Porto</pubtitle>, Coimbra, 4, 1909, 166<ndash/>192.</fn> considered any set <m>S</m> of numbers and denoted by <m>S(a)</m> the subset possessing the property <m>a</m>, by <m>S(ab)</m> the subset with the properties <m>a</m> and <m>b</m> simultaneously, by <m>(a)S</m> the subset of numbers in <m>S</m> not having property <m>a</m>; etc. Then
+<md>
+<mrow>(a)S=S-S(a)=S\{1-(a)\},</mrow>
+</md>
+symbolically. Hence
+<md>
+<mrow>(ba)S=(b)\{(a)S\}=S\{1-(a)\}\{1-(b)\},</mrow>
+<mrow>(\dots cba)S=S\{1-(a)\}\{1-(b)\}\{1-(c)\}\dots.</mrow>
+</md>
+A proof of the latter symbolic formula was given by F. Horta.<!-- Original: footnote 25a --><fn xml:id="ch5-fn-25a"><pubtitle>Annaes de Sciencias e Lettras</pubtitle>, Lisbon, 1, 1857, 705.</fn>
+</p>
+
+<p>
+With Silva, let <m>S</m> be the set <m>1, 2, \dots, n</m>, and let <m>A, B, \dots</m> be the distinct prime factors of <m>n</m>. Let properties <m>a, b, \dots</m> be divisibility by <m>A, B, \dots</m>. Then there are <m>n/A</m> terms in <m>S(a)</m>, <m>n/(AB)</m> terms in <m>S(ab), \dots</m>, and <m>\phi(n)</m> terms in <m>(\dots cba)S</m>. Hence our symbolic formula gives
+<md>
+<mrow>\phi(n)=n\left(1-\frac{1}{A}\right)\left(1-\frac{1}{B}\right)\dots.</mrow>
+</md>
+</p>
+
+<!-- page 120 (PDF 138) -->
+<p>
+E. Betti<!-- Original: footnote 26 --><fn xml:id="ch5-fn-26">Bertrand's <pubtitle>Algèbre</pubtitle>, Ital. transl. with notes by Betti, Firenze, 1856, note 5. Proof reproduced by Fontebasso<xref ref="ch5-fn-34" text="custom"><m>{}^{34}</m></xref>, pp. 74<ndash/>77.</fn> evaluated <m>\phi(m)</m>, where <m>m</m> is a product of powers of the distinct primes <m>a_1, a_2, \dots</m>. Consider the set <m>C_i</m> of the products of the <m>a</m>'s taken <m>i</m> at a time and their multiples <m>\leqq m</m>. Thus <m>C_0</m> is <m>1, \dots, m</m>, while <m>C_2</m> is
+<md>
+<mrow>a_1a_2,\ 2a_1a_2, \dots, \frac{m}{a_1a_2}\cdot a_1a_2; \qquad a_1a_3,\ 2a_1a_3, \dots, \frac{m}{a_1a_3}\cdot a_1a_3; \dots.</mrow>
+</md>
+Let <m>x</m> be an integer <m>\lt m</m> divisible by <m>a_1, \dots, a_\alpha</m>. Then <m>x</m> occurs
+<md>
+<mrow>1+\binom{\alpha}{2}+\binom{\alpha}{4}+\dots=2^{\alpha-1}</mrow>
+</md>
+times in the sets <m>C_0, C_2, C_4, \dots</m>; and <m>2^{\alpha-1}</m> times in <m>C_1, C_3, \dots</m>. Summing
+<md>
+<mrow>1-\binom{\alpha}{1}+\binom{\alpha}{2}-\binom{\alpha}{3}+\dots=0</mrow>
+</md>
+for each of the <m>m-\phi(m)</m> integers <m>\leqq m</m> having factors in common with <m>m</m>, we get
+<md>
+<mrow>m-\phi(m)-\Sigma\binom{\alpha}{1}+\Sigma\binom{\alpha}{2}-\dots=0.</mrow>
+</md>
+But <m>\Sigma\binom{\alpha}{1}</m> is the number of integers having in common with <m>m</m> one of the factors <m>a_1, a_2, \dots</m>, and hence equals <m>\Sigma\frac{m}{a_1}</m>. Next, <m>\Sigma\binom{\alpha}{2}</m> is the number of integers having in common with <m>m</m> one of the factors <m>a_1a_2, a_1a_3, \dots</m>, and hence equals <m>\Sigma\{m/(a_1a_2)\}</m>. Thus
+<md>
+<mrow>\phi(m)=m-\Sigma\frac{m}{a_1}+\Sigma\frac{m}{a_1a_2}-\dots.</mrow>
+</md>
+</p>
+
+<p>
+R. Dedekind<!-- Original: footnote 27 --><fn xml:id="ch5-fn-27"><pubtitle>Jour. für Math.</pubtitle>, 54, 1857, 21. Dirichlet-Dedekind, <pubtitle>Zahlentheorie</pubtitle>, §138.</fn> gave a general theorem on the inversion of functions (to be explained in the chapter on that subject), which for the special case of <m>\phi(n)</m> becomes a proof like Betti's. Cf. Chrystal's <pubtitle>Algebra</pubtitle>, II, 1889, 511; Mathews' <pubtitle>Theory of Numbers</pubtitle>, 1892, 5; Borel and Drach,<xref ref="ch5-fn-81" text="custom"><m>{}^{81}</m></xref> p. 27.
+</p>
+
+<p>
+J. B. Sturm<!-- Original: footnote 28 --><fn xml:id="ch5-fn-28"><pubtitle>Archiv Math. Phys.</pubtitle>, 29, 1857, 448<ndash/>452.</fn> evaluated <m>\phi(N)</m> by a method which will be illustrated for the case <m>N=15</m>. From <m>1, \dots, 15</m> delete the five multiples of 3. Among the remaining ten numbers there are as many multiples of 5 as there are multiples of 5 among the first ten numbers. Hence <m>\phi(15)=10-2=8</m>. The theorem involved is the following. From the three sets
+<md>
+<mrow>1, 2, 3,^* 4, 5; \qquad 6,^* 7, 8, 9,^* 10; \qquad 11, 12,^* 13, 14, 15^*</mrow>
+</md>
+delete (by marking with an asterisk) the multiples of 3. The numbers 11, 13, 14 which remain in the final set are congruent modulo 5 to the numbers 6, 3, 9 deleted from the earlier sets.
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 29 --><fn xml:id="ch5-fn-29"><pubtitle>Jour. de mathématiques</pubtitle>, (2), 2, 1857, 433<ndash/>440.</fn> proved by use of <xref ref="ch5-eq-4" text="custom">(4)</xref> that, for <m>|x|\lt 1</m>,
+<md>
+<mrow>\sum_{m=1}^{\infty}\frac{\phi(m)x^m}{1-x^m}=\frac{x}{(1-x)^2}, \qquad \Sigma'\frac{\phi(m)x^m}{1-x^{2m}}=\sum_{m=1}^{\infty}\frac{\phi(m)x^m}{1+x^m}=\frac{x(1+x^2)}{(1-x^2)^2},</mrow>
+</md>
+<!-- page 121 (PDF 139) -->
+where <m>m</m> in <m>\Sigma'</m> ranges only over the positive odd integers. The final fraction equals <m>x+3x^3+5x^5+\dots</m>. From the coefficient of <m>x^n</m> in the expansion of the third sum, we conclude that, if <m>n</m> is even,
+<md>
+<mrow>\Sigma(-1)^{\delta-1}\phi(d)=0 \qquad (\delta=n/d),</mrow>
+</md>
+where <m>d</m> ranges over all the divisors of <m>n</m>. Let <m>\delta_1</m> range over the odd values of <m>\delta</m>, and <m>\delta_2</m> over the even values of <m>\delta</m>; then
+<md>
+<mrow>\Sigma\phi\left(\frac{n}{\delta_1}\right)=\Sigma\phi\left(\frac{n}{\delta_2}\right)=\frac{n}{2},</mrow>
+</md>
+the value <m>n/2</m> following from <xref ref="ch5-eq-4" text="custom">(4)</xref>. Another, purely arithmetical, proof is given. Finally, by use of <xref ref="ch5-eq-4" text="custom">(4)</xref>, it is proved that, if <m>s\gt 2</m>,
+<md>
+<mrow>\sum_{n=1}^{\infty}\frac{\phi(n)}{n^s}=S_{s-1}/S_s, \qquad S_m=\sum_{n=1}^{\infty}\frac{1}{n^m}.</mrow>
+</md>
+</p>
+
+<p>
+A. Cayley<!-- Original: footnote 30 --><fn xml:id="ch5-fn-30"><pubtitle>London Ed. and Dublin Phil. Mag.</pubtitle>, (4), 14, 1857, 539<ndash/>540.</fn> discussed the solution for <m>N</m> of <m>\phi(N)=N'</m>. Set <m>N=a^\alpha b^\beta\dots</m>, where <m>a, b, \dots</m> are distinct primes. Multiply
+<md>
+<mrow>1+(a-1)\{a\}+a(a-1)\{a^2\}+\dots+a^{\alpha-1}(a-1)\{a^\alpha\}+\dots</mrow>
+</md>
+by the analogous series in <m>b</m>, etc.; the bracketed terms are to be multiplied together by enclosing their product in a bracket. The general term of the product is evidently
+<md>
+<mrow>\Pi a^{\alpha-1}(a-1)\cdot\{a^\alpha b^\beta\dots\}=\phi(N)\{N\}.</mrow>
+</md>
+Hence in the product first mentioned each of the bracketed numbers which are multiplied by the coefficient <m>N'</m> will be a solution <m>N</m> of <m>\phi(N)=N'</m>. We need use only the primes <m>a</m> for which <m>a-1</m> divides <m>N'</m>, and continue each series only so far as it gives a divisor of <m>N'</m> for the coefficient of <m>a^{\alpha-1}(a-1)</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 31 --><fn xml:id="ch5-fn-31"><pubtitle>Exercices d'analyse numérique</pubtitle>, 1859, 43<ndash/>45.</fn> proved <m>\phi(Z)=n\phi(z)</m> as had Crelle<xref ref="ch5-fn-17" text="custom"><m>{}^{17}</m></xref> and then <m>\phi(z)=\Pi(p_i-1)</m> by the usual method of excluding multiples of <m>p_1, \dots, p_n</m> in turn. By the last method he proved (pp. 125<ndash/>8) Legendre's <xref ref="ch5-eq-5" text="custom">(5)</xref>, and the more general formula preceding <xref ref="ch5-eq-5" text="custom">(5)</xref>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 32 --><fn xml:id="ch5-fn-32"><pubtitle>Quar. Jour. Math.</pubtitle>, 3, 1860, 186<ndash/>190; <pubtitle>Coll. Math. Papers</pubtitle>, 2, 225<ndash/>8.</fn> proved <xref ref="ch5-eq-4" text="custom">(4)</xref> by the method of Ettingshausen,<xref ref="ch5-fn-7" text="custom"><m>{}^{7}</m></xref> using <xref ref="ch5-eq-2" text="custom">(2)</xref> instead of <xref ref="ch5-eq-3" text="custom">(3)</xref>. By means of <xref ref="ch5-eq-4" text="custom">(4)</xref> he gave a simple proof of the first formula of Dirichlet;<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> call the left member <m>u_n</m>; since <m>[n/r]-[(n-1)/r]=1</m> or 0, according as <m>n</m> is or is not divisible by <m>r</m>,
+<md>
+<mrow>u_n-u_{n-1}=\Sigma\phi(d)=n, \qquad u_n=\frac{n(n+1)}{2}+c.</mrow>
+</md>
+The constant <m>c</m> is zero since <m>u_1=1</m>. He stated the generalization
+<md>
+<mrow>\sum_{i=1}^{n}\left\{\phi(i^r)\left(1^{r-1}+2^{r-1}+\dots+\left[\frac{n}{i}\right]^{r-1}\right)\right\}=1^r+2^r+\dots+n^r.</mrow>
+</md>
+He remarked that the theorem in its simplest form is
+<md>
+<mrow>n^r=\Sigma\{\phi(i_1{}^{r-1})\phi(i_2{}^{r-2})\dots\phi(i_{r-1})\cdot n/(i_1i_2\dots i_r)\},</mrow>
+</md>
+<!-- page 122 (PDF 140) -->
+the example given being <m>r=2</m>, <m>n=4</m>, whence the divisors of <m>n</m> are <m>1\cdot 1, 2\cdot 1, 4\cdot 1, 1\cdot 2, 2\cdot 2, 1\cdot 4</m> and the above terms are
+<md>
+<mrow>1\cdot 1\cdot 1, \qquad 1\cdot 1\cdot 1, \qquad 1\cdot 1\cdot 2, \qquad 2\cdot 1\cdot 1, \qquad 2\cdot 1\cdot 1, \qquad 4\cdot 2\cdot 1,</mrow>
+</md>
+with the sum <m>4^2</m>. [With this obscure result contrast that by Cantor.<xref ref="ch5-fn-49" text="custom"><m>{}^{49}</m></xref>]
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 33 --><fn xml:id="ch5-fn-33"><pubtitle>Zahlentheorie</pubtitle>, §11, 1863; ed. 2, 1871; ed. 3, 1879; ed. 4, 1894.</fn> completed by induction Euler's<xref ref="ch5-fn-2" text="custom"><m>{}^{2}</m></xref> method of proving <xref ref="ch5-eq-3" text="custom">(3)</xref>, obtaining at the same time the generalization that, if <m>p, q, \dots, s</m> are divisors, relatively prime in pairs, of <m>N</m>, the number of integers <m>\leqq N</m> which are divisible by no one of <m>p, \dots, s</m> is
+<md>
+<mrow>N\left(1-\frac{1}{p}\right)\left(1-\frac{1}{q}\right)\dots\left(1-\frac{1}{s}\right).</mrow>
+</md>
+A proof (§13) of <xref ref="ch5-eq-4" text="custom">(4)</xref> follows from the fact that, if <m>d</m> is a divisor of <m>N</m>, there are exactly <m>\phi(d)</m> integers <m>\leqq N</m> having with <m>N</m> the g. c. d. <m>N/d</m>.
+</p>
+
+<p>
+P. A. Fontebasso<!-- Original: footnote 34 --><fn xml:id="ch5-fn-34"><pubtitle>Saggio di una introd. all'arit. trascendente</pubtitle>, Treviso, 1867, 23<ndash/>26.</fn> repeated the last remark and gave Gauss' proof of <xref ref="ch5-eq-1" text="custom">(1)</xref>.
+</p>
+
+<p>
+E. Laguerre<!-- Original: footnote 35 --><fn xml:id="ch5-fn-35"><pubtitle>Bull. Soc. Math. France</pubtitle>, 1, 1872<ndash/>3, 77.</fn> employed any real number <m>k</m> and integer <m>m</m> and wrote <m>(m,\ m/k)</m> for the number of integers <m>\leqq m/k</m> which are prime to <m>m</m>. By continuous variation of <m>k</m> he proved that
+<md>
+<mrow>\Sigma(d,\ d/k)=[m/k],</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>m</m>. For <m>k=1</m>, this reduces to <xref ref="ch5-eq-4" text="custom">(4)</xref>.
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 36 --><fn xml:id="ch5-fn-36"><pubtitle>Jour. für Math.</pubtitle>, 77, 1874, 289<ndash/>91.</fn> obtained an asymptotic value for <m>\phi(1)+\dots+\phi(G)</m> for <m>G</m> large. He employed the function <m>\mu(n)</m> [see <xref ref="ch19" text="custom">Ch. XIX</xref>] and proved that
+<md>
+<mrow>\sum_{m=1}^{G}\phi(m)=\tfrac{1}{2}\sum_{n=1}^{G}\mu(n)\left\{\left[\frac{G}{n}\right]^2+\left[\frac{G}{n}\right]\right\}=\frac{3}{\pi^2}G^2+\Delta</mrow>
+<mrow>|\Delta|\lt G(\tfrac{1}{2}\log_eG+\tfrac{1}{2}C+\tfrac{5}{8})+1,</mrow>
+</md>
+where <m>C</m> is Euler's constant <m>0.57721\dots</m>. This upper limit for <m>\Delta</m> is more exact than that by Dirichlet.<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref>
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 37 --><fn xml:id="ch5-fn-37"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 14, 1875, 276.</fn> stated that, if <m>n=a^\alpha b^\beta\dots</m> <m>(a, b, \dots \text{ distinct primes})</m>,
+<md>
+<mrow>n=\phi(n)+\Sigma a^{\alpha-1}\phi\left(\frac{n}{a^\alpha}\right)+\Sigma a^{\alpha-1}b^{\beta-1}\phi\left(\frac{n}{a^\alpha b^\beta}\right)+\dots+a^{\alpha-1}b^{\beta-1}\dots.</mrow>
+</md>
+</p>
+
+<p>
+Moret-Blanc<!-- Original: footnote 38 --><fn xml:id="ch5-fn-38"><pubtitle>Ibid.</pubtitle>, p. 374. L. Gegenbauer, <pubtitle>Monatsh. Math. Phys.</pubtitle>, 4, 1893, 184, gave a generalization to primary complex numbers.</fn> proved the latter by noting that the first sum is the number of integers <m>\lt n</m> which are divisible by a single one of the primes <m>a, b, \dots</m>, the second sum is the number of integers <m>\lt n</m> divisible by two of the primes, <m>\dots</m>, while <m>a^{\alpha-1}b^{\beta-1}\dots</m> is the number of integers <m>\lt n</m> divisible by all those primes.
+</p>
+
+<p>
+H. J. S. Smith<!-- Original: footnote 39 --><fn xml:id="ch5-fn-39"><pubtitle>Proc. London Math. Soc.</pubtitle>, 7, 1875<ndash/>6, 208<ndash/>212; <pubtitle>Coll. Papers</pubtitle>, 2, 161.</fn> considered the <m>m</m>-rowed determinant <m>\Delta_m</m> having as the element in the <m>i</m>th row and <m>j</m>th column the g. c. d. <m>(i, j)</m> of <m>i</m>, <m>j</m>. Let <m>l_1=m</m>,
+<!-- page 123 (PDF 141) -->
+<m>l_2, l_3, \dots</m> be those divisors of <m>m=p^\alpha q^\beta\dots t^\tau</m> which are given by the expansion of the product
+<md>
+<mrow>\phi(m)=(p^\alpha-p^{\alpha-1})\dots(t^\tau-t^{\tau-1})=l_1-l_2+l_3-\dots-l_s.</mrow>
+</md>
+It is proved that
+<md>
+<mrow>\phi(m, k)\equiv(l_1, k)-(l_2, k)+\dots-(l_s, k)</mrow>
+</md>
+[called Smith's function by Lucas,<xref ref="ch5-fn-72" text="custom"><m>{}^{72}</m></xref> p. 407] is zero if <m>k\lt m</m>, but equals <m>\phi(m)</m> if <m>k=m</m>. Hence if to the <m>m</m>th column of <m>\Delta_m</m> we add the columns with indices <m>l_3, l_5, \dots</m> and subtract the columns with indices <m>l_2, l_4, \dots</m>, we obtain an equal determinant in which the elements of the <m>m</m>th column are zero with the exception of the element <m>\phi(m)</m>. Hence <m>\Delta_m=\Delta_{m-1}\phi(m)</m>, so that
+<md>
+<!-- Original: (6) -->
+<mrow xml:id="ch5-eq-6" number="yes">\Delta_m=\phi(1)\phi(2)\dots\phi(m).</mrow>
+</md>
+</p>
+
+<p>
+If we replace the element <m>\delta=(i, j)</m> by any function <m>f(\delta)</m> of <m>\delta</m>, we obtain a determinant equal to <m>F(1)\dots F(m)</m>, where
+<md>
+<mrow>F(m)=f(m)-\Sigma f\left(\frac{m}{p}\right)+\Sigma f\left(\frac{m}{pq}\right)-\dots.</mrow>
+</md>
+Particular cases are noted. For <m>f(\delta)=\delta^k</m>, <m>F(m)</m> becomes Jordan's<xref ref="ch5-fn-200" text="custom"><m>{}^{200}</m></xref> function <m>J_k(m)</m>. Next, if <m>f(\delta)</m> is the sum of the <m>k</m>th powers of the divisors of <m>\delta</m>, then <m>F(m)=m^k</m>. Finally, if <m>f(\delta)=1^k+2^k+\dots+\delta^k</m>, it is stated erroneously that <m>F(m)</m> is the sum <m>\phi_k(m)</m> of the <m>k</m>th powers of the integers <m>\leqq m</m> and prime to <m>m</m>. [Smith overlooked the factors <m>a^k, a^kb^k, \dots</m> in Thacker's<xref ref="ch5-fn-150" text="custom"><m>{}^{150}</m></xref> first expression for <m>\phi_k(n)</m>, which is otherwise of the desired form <m>F(n)</m>. The determinant is not equal to <m>\phi_k(1)\dots\phi_k(m)</m>, as the simple case <m>k=1</m>, <m>m=2</m>, shows.]
+</p>
+
+<p>
+In the main theorem we may replace <m>1, \dots, m</m> by any set of distinct numbers <m>\mu_1, \dots, \mu_m</m> such that every divisor of each <m>\mu_i</m> is a number of the set; the determinant whose element in the <m>i</m>th row and <m>j</m>th column is <m>f(\delta)</m>, where <m>\delta=(\mu_i, \mu_j)</m>, equals <m>F(\mu_1)\dots F(\mu_m)</m>. Examples of sets of <m>\mu</m>'s are the numbers in their natural order with the multiples of given primes rejected; the numbers composed of given primes; and the numbers without square factors.
+</p>
+
+<p>
+R. Dedekind<!-- Original: footnote 40 --><fn xml:id="ch5-fn-40"><pubtitle>Jour. für Math.</pubtitle>, 83, 1877, 288. Cf. H. Weber, <pubtitle>Elliptische Functionen</pubtitle>, 1891, 244<ndash/>5; ed. 2, 1908 (<pubtitle>Algebra III</pubtitle>), 234<ndash/>5.</fn> proved that, if <m>n</m> be decomposed in every way into a product <m>ad</m>, and if <m>e</m> is the g. c. d. of <m>a</m>, <m>d</m>, then
+<md>
+<mrow>\Sigma\frac{a}{e}\phi(e)=n\Pi\left(1+\frac{1}{p}\right),</mrow>
+</md>
+where <m>a</m> ranges over all divisors of <m>n</m>, and <m>p</m> over the prime divisors of <m>n</m>.
+</p>
+
+<p>
+P. Mansion<!-- Original: footnote 41 --><fn xml:id="ch5-fn-41"><pubtitle>Messenger Math.</pubtitle>, 7, 1877<ndash/>8, 81<ndash/>2.</fn> stated that Smith's relation <xref ref="ch5-eq-6" text="custom">(6)</xref> yields a true relation if we replace the elements <m>1, 2, \dots</m> of the determinant <m>\Delta_m</m> by any symbols <m>x_1, x_2, \dots</m>, and replace <m>\phi(m)</m> by <m>x_{l_1}-x_{l_2}+x_{l_3}-\dots</m>. [But the latter is only another form of Smith's <m>F(m)</m> when we write <m>x_\delta</m> for Smith's <m>f(\delta)</m>, so that the generalization is the same as Smith's.]
+</p>
+
+<!-- page 124 (PDF 142) -->
+<p>
+P. Mansion<!-- Original: footnote 42 --><fn xml:id="ch5-fn-42"><pubtitle>Annales de la Soc. Sc., Bruxelles</pubtitle>, 2, II, 1877<ndash/>8, 211<ndash/>224. Reprinted in Mansion's <pubtitle>Sur la théorie des nombres</pubtitle>, Gand, 1878, §3, pp. 3<ndash/>16.</fn> proved <xref ref="ch5-eq-6" text="custom">(6)</xref>, showing that <m>\phi(m, k)</m> equals <m>\phi(m)</m> or 0, according as <m>m</m> is or is not a divisor of <m>k</m>. [Cf. Bachmann, <pubtitle>Niedere Zahlentheorie</pubtitle>, I, 1902, 97<ndash/>8.] He repeated his<xref ref="ch5-fn-41" text="custom"><m>{}^{41}</m></xref> <q>generalization.</q> He stated that if <m>a</m> and <m>b</m> are relatively prime, the products of the <m>\phi(a)</m> numbers <m>\lt a</m> and prime to <m>a</m> by the numbers <m>\lt b</m> and prime to <m>b</m> give the numbers <m>\lt ab</m> and prime to <m>ab</m> [false for <m>a=4</m>, <m>b=3</m>; cf. Mansion<xref ref="ch5-fn-44" text="custom"><m>{}^{44}</m></xref>]. His proof of <xref ref="ch5-eq-4" text="custom">(4)</xref> should have been credited to Catalan.<xref ref="ch5-fn-11" text="custom"><m>{}^{11}</m></xref>
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 43 --><fn xml:id="ch5-fn-43"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 103<ndash/>112.</fn> gave a condensation and slight modification of Mansion's<xref ref="ch5-fn-42" text="custom"><m>{}^{42}</m></xref> paper. C. Le Paige (<em>ibid.</em>, pp. 176<ndash/>8) proved Mansion's<xref ref="ch5-fn-44" text="custom"><m>{}^{44}</m></xref> theorem that every product equals a determinant formed from the factors.
+</p>
+
+<p>
+P. Mansion<!-- Original: footnote 44 --><fn xml:id="ch5-fn-44"><pubtitle>Bull. Acad. R. Sc. de Belgique</pubtitle>, (2), 46, 1878, 892<ndash/>9.</fn> proved that the determinant <m>|c_{ij}|</m> of order <m>n</m> equals <m>x_1x_2\dots x_n</m> if <m>c_{ij}=\Sigma x_p</m>, where <m>p</m> ranges over the divisors of the g. c. d. of <m>i</m>, <m>j</m>. To obtain a <q>generalization</q> of Smith's theorem, set <m>z_1=x_1</m>, <m>z_2=x_1+x_2, \dots</m>, <m>z_i=\Sigma x_d</m>, where <m>d</m> ranges over all the divisors of <m>i</m>. Solving, we get
+<md>
+<mrow>x_m=z_m-z_{l_2}+z_{l_3}-\dots,</mrow>
+</md>
+where the <m>l</m>'s are defined above.<xref ref="ch5-fn-39" text="custom"><m>{}^{39}</m></xref> Thus each <m>c_{ij}</m> is a <m>z</m>. For example, if <m>n=4</m>,
+<md>
+<mrow>|c_{ij}|=\begin{vmatrix} z_1 &amp; z_1 &amp; z_1 &amp; z_1 \\ z_1 &amp; z_2 &amp; z_1 &amp; z_2 \\ z_1 &amp; z_1 &amp; z_3 &amp; z_1 \\ z_1 &amp; z_2 &amp; z_1 &amp; z_4 \end{vmatrix}.</mrow>
+</md>
+For <m>z_i=i</m>, <m>x_i</m> becomes <m>\phi(i)</m> and we get <xref ref="ch5-eq-6" text="custom">(6)</xref>. [As explained in connection with Mansion's<xref ref="ch5-fn-41" text="custom"><m>{}^{41}</m></xref> first paper, the generalization is due to Smith.]
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 45 --><fn xml:id="ch5-fn-45"><pubtitle>Amer. Jour. Math.</pubtitle>, 2, 1879, 361, 378; <pubtitle>Coll. Papers</pubtitle>, 3, 321, 337. <pubtitle>Nature</pubtitle>, 37, 1888, 152<ndash/>3.</fn> called <m>\phi(n)</m> the totient <m>\tau(n)</m> of <m>n</m>, and defined the totitives of <m>n</m> to be the integers <m>\lt n</m> and prime to <m>n</m>.
+</p>
+
+<p>
+F. de Rocquigny<!-- Original: footnote 46 --><fn xml:id="ch5-fn-46"><pubtitle>Les Mondes, Revue Hebdom. des Sciences</pubtitle>, 48, 1879, 327.</fn> stated that, if <m>\phi^2(N)</m> denotes <m>\phi\{\phi(N)\}</m>, etc.,
+<md>
+<mrow>\phi^p(N^m)=\phi^{p-2}(N^{m-2})\cdot\phi^{p-1}\{(N-1)^2\},</mrow>
+</md>
+if <m>N</m> is a prime and <m>m\gt 2</m>, <m>p\gt 2</m>. He stated incorrectly (<em>ibid.</em>, 50, 1879, 604) that the number of integers <m>\leqq P</m> which are prime to <m>N=a^\alpha b^\beta\dots</m> is <m>P(1-1/a)(1-1/b)\dots</m>.
+</p>
+
+<p>
+A. Minine<!-- Original: footnote 47 --><fn xml:id="ch5-fn-47"><pubtitle>Ibid.</pubtitle>, 51, 1880, 333. <pubtitle>Math. Soc. of Moscow</pubtitle>, 1880. <pubtitle>Jour. de math. élém. et spéc.</pubtitle>, 1880, 278.</fn> noted that the last result is correct for the case in which <m>P</m> is divisible by each prime factor <m>a, b, \dots</m> of <m>N</m>. He wrote symbolically <m>nE\frac{(1)}{x}</m> for <m>[n/x]</m>, the greatest integer <m>\leqq n/x</m>. By deleting from <m>1, \dots, P</m> the <m>[P/a]</m> numbers divisible by <m>a</m>, then the multiples of <m>b</m>, etc., we obtain for the number of integers <m>\leqq P</m> which are prime to <m>N</m> the expression
+<md>
+<mrow>\phi(N)_P=P\left\{1-E\frac{(1)}{a}\right\}\left\{1-E\frac{(1)}{b}\right\}\dots</mrow>
+</md>
+[equivalent to <xref ref="ch5-eq-5" text="custom">(5)</xref>]. If <m>N, N', N'', \dots</m> are relatively prime by twos,
+<!-- page 125 (PDF 143) -->
+<md>
+<mrow>\phi(N)_P\cdot\phi(N')_{P'}\cdot\phi(N'')_{P''}\dots=\phi(NN'N''\dots)_P\cdot P'P''\dots.</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 48 --><fn xml:id="ch5-fn-48"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 267<ndash/>9. Also Lucas,<xref ref="ch5-fn-72" text="custom"><m>{}^{72}</m></xref> p. 403.</fn> stated and Radicke proved that
+<md>
+<mrow>\sum_{a=1}^{n}\psi(a, n)=\sum_{k=2}^{n}\phi(k), \qquad \sum_{a=1}^{n-1}a\psi(a, n)=\tfrac{1}{2}\sum_{k=2}^{n}k\phi(k),</mrow>
+</md>
+if <m>\psi(a, n)</m> is the number of integers <m>\gt a</m>, prime to <m>a</m> and <m>\leqq n</m>.
+</p>
+
+<p>
+H. G. Cantor<!-- Original: footnote 49 --><fn xml:id="ch5-fn-49"><pubtitle>Göttingen Nachrichten</pubtitle>, 1880, 161; <pubtitle>Math. Ann.</pubtitle>, 16, 1880, 583<ndash/>8.</fn> proved by use of <m>\zeta</m>-functions that
+<md>
+<mrow>\Sigma\nu_0{}^{\rho-1}\nu_1^{\rho-2}\dots\nu_{\rho-2}^1\phi(\nu_0)\phi(\nu_1)\dots\phi(\nu_{\rho-1})=n^\rho,</mrow>
+</md>
+summed for all distinct sets of positive integral solutions <m>\nu_0, \dots, \nu_{\rho-1}</m> of <m>\nu_0\dots\nu_\rho=n</m>, and noted that this result can be derived from the special case <xref ref="ch5-eq-4" text="custom">(4)</xref>.
+</p>
+
+<p>
+O. H. Mitchell<!-- Original: footnote 50 --><fn xml:id="ch5-fn-50"><pubtitle>Amer. Jour. Math.</pubtitle>, 3, 1880, 294.</fn> defined the <m>a</m>-totient <m>\tau_a(k)</m> of <m>k=a^tb^u\dots</m> (where <m>a, b, \dots</m> are distinct primes) to be the number of integers <m>\lt k</m> which are divisible by <m>a</m>, but by no one of the remaining prime factors <m>b, c, \dots</m> of <m>k</m>. Similarly, the <m>ab</m>-totient <m>\tau_{ab}(k)</m> of <m>k</m> is the number of integers <m>\lt k</m> which are divisible by <m>a</m> and <m>b</m>, but not by <m>c, \dots</m>; etc. If <m>k=a^tb^uc^v</m>,
+<md>
+<mrow>\tau_a(k)=a^{t-1}\phi(b^uc^v), \qquad \tau_{ab}(k)=a^{t-1}b^{u-1}\phi(c^v), \qquad \tau_{abc}(k)=a^{t-1}b^{u-1}c^{v-1},</mrow>
+<mrow>\phi(k)+\sum_3\tau_a(k)+\sum_3\tau_{ab}(k)+\tau_{abc}(k)=k.</mrow>
+</md>
+If <m>\sigma</m> contains the same primes as <m>s</m>, but with the same exponents as in <m>k</m>, so that <m>\sigma=a^t</m> if <m>s=a</m>, it is stated (p. 302) that
+<md>
+<mrow>\tau_s(k)=\frac{\sigma}{s}\phi\left(\frac{k}{\sigma}\right).</mrow>
+</md>
+</p>
+
+<p>
+C. Crone<!-- Original: footnote 51 --><fn xml:id="ch5-fn-51"><pubtitle>Tidsskrift for Mathematik</pubtitle>, (4), 4, 1880, 158<ndash/>9.</fn> evaluated <m>\phi(n)</m> by an argument valid only when <m>n</m> is a product of distinct primes <m>p_1, \dots, p_q</m>. The number of integers <m>\lt n</m> having a factor in common with <m>n</m> is then
+<md>
+<mrow>A=\Sigma\left(\frac{n}{p_1}-1\right)-\Sigma\left(\frac{n}{p_1p_2}-1\right)+\dots+(-1)^q\Sigma\left(\frac{n}{p_1\dots p_{q-1}}-1\right).</mrow>
+</md>
+The sum of the second terms of each sum is
+<md>
+<mrow>-\binom{q}{1}+\binom{q}{2}-\dots-(-1)^q\binom{q}{q-1}=-1-(-1)^q.</mrow>
+</md>
+Hence the number of integers <m>\lt n</m> and prime to <m>n</m> is
+<md>
+<mrow>n-1-A=n-\Sigma\frac{n}{p_1}+\Sigma\frac{n}{p_1p_2}-\dots-(-1)^q\Sigma\frac{n}{p_1\dots p_{q-1}}+(-1)^q</mrow>
+<mrow>=n\left(1-\frac{1}{p_1}\right)\dots\left(1-\frac{1}{p_q}\right),</mrow>
+</md>
+provided <m>n=p_1\dots p_q</m>. [To modify the proof to make it valid for any <m>n</m>, we need only add to <m>A</m> the term
+<md>
+<mrow>-(-1)^q\left(\frac{n}{p_1\dots p_q}-1\right)</mrow>
+</md>
+and hence replace <m>(-1)^q</m> by <m>(-1)^qn/(p_1\dots p_q)</m> in <m>n-1-A</m>.]
+</p>
+
+<!-- page 126 (PDF 144) -->
+<p>
+Franz Walla<!-- Original: footnote 52 --><fn xml:id="ch5-fn-52"><pubtitle>Archiv Math. Phys.</pubtitle>, 66, 1881, 353<ndash/>7.</fn> considered the product <m>P</m> of the first <m>n</m> primes <m>\gt 1</m>. Let <m>x_1, \dots, x_\nu</m> be the integers <m>\lt P/2</m> and prime to <m>P</m>, so that <m>\nu=\phi(P)/2</m>. Then, if <m>n\gt 2</m>, half of the <m>x</m>'s are <m>\equiv 1 \pmod{4}</m> and the others are <m>\equiv 3 \pmod{4}</m>. Also, the absolute values of <m>\frac{1}{2}P-2x_j</m> <m>(j=1, \dots, \nu)</m> are the <m>x</m>'s in some order. Half of the <m>x</m>'s are <m>\lt P/4</m>.
+</p>
+
+<p>
+J. Perott<!-- Original: footnote 53 --><fn xml:id="ch5-fn-53"><pubtitle>Bull. des Sc. Math. et Astr.</pubtitle>, (2), 5, I, 1881, 37<ndash/>40.</fn> proved that
+<md>
+<mrow>\Phi(N)\equiv\sum_{h=1}^{N}\phi(h)=\tfrac{1}{2}+\tfrac{1}{2}\left\{N^2-\Sigma\left[\frac{N}{p_i}\right]^2+\Sigma\left[\frac{N}{p_ip_j}\right]^2-\dots\right\},</mrow>
+</md>
+the context showing that the summations extend over all the primes <m>p_i</m> for which <m>1\lt p_i\leqq N</m> [Lucas<xref ref="ch5-fn-72" text="custom"><m>{}^{72}</m></xref>]. He proved that
+<md>
+<mrow>\lim_{N=\infty}\frac{\Phi(N)}{N^2}=\frac{3}{\pi^2}</mrow>
+</md>
+and gave a table showing the approximation of <m>3N^2/\pi^2</m> to <m>\Phi(N)</m> for <m>N\leqq 100</m>. The last formula, proved earlier by Dirichlet<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> and Mertens,<xref ref="ch5-fn-36" text="custom"><m>{}^{36}</m></xref> was proved by G. H. Halphen<!-- Original: footnote 54 --><fn xml:id="ch5-fn-54"><pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 634<ndash/>7.</fn> by the use of integrals and <m>\zeta</m>-functions.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 54a --><fn xml:id="ch5-fn-54a"><pubtitle>Amer. Jour. Math.</pubtitle>, 5, 1882, 124; <pubtitle>Coll. Math. Papers</pubtitle>, 3, 611.</fn> defined the frequency <m>\delta</m> of a divisor <m>d</m> of one or more given integers <m>a, b, \dots, l</m> to be the number of the latter which are divisible by <m>d</m>. By use of <xref ref="ch5-eq-4" text="custom">(4)</xref> he proved the generalization
+<md>
+<mrow>\sum_d\delta\,\phi(d)=a+b+\dots+l.</mrow>
+</md>
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 55 --><fn xml:id="ch5-fn-55"><pubtitle>Phil. Mag.</pubtitle>, 15, 1883, 251<ndash/>7; 16, 1883, 230<ndash/>3; <pubtitle>Coll. Math. Papers</pubtitle>, 4, 101<ndash/>9. Cf. Sylvester.<xref ref="ch5-fn-84" text="custom"><m>{}^{84}</m></xref></fn> stated that the number of [irreducible proper] fractions whose numerator and denominator are <m>\leqq j</m> is <m>T(j)=\phi(1)+\dots+\phi(j)</m>, and that
+<md>
+<mrow>\sum_{k=1}^{j}T\left[\frac{j}{k}\right]\equiv\sum_{k=1}^{j}\sum_{i=1}^{[j/k]}\phi(i)=\frac{j^2+j}{2},</mrow>
+</md>
+whence <m>T(j)/j^2</m> approximates <m>3/\pi^2</m> as <m>j</m> increases indefinitely.
+</p>
+
+<p>
+If <m>u(x)</m> denotes the sum of all the integers <m>\lt x</m> and prime to <m>x</m>, and if <m>U(j)=u(1)+\dots+u(j)</m>, then <m>U(j)</m> is the sum of the numerators in the above set of fractions, and<!-- Original: footnote * (an editorial note) --><fn xml:id="ch5-fn-star-144">With denominator 3, but corrected to 6 by Sylvester,<xref ref="ch5-fn-56" text="custom"><m>{}^{56}</m></xref> which accords with Cesàro.<xref ref="ch5-fn-65" text="custom"><m>{}^{65}</m></xref> The editor of Sylvester's Papers stated in both places that the second member should be <m>j(j+1)(2j+1)/12</m>, evidently wrong for <m>j=2</m>.</fn>
+<md>
+<mrow>\sum_{k=1}^{j}kU\left[\frac{j}{k}\right]=\tfrac{1}{6}j(j+1)(j+2).</mrow>
+</md>
+When <m>j</m> increases indefinitely, <m>U(j)/j^3</m> approximates <m>1/\pi^2</m>. For each integer <m>n\leqq 1000</m> the values of <m>\phi(n)</m>, <m>T(n)</m>, <m>3n^2/\pi^2</m> are tabulated.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 56 --><fn xml:id="ch5-fn-56"><pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 409<ndash/>13, 463<ndash/>5; <pubtitle>Coll. Math. Papers</pubtitle>, 4, 84<ndash/>90. Proofs by F. Rogel and H. W. Curjel, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 66, 1897, 62<ndash/>4; 70, 1899, 56.</fn> stated the preceding results and noted that the first formula is equivalent to
+<md>
+<mrow>\sum_{r=1}^{\infty}\left[\frac{j}{r}\right]\phi(r)=\tfrac{1}{2}(j^2+j).</mrow>
+</md>
+<!-- page 127 (PDF 145) -->
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 57 --><fn xml:id="ch5-fn-57"><pubtitle>Mém. Soc. R. Sc. de Liège</pubtitle>, (2), 10, 1883, No. 6, 74.</fn> proved that, if <m>f</m> is any function,
+<md>
+<mrow>\sum_{n=1}\frac{x^nf(n)}{1-x^n}=\sum_{n=1}^{\infty}x^nF(n), \qquad F(n)\equiv\Sigma f(d),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m>. For <m>f=\phi</m>, we have <m>F(x)=x</m> and obtain Liouville's<xref ref="ch5-fn-29" text="custom"><m>{}^{29}</m></xref> first formula. By the same specialization (p. 64) of another formula (given in <xref ref="ch10" text="custom">Chapter X</xref> on sums of divisors<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref>), Cesàro derived the final formula of Liouville.<xref ref="ch5-fn-29" text="custom"><m>{}^{29}</m></xref> If <m>(n, j)</m> is the g. c. d. of <m>n</m> and <m>j</m>, then (p. 77, p. 80)
+<md>
+<!-- The page prints the last fraction as n over a blank: its denominator is not printed (checked at 600 dpi); d is supplied. -->
+<mrow>\sum_{j=1}^{n}(n, j)=\Sigma d\phi\left(\frac{n}{d}\right), \qquad \Sigma\frac{1}{(n, j)}=\frac{1}{n}\Sigma d\phi(d), \qquad \Sigma\phi(n, j)=\Sigma\phi(d)\phi\left(\frac{n}{d}\right).</mrow>
+</md>
+<!-- UNREADABLE: PDF page 145, the denominator of the last fraction phi(n/-) is missing from the print; d supplied as the mathematics requires -->
+If (p. 94) <m>p</m> is one of the integers <m>\alpha, \beta, \dots \leqq n</m> and prime to <m>n</m>,
+<md>
+<mrow>\Sigma g(\alpha)F(\alpha)=\Sigma G(\alpha)f(\alpha), \qquad F(x)\equiv\Sigma f(d), \qquad G(p)\equiv\sum_\alpha g(p\alpha),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>x</m>. For <m>g(x)=1</m>, this gives
+<md>
+<mrow>\sum_\alpha f(\alpha)\phi(n,\ n/\alpha)=\Sigma F(\alpha),</mrow>
+</md>
+where (p. 96) <m>\phi(n, x)</m> is the number of integers <m>\leqq x</m> and prime to <m>n</m>. Cesàro (pp. 144<ndash/>151, 302<ndash/>3) discussed and modified Perott's<xref ref="ch5-fn-53" text="custom"><m>{}^{53}</m></xref> proof of his first formula, criticizing his replacement of <m>[n/k]</m> by <m>n/k</m> for <m>n</m> large. He gave (pp. 153<ndash/>6) a simple proof that the mean<xref ref="ch5-fn-67" text="custom"><m>{}^{67}</m></xref> of <m>\phi(n)</m> is <m>6n/\pi^2</m> and reproduced the proofs by Dirichlet<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> and Mertens,<xref ref="ch5-fn-36" text="custom"><m>{}^{36}</m></xref> the last essentially the same as Perott's. For <m>\zeta(m)=1+1/2^m+1/3^m+\dots</m>,
+<md>
+<mrow>\Sigma\frac{1}{\alpha^m}\ (m\gt 1), \qquad \Sigma\frac{1}{\alpha}, \qquad \Sigma\frac{1}{\alpha^m\phi(\alpha)}\ (m\gt 1), \qquad \Sigma\frac{1}{\phi(\alpha)}</mrow>
+</md>
+equal asymptotically (pp. 167<ndash/>9)
+<md>
+<mrow>\zeta(m)/\zeta(m+1), \qquad (6\log n)/\pi^2, \qquad \zeta(m+1), \qquad \log n.</mrow>
+</md>
+As a corollary (p. 251) to Mansion's<xref ref="ch5-fn-41" text="custom"><m>{}^{41}</m></xref> generalization of Smith's theorem we have the result that the determinant of order <m>n^2</m>, each element being 1 or 0 according as the g. c. d. of its two indices is or is not a perfect square, equals <m>(-1)^{a+b+\dots}</m>, where <m>p^aq^b\dots</m> is the value of <m>n!</m> expressed in terms of its prime factors.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 58 --><fn xml:id="ch5-fn-58"><pubtitle>Atti Reale Accad. Lincei</pubtitle>, (4), 1, 1884<ndash/>5, 709<ndash/>711.</fn> considered any function <m>F(x, y)</m> of the g. c. d. of <m>x</m>, <m>y</m>, and the determinant <m>\Delta_n</m> of order <m>n</m> having the element <m>F(u_i, u_j)</m> in the <m>i</m>th row and <m>j</m>th column, where <m>u_1, \dots, u_n</m> are integers in ascending order such that each divisor of every <m>u_i</m> is a <m>u</m>. Employing the function <m>\mu(n)</m> [see <xref ref="ch19" text="custom">Ch. XIX</xref>], he noted that
+<md>
+<mrow>\sum_{i=1}^{n}\mu\left(\frac{u_n}{u_i}\right)F(u_r, u_i)=f(u_n) \text{ or } 0,</mrow>
+</md>
+<!-- page 128 (PDF 146) -->
+according as <m>u_r</m> is or is not divisible by <m>u_n</m>, while
+<md>
+<mrow>f(x)=\mu(x)F(1)+\mu\left(\frac{x}{2}\right)F(2)+\mu\left(\frac{x}{3}\right)F(3)+\dots.</mrow>
+</md>
+Hence if we multiply the elements of the <m>i</m>th column of <m>\Delta_n</m> by <m>\mu(u_n/u_i)</m> and add the products to the last column for <m>i=1, \dots, n-1</m>, the new elements of the last column are zero except the final element, which is <m>f(u_n)</m>. Thus
+<md>
+<mrow>\Delta_n=f(u_n)\Delta_{n-1}=f(u_1)f(u_2)\dots f(u_n).</mrow>
+</md>
+[These results are due to Smith,<xref ref="ch5-fn-39" text="custom"><m>{}^{39}</m></xref> not merely the case <m>u_i=i</m> as stated.]
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 59 --><fn xml:id="ch5-fn-59"><pubtitle>Atti. Reale Accad. Lincei</pubtitle>, (4), 1, 1884<ndash/>5, 711<ndash/>5.</fn> noted that <m>|u_{ij}|=f(1)\dots f(n)</m> if
+<md>
+<mrow>u_{ij}=\sum_{\nu=1}^{n}f(\nu)h\left(\frac{i}{\nu}\right)h_1\left(\frac{j}{\nu}\right),</mrow>
+</md>
+where the function <m>h</m> has the property that the determinant with the general element <m>h(i/j)</m> is unity, and similarly for <m>h_1</m>.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 60 --><fn xml:id="ch5-fn-60"><pubtitle>Mathesis</pubtitle>, 5, 1885, 248<ndash/>9.</fn> gave the last result for the case in which <m>h(x)=h_1(x)=1</m> or 0 according as <m>x</m> is or is not an integer. P. Mansion (p. 250) stated that he<xref ref="ch5-fn-44" text="custom"><m>{}^{44}</m></xref> had employed a similar proof.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 61 --><fn xml:id="ch5-fn-61"><pubtitle>Giornale di Mat.</pubtitle>, 23, 1885, 182<ndash/>197.</fn> duplicated his paper<xref ref="ch5-fn-58" text="custom"><m>{}^{58}</m></xref> and transformed its final result into
+<md>
+<mrow>\left|\frac{1}{F[i, j]}\right|_n=\frac{f(1)f(2)\dots f(n)}{F^2(n!)},</mrow>
+</md>
+where <m>[i, j]=ij/(i, j)</m> is the l. c. m. of <m>i</m>, <m>j</m>, and <m>F(x)</m> is a function such that <m>F(xy)=F(x)F(y)</m>. In particular, if <m>F(x)=1/x</m>, then <m>f(x)=\phi(x)\pi(x)/x^2</m>, where <m>\pi(n)</m> is the product of the negatives of the distinct prime factors of <m>n</m>. Hence
+<md>
+<mrow>|[i, j]|_n=\phi(1)\dots\phi(n)\pi(1)\dots\pi(n).</mrow>
+</md>
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 62 --><fn xml:id="ch5-fn-62"><pubtitle>Annales de l'école normale sup.</pubtitle>, (3), 2, 1885, 425<ndash/>435.</fn> investigated the <m>r</m>-rowed minors of the <m>n</m>-rowed determinant whose general element is <m>F(\delta)=F(i, j)</m>, where <m>\delta</m> is the g. c. d. of <m>i</m>, <m>j</m>. It is shown that the <m>(n-\nu)</m>-rowed determinant whose general element is <m>F(i+\nu, j+\nu)</m> is equal to the sum of certain products of <m>f(1), \dots, f(n)</m> taken <m>n-\nu</m> at a time, the case <m>\nu=0</m> being Smith's theorem. Here
+<md>
+<mrow>f(x)=\sum_j\mu\left(\frac{x}{j}\right)F(j), \qquad F(x)=\Sigma f(d) \qquad (d \text{ divisor of } x).</mrow>
+</md>
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 63 --><fn xml:id="ch5-fn-63"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 4, 1885, 56.</fn> stated that the <m>(n-1)</m>-rowed determinant, whose general element <m>u_{ij}</m> equals the number of divisors common to <m>i+1</m> and <m>j+1</m>, equals the number of integers <m>\leqq n</m> deprived of square factors <m>\gt 1</m>.
+</p>
+
+<!-- page 129 (PDF 147) -->
+<p>
+Cesàro<!-- Original: footnote 64 --><fn xml:id="ch5-fn-64"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 5, 1886, 44<ndash/>47.</fn> employed <m>F(n)=\Sigma f(d)</m>, <m>G(n)=\Sigma g(d)</m>, where <m>d</m> ranges over the divisors of <m>n</m>, and proved that
+<md>
+<mrow>\begin{vmatrix} 0 &amp; G(1) &amp; G(2) &amp; \dots &amp; G(n) \\ G(1) &amp; F(1, 1) &amp; F(1, 2) &amp; \dots &amp; F(1, n) \\ \dots\dots &amp; \dots\dots &amp; \dots\dots &amp; \dots &amp; \dots\dots \\ G(n) &amp; F(n, 1) &amp; F(n, 2) &amp; &amp; F(n, n) \end{vmatrix}=-f(1)\dots f(n)\sum_{\nu=1}^{n}\frac{g^2(\nu)}{f(\nu)}.</mrow>
+</md>
+In particular, if <m>F(n)</m> is the number of divisors of <m>n</m> and if <m>G(n)</m> is the number of prime divisors of <m>n</m>, the determinant, apart from signs, equals the number of primes <m>\leqq n</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 65 --><fn xml:id="ch5-fn-65"><pubtitle>Annali di Mat.</pubtitle>, (2), 14, 1886<ndash/>7, 143<ndash/>6.</fn> wrote <m>(a, b)</m> for the g. c. d. of <m>a</m>, <m>b</m>. If <m>F(n)=\Sigma f(d)</m>, where <m>d</m> ranges over the divisors of <m>n</m>, then
+<md>
+<mrow>\sum_{i=1}^{N}F\{(n, i)\}=\Sigma f(d)N/d.</mrow>
+</md>
+In particular, if <m>I_\epsilon(n)</m> is the number of irreducible fractions <m>\leqq\epsilon</m> of denominator <m>n</m>,
+<md>
+<mrow>I_\epsilon(n)=\Sigma\left[\frac{n\epsilon}{d}\right]\mu(d), \qquad \Sigma I_\epsilon(d)=[n\epsilon].</mrow>
+</md>
+The last formula, due to Laguerre,<xref ref="ch5-fn-35" text="custom"><m>{}^{35}</m></xref> follows by inversion (<xref ref="ch19" text="custom">Ch. XIX</xref>), and directly from the fact that <m>I_\epsilon(d)</m> is the number of the first <m>[n\epsilon]</m> integers which with <m>n</m> have the g. c. d. <m>n/d</m>. The number of irreducible fractions <m>\leqq\epsilon</m> of denominator <m>\leqq n</m> is <m>\Phi_\epsilon(n)=I_\epsilon(1)+\dots+I_\epsilon(n)</m>. We have
+<md>
+<mrow>\Phi_\epsilon(n)=\sum_{j=1}^{\infty}\mu(j)\sum_{i=1}^{[n/j]}[i\epsilon], \qquad \lim_{n=\infty}\Phi_\epsilon(n)/n^2=\frac{3\epsilon}{\pi^2} \quad (\epsilon\gt 0),</mrow>
+</md>
+due to Sylvester<xref ref="ch5-fn-55" text="custom"><m>{}^{55}</m></xref> for <m>\epsilon=1</m>. Let <m>\phi_\epsilon^{(\nu)}(n)</m> be the sum of the <m>\nu</m>th powers of the numerators of the irreducible fractions <m>\leqq\epsilon</m> of denominator <m>n</m>. Set
+<md>
+<mrow>\Phi_\epsilon^{(\nu)}(n)=\sum_{i=1}^{n}\phi_\epsilon^{(\nu)}(i), \qquad s_\nu(n)=\sum_{i=1}^{n}i^\nu.</mrow>
+</md>
+Then
+<md>
+<mrow>\sum_{i=1}^{n}i^\nu\Phi_\epsilon^{(\nu)}\left[\frac{n}{i}\right]=\sum_{i=1}^{n}s_\nu[i\epsilon],</mrow>
+</md>
+which generalizes the two formulas of Sylvester.<xref ref="ch5-fn-55" text="custom"><m>{}^{55}</m></xref> Also,
+<md>
+<mrow>\Phi_\epsilon^{(\nu)}(n)=\frac{6}{\pi^2}\cdot\frac{\epsilon^{\nu+1}}{\nu+1}\cdot\frac{n^{\nu+2}}{\nu+2}, \text{ asymptotically.}</mrow>
+</md>
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 65a --><fn xml:id="ch5-fn-65a"><pubtitle>Giornale di Mat.</pubtitle>, 25, 1887, 18<ndash/>19.</fn> factored determinants of the type in his paper,<xref ref="ch5-fn-58" text="custom"><m>{}^{58}</m></xref> the function <m>F</m> now being such that <m>F(xy)/\{F(x)F(y)\}</m> is a function of the g. c. d. of <m>x</m>, <m>y</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 65b --><fn xml:id="ch5-fn-65b"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 94, 1886, II, 757<ndash/>762.</fn> gave a complicated theorem involving several general functions, special cases of which give Sylvester's<xref ref="ch5-fn-55" text="custom"><m>{}^{55}</m></xref> two summation formulas.
+</p>
+
+<!-- page 130 (PDF 148) -->
+<p>
+P. S. Poretzky<!-- Original: footnote 66 --><fn xml:id="ch5-fn-66"><pubtitle>Math. phys. soc. Kasan</pubtitle>, 6, 1888, 52<ndash/>142 (in Russian).</fn> gave a formula for the function <m>\psi(m)</m> whose values are the <m>\phi(m)</m> integers <m>\lt m</m> and prime to <m>m</m>. For the case <m>m=2\cdot 3\cdot 5\dots p</m>, where <m>p</m> is a prime,
+<md>
+<mrow>\psi(m)=m\left\{\sum_{p_i=2}^{p}\frac{\psi(p_i)}{p_i}-K\right\},</mrow>
+</md>
+where <m>K</m> is an integer. Application is made to the finding of a prime exceeding a given number, and to a generalization of the sieve of Erastosthenes.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 67 --><fn xml:id="ch5-fn-67"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 1651; 107, 1888, 81, 426; <pubtitle>Annali di Mat.</pubtitle>, (2), 16, 1888<ndash/>9, 178 (discussion with Jensen on terminology).</fn> gave a very simple proof of the known fact that
+<md>
+<mrow>\lim_{n=\infty}\frac{\phi(1)+\dots+\phi(n)}{n^2}=\frac{3}{\pi^2},</mrow>
+</md>
+which he expressed in words by saying that <m>\phi(n)</m> is asymptotic to <m>6n/\pi^2</m> (not meaning that the limit of <m>\phi(n)/n</m> is <m>6/\pi^2</m>). On the distinction between asymptotic mean and median value, see <pubtitle>Encyclopédie des sc. math.</pubtitle>, I, 17 (vol. 3), p. 347.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 68 --><fn xml:id="ch5-fn-68"><pubtitle>Atti Reale Accad. Lincei, Rendiconti</pubtitle>, 2, 1888, II, 56<ndash/>61.</fn> noted that if <m>F(i, j)</m> is a function of the g. c. d. of <m>i</m>, <m>j</m>, then <m>Q=\Sigma F(i, j)\,x_ix_j</m> <m>(i,\ j=1, \dots, n)</m> becomes <m>q=\Sigma f(i)y_i{}^2</m> by the substitution <m>y_k=x_k+x_{2k}+x_{3k}+\dots</m>, provided <m>F(n)=\Sigma f(d)</m>, <m>d</m> ranging over the divisors of <m>n</m>. Since the determinant of the substitution is unity, the discriminants of <m>Q</m> and <m>q</m> are equal. Hence we have the theorem of Smith.<xref ref="ch5-fn-39" text="custom"><m>{}^{39}</m></xref> A generalization is obtained by use of <m>\Sigma F(\epsilon_i, \epsilon_j)x_ix_j</m>, where the numbers <m>\epsilon_1, \epsilon_2, \dots</m> include the divisors of each <m>\epsilon</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 69 --><fn xml:id="ch5-fn-69"><pubtitle>Mém. Soc. Sc. Liège</pubtitle>, (2), 15, 1888, No. 1, pp. 21<ndash/>22; <pubtitle>Mélanges Math.</pubtitle>, III, No. 222, dated 1882.</fn> proved that, if <m>d</m> ranges over the divisors of <m>N=a^\alpha b^\beta\dots</m>,
+<md>
+<mrow>\Sigma\frac{\phi(d)}{d}=\Pi\left\{1+\frac{\alpha(a-1)}{a}\right\}, \qquad \Sigma\frac{d}{\phi(d)}=\Pi\left(1+\frac{\alpha a}{a-1}\right).</mrow>
+</md>
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 70 --><fn xml:id="ch5-fn-70"><pubtitle>Math. Annalen</pubtitle>, 31, 1888, 70<ndash/>74.</fn> derived at once from Dirichlet's<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> formula the result
+<md>
+<mrow>\sum_{x=1}^{\infty}\phi(x)\left\{\rho\left(\frac{n}{x}\right)+\rho\left(\frac{n'}{x}\right)+\dots\right\}=\Sigma nn',</mrow>
+</md>
+where <m>\rho(\alpha)=\alpha-[\alpha]</m>. The case <m>n=n'=n''=\dots</m> leads to
+<md>
+<mrow>\Sigma\phi(x)=(\nu-1)n^2,</mrow>
+</md>
+where <m>x</m> takes all values for which <m>\rho(n/x)\gt\rho(\nu n/x)</m>. If we take <m>n=1</m> and add <m>\phi(1)=1</m>, we get <xref ref="ch5-eq-4" text="custom">(4)</xref> for <m>N=\nu</m>. Next, <m>\Sigma\phi(x)=rr'\delta^2</m>, where <m>x</m> takes all values for which
+<md>
+<!-- The mark after the first y/r reads as a comma at 600 dpi; the second denominator is printed r, not r'. -->
+<mrow>\frac{y+y'-1}{r+r'}\leqq\rho\left(\frac{\delta}{x}\right)\lt\frac{y}{r}, \frac{y'}{r} \qquad (y=1, \dots, r;\ y'=1, \dots, r').</mrow>
+</md>
+<!-- page 131 (PDF 149) -->
+For <m>\delta=n</m>, <m>r'=1</m>, <m>r=\nu-1</m>, this becomes the former result; for <m>r=r'=1</m>, <m>\delta=n</m>, it becomes <m>\Sigma\phi(x)=n^2</m>, where <m>x</m> takes the values for which <m>\rho(n/x)\geqq 1/2</m>.
+</p>
+
+<p>
+H. W. Lloyd Tanner<!-- Original: footnote 71 --><fn xml:id="ch5-fn-71"><pubtitle>Proc. London Math. Soc.</pubtitle>, 20, 1888<ndash/>9, 63<ndash/>83.</fn> studied the group <m>G</m> of the totitives of <m>n</m> (the integers <m>\lt n</m> and prime to <m>n</m>), finding all its subgroups and the simple groups whose direct product is <m>G</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 72 --><fn xml:id="ch5-fn-72"><pubtitle>Théorie des nombres</pubtitle>, 1891, 396<ndash/>7. The first theorem was proved also by U. Concina, <pubtitle>Il Boll. di Matematica</pubtitle>, 1913, 9.</fn> proved that, in an arithmetical progression of <m>n</m> terms whose common difference is prime to <m>n</m>, there are <m>\phi(d)</m> terms having with <m>n</m> the g. c. d. <m>n/d</m>. If, when <m>d</m> ranges over the divisors of <m>n</m>, <m>\Sigma\psi(d)=n</m> for every integer <m>n</m>, then (p. 401) <m>\psi(n)=\phi(n)</m>, as proved by using <m>n=1, a, a^2, \dots</m>, and <m>n=ab, a^2b, \dots</m>, where <m>a, b, \dots</m> are distinct primes. He gave (pp. 500<ndash/>1) a proof of Perott's<xref ref="ch5-fn-53" text="custom"><m>{}^{53}</m></xref> first formula by induction from <m>N-1</m> to <m>N</m>, communicated to him by J. Hammond. The name <q>indicateur</q> of <m>n</m> is given (preface, xv) to <m>\phi(n)</m> [Prouhet<xref ref="ch5-fn-18" text="custom"><m>{}^{18}</m></xref>].
+</p>
+
+<p>
+C. Moreau (cf. Lucas,<xref ref="ch5-fn-72" text="custom"><m>{}^{72}</m></xref> 501<ndash/>3) considered the <m>C(n)</m> circular permutations of <m>n</m> objects of which <m>\alpha</m> are alike, <m>\beta</m> alike, <m>\dots</m>, <m>\lambda</m> alike. Thus, if <m>\alpha=2</m>, <m>\beta=4</m>, the <m>C(6)=3</m> distinct circular permutations are <m>aabbbb</m>, <m>ababbb</m>, <m>abbabb</m>. In general,
+<md>
+<mrow>C(n)=\frac{1}{n}\Sigma\phi(d)\frac{(n/d)!}{(\alpha/d)!\dots(\lambda/d)!},</mrow>
+</md>
+where <m>d</m> ranges over the divisors of the g. c. d. of <m>\alpha, \beta, \dots, \lambda</m>. In the example, <m>d=1</m> or 2, and the terms of the sum are 15 and 3.
+</p>
+
+<p>
+P. A. MacMahon<!-- Original: footnote 73 --><fn xml:id="ch5-fn-73"><pubtitle>Proc. London Math. Soc.</pubtitle>, 23, 1891<ndash/>2, 305<ndash/>313.</fn> noted that <m>C(n)=1</m> if <m>n=\alpha</m>, so that we have formula <xref ref="ch5-eq-4" text="custom">(4)</xref>. His expression for the number of circular permutations of <m>p</m> things <m>n</m> at a time is quoted in <xref ref="ch3" text="custom">Chapter III</xref> on Fermat's theorem.
+</p>
+
+<p>
+A. Berger<!-- Original: footnote 73a --><fn xml:id="ch5-fn-73a"><pubtitle>Nova Acta Regiae Soc. Sc. Upsaliensis</pubtitle>, (3), 14, 1891, No. 2, 113.</fn> evaluated <m>\Sigma_{k=1}^{k=n}k^{a-2}\phi(k)</m>. For <m>a=2</m> the result is <m>3n^2/\pi^2+\lambda n\log n</m>, where <m>\lambda</m> is finite for all values of <m>n</m>.
+</p>
+
+<p>
+E. Jablonski<!-- Original: footnote 74 --><fn xml:id="ch5-fn-74"><pubtitle>Comptes Rendus Paris</pubtitle>, 114, 1892, 904<ndash/>7; <pubtitle>Jour. de Math.</pubtitle>, (4), 8, 1892, 331<ndash/>349. He proved Moreau's<xref ref="ch5-fn-72" text="custom"><m>{}^{72}</m></xref> formula for <m>C(n)</m>.</fn> considered rectilinear permutations of indices <m>\alpha, \dots, \lambda</m>, with the g. c. d. <m>D</m>. Set <m>\alpha=\alpha'D, \dots, \lambda=\lambda'D</m>, <m>\alpha+\dots+\lambda=m=m'D</m>. Then the number of complete rectilinear permutations of indices <m>\alpha'n, \dots, \lambda'n</m> is
+<md>
+<mrow>P(n)=\frac{(m'n)!}{(\alpha'n)!\dots(\lambda'n)!}.</mrow>
+</md>
+The number of complete circular permutations is
+<md>
+<mrow>\frac{1}{m}\Sigma\phi(d)P\left(\frac{D}{d}\right),</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>D</m>. If <m>Q(D/d)</m> is the number of rectilinear permutations of indices <m>\alpha, \dots, \lambda</m> which can be decomposed into <m>d</m> identical portions, <m>\Sigma Q(D/d)=P(D)</m>. Also
+<!-- page 132 (PDF 150) -->
+<md>
+<mrow>\Sigma Q\left(\frac{D}{d}\right)d^t=\Sigma P\left(\frac{D}{d}\right)J_t(d),</mrow>
+</md>
+where <m>J_t(d)</m> is Jordan's<xref ref="ch5-fn-200" text="custom"><m>{}^{200}</m></xref> function.
+</p>
+
+<p>
+S. Schatunowsky<!-- Original: footnote 75 --><fn xml:id="ch5-fn-75"><pubtitle>Spaczinskis Bote</pubtitle> (phys. math.), 14, 1893, No. 159, p. 65; 15, 1893, No. 180, pp. 276<ndash/>8 (Russian).</fn> proved that 30 is the largest number such that all smaller numbers relatively prime to it are primes. He employed Tchebychef's<xref ref="ch18-fn-261" text="custom"><m>{}^{261}</m></xref> theorem of <xref ref="ch18" text="custom">Ch. XVIII</xref> that, if <m>a\gt 1</m>, there exists at least one prime between <m>a</m> and <m>2a</m>. Cf. Wolfskehl,<xref ref="ch5-fn-91" text="custom"><m>{}^{91}</m></xref> Landau,<xref ref="ch5-fn-92" text="custom"><m>{}^{92,}</m></xref><xref ref="ch5-fn-113" text="custom"><m>{}^{113}</m></xref> Maillet,<xref ref="ch5-fn-93" text="custom"><m>{}^{93}</m></xref> Bonse,<xref ref="ch5-fn-106" text="custom"><m>{}^{106}</m></xref> Remak.<xref ref="ch5-fn-112" text="custom"><m>{}^{112}</m></xref>
+</p>
+
+<p>
+E. W. Davis<!-- Original: footnote 76 --><fn xml:id="ch5-fn-76"><pubtitle>Amer. Jour. Math.</pubtitle>, 15, 1893, 84.</fn> used points with integral coordinates <m>\geqq 0</m> to visualize and prove <xref ref="ch5-eq-1" text="custom">(1)</xref> and <xref ref="ch5-eq-4" text="custom">(4)</xref>.
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 77 --><fn xml:id="ch5-fn-77"><pubtitle>Jour. für Math.</pubtitle>, 111, 1893, 344<ndash/>6.</fn> wrote <m>r_s</m> for the greatest integer <m>\leqq r/s</m> and proved that, if <m>\alpha</m> takes those positive integral values <m>\leqq r</m> which are divisible by no one of the given positive integers <m>n_1, \dots, n_\rho</m> which are relatively prime in pairs,
+<md>
+<mrow>\Sigma f(\alpha)=\sum_{k=1}^{r}f(k)-\sum_n\sum_{k=1}^{r_n}f(kn)+\sum_{n,\,n'}\sum_{k=1}^{r_{nn'}}f(knn')-\dots,</mrow>
+</md>
+<m>n, n', \dots</m> ranging over the combinations of <m>n_1, \dots, n_\rho</m> taken <m>1, 2, \dots</m> at a time. Taking <m>f(k)=1</m>, we obtain for the number <m>\phi(r;\ n_1, \dots, n_\rho)</m> of integers <m>\leqq r</m>, which are divisible by no one of <m>n_1, \dots, n_\rho</m>, the expression <xref ref="ch5-eq-5" text="custom">(5)</xref> obtained by Legendre for the case in which the <m>n</m>'s are all primes. By induction from <m>\rho</m> to <m>\rho+1</m>, we get
+<md>
+<mrow>\phi(r;\ n_1, \dots, n_\rho, \nu_1, \dots, \nu_\rho)=\phi(r;\ n_1, \dots, n_\rho)-\sum_\nu\phi(r_\nu;\ n_1, \dots, n_\rho)</mrow>
+<mrow>\qquad +\sum_{\nu,\,\nu'}\phi(r_{\nu\nu'};\ n_1, \dots, n_\rho)-\dots,</mrow>
+<mrow>r=\phi(r;\ n_1, \dots, n_\rho)+\sum_{i=1}^{\rho}\phi(r_{n_i};\ n_1, \dots, n_{i-1}, n_{i+1}, \dots, n_\rho)</mrow>
+<mrow>\qquad +\sum_{n,\,n'}\phi(r_{nn'};\ n_i\text{'s}\neq n, n')+\dots,</mrow>
+<mrow>r=\sum_c\phi(r_c;\ n_1, \dots, n_\rho),</mrow>
+</md>
+where <m>c</m> ranges over all combinations of powers <m>\leqq r</m> of the <m>n</m>'s. The last becomes <xref ref="ch5-eq-4" text="custom">(4)</xref> when <m>n_1, \dots, n_\rho</m> are the different primes dividing <m>r</m>. These formulas for <m>r</m> were deduced by him in 1896 as special cases of his inversion formula (see <xref ref="ch19" text="custom">Ch. XIX</xref>).
+</p>
+
+<p>
+J. E. Steggall<!-- Original: footnote 78 --><fn xml:id="ch5-fn-78"><pubtitle>Proc. Edinburgh Math. Soc.</pubtitle>, 12, 1893<ndash/>4, 23<ndash/>24.</fn> evaluated <m>\phi(n)</m> by the second method of Crelle.<xref ref="ch5-fn-17" text="custom"><m>{}^{17}</m></xref>
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 79 --><fn xml:id="ch5-fn-79"><pubtitle>Die Analytische Zahlentheorie</pubtitle>, 1894, 422<ndash/>430, 481<ndash/>4.</fn> gave an exposition of the work of Dirichlet,<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> Mertens,<xref ref="ch5-fn-36" text="custom"><m>{}^{36}</m></xref> Halphen<xref ref="ch5-fn-54" text="custom"><m>{}^{54}</m></xref> and Sylvester<xref ref="ch5-fn-55" text="custom"><m>{}^{55}</m></xref> on the mean of <m>\phi(n)</m>, and (p. 319) a proof of <xref ref="ch5-eq-5" text="custom">(5)</xref>.
+</p>
+
+<p>
+L. Goldschmidt<!-- Original: footnote 80 --><fn xml:id="ch5-fn-80"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 39, 1894, 203<ndash/>4.</fn> gave an evaluation of <m>\phi(n)</m> by successive steps which may be combined as follows. Let <m>p</m> be a prime not dividing <m>k</m>. Each of
+<!-- page 133 (PDF 151) -->
+the <m>\phi(k)</m> integers <m>\leqq k</m> and prime to <m>k</m> occurs just once among the residues modulo <m>k</m> of the integers from <m>lk</m> to <m>(l+1)k</m>; taking <m>l=0, 1, \dots, p-1</m>, we obtain this residue <m>p</m> times. Hence there are <m>p\phi(k)</m> numbers <m>\leqq pk</m> and prime to <m>k</m>. These include <m>\phi(k)</m> multiples of <m>p</m>, whence <m>\phi(pk)=(p-1)\phi(k)</m>. For, if <m>r</m> is one of the above residues, then <m>r, r+k, \dots, r+(p-1)k</m> form a complete set of residues modulo <m>p</m> and hence include a single multiple of <m>p</m>. Hence
+<md>
+<mrow>\phi(abc\dots)=(a-1)(b-1)(c-1)\dots,</mrow>
+</md>
+if <m>a, b, c, \dots</m> are distinct primes. Next, for <m>n=a^\alpha b^\beta\dots</m>, we use the sets of numbers from <m>lab\dots</m> to <m>(l+1)ab\dots</m>, for <m>l=0, 1, \dots, a^{\alpha-1}b^{\beta-1}\dots-1</m>.
+</p>
+
+<p>
+Borel and Drach<!-- Original: footnote 81 --><fn xml:id="ch5-fn-81"><pubtitle>Introd. théorie des nombres</pubtitle>, 1895, 23.</fn> noted that the period of the least residues of <m>0, a, 2a, \dots</m> modulo <m>N</m>, contains <m>N/\delta</m> terms, if <m>\delta</m> is the g. c. d. of <m>a</m>, <m>N</m>; conversely, if <m>d</m> is any divisor of <m>N</m>, there exist integers such that the period has <m>d</m> terms. Taking <m>a=0, 1, \dots, N-1</m>, we get <xref ref="ch5-eq-4" text="custom">(4)</xref>.
+</p>
+
+<p>
+H. Weber<!-- Original: footnote 82 --><fn xml:id="ch5-fn-82"><pubtitle>Lehrbuch der Algebra</pubtitle>, I, 1895, 412, 429; ed. 2, 1898, 456, 470.</fn> defined <m>\phi(n)</m> to be the number of primitive <m>n</m>th roots of unity. If <m>\alpha</m> is a primitive <m>a</m>th root of unity and <m>\beta</m> a primitive <m>b</m>th root, and if <m>a</m>, <m>b</m> are relatively prime, <m>\alpha\beta</m> is a primitive <m>ab</m>th root of unity and all of the latter are found in this way. Hence <m>\phi(ab)=\phi(a)\,\phi(b)</m>. This is also proved for relatively prime divisors <m>a</m>, <m>b</m> of <m>n-1</m>, where <m>n</m> is a prime, by use of integers <m>\alpha</m> and <m>\beta</m> belonging to the exponents <m>a</m> and <m>b</m> respectively, modulo <m>n</m>, whence <m>\alpha\beta</m> belongs to the exponent <m>ab</m>.
+</p>
+
+<p>
+K. Th. Vahlen<!-- Original: footnote 83 --><fn xml:id="ch5-fn-83"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 40, 1895, 126<ndash/>7.</fn> proved that, if <m>I_{\alpha,\beta}(n)</m> is the number of irreducible fractions between the limits <m>\alpha</m> and <m>\beta</m>, <m>\alpha\gt\beta\geqq 0</m>, with the denominator <m>n</m>,
+<md>
+<mrow>\Sigma I_{\alpha,\beta}(d)=[(\alpha-\beta)n], \qquad \sum_{k=1}^{n}\left[\frac{n}{k}\right]I_{\alpha,\beta}(k)=\sum_{k=1}^{n}[(\alpha-\beta)k],</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m>. For <m>\beta=0</m>, the first was given by Laguerre.<xref ref="ch5-fn-35" text="custom"><m>{}^{35}</m></xref> Since <m>I_{1,0}(n)=\phi(n)</m>, these formulas include <xref ref="ch5-eq-4" text="custom">(4)</xref> of Gauss and that by Dirichlet.<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref>
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 84 --><fn xml:id="ch5-fn-84"><pubtitle>Messenger Math.</pubtitle>, 27, 1897<ndash/>8, 1<ndash/>5; <pubtitle>Coll. Math. Papers</pubtitle>, 4, 738<ndash/>742.</fn> corrected his<xref ref="ch5-fn-55" text="custom"><m>{}^{55}</m></xref> first formula to read
+<md>
+<mrow>\sum_{k=1}^{\infty}T\left[\frac{j}{k}\right]=\tfrac{1}{2}\{[j]^2+[j]\}\equiv\Phi(j), \qquad T[n]=\phi(1)+\dots+\phi([n]),</mrow>
+</md>
+and proved it. By the usual formula for reversion,
+<md>
+<mrow>T[j]=\Phi(j)-\Phi(\tfrac{1}{2}j)+\Phi(\tfrac{1}{3}j)-\Phi(\tfrac{1}{5}j)+\Phi(\tfrac{1}{6}j)-\dots.</mrow>
+</md>
+</p>
+
+<p>
+A. P. Minin<!-- Original: footnote 85 --><fn xml:id="ch5-fn-85">Report of Phys. Sec. Roy. Soc. of Friends of Nat. Sc., Anthropology, etc. (in Russian), Moscow, 9, 1897, 30<ndash/>33. Cf. Hammond.<xref ref="ch5-fn-123" text="custom"><m>{}^{123}</m></xref></fn> solved <m>\frac{1}{2}\phi(m)=R</m> for <m>m</m> when <m>R</m> has certain values. The equation determines the number of regular star polygons of <m>m</m> sides.
+</p>
+
+<p>
+Fr. Rogel<!-- Original: footnote 86 --><fn xml:id="ch5-fn-86"><pubtitle>Educat. Times</pubtitle>, 66, 1897, 62.</fn> gave the formula of Dirichlet.<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref>
+</p>
+
+<!-- page 134 (PDF 152) -->
+<p>
+Rogel<!-- Original: footnote 87 --><fn xml:id="ch5-fn-87"><pubtitle>Sitzungsber. Böhm. Gesell.</pubtitle>, Prag, 1897; 1900, No. 30.</fn> considered the number of integers <m>\nu\lt n</m> such that <m>\nu</m> and <m>n</m> are not both divisible by the <m>r</m>th power of a prime. Also the number when each prime factor common to <m>\nu</m> and <m>n</m> occurs in them exactly to the <m>r</m>th power.
+</p>
+
+<p>
+I. T. Kaplan published at Odessa in 1897 a pamphlet in Russian on the distribution of the numbers relatively prime to a given number.
+</p>
+
+<p>
+M. Bauer<!-- Original: footnote 88 --><fn xml:id="ch5-fn-88"><pubtitle>Math. Natur. Berichte aus Ungarn</pubtitle>, 15, 1897, 41<ndash/>6.</fn> proved that, for <m>x</m> prime to <m>m</m>, <m>kx+l</m> represents
+<md>
+<mrow>\frac{\psi(m)}{\psi(d_1d_2)}\cdot\frac{\phi(d_1d_2)}{\phi(m)}\cdot\phi\left(\frac{m}{d_1}\right)</mrow>
+</md>
+integers relatively prime to <m>m</m> and incongruent modulo <m>m</m>, where <m>d_1</m> is the g. c. d. <m>(k, m)</m> of <m>k</m>, <m>m</m>, and <m>d_2=(l, m)</m>, <m>(d_1, d_2)=1</m>, while
+<md>
+<mrow>\psi(m)=\phi(m)\prod_{i=1}^{s}\left\{1-\frac{1}{\phi(p_i)}\right\}</mrow>
+</md>
+is the number of incongruent integers prime to <m>m=p_1{}^{e_1}\dots p_s{}^{e_s}</m> which are represented by <m>kx+l</m> when <m>k</m>, <m>l</m>, <m>x</m> are prime to <m>m</m>. Of those integers, <m>\psi(m)/\psi(p_1\dots p_r)</m> are divisible only by the special prime factors <m>p_1, \dots, p_r</m> of <m>m</m>.
+</p>
+
+<p>
+J. de Vries<!-- Original: footnote 88a --><fn xml:id="ch5-fn-88a"><pubtitle>K. Akad. Wetenschappen te Amsterdam, Verslagen</pubtitle>, 5, 1897, 222.</fn> proved the first formula of Dirichlet's.<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref>
+</p>
+
+<p>
+C. Moreau<!-- Original: footnote 89 --><fn xml:id="ch5-fn-89"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 17, 1898, 293<ndash/>5.</fn> evaluated <m>\phi(n)</m> by the method of Grunert.<xref ref="ch5-fn-15" text="custom"><m>{}^{15}</m></xref>
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 90 --><fn xml:id="ch5-fn-90"><pubtitle>Göttingen Nachrichten</pubtitle>, 1900, 184.</fn> proved that
+<md>
+<mrow>\sum_{n=1}^{x}\frac{1}{\phi(n)}=\frac{315\zeta(3)}{2\pi^4}\left(\log x+C-\sum_p\frac{\log p}{p^2-p+1}\right)+\epsilon,</mrow>
+</md>
+where <m>\epsilon</m> is of the order of magnitude of <m>x^{-1}\log x</m>, <m>C</m> is Euler's constant, and <m>\zeta</m> is Riemann's <m>\zeta</m>-function.
+</p>
+
+<p>
+P. Wolfskehl<!-- Original: footnote 91 --><fn xml:id="ch5-fn-91"><pubtitle>L'intermédiaire des math.</pubtitle>, 7, 1900, 253<ndash/>4; <pubtitle>Math. Ann.</pubtitle>, 54, 1901, 503<ndash/>4.</fn> proved by Tchebychef's theorem that the <m>\phi(n)</m> integers <m>\lt n</m> and prime to <m>n</m> are all primes only when <m>n=1, 2, 3, 4, 6, 8, 12, 18, 24, 30</m>. [Schatunowsky.<xref ref="ch5-fn-75" text="custom"><m>{}^{75}</m></xref>]
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 92 --><fn xml:id="ch5-fn-92"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 1, 1901, 138<ndash/>142.</fn> gave a proof, without the use of Tchebychef's theorem, by finding a lower limit to the number of integers <m>k</m> having no square factor <m>\gt 1</m>, where <m>t\geqq k\gt 5t/8</m>.
+</p>
+
+<p>
+E. Maillet,<!-- Original: footnote 93 --><fn xml:id="ch5-fn-93"><pubtitle>L'intermédiaire des math.</pubtitle>, 7, 1900, 254.</fn> by use of Tchebychef's theorem, proved the same result and the generalization: Given any integer <m>r</m>, there exist only a finite number of integers <m>N</m> such that the <m>\phi(N)</m> integers <m>\lt N</m> and relatively prime to <m>N</m> contain at most <m>r</m> equal or distinct prime factors.
+</p>
+
+<p>
+Alois Pichler<!-- Original: footnote 94 --><fn xml:id="ch5-fn-94"><pubtitle>Ueber die Auflösung der Gl. <m>\phi(x)=n</m><ellipsis/></pubtitle>, Jahres-Bericht Maximilians-Gymn. in Wien, 1900<ndash/>1, 3<ndash/>17.</fn> noted that <m>\phi(x)=n</m> has no solution if <m>n</m> is odd and <m>\gt 1</m>; while <m>\phi(x)=2^n</m> has the solutions <m>x=2^\alpha bc\dots</m> <m>(\alpha=0, 1, \dots, n+1)</m> if
+<!-- page 135 (PDF 153) -->
+<md>
+<mrow>b=2^{2^\beta}+1, \qquad c=2^{2^\gamma}+1, \dots</mrow>
+</md>
+are distinct primes and <m>2^\beta+2^\gamma+\dots=n</m> or <m>n-\alpha+1</m> according as <m>\alpha=0</m> or <m>\alpha\gt 0</m>. When <m>q</m> is a prime <m>\gt 3</m>, <m>\phi(x)=2q^n</m> is impossible if <m>p=2q^n+1</m> is not prime; while if <m>p</m> is prime it has the two solutions <m>p</m>, <m>2p</m>. If <m>q=3</m> and <m>p</m> is prime, it has the additional solutions <m>3^{n+1}</m>, <m>2\cdot 3^{n+1}</m>. Next, <m>\phi(x)=2^nq</m> is impossible if no one of <m>p_\nu=2^{n-\nu}q+1</m> <m>(\nu=0, 1, \dots, n-1)</m> is prime and <m>q</m> is not a prime of the form <m>2^s+1</m>, <m>s=2^\lambda\leqq n</m>; but if <m>q</m> is such a prime or if at least one <m>p_\nu</m> is prime, the equation has solutions of the respective forms <m>bq^2</m>, where <m>\phi(b)=2^{n-s}</m>; <m>ap_\nu</m>, where <m>\phi(a)=2^\nu</m>. Finally, <m>\phi(x)=2qr</m> has no solution if <m>p=2qr+1</m> is not prime and <m>r\neq 2q+1</m>. If <m>p</m> is a prime, but <m>r\neq 2q+1</m>, the two solutions are <m>p</m>, <m>2p</m>. If <m>p</m> is not prime, but <m>r=2q+1</m>, the two solutions are <m>r^2</m>, <m>2r^2</m>. If <m>p</m> is prime and <m>r=2q+1</m>, all four solutions occur. There is a table of the values <m>n\lt 200</m> for which <m>\phi(x)=n</m> has solutions.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 95 --><fn xml:id="ch5-fn-95"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, I, 1901, 125<ndash/>6.</fn> considered two fractions with the denominator <m>m</m> as equivalent if their numerators are congruent modulo <m>m</m>. The number of non-equivalent reduced fractions with the denominator <m>m</m> is therefore <m>\phi(m)</m>. If <m>m=m'm''</m>, where <m>m'</m>, <m>m''</m> are relatively prime, each reduced fraction <m>r/m</m> can be expressed in a single way as a sum of two reduced partial fractions <m>r'/m'</m>, <m>r''/m''</m>. Conversely, if the latter are reduced fractions, their sum <m>r/m</m> is reduced. Hence <m>\phi(m)=\phi(m')\phi(m'')</m>. The latter is also derived (pp. 245<ndash/>6, added by Hensel) from <xref ref="ch5-eq-4" text="custom">(4)</xref>, which is proved (pp. 243<ndash/>4) by considering the g. c. d. of <m>n</m> with any integer <m>\leqq n</m>, and also (pp. 266<ndash/>7) by use of infinite series and products. Proof is given (pp. 300<ndash/>1) of <xref ref="ch5-eq-5" text="custom">(5)</xref>. The Gaussian median value (p. 334) of <m>\phi(n)/n</m> is <m>6/\pi^2</m> with an error whose order of magnitude is <m>1/\sqrt{n}</m>, provided we take as the auxiliary number of values of <m>\phi(n)/n</m> a value of the order of magnitude <m>\sqrt{n}\log_e n</m>.
+</p>
+
+<p>
+E. B. Elliott<!-- Original: footnote 96 --><fn xml:id="ch5-fn-96"><pubtitle>Proc. London Math. Soc.</pubtitle>, 34, 1901, 3<ndash/>15.</fn> considered monomials <m>n=p^aq^b\dots</m> in the independent variables <m>p, q, \dots</m>. In the expansion of <m>n(1-1/p)^m(1-1/q)^m\dots</m>, the aggregate of those monomial terms whose exponents are all <m>\geqq 0</m> is denoted by <m>F_m(n)</m>. Define <m>\mu(p^rq^s\dots)</m> to be zero if any one of <m>r, s, \dots</m> exceeds 1, but to be <m>(-1)^t</m> if no one of them exceeds 1, and <m>t</m> of them equal 1. Then
+<md>
+<!-- Original: (7); the text cites its two formulas as (7_1) and (7_2) -->
+<mrow xml:id="ch5-eq-7" number="yes">F_{m-1}(n)=\Sigma F_m(d), \qquad F_{m+1}(n)=\Sigma\mu\left(\frac{n}{d}\right)F_m(d),</mrow>
+</md>
+where <m>d</m> ranges over the monomials <m>p^\alpha q^\beta\dots</m> with <m>0\leqq\alpha\leqq a</m>, <m>0\leqq\beta\leqq b, \dots</m>. Henceforth, let <m>p, q, \dots</m> be distinct primes. Then <m>F_1(n)=\phi(n)</m>, while <m>F_{-1}(n)</m> is the sum <m>\sigma(n)</m> of the divisors of <m>n</m>. In <xref ref="ch5-eq-7" text="custom">(7)</xref>, <m>d</m> now ranges over all the divisors of <m>n</m>, and <m>\mu(k)</m> is Merten's function [Inversion]. For <m>m=0</m>, <xref ref="ch5-eq-7" text="custom"><m>(7_2)</m></xref> gives the usual expression for <m>\phi(n)</m>, while <xref ref="ch5-eq-7" text="custom"><m>(7_1)</m></xref> defines <m>\sigma(n)</m>. For <m>m=1</m>, <xref ref="ch5-eq-7" text="custom"><m>(7_1)</m></xref> becomes <xref ref="ch5-eq-4" text="custom">(4)</xref>.
+</p>
+
+<p>
+If <m>\tau^{(1)}(n)\equiv\tau(n)</m> is the number of divisors <m>d</m> of <m>n</m>, write
+<md>
+<mrow>\tau^{(2)}(n)=\Sigma\tau(d), \dots, \tau^{(k)}(n)=\Sigma\tau^{(k-1)}(d).</mrow>
+</md>
+<!-- page 136 (PDF 154) -->
+Then
+<md>
+<mrow>\tau^{(k)}(n)=\prod_a\frac{(a+k)!}{a!k!}, \qquad F_{-k}(n)=\Sigma d\tau^{(k-1)}\left(\frac{n}{d}\right).</mrow>
+</md>
+</p>
+
+<p>
+Generalizing <m>\mu(s)</m>, let <m>\mu^{(k)}(s)</m> be zero if the expansion of the product <m>\Pi(1-p)^k</m>, extended over all primes <m>p</m>, does not contain a term equal to <m>s</m>, but let it equal the coefficient of <m>s</m> if <m>s</m> occurs in the expansion. Then
+<md>
+<mrow>F_k(n)=\Sigma d\mu^{(k)}\left(\frac{n}{d}\right).</mrow>
+</md>
+</p>
+
+<p>
+The <m>n</m>-rowed determinant in which the element in the <m>r</m>th row and <m>s</m>th column is <m>F_{m-1}(\delta)</m>, where <m>\delta</m> is the g. c. d. of <m>r</m>, <m>s</m>, is proved equal to <m>F_m(1)F_m(2)\dots F_m(n)</m>, a generalization of Smith's<xref ref="ch5-fn-39" text="custom"><m>{}^{39}</m></xref> theorem. Finally,
+<md>
+<mrow>\frac{1}{n}\Sigma F_{k+r}\left(\frac{n}{d}\right)F_{-k}(d)=\Sigma\frac{1}{d}F_r(d),</mrow>
+</md>
+the right member being <m>\tau(n)</m>, <m>\Sigma\phi(d)/d</m>, <m>\Sigma\sigma(d)/d</m> for <m>r=0, 1, -1</m>.
+</p>
+
+<p>
+G. Landsberg<!-- Original: footnote 96a --><fn xml:id="ch5-fn-96a"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 3, 1902, 152<ndash/>4.</fn> gave a simple proof of Moreau's<xref ref="ch5-fn-72" text="custom"><m>{}^{72}</m></xref> formula for the number of circular permutations.
+</p>
+
+<p>
+L. Carlini<!-- Original: footnote 97 --><fn xml:id="ch5-fn-97"><pubtitle>Periodico di Mat.</pubtitle>, 17, 1902, 329.</fn> proved Dirichlet's<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> formula by noting that
+<md>
+<!-- Original: (8) -->
+<mrow xml:id="ch5-eq-8" number="yes">\prod_{h=1}^{n}(x^h-1)=0</mrow>
+</md>
+has unity as an <m>n</m>-fold root, while a root <m>\neq 1</m> of <m>x^h-1</m> is a root of <m>[n/h]</m> factors <m>x^{th}-1</m>. Hence the <m>\phi(h)</m> primitive roots of <m>x^h=1</m> furnish <m>\phi(h)[n/h]</m> roots of <xref ref="ch5-eq-8" text="custom">(8)</xref>.
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 98 --><fn xml:id="ch5-fn-98">Prag <pubtitle>Sitzungsber.</pubtitle>, 1903, II.</fn> found the number <m>N</m> of positive integers <m>\leqq m</m> which have no one of the divisors <m>a, b, \dots, k, l</m>, the latter being relatively prime in pairs and having <m>m</m> as their product. Let <m>F(x)=1</m> or 0, according as <m>x</m> is fractional or integral. Let <m>L=ab\dots k</m>. Then [Dirichlet<xref ref="ch5-fn-33" text="custom"><m>{}^{33}</m></xref>]
+<md>
+<mrow>N=\frac{m(l-1)}{L}\sum_{\rho=1}^{L}F\left(\frac{\rho}{a}\right)\dots F\left(\frac{\rho}{k}\right)=m\left(1-\frac{1}{a}\right)\dots\left(1-\frac{1}{l}\right).</mrow>
+</md>
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 99 --><fn xml:id="ch5-fn-99"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 5, 1903, 86<ndash/>91. <pubtitle>Handbuch</pubtitle>,<xref ref="ch5-fn-113" text="custom"><m>{}^{113}</m></xref> I, 217<ndash/>9.</fn> proved that the inferior limit for <m>x=\infty</m> of
+<md>
+<mrow>\frac{1}{x}\phi(x)\log_e\log_e x</mrow>
+</md>
+is <m>e^{-C}</m>, where <m>C</m> is Euler's constant. Hence <m>\phi(x)</m> is comprised between this inferior limit and the maximum <m>x-1</m>.
+</p>
+
+<p>
+R. Occhipinti<!-- Original: footnote 100 --><fn xml:id="ch5-fn-100"><pubtitle>Periodico di Mat.</pubtitle>, 19, 1904, 93.</fn> proved that, if <m>\alpha_j</m> is an <m>n</m>th root of unity, and if <m>d_{i1}, \dots, d_{\alpha_i}</m> are the divisors of <m>i</m>,
+<md>
+<mrow>\prod_{j=1}^{n}\left\{\sum_{i=1}^{k_1}\phi(d_{1i})+\alpha_j\sum_{i=1}^{k_2}\phi(d_{2i})+\dots+\alpha_j{}^{n-1}\sum_{i=1}^{k_n}\phi(d_{ni})\right\}=\tfrac{1}{2}(-1)^{n-1}n(n+1)n^{n-2}.</mrow>
+</md>
+</p>
+
+<!-- page 137 (PDF 155) -->
+<p>
+G. A. Miller<!-- Original: footnote 101 --><fn xml:id="ch5-fn-101"><pubtitle>Amer. Math. Monthly</pubtitle>, 12, 1905, 41<ndash/>43.</fn> proved <xref ref="ch5-eq-4" text="custom">(4)</xref> by noting that in a cyclic group <m>G</m> of order <m>N</m> there is a single cyclic subgroup of order <m>d</m>, a divisor of <m>N</m>, and it contains <m>\phi(d)</m> operators of order <m>d</m>, while the order of any operator of <m>G</m> is a divisor of <m>N</m>. Thus <xref ref="ch5-eq-4" text="custom">(4)</xref> states merely that the order of <m>G</m> equals the sum of the numbers of the operators of the various possible orders. Next, <xref ref="ch5-eq-1" text="custom">(1)</xref> follows from an enumeration of the operators of highest period <m>AB</m> in a cyclic group of order <m>AB</m>, which is the direct product of its cyclic subgroups of orders <m>A</m> and <m>B</m>. Finally, if <m>p</m> is a prime, all the subgroups of a cyclic group of order <m>p^n</m> are contained in its subgroup of order <m>p^{n-1}</m>, whence <m>\phi(p^n)=p^n-p^{n-1}</m>.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 102 --><fn xml:id="ch5-fn-102"><pubtitle>Amer. Jour. Math.</pubtitle>, 27, 1905, 315.</fn> proved the last three theorems and the fact that <m>\phi(l)</m> is even if <m>l\gt 2</m> by means of the properties of the abelian group whose elements are the integers <m>\lt m</m> which have with <m>m</m> a g. c. d. equal to <m>k</m>.
+</p>
+
+<p>
+K. P. Nordlund<!-- Original: footnote 103 --><fn xml:id="ch5-fn-103"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, 16A, 1905, 15<ndash/>29.</fn> proved <m>\phi(mn\dots)=(m-1)(n-1)\dots</m>, where <m>m, n, \dots</m> are distinct primes, by writing down the multiples <m>\lt mnp</m> of <m>m</m>, the multiples of <m>mn</m>, etc., whence the number of integers <m>\lt mnp</m> and not prime to it is <m>mnp-1-(m-1)(n-1)(p-1)</m>.
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 104 --><fn xml:id="ch5-fn-104"><pubtitle>Jour. für Math.</pubtitle>, 131, 1906, 113<ndash/>135.</fn> treated geometrically systems <m>\left(\begin{smallmatrix} a &amp; c \\ b &amp; d \end{smallmatrix}\right)</m> of four integers such that <m>ad-bc\gt 0</m>, evaluated the number <m>\Phi(S)</m> of systems incongruent modulo <m>S</m> and prime to <m>S</m>, and generalized <xref ref="ch5-eq-4" text="custom">(4)</xref> to <m>\Sigma\Phi(S)</m>.
+</p>
+
+<p>
+L. Orlando<!-- Original: footnote 105 --><fn xml:id="ch5-fn-105"><pubtitle>Periodico di Mat.</pubtitle>, 22, 1907, 134<ndash/>6.</fn> showed that <m>\phi(m)</m> is determined by <xref ref="ch5-eq-4" text="custom">(4)</xref> [Lucas<xref ref="ch5-fn-72" text="custom"><m>{}^{72}</m></xref>].
+</p>
+
+<p>
+H. Bonse<!-- Original: footnote 106 --><fn xml:id="ch5-fn-106"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 12, 1907, 292<ndash/>5.</fn> proved Maillet's<xref ref="ch5-fn-93" text="custom"><m>{}^{93}</m></xref> theorem for <m>r=1, 2, 3</m> without using Tchebychef's theorem. His lemma was generalized by T. Suzuki.<!-- Original: footnote 106a --><fn xml:id="ch5-fn-106a"><pubtitle>Tôhoku Math. Jour.</pubtitle>, 3, 1913, 83<ndash/>6.</fn>
+</p>
+
+<p>
+J. Sommer<!-- Original: footnote 107 --><fn xml:id="ch5-fn-107"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 1907, 5.</fn> gave without reference Crelle's<xref ref="ch5-fn-8" text="custom"><m>{}^{8}</m></xref> final evaluation of <m>\phi(n)</m>.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 108 --><fn xml:id="ch5-fn-108"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 13, 1907, 241<ndash/>3.</fn> proved that if <m>n</m> is such that <m>\phi(x)=n</m> is solvable there are at least two solutions <m>x</m>. He found solutions of <m>\phi(x)=2^n</m> [in accord with Pichler<xref ref="ch5-fn-94" text="custom"><m>{}^{94}</m></xref>] and proved that there are just <m>n+2</m> solutions (a single one being odd) when <m>n\leqq 31</m> and just 33 solutions when <m>32\leqq n\leqq 255</m>. All the solutions of <m>\phi(x)=4n-2\gt 2</m> are of the form <m>p^a</m>, <m>2p^a</m>, where <m>p</m> is a prime of the form <m>4s-1</m>; for example, if <m>n=5</m>, the solutions are 19, 27 and their doubles.
+</p>
+
+<p>
+Carmichael<!-- Original: footnote 109 --><fn xml:id="ch5-fn-109"><pubtitle>Amer. Jour. Math.</pubtitle>, 30, 1908, 394<ndash/>400.</fn> gave a table showing every value of <m>m</m> for which <m>\phi(m)</m> has any given value <m>\leqq 1000</m>.
+</p>
+
+<p>
+A. Ranum<!-- Original: footnote 109a --><fn xml:id="ch5-fn-109a"><pubtitle>Trans. Amer. Math. Soc.</pubtitle>, 9, 1908, 193<ndash/>4.</fn> would solve <m>\phi(x)=n</m> by resolving <m>n</m> in every possible way into factors <m>n_0, \dots, n_r</m><!-- The page prints "n_0, ., n_r", with a single dot. -->, capable of being taken as the values of <m>\phi(2^{a_0}), \phi(p_1{}^{a_1}), \dots, \phi(p_r{}^{a_r})</m>, where <m>2, p_1, \dots, p_r</m> are distinct primes. Then <m>2^{a_0}p_1{}^{a_1}\dots p_r{}^{a_r}</m> is a value of <m>x</m>.
+</p>
+
+<p>
+Carmichael<!-- Original: footnote 110 --><fn xml:id="ch5-fn-110"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 15, 1909, 223.</fn> gave a method of solving <m>\phi(x)=a</m>, based on the testing of the equation for each factor <m>x</m> of a definite function of <m>a</m>.
+</p>
+
+<p>
+M. Fekete<!-- Original: footnote 111 --><fn xml:id="ch5-fn-111"><pubtitle>Math. és Phys. Lapok</pubtitle> (Math. Phys. Soc.), Budapest, 18, 1909, 349<ndash/>370. German transl., <pubtitle>Math. Naturwiss. Berichte aus Ungarn</pubtitle>, 26, 1913 (1908), 196.</fn> considered the determinant <m>\rho_{kn}</m> obtained by deleting the last row and last column of Sylvester's eliminant for <m>x^k-1=0</m> and <m>x^n-1=0</m>
+<!-- page 138 (PDF 156) -->
+<m>(k\lt n)</m>. Thus <m>|\rho_{kn}|=1</m> or 0 according as <m>k</m> and <m>n</m> are relatively prime or not. Hence
+<md>
+<mrow>\phi(n)=\sum_{k=1}^{n}|\rho_{kn}|, \qquad \phi_1(n)=\sum_{k=1}^{n}k|\rho_{kn}|,</mrow>
+</md>
+where <m>\phi_1(n)</m> is the sum of the integers <m>\leqq n</m> and prime to <m>n</m>.
+</p>
+
+<p>
+R. Remak<!-- Original: footnote 112 --><fn xml:id="ch5-fn-112"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 15, 1909, 186<ndash/>193.</fn> proved Maillet's<xref ref="ch5-fn-93" text="custom"><m>{}^{93}</m></xref> theorem without using Tchebychef's.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 113 --><fn xml:id="ch5-fn-113"><pubtitle>Handbuch<ellipsis/>Verteilung der Primzahlen</pubtitle>, I, 1909, 67<ndash/>9, 229<ndash/>234.</fn> proved <xref ref="ch5-eq-5" text="custom">(5)</xref>, Wolfskehl's<xref ref="ch5-fn-91" text="custom"><m>{}^{91}</m></xref> theorem and Maillet's<xref ref="ch5-fn-93" text="custom"><m>{}^{93}</m></xref> generalization.
+</p>
+
+<p>
+C. Orlandi<!-- Original: footnote 114 --><fn xml:id="ch5-fn-114"><pubtitle>Periodico di Mat.</pubtitle>, 24, 1909, 176<ndash/>8.</fn> proved that, if <m>x</m> ranges over all the positive integers for which <m>[m/x]</m> is odd, then <m>\Sigma\phi(x)=(m/2)^2</m> for <m>m</m> even (Cesàro, <xref ref="ch5-p-cesaro-144" text="custom">p. 144</xref> of this History), while <m>\Sigma\phi(x)=k^2</m> for <m>m=2k-1</m>.
+</p>
+
+<p>
+A. Axer<!-- Original: footnote 115 --><fn xml:id="ch5-fn-115"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 22, 1911, 3<ndash/>25.</fn> considered the system <m>(P)</m> of all integers relatively prime to the product <m>P</m> of a finite number of given primes and obtained formulas and asymptotic theorems concerning the number of integers <m>\leqq x</m> of <m>(P)</m> which are prime to <m>x</m>. Application is made to the probability that two numbers <m>\leqq n</m> of <m>(P)</m> are relatively prime and to the asymptotic values of the number <m>(i)</m> of positive irreducible fractions with numerator and denominator in <m>(P)</m> and <m>\leqq n</m> and <m>(ii)</m> of regular continued fractions representing positive fractions in <m>(P)</m> with numerator and denominator <m>\leqq n</m>.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 116 --><fn xml:id="ch5-fn-116"><pubtitle>Amer. Math. Monthly</pubtitle>, 18, 1911, 204<ndash/>9.</fn> defined the order of <m>a</m> modulo <m>m</m> to be the least positive integer <m>b</m> such that <m>ab\equiv 0 \pmod{m}</m>. If <m>p^a</m> is the highest power of a prime <m>p</m> dividing <m>m</m>, the numbers <m>\leqq m</m> whose orders are powers of <m>p</m> are <m>km/p^a</m> <m>(k=1, 2, \dots, p^a)</m>. Hence <m>\Sigma k_im/p_i{}^{a_i}</m> <m>(k_i=1, \dots, p_i{}^{a_i})</m> form a complete set of residues modulo <m>m=\Pi p_i{}^{a_i}</m>. If the orders of two integers are relatively prime, the order of their sum is congruent modulo <m>m</m> to the product of their orders. But the number of integers <m>\leqq m</m> whose orders equal <m>m</m> is <m>\phi(m)</m>. Hence <m>\phi(\Pi p^a)=\Pi\phi(p^a)</m>. Since all numbers <m>\leqq m</m> whose orders divide <m>d</m>, a divisor of <m>m</m>, are multiples of <m>m/d</m>, there are exactly <m>d</m> numbers <m>\leqq m</m> whose orders divide <m>d</m>, and <m>\phi(d)</m> of them are of order <m>d</m>. Hence <m>m=\Sigma\phi(d)</m>.
+</p>
+
+<p>
+S. Composto<!-- Original: footnote 117 --><fn xml:id="ch5-fn-117"><pubtitle>Il Boll. di Matematica Gior. Sc.-Didat.</pubtitle>, 11, 1912, 12<ndash/>33.</fn> employed distinct primes <m>m</m>, <m>n</m>, <m>r</m>, and the <m>\nu=\phi(mn)</m> integers <m>p_1, \dots, p_\nu</m> prime to <m>mn</m> and <m>\leqq mn</m>, and proved that
+<md>
+<mrow>p_i,\ p_i+mn,\ p_i+2mn, \dots, p_i+(r-1)mn \qquad (i=1, \dots, \nu)</mrow>
+</md>
+include all and only the numbers <m>rp_1, \dots, rp_\nu</m> and the numbers not exceeding and prime to <m>mnr</m>. Hence <m>\phi(mnr)=\phi(mn)\cdot(r-1)</m>. A like theorem is proved for two primes and stated for any number of primes. [The proof is essentially Euler's<xref ref="ch5-fn-1" text="custom"><m>{}^{1}</m></xref> proof of <xref ref="ch5-eq-1" text="custom">(1)</xref> for the case in which <m>B</m> is a prime not dividing a product <m>A</m> of distinct primes.] Next, if <m>d</m> is a prime factor of <m>n</m>, the integers not exceeding and prime to <m>dn</m> are the numbers <m>\leqq n</m> and prime to <m>n</m>, together with the integers obtained by adding to each of them <m>n, 2n, \dots,</m>
+<!-- page 139 (PDF 157) -->
+<m>(d-1)n</m>; whence <m>\phi(dn)=d\phi(n)</m>. Finally, let <m>p_1, \dots, p_\nu</m> be the <m>\nu=\phi(n)</m> integers <m>\lt n</m> and prime to <m>n</m>. Then <m>p_i+kn</m> <m>(i=1, \dots, \nu;\ k=0, 1, \dots)</m> give all integers prime to <m>n</m>; let <m>P_h(n)</m> denote the <m>h</m>th one of them arranged in order of magnitude. Then
+<md>
+<mrow>P_{k\nu}(n)=kn-1 \ (k\geqq 1), \qquad P_{k\nu+r}(n)=kn+p_r \ (1\leqq r\leqq\nu-1,\ k\geqq 0).</mrow>
+</md>
+If <m>h=k\nu+r</m>, <m>r\lt\nu</m>, the sum of the first <m>h</m> numbers prime to <m>n</m> is
+<md>
+<mrow>kn\left\{\frac{k\nu}{2}+r\right\}+p_1+\cdots+p_r,</mrow>
+</md>
+where <m>p_1, \dots, p_r</m> are the first <m>r</m> integers <m>\lt n</m> and prime to <m>n</m>.
+</p>
+
+<p>
+K. Hensel<!-- Original: footnote 118 --><fn xml:id="ch5-fn-118"><pubtitle>Zahlentheorie</pubtitle>, 1913, 97.</fn> evaluated <m>\phi(n)</m> by the first remark of Crelle.<xref ref="ch5-fn-17" text="custom"><m>{}^{17}</m></xref>
+</p>
+
+<p>
+J. G. van der Corput and J. C. Kuyver<!-- Original: footnote 119 --><fn xml:id="ch5-fn-119"><pubtitle>Wiskundige Opgaven</pubtitle>, 11, 1912<ndash/>14, 483<ndash/>8.</fn> proved that the number <m>I(a/4)</m> of integers <m>\leqq a/4</m> and prime to <m>a</m> is <m>N=\frac{1}{4}a\Pi(1-1/p)</m> if <m>a</m> has a prime factor <m>4m+1</m>, where <m>p</m> ranges over the distinct prime factors of <m>a</m>; but is <m>N-2^{k-2}</m> if <m>a</m> is a product of powers of <m>k</m> prime factors all of the form <m>4m-1</m>. Also <m>I(a/6)</m> is evaluated.
+</p>
+
+<p>
+U. Scarpis<!-- Original: footnote 120 --><fn xml:id="ch5-fn-120"><pubtitle>Periodico di Mat.</pubtitle>, 29, 1913, 138.</fn> noted that <m>\phi(p^n-1)</m> is divisible by <m>n</m> if <m>p</m> is a prime.
+</p>
+
+<p>
+Several writers<!-- Original: footnote 121 --><fn xml:id="ch5-fn-121"><pubtitle>Amer. Math. Monthly</pubtitle>, 20, 1913, 227<ndash/>8 (incomplete); 309<ndash/>10.</fn> discussed the solution of <m>\phi(x)=\phi(y)</m>, where <m>x</m>, <m>y</m> are powers of primes. Several<!-- Original: footnote 122 --><fn xml:id="ch5-fn-122"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 24, 1913, 72, 106.</fn> proved that <m>\phi(xy)\gt\phi(x)\phi(y)</m> if <m>x</m>, <m>y</m> have a common factor.
+</p>
+
+<p>
+J. Hammond<!-- Original: footnote 123 --><fn xml:id="ch5-fn-123"><pubtitle>Ibid.</pubtitle>, 25, 1914, 69<ndash/>70.</fn> proved that there are <m>\frac{1}{2}\phi(n)-1</m> regular star <m>n</m>-gons.
+</p>
+
+<p>
+H. Hancock<!-- Original: footnote 124 --><fn xml:id="ch5-fn-124"><pubtitle>Comptes Rendus Paris</pubtitle>, 158, 1914, 469<ndash/>470.</fn> denoted by <m>\Phi(i, k)</m> the number of triples <m>(i, k, 1), (i, k, 2), \dots, (i, k, i)</m> whose g. c. d. is unity. Let <m>i=i_1d</m>, <m>k=k_1d</m>, where <m>i_1</m>, <m>k_1</m> are relatively prime. Then <m>\Phi(i, k)=i_1\phi(d)</m>, <m>\Phi(k, i)=k_1\phi(d)</m>.
+</p>
+
+<p>
+A. Fleck<!-- Original: footnote 125 --><fn xml:id="ch5-fn-125"><pubtitle>Sitzungsber. Berlin Math. Gesell.</pubtitle>, 13, 1914, 161<ndash/>9.</fn> considered the function, of <m>m=\Pi p^\alpha</m>,
+<md>
+<mrow>\phi_k(m)=\prod_p\left\{\phi(p^\alpha)-\binom{k}{1}\phi(p^{\alpha-1})+\dots+(-1)^\alpha\binom{k}{\alpha}\phi(p^{\alpha-\alpha})\right\}.</mrow>
+</md>
+Thus <m>\phi_0(m)=\phi(m)</m>, <m>\phi_{-1}(m)=m</m>, <m>\phi_{-2}(m)</m> is the sum of the divisors of <m>m</m>. Also
+<md>
+<mrow>\sum_{d:m}\phi_k(d)=\phi_{k-1}(m), \qquad \phi_k(mn)=\phi_k(m)\phi_k(n),</mrow>
+</md>
+if <m>m</m>, <m>n</m> are relatively prime. For <m>\zeta(s)=\Sigma m^{-s}</m>,
+<md>
+<mrow>\sum_{m=1}^{\infty}\frac{\phi_{k-1}(m)}{m^s}=\zeta(s)\sum_{m=1}^{\infty}\frac{\phi_k(m)}{m^s},</mrow>
+<mrow>\phi_k(p)=p-\binom{k+1}{1}, \quad \phi_k(p^2)=p^2-\binom{k+1}{1}p+\binom{k+1}{2}, \dots,</mrow>
+<mrow>\phi_k(p^{k+1+\mu})=p^\mu(p-1)^{k+1}.</mrow>
+</md>
+</p>
+
+<!-- page 140 (PDF 158) -->
+<p>
+E. Cahen<!-- Original: footnote 126 --><fn xml:id="ch5-fn-126"><pubtitle>Théorie des nombres</pubtitle>, I, 1914, 393.</fn> gave F. Arndt's<xref ref="ch5-fn-19" text="custom"><m>{}^{19}</m></xref> proof without reference.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 127 --><fn xml:id="ch5-fn-127"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 27, 1915, 103<ndash/>6.</fn> tabulated all solutions <m>N</m> of <m>\phi(N)=2^r</m> for <m>r=4, 6, 8, 9, 10, 11, 12, 16</m>, each solution being a product of a power of 2 by distinct primes <m>2^{2^n}+1</m>.
+</p>
+
+<p>
+J. Hammond<!-- Original: footnote 128 --><fn xml:id="ch5-fn-128"><pubtitle>Ibid.</pubtitle>, 29, 1916, 53.</fn> noted that, if <m>\Sigma f(k/n)=F(n)</m> or <m>\Phi(n)</m>, according as the summation extends over all positive integers <m>k</m> from 1 to <m>n</m> or only over such of them as are prime to <m>n</m>, then <m>\Sigma\Phi(d)=F(n)</m>. This becomes <xref ref="ch5-eq-4" text="custom">(4)</xref> when <m>f</m> is constant.
+</p>
+
+<p>
+R. Ratat<!-- Original: footnote 129 --><fn xml:id="ch5-fn-129"><pubtitle>L'intermédiaire des math.</pubtitle>, 24, 1917, 101<ndash/>2.</fn> noted that <m>\phi(n)=\phi(n+1)</m> for <m>n=1, 3, 15, 104</m>. For <m>n\lt 125</m>, <m>2n\neq 2, 4, 16, 104</m>, he verified that <m>\phi(2n\pm 1)\gt\phi(2n)</m>.
+</p>
+
+<p>
+R. Goormaghtigh<!-- Original: footnote 130 --><fn xml:id="ch5-fn-130"><pubtitle>Ibid.</pubtitle>, 25, 1918, 42<ndash/>4.</fn> noted that <m>\phi(n)=\phi(n+1)</m> also for <m>n=164, 194, 255</m> and 495. He gave very special results on the solution of <m>\phi(x)=2a</m>.
+</p>
+
+<p>
+Formulas involving <m>\phi</m> are cited under Lipschitz,<xref ref="ch10-fn-50" text="custom"><m>{}^{50,}</m></xref><xref ref="ch10-fn-56" text="custom"><m>{}^{56}</m></xref> Cesàro,<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref> Hammond,<xref ref="ch10-fn-111" text="custom"><m>{}^{111}</m></xref> and Knopp<xref ref="ch10-fn-160" text="custom"><m>{}^{160}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>, Hammond<xref ref="ch11-fn-43" text="custom"><m>{}^{43}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, and Rogel<xref ref="ch18-fn-243" text="custom"><m>{}^{243}</m></xref> of <xref ref="ch18" text="custom">Ch. XVIII</xref>. Cunningham<m>{}^{95}</m><!-- XREF: ch7, footnote 95 --> of <xref ref="ch7" text="custom">Ch. VII</xref> gave the factors of <m>\phi(p^k)</m>. Dedekind<m>{}^{71}</m><!-- XREF: ch8, footnote 71 --> of <xref ref="ch8" text="custom">Ch. VIII</xref> generalized <m>\phi</m> to a double modulus. Minin<xref ref="ch10-fn-120" text="custom"><m>{}^{120}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref> solved <m>\phi(N)=\tau(N)</m>.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch5-section-sum-powers">
+<title>Sum <m>\phi_k(n)</m> of the <m>k</m>th Powers of the Integers <m>\leqq n</m> and Prime to <m>n</m></title>
+
+<!-- Footnote numbers 131 to 148 are not printed: footnote 130 is followed by 149 (PDF 158). -->
+<p>
+A. Cauchy<!-- Original: footnote 149 --><fn xml:id="ch5-fn-149"><pubtitle>Mém. Ac. Sc. de l'Institut de France</pubtitle>, 17, 1840, 565; <pubtitle>Oeuvres</pubtitle>, (1), 3, 272.</fn> noted that <m>\phi_1(n)</m> is divisible by <m>n</m> if <m>n\gt 2</m>, since the integers <m>\lt n</m> and prime to <m>n</m> may be paired so that the sum of the two of any pair is <m>n</m>.
+</p>
+
+<p>
+A. L. Crelle<xref ref="ch5-fn-17" text="custom"><m>{}^{17}</m></xref> (p. 80, p. 84) noted that <m>\phi_1(n)=\frac{1}{2}n\phi(n)</m>. The proof follows from the remark by Cauchy.
+</p>
+
+<p>
+A. Thacker<!-- Original: footnote 150 --><fn xml:id="ch5-fn-150"><pubtitle>Jour. für Math.</pubtitle>, 40, 1850, 89<ndash/>92; <pubtitle>Cambridge and Dublin Math. Jour.</pubtitle>, 5, 1850, 243. Reproduced, with errors as to signs, by Zerr, <pubtitle>Amer. Math. Monthly</pubtitle>, 5, 1898, 93<ndash/>5. Cf. E. Prouhet, <pubtitle>Nouv. Ann. Math.</pubtitle>, 10, 1851, 324<ndash/>330.</fn> defined <m>\phi_k(n)</m> and noted that it reduces for <m>k=0</m> to Euler's <m>\phi(n)</m>. Set <m>s_k(z)=1^k+2^k+\dots+z^k</m>, <m>n=a^\alpha b^\beta c^\gamma\dots</m>, where <m>a, b, \dots</m> are distinct primes. By deleting the multiples of <m>a</m>, then the remaining multiples of <m>b</m>, etc., he proved that
+<md>
+<mrow>\phi_k(n)=s_k(n)-\sum_a a^ks_k\left(\frac{n}{a}\right)+\sum_{a,\,b}a^kb^ks_k\left(\frac{n}{ab}\right)-\sum_{a,\,b,\,c}a^kb^kc^ks_k\left(\frac{n}{abc}\right)+\dots,</mrow>
+</md>
+where the summation indices range over the combinations of <m>a, b, c, \dots</m> one, two, <m>\dots</m> at a time. In the second paper, he proved Bernoulli's<!-- Original: footnote 150a --><fn xml:id="ch5-fn-150a">Jacques Bernoulli, <pubtitle>Ars conjectandi</pubtitle>, 1713, 95<ndash/>7.</fn> formula
+<md>
+<mrow>s_k(z)=\frac{z^{k+1}}{k+1}+\tfrac{1}{2}z^k+\tfrac{1}{2}\binom{k}{1}B_1z^{k-1}-\tfrac{1}{4}\binom{k}{3}B_3z^{k-3}+\tfrac{1}{6}\binom{k}{5}B_5z^{k-5}-\dots,</mrow>
+</md>
+where <m>B_1, B_3, \dots</m> are the Bernoullian numbers. Then, by substitution,
+<md>
+<mrow>\phi_k(n)=\frac{n^{k+1}}{k+1}\Pi\left(1-\frac{1}{a}\right)+\tfrac{1}{2}\binom{k}{1}B_1n^{k-1}\Pi(1-a)-\tfrac{1}{4}\binom{k}{3}B_3n^{k-3}\Pi(1-a^3)</mrow>
+<!-- page 141 (PDF 159) -->
+<mrow>\qquad +\tfrac{1}{6}\binom{k}{5}B_5n^{k-5}\Pi(1-a^5)-\dots,</mrow>
+</md>
+where <m>\Pi(1-a^i)</m> denotes <m>(1-a^i)(1-b^i)\dots</m>.
+</p>
+
+<p>
+J. Binet<!-- Original: footnote 151 --><fn xml:id="ch5-fn-151"><pubtitle>Comptes Rendus Paris</pubtitle>, 32, 1851, 918<ndash/>921.</fn> wrote <m>\eta_1, \dots, \eta_n</m> for the integers <m>\lt N</m> and prime to <m>N=p^\lambda q^\mu\dots</m>. Then, if <m>B_1, -B_3, B_5, \dots</m> are the Bernoullian numbers <m>1/6, 1/30, 1/42, \dots</m>, and <m>P_g=(1-p^g)(1-q^g)\dots</m>,
+<md>
+<mrow>\sum_{i=1}^{n}\frac{1}{(x+\eta_i)^2}=\left(\frac{1}{x}-\frac{1}{x+N}\right)P_{-1}+\left(\frac{1}{x^3}-\frac{1}{(x+N)^3}\right)B_1P_1</mrow>
+<mrow>\qquad +\left(\frac{1}{x^5}-\frac{1}{(x+N)^5}\right)B_3P_3+\dots,</mrow>
+</md>
+for <m>x</m> sufficiently small to insure convergence. Expanding each member into negative powers of <m>x</m> and comparing coefficients, we get
+<md>
+<!-- The exponent in the first formula is printed as an italic o; read as 0. -->
+<mrow>n=\Sigma\eta_i{}^0=P_{-1}N, \quad 2\Sigma\eta_i=P_{-1}N^2, \quad 3\Sigma\eta_i{}^2=P_{-1}N^3+3B_1P_1N,</mrow>
+<mrow>4\Sigma\eta_i{}^3=P_{-1}N^4+6B_1P_1N^2, \dots</mrow>
+</md>
+the first being equivalent to the usual formula for <m>\phi(N)</m>. The general law can be represented symbolically by
+<md>
+<mrow>g\sum_{i=1}^{n}\eta_i{}^{g-1}=\frac{1}{2BP}\{(N+BP)^g+(N-BP)^g\},</mrow>
+</md>
+where, after expanding the binomials, we are to replace <m>N^g/(BP)</m> by <m>P_{-1}N^g</m> and any other term <m>(BP)^{2h-1}</m> by <m>B_{2h-1}P_{2h-1}</m>. It is easily shown that, if <m>k</m> is odd, <m>\Sigma\eta^k</m> is divisible by <m>N</m>.
+</p>
+
+<p>
+Silva<xref ref="ch5-fn-25" text="custom"><m>{}^{25}</m></xref> used his symbolic formula, taking <m>S</m> to be the sum of <m>1, \dots, n</m>, whence <m>S(a)</m> is the sum <m>\frac{1}{2}n(1+n/A)</m> of the multiples <m>\leqq n</m> of <m>A</m>. Thus <m>\phi_1(n)=\frac{1}{2}n\phi(n)</m>. This proof of Crelle's result is thus like that by Brennecke.<xref ref="ch5-fn-152" text="custom"><m>{}^{152}</m></xref>
+</p>
+
+<p>
+W. Brennecke<!-- Original: footnote 152 --><fn xml:id="ch5-fn-152">Programm Realschule, Posen, 1855, §§5<ndash/>6.</fn> proved Crelle's result by means of
+<md>
+<mrow>1+\dots+n-\left\{a\left(1+2+\dots+\frac{n}{a}\right)+b\left(1+\dots+\frac{n}{b}\right)+\dots\right\}</mrow>
+<mrow>\qquad +\left\{ab\left(1+\dots+\frac{n}{ab}\right)+\dots\right\}+\dots.</mrow>
+</md>
+Set <m>\mu=\phi(n)</m>, <m>\alpha=abc\dots</m>. He proved that
+<md>
+<mrow>\phi_2(n)=\tfrac{1}{3}\mu(n^2\pm\alpha/2), \qquad \phi_3(n)=\tfrac{1}{4}\mu n(n^2\pm\alpha),</mrow>
+<mrow>\phi_4(n)=\tfrac{1}{5}\mu n^4\pm\tfrac{1}{3}\alpha\mu n^2-\tfrac{1}{30}n(1-a^3)(1-b^3)\dots,</mrow>
+</md>
+the signs being <m>+</m> or <m>-</m> according as the number of the distinct prime factors <m>a, b, \dots</m> of <m>n</m> is even or odd.
+</p>
+
+<!-- page 142 (PDF 160) -->
+<p>
+G. Oltramare<!-- Original: footnote 153 --><fn xml:id="ch5-fn-153"><pubtitle>Mémoires de l'Institut Nat. Génevois</pubtitle>, 4, 1856, 1<ndash/>10.</fn> obtained for the sum, sum of squares, sum of cubes, and sum of biquadrates, of the integers <m>\lt ma</m> and relatively prime to <m>a</m> the respective values
+<md>
+<mrow>\tfrac{1}{2}m^2a\phi(a), \qquad \tfrac{1}{3}m^3a^2\phi(a)+(-1)^\alpha\frac{m}{2\cdot 3}a\phi(a_1),</mrow>
+<mrow>\tfrac{1}{4}m^4a^3\phi(a)+(-1)^\alpha\frac{m^2}{4}a^2\phi(a_1),</mrow>
+<mrow>\tfrac{1}{5}m^5a^4\phi(a)+(-1)^\alpha\frac{m^3}{3}a^3\phi(a_1)-(-1)^\alpha\frac{m}{2\cdot 3\cdot 5}a\xi(a_1),</mrow>
+</md>
+where <m>\alpha</m> is the number and <m>a_1</m> the product of the distinct prime factors <m>\mu, \nu, \dots</m> of <m>a</m>, while <m>\xi(a_1)=(\mu^3-1)(\nu^3-1)\dots</m>. The number of integers <m>\lt n</m> which are prime to <m>a</m> is <m>\phi(a)n/a</m>.
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 154 --><fn xml:id="ch5-fn-154"><pubtitle>Comptes Rendus Paris</pubtitle>, 44, 1857, 753<ndash/>4; <pubtitle>Jour. de Math.</pubtitle>, (2), 2, 1857, 393<ndash/>6.</fn> stated that Gauss' proof of <m>\Sigma\phi(d)=N</m> may be extended to the generalization
+<md>
+<mrow>\Sigma\left(\frac{N}{d}\right)^k\phi_k(d)=1^k+2^k+\dots+N^k,</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>N</m>. He remarked that Binet's<xref ref="ch5-fn-151" text="custom"><m>{}^{151}</m></xref> results are readily proved in various ways. Also,
+<md>
+<mrow>\Sigma\left(\frac{m}{d}\right)^3\phi_3(d)=\left\{\Sigma\frac{m}{d}\phi(d)\right\}^2.</mrow>
+</md>
+</p>
+
+<p>
+N. V. Bougaief<!-- Original: footnote 155 --><fn xml:id="ch5-fn-155"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 13, 1874, 381<ndash/>3; <pubtitle>Bull. Sc. Math. Astr.</pubtitle>, 10, I, 1876, 18.</fn> stated that, if <m>\xi(n)</m> is the number of distinct prime factors of <m>n\gt 1</m>, and <m>\xi_1(n)</m> is their product,
+<md>
+<mrow>6\phi_2(n)=2\phi(n)n^2+(-1)^{\xi(n)}\xi_1(n)\phi(n);</mrow>
+</md>
+also a result quoted below with Gegenbauer's<xref ref="ch5-fn-170" text="custom"><m>{}^{170}</m></xref> generalization.
+</p>
+
+<p>
+August Blind<!-- Original: footnote 156 --><fn xml:id="ch5-fn-156"><pubtitle>Ueber die Potenzsummen der unter einer Zahl m liegenden und zu ihr relativ primen Zahlen</pubtitle>, Diss., Bonn, 1876, 37 pp.</fn> reproduced without reference the formulas and proofs by Thacker,<xref ref="ch5-fn-150" text="custom"><m>{}^{150}</m></xref> and gave
+<md>
+<mrow>\phi_\nu(m)=m^\nu\phi_0(m)-\binom{\nu}{1}m^{\nu-1}\phi_1(m)+\binom{\nu}{2}m^{\nu-2}\phi_2(m)-\dots+(-1)^\nu\phi_\nu(m).</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 157 --><fn xml:id="ch5-fn-157"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 16, 1877, 159; <pubtitle>Théorie des nombres</pubtitle>, 1891, 394.</fn> indicated a proof that <m>n\phi_{n-1}(x)</m> is given symbolically by <m>(x+Q)^n-Q^n</m>, where, if <m>n=a^\alpha b^\beta\dots</m>, <m>Q_k=B_k(1-a^{k-1})(1-b^{k-1})\dots</m>. Thus, if <m>\pi</m> is the product of the negatives of the primes <m>a, b, \dots</m>,
+<md>
+<mrow>2\phi_1(x)=x\phi(x), \qquad 3\phi_2(x)=\phi(x)\left(x^2+\tfrac{1}{2}\pi\right), \qquad 4\phi_3(x)=x\phi(x)(x^2+\pi).</mrow>
+</md>
+</p>
+
+<!-- page 143 (PDF 161) -->
+<p>
+Several<!-- Original: footnote 157a --><fn xml:id="ch5-fn-157a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 28, 1878, 45<ndash/>7, 103<ndash/>5.</fn> found expressions for <m>\phi_n=\phi_n(N)</m> and proved that
+<md>
+<mrow>\phi_0x^n+n\phi_1x^{n-1}+\tfrac{1}{2}n(n-1)\,\phi_2x^{n-2}+\dots+\phi_n=0 \quad (n \text{ odd})</mrow>
+</md>
+has the root <m>-\phi_1/\phi_0</m>, while the remaining roots can be paired so that the sum of the two of any pair is <m>-2\phi_1/\phi_0</m>. If <m>n=3</m> the roots are in arithmetical progression.
+</p>
+
+<p>
+H. Postula<!-- Original: footnote 158 --><fn xml:id="ch5-fn-158"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 204<ndash/>7. Likewise, R. A. Harris, <pubtitle>Math. Mag.</pubtitle>, 2, 1904, 272.</fn> proved Crelle's result by the long method of deleting multiples, used by Brennecke.<xref ref="ch5-fn-152" text="custom"><m>{}^{152}</m></xref> Catalan (<em>ibid.</em>, pp. 208<ndash/>9) gave Crelle's short proof.
+</p>
+
+<p>
+Mennesson<!-- Original: footnote 159 --><fn xml:id="ch5-fn-159"><pubtitle>Ibid.</pubtitle>, p. 302.</fn> stated that, if <m>q</m> is any odd number,
+<md>
+<mrow>\phi_q(n)\equiv\tfrac{1}{2}\phi(n^{q+1}) \pmod{q},</mrow>
+</md>
+and (Ex. 366) that the sum of the products <m>\phi(n)-1</m> at a time of the integers <m>\leqq n</m> and prime to <m>n</m> is a multiple of <m>n</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 160 --><fn xml:id="ch5-fn-160"><pubtitle>Ibid.</pubtitle>, 5, 1879, 56<ndash/>59.</fn> proved the generalization: The sum <m>\psi_m</m> of the products <m>m</m> at a time of the integers <m>\alpha, \beta, \dots \leqq N</m> and prime to <m>N</m> is divisible by <m>N</m> if <m>m</m> is odd. For by replacing <m>\alpha</m> by <m>N-\alpha</m>, <m>\beta</m> by <m>N-\beta, \dots</m> and expanding,
+<md>
+<mrow>\psi_m=\binom{\phi}{m}N^m-\binom{\phi-1}{m-1}N^{m-1}\psi_1+\binom{\phi-2}{m-2}N^{m-2}\psi_2-\dots\pm\psi_m,</mrow>
+</md>
+where <m>\phi=\phi(N)</m>. Also <m>\phi_m(N)</m> is divisible by <m>N</m> if <m>m</m> is odd.
+</p>
+
+<p>
+F. de Rocquigny<!-- Original: footnote 161 --><fn xml:id="ch5-fn-161"><pubtitle>Les Mondes, Revue Hebdom. des Sciences</pubtitle>, 51, 1880, 335<ndash/>6.</fn> proved Crelle's result. Later, he<!-- Original: footnote 162 --><fn xml:id="ch5-fn-162"><pubtitle>Ibid.</pubtitle>, 52, 1880, 516<ndash/>9.</fn> employed concentric circles of radii <m>1, 2, 3, \dots</m> and marked the numbers <m>(m-1)N+1, (m-1)N+2, \dots, mN</m> at points dividing the circle of radius <m>m</m> into <m>N</m> equal parts. The lines joining the center to the <m>\phi(N)</m> points on the unit circle, marked by the numbers <m>\lt N</m> and prime to <m>N</m>, meet the various circles in points marked by all the numbers prime to <m>N</m>. He stated that the sum of the <m>\phi(N)</m> numbers prime to <m>N</m> appearing on the circle of radius <m>m</m> is <m>\frac{1}{2}(2m-1)\phi(N^2)</m>, and [the equivalent result] that the sum of the numbers prime to <m>N</m> from 0 to <m>mN</m> is <m>\frac{1}{2}m^2\phi(N^2)</m>. He later recurred to the subject (*<em>ibid.</em>, 54, 1881, 160).
+</p>
+
+<p>
+A. Minine<!-- Original: footnote 163 --><fn xml:id="ch5-fn-163"><pubtitle>Ibid.</pubtitle>, 53, 1880, 526<ndash/>9.</fn> noted that, if <m>P\gt N\gt 1</m> and <m>k</m> is the remainder obtained by dividing <m>P</m> by <m>N</m>, the sum <m>s(N, P)</m> of the integers <m>\lt P</m> and prime to <m>N</m> may be computed by use of
+<md>
+<mrow>s(N,\ mN+k)=s(N, k)+\frac{m^2}{2}\phi(N^2)+mN\phi(N)_k,</mrow>
+</md>
+where (Minine<xref ref="ch5-fn-47" text="custom"><m>{}^{47}</m></xref>) <m>\phi(N)_k</m> is the number of integers <m>\leqq k</m> prime to <m>N</m>.
+</p>
+
+<p>
+*A. Minine<!-- Original: footnote 164 --><fn xml:id="ch5-fn-164"><pubtitle>Nouveaux théorèmes de la théorie des nombres</pubtitle>, Moscow, 1881.</fn> considered the number and sum of all the integers <m>\lt P</m> which are prime to <m>N</m> [Legendre's <xref ref="ch5-eq-5" text="custom">(5)</xref> and Minine<xref ref="ch5-fn-163" text="custom"><m>{}^{163}</m></xref>].
+</p>
+
+<!-- page 144 (PDF 162) -->
+<p>
+A. Minine<!-- Original: footnote 165 --><fn xml:id="ch5-fn-165"><pubtitle>Math. Soc. Moscow</pubtitle> (in Russian), 10, 1882<ndash/>3, 87<ndash/>101.</fn> investigated the numbers <m>N</m> which divide the sum of all the integers <m>\lt N</m> and prime to <m>N</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 166 --><fn xml:id="ch5-fn-166"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 288.</fn> proposed his theorems<xref ref="ch5-fn-160" text="custom"><m>{}^{160}</m></xref> as exercises. Proofs, by associating <m>\alpha</m> with <m>N-\alpha</m>, etc., were given by Moret-Blanc (3, 1884, 483<ndash/>4).
+</p>
+
+<p xml:id="ch5-p-cesaro-144">
+Cesàro<xref ref="ch5-fn-57" text="custom"><m>{}^{57}</m></xref> (p. 82) proved the formula of Liouville.<xref ref="ch5-fn-154" text="custom"><m>{}^{154}</m></xref> Writing (pp. 158<ndash/>9) <m>\phi_m</m> for <m>\phi_m(N)</m> and expanding <m>\phi_m=\Sigma(N-\alpha)^m</m>, where <m>\alpha, \beta, \dots</m> are the integers <m>\leqq N</m> and prime to <m>N</m>, we get
+<md>
+<mrow>\phi_m=N^m\phi-\binom{m}{1}N^{m-1}\phi_1+\binom{m}{2}N^{m-2}\phi_2-\dots\pm\phi_m,</mrow>
+</md>
+whence <m>\phi_m</m> is divisible by <m>N</m> if <m>m</m> is odd, but not if <m>m</m> is even. This is evident (p. 257) since <m>\alpha^m+(N-\alpha)^m</m> is divisible by <m>\alpha+N-\alpha</m> if <m>m</m> is odd. The above formula gives <m>A^m=(1-A)^m</m>, symbolically, where
+<md>
+<mrow>A_m=\frac{\phi_m}{\phi}\cdot\frac{1}{N^m}</mrow>
+</md>
+is the arithmetic mean of the <m>m</m>th powers of <m>\alpha/N, \beta/N, \dots</m>. The mean value of <m>\phi_m(N)</m> is <m>6A_mN^{m+1}/\pi^2</m>. He reproduced (pp. 161<ndash/>2) an earlier formula,<xref ref="ch5-fn-160" text="custom"><m>{}^{160}</m></xref> which shows that <m>B^m=(1-B)^m</m>, symbolically, if <m>B_m</m> is the arithmetic mean of the products of <m>\alpha/N, \beta/N, \dots</m> taken <m>m</m> at a time. We have (p. 165) the approximation
+<md>
+<mrow>\sum_{j=1}^{x}\phi_m(j)=\frac{x^{m+2}}{(m+1)(m+2)}\cdot\frac{6}{\pi^2},</mrow>
+</md>
+whence (p. 261) the mean of <m>\phi_m(N)</m> is <m>6N^{m+2}/(m+1)\pi^2</m>.
+</p>
+
+<p>
+Proof is given (pp. 255<ndash/>6) of Thacker's<xref ref="ch5-fn-150" text="custom"><m>{}^{150}</m></xref> formula
+<md>
+<mrow>\phi_m(N)=\frac{(N+B\psi)^{m+1}-(B\psi)^{m+1}}{m+1}=\frac{1}{m+1}\sum_{p=0}^{m}\binom{m+1}{p}B_pN^{m-p+1}\psi_p(N),</mrow>
+</md>
+where
+<md>
+<mrow>\psi_p(N)=\Sigma d^{p-1}\mu(d)=\Pi(1-u^{p-1}),</mrow>
+</md>
+<m>d</m> ranging over the divisors of <m>N</m>, and <m>u</m> over the prime divisors of <m>N</m>. Here <m>\mu(x)</m> is Merten's function (<xref ref="ch19" text="custom">Ch. XIX</xref>). It is proved (pp. 258<ndash/>9) that
+<md>
+<mrow>\Sigma d^{p-1}\psi_p\left(\frac{N}{d}\right)=1, \qquad \Sigma d^k\psi_s\left(\frac{N}{d}\right)=\Sigma d^k\psi_{s-k}(d),</mrow>
+</md>
+the first characterizing the function <m>\psi_p(N)</m>, and reducing to <xref ref="ch5-eq-4" text="custom">(4)</xref> for <m>p=0</m>. If <m>\alpha</m> ranges over the integers for which <m>[2n/\alpha]</m> is odd, then (p. 293)
+<md>
+<mrow>\Sigma\phi_m(\alpha)/\alpha^m=\frac{n^2}{m+1}-\frac{m}{12}\Delta_n,</mrow>
+</md>
+exactly if <m>m=0, 1, 2, 3</m>, approximately if <m>m\gt 3</m>, where <m>\Delta_n</m> is the excess of the sum of the inverses of <m>1, \dots, n</m> over that of <m>n+1, \dots, 2n</m>. In particular, <m>\Sigma\phi(\alpha)=n^2</m>.
+</p>
+
+<!-- page 145 (PDF 163) -->
+<p>
+P. Nazimov<!-- Original: footnote 167 --><fn xml:id="ch5-fn-167"><pubtitle>Matem. Sbornik</pubtitle> (Math. Soc. Moscow), 11, 1883<ndash/>4, 603<ndash/>10 (Russian).</fn> (Nasimof) noted that, when <m>x</m> ranges over the integers <m>\leqq m</m> and prime to <m>n</m>, the sum of the values taken by any function <m>f(x)</m> equals
+<md>
+<mrow>\sum_d\mu(d)\sum_{x=1}^{[m/d]}f(dx),</mrow>
+</md>
+where <m>d</m> ranges over all divisors of <m>n</m>. The case <m>f(x)\equiv 1</m> yields Legendre's formula <xref ref="ch5-eq-5" text="custom">(5)</xref>. The case <m>f(x)\equiv x</m> yields a result equivalent to that of Minine.<xref ref="ch5-fn-163" text="custom"><m>{}^{163-}</m></xref><xref ref="ch5-fn-164" text="custom"><m>{}^{4}</m></xref> A generalization was given by Zsigmondy<xref ref="ch5-fn-77" text="custom"><m>{}^{77}</m></xref> and Gegenbauer.<xref ref="ch5-fn-173" text="custom"><m>{}^{173}</m></xref>
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 168 --><fn xml:id="ch5-fn-168"><pubtitle>Mathesis</pubtitle>, 5, 1885, 81.</fn> noted that, if <m>A_m</m> is the arithmetic mean of the <m>m</m>th powers of the integers <m>\leqq N</m> and prime to <m>N</m>, and <m>B_m</m> that of their products <m>m</m> at a time, we have the symbolic relations
+<md>
+<mrow>A^m=(N-A)^m, \qquad B^m=(N-B)^m.</mrow>
+</md>
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 169 --><fn xml:id="ch5-fn-169"><pubtitle>Giornale di Mat.</pubtitle>, 23, 1885, 172<ndash/>4.</fn> proved Thacker's<xref ref="ch5-fn-150" text="custom"><m>{}^{150}</m></xref> formula expressed as
+<md>
+<mrow>\phi_k(n)=\frac{n^k}{n+1}\sum_{i=0}^{k}\binom{k+1}{i}B_i\zeta_i(n)=\frac{n^k}{k+1}\{(1+B\zeta)^{k+1}-(B\zeta)^{k+1}\},</mrow>
+</md>
+the last being symbolic, where <m>\zeta_k</m> is a function such that <m>\Sigma\zeta_k(d)=n^{1-k}</m>, <m>d</m> ranging over the divisors of <m>n</m>. By inversion
+<md>
+<mrow>\zeta_k(n)=\sum_d\mu\left(\frac{n}{d}\right)d^{1-k}=\frac{1}{n^{k-1}}\Pi(1-u^{k-1}),</mrow>
+</md>
+where <m>u</m> ranges over the distinct prime factors of <m>n</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 170 --><fn xml:id="ch5-fn-170"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 95, II, 1887, 219<ndash/>224.</fn> proved that, if <m>\nu=\left[\sqrt[\rho]{n}\right]</m>,
+<md>
+<mrow>\sum_{x=1}^{n}\{1^k+2^k+\dots+(g_\rho(x))^k\}=\sum_{n=1}^{\nu}\left[\frac{n}{x^\rho}\right]\phi_k(x), \qquad g_\rho(p_1{}^{\alpha_1}\dots p_s{}^{\alpha_s})\equiv\prod_{i=1}^{s}p_i^{\left[\frac{\alpha_i}{\rho}\right]}.</mrow>
+</md>
+For the case <m>k=0</m>, <m>\rho=2</m>, this becomes Bougaief's<xref ref="ch5-fn-155" text="custom"><m>{}^{155}</m></xref> formula
+<md>
+<mrow>\sum_{x=1}^{n}g_2(x)=\sum_{x=1}^{\nu}\left[\frac{n}{x^2}\right]\phi(x), \qquad \nu=[\sqrt{n}].</mrow>
+</md>
+</p>
+
+<p>
+C. Leudesdorf<!-- Original: footnote 171 --><fn xml:id="ch5-fn-171"><pubtitle>Proc. London Math. Soc.</pubtitle>, 20, 1889, 199<ndash/>212.</fn> considered for <m>\mu</m> odd the sum <m>\psi_\mu(N)</m> of the inverses of the <m>\mu</m>th powers of the integers <m>\lt N</m> and prime to <m>N</m>. Then
+<md>
+<mrow>\psi_\mu(N)=\tfrac{1}{2}kN^2-\tfrac{1}{2}\mu N\psi_{\mu+1}(N),</mrow>
+</md>
+where <m>k</m> is an integer. Thus, if <m>N=p^lq</m>, where <m>q</m> is not divisible by the prime <m>p\gt 3</m>, <m>\psi_\mu(N)</m> is divisible by <m>p^{2l}</m> unless <m>\mu</m> is prime to <m>p</m>, and <m>\mu+1</m> is divisible by <m>p-1</m>; for example, <m>\psi_\mu(p)</m> is divisible by <m>p^2</m>. If <m>p=3</m>, <m>\psi_\mu(N)</m> is divisible by <m>p^{2l}</m> if <m>\mu</m> is an odd multiple of 3. If <m>p=2</m>, it is divisible by <m>2^{2l-1}</m> except when <m>q=1</m>.
+</p>
+
+<p>
+Cesàro<!-- Original: footnote 172 --><fn xml:id="ch5-fn-172"><pubtitle>Periodico di Mat.</pubtitle>, 7, 1892, 3<ndash/>6. See <xref ref="ch5-p-cesaro-144" text="custom">p. 144</xref> of this history.</fn> inverted his<xref ref="ch5-fn-57" text="custom"><m>{}^{57}</m></xref> symbolic form of Thacker's formula for <m>\phi_m(N)</m> in terms of <m>\psi</m>'s and obtained
+<md>
+<mrow>nB_p\psi_p(n)=(\phi-nB)^p.</mrow>
+</md>
+<!-- page 146 (PDF 164) -->
+Hence if <m>\alpha</m> ranges over the integers <m>\leqq n</m> and prime to <m>n</m>,
+<md>
+<mrow>\Sigma(\alpha-nB)^p=0 \text{ or a multiple of } n\psi_p</mrow>
+</md>
+according as <m>p</m> is odd or even. By this recursion formula,
+<md>
+<mrow>\phi_1=\tfrac{1}{2}n\phi, \qquad \phi_3=\tfrac{3}{2}n\phi_2-\tfrac{1}{4}n^3\phi, \dots.</mrow>
+</md>
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 173 --><fn xml:id="ch5-fn-173"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle> (Math.), 102, 1893, IIa, 1265<ndash/>94.</fn> gave a formula including those of Nazimov<xref ref="ch5-fn-167" text="custom"><m>{}^{167}</m></xref> and Zsigmondy.<xref ref="ch5-fn-77" text="custom"><m>{}^{77}</m></xref> For any functions <m>\chi(d)</m>, <m>\chi_1(d)</m>, <m>f(x_1, \dots, x_s)</m>,
+<md>
+<mrow>\sum_{x_1,\dots,x_s}^{1,\dots,m}f(\kappa x_1, \dots, \kappa x_s)\sum_\delta\chi(\delta)\chi_1\left(\frac{n}{\delta}\right)=\sum_d\chi(d)\chi_1\left(\frac{n}{d}\right)\sum_{x_1,\dots,x_s}^{1,\dots,[m/d]}f(d\kappa x_1, \dots, d\kappa x_s),</mrow>
+</md>
+where <m>d</m> ranges over all divisors of <m>n</m> which have some definite property <m>P</m>, while <m>\delta</m> ranges over those common divisors of <m>n, x_1, \dots, x_s</m> which have property <m>P</m>. Various special choices are made for <m>\chi</m>, <m>\chi_1</m>, <m>f</m> and <m>P</m>. For instance, property <m>P</m> may be that <m>d</m> is an exact <m>\rho</m>th power, whence, if <m>\rho=1</m>, <m>d</m> is any divisor of <m>n</m>. The special results obtained relate mainly to new number-theoretic functions without great interest and suggested apparently by the topic in hand.
+</p>
+
+<p>
+T. del Beccaro<!-- Original: footnote 174 --><fn xml:id="ch5-fn-174"><pubtitle>Atti R. Accad. Lincei, Mem. Cl. Fis. Mat.</pubtitle>, 1, 1894, 344<ndash/>371.</fn> noted that <m>\phi_k(n)</m> is divisible by <m>n</m> if <m>k</m> is odd [Binet<xref ref="ch5-fn-151" text="custom"><m>{}^{151}</m></xref>]. When <m>n</m> is a power of 2,
+<md>
+<mrow>1^k+2^k+\dots+(n-1)^k\equiv 0 \text{ or } \phi(n) \pmod{n},</mrow>
+</md>
+according as <m>k</m> is odd or even. His proof of <xref ref="ch5-eq-1" text="custom">(1)</xref> is due to Euler.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 175 --><fn xml:id="ch5-fn-175"><pubtitle>Messenger Math.</pubtitle>, 28, 1898<ndash/>9, 39<ndash/>41.</fn> proved that, if <m>a, b, \dots</m> are any divisors of <m>x</m> such that their product is also a divisor, the sum of the <m>n</m>th powers of the integers <m>\lt x</m> and not divisible by <m>a</m> or <m>b, \dots</m>, is
+<md>
+<mrow>\frac{1}{n+1}\left[x^{n+1}\Pi\left(1-\frac{1}{a}\right)+(-1)^s\left\{\binom{n+1}{2}F_1x^{n-1}-\binom{n+1}{4}F_2x^{n-3}-\dots\right\}\right],</mrow>
+</md>
+where <m>s</m> is the number of the divisors <m>a, b, \dots</m>, and
+<md>
+<mrow>F_n=B_n(a^{2n-1}-1)(b^{2n-1}-1)\dots.</mrow>
+</md>
+If <m>a, b, \dots</m> are all the prime factors of <m>x</m>, this result becomes Thacker's.<xref ref="ch5-fn-150" text="custom"><m>{}^{150}</m></xref>
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 176 --><fn xml:id="ch5-fn-176"><pubtitle>Oversigt Danske Vidensk. Selsk. Förhandlinger</pubtitle>, 1915, 509<ndash/>12; cf. 178<ndash/>9.</fn> proved by induction on <m>\gamma</m> that the sum of the <m>n</m>th powers of the positive integers <m>\lt mM</m> and prime to <m>M=p_1^{r_1}\dots p_\gamma^{r_\gamma}</m> is
+<md>
+<mrow>\frac{m^{n+1}M^n\phi(M)}{n+1}+(-1)^\gamma\sum_{s=1}^{[n/2]}\frac{(-1)^{s-1}}{n+1}\binom{n+1}{2s}B_s\,(mM)^{n-2s+1}\prod_{i=1}^{\gamma}(p_i{}^{2s-1}-1).</mrow>
+</md>
+The case <m>m=1</m> gives Thacker's<xref ref="ch5-fn-150" text="custom"><m>{}^{150}</m></xref> result. That result shows (<em>ibid.</em>, p. 179) that <m>\phi_{2n}(m)</m> and <m>\phi_{2n+1}(m)</m> are divisible by <m>m</m> and <m>m^2</m> respectively, for <m>1\leqq n\leqq(p_1-3)/2</m>, where <m>p_1</m> is the least prime factor of <m>m</m>, and also gives the residues of the quotients modulo <m>m</m>. Corresponding theorems therefore hold for the sum of the products of the integers <m>\lt m</m> and prime to <m>m</m>, taken <m>t</m> at a time.
+</p>
+
+</section>
+
+<!-- page 147 (PDF 165) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch5-section-schemmel">
+<title>Schemmel's Generalization of Euler's <m>\phi</m>-Function</title>
+
+<!-- Footnote numbers 177 to 189 are not printed: footnote 176 is followed by 190 (PDF 165). -->
+<p>
+V. Schemmel<!-- Original: footnote 190 --><fn xml:id="ch5-fn-190"><pubtitle>Jour. für Math.</pubtitle>, 70, 1869, 191<ndash/>2.</fn> considered the <m>\Phi_n(m)</m> sets of <m>n</m> consecutive numbers each <m>\lt m</m> and relatively prime to <m>m</m>. If <m>m=a^\alpha b^\beta\dots</m>, where <m>a, b, \dots</m> are distinct primes, and <m>m</m>, <m>m'</m> are relatively prime, he stated that
+<md>
+<mrow>\Phi_n(m)=a^{\alpha-1}(a-n)b^{\beta-1}(b-n)\dots, \qquad \Phi_n(mm')=\Phi_n(m)\Phi_n(m'),</mrow>
+<mrow>\sum_\delta n^{\alpha-\alpha'}n^{\beta-\beta'}\dots\Phi_n(\delta)=m, \qquad \delta=a^{\alpha'}b^{\beta'}\dots, \qquad \alpha'\leqq\alpha,\ \beta'\leqq\beta, \dots,</mrow>
+</md>
+the third formula being a generalization of Gauss' <xref ref="ch5-eq-4" text="custom">(4)</xref>. If <m>k</m> is a fixed integer prime to <m>m</m>, <m>\Phi_n(m)</m> is the number of sets of <m>n</m> integers <m>\lt m</m> and prime to <m>m</m> such that each term of a set exceeds by <m>k</m> the preceding term modulo <m>m</m>. Consider the product <m>P</m> of the <m>\lambda</m>th terms of the <m>\Phi_n(m)</m> sets. If <m>n=1</m>, <m>P\equiv\pm 1 \pmod{m}</m> by Wilson's theorem. If <m>n\gt 1</m>,
+<md>
+<mrow>P^{n-1}\equiv\{(-1)^{\lambda-1}k^{n-1}(\lambda-1)!(n-\lambda)!\}^{\Phi_n(m)} \pmod{m}.</mrow>
+</md>
+For the case <m>k=\lambda=1</m>, <m>n=2</m>, we see that the product of those integers <m>\lt m</m> and prime to <m>m</m>, which if increased by unity give integers prime to <m>m</m>, is <m>\equiv 1 \pmod{m}</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 191 --><fn xml:id="ch5-fn-191"><pubtitle>Théorie des nombres</pubtitle>, 1891, p. 402.</fn> gave a generalization of Schemmel's function, without mention of the latter. Let <m>e_1, \dots, e_k</m> be any integers. Let <m>\Psi(n)</m> denote the number of those integers <m>h</m>, chosen from <m>0, 1, \dots, n-1</m>, such that
+<md>
+<mrow>h-e_1,\ h-e_2, \dots, h-e_k</mrow>
+</md>
+are prime to <m>n</m>. For <m>k\lt n</m>, <m>e_1=0</m>, <m>e_2=-1, \dots, e_k=-(k-1)</m>, we have <m>k</m> consecutive integers <m>h, h+1, \dots, h+k-1</m> each prime to <m>n</m>, and the number of such sets is <m>\Phi_k(n)</m>. Lucas noted that <m>\Psi(p)\Psi(q)=\Psi(pq)</m> if <m>p</m> and <m>q</m> are relatively prime. Let <m>n=a^\alpha b^\beta\dots</m>, where <m>a, b, \dots</m> are distinct primes. Let <m>\lambda</m> be the number of distinct residues of <m>e_1, \dots, e_k</m> modulo <m>a</m>; <m>\mu</m> the number of their distinct residues modulo <m>b</m>; etc. Then
+<md>
+<mrow>\Psi(n)=a^{\alpha-1}(a-\lambda)b^{\beta-1}(b-\mu)\dots.</mrow>
+</md>
+</p>
+
+<p>
+L. Goldschmidt<!-- Original: footnote 192 --><fn xml:id="ch5-fn-192"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 39, 1894, 205<ndash/>212.</fn> proved the theorems stated by Schemmel, and himself stated the further generalization: Select any <m>a-A</m> positive integers <m>\lt a</m>, any <m>b-B</m> positive integers <m>\lt b</m>, etc.; there are exactly
+<md>
+<mrow>a^{\alpha-1}(a-A)b^{\beta-1}(b-B)\dots</mrow>
+</md>
+integers <m>\lt m</m> which are congruent modulo <m>a</m> to one of the <m>a-A</m> numbers selected and congruent modulo <m>b</m> to one of the <m>b-B</m> numbers selected, etc.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 193 --><fn xml:id="ch5-fn-193"><pubtitle>Niedere Zahlentheorie</pubtitle>, I, 1902, 91<ndash/>94, 174<ndash/>5.</fn> proved the theorems due to Schemmel and Lucas.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch5-section-jordan">
+<title>Jordan's Generalization of Euler's <m>\phi</m>-Function</title>
+
+<!-- Footnote numbers 194 to 199 are not printed: footnote 193 is followed by 200 (PDF 165). -->
+<p>
+C. Jordan,<!-- Original: footnote 200 --><fn xml:id="ch5-fn-200"><pubtitle>Traité des substitutions</pubtitle>, Paris, 1870, 95<ndash/>97.</fn> in connection with his study of linear congruence groups, proved that the number of different sets of <m>k</m> (equal or distinct) positive integers <m>\leqq n</m>, whose g. c. d. is prime to <m>n</m>, is<!-- Original: footnote * (an editorial note) --><fn xml:id="ch5-fn-star-165">He used the symbol <m>[n, k]</m>. Several of the writers mentioned later used the symbol <m>\phi_k(n)</m>, which, however, conflicts with that by Thacker.<xref ref="ch5-fn-150" text="custom"><m>{}^{150}</m></xref></fn>
+<md>
+<!-- Original: (10); no (9) is printed in the chapter -->
+<mrow xml:id="ch5-eq-10" number="yes">J_k(n)=n^k\left(1-\frac{1}{p_1{}^k}\right)\dots\left(1-\frac{1}{p_q{}^k}\right)</mrow>
+</md>
+<!-- page 148 (PDF 166) -->
+if <m>p_1, \dots, p_q</m> are the distinct prime factors of <m>n</m>. In fact, there are <m>n^k</m> sets of <m>k</m> integers <m>\leqq n</m>, while <m>(n/p_1)^k</m> of these sets have the common divisor <m>p_1</m>, etc., whence
+<md>
+<mrow>J_k(n)=n^k-\left(\frac{n}{p_1}\right)^k-\left(\frac{n}{p_2}\right)^k-\dots+\left(\frac{n}{p_1p_2}\right)^k+\dots.</mrow>
+</md>
+Jordan noted the corollary: if <m>n</m> and <m>n'</m> are relatively prime,
+<md>
+<!-- Original: (11) -->
+<mrow xml:id="ch5-eq-11" number="yes">J_k(nn')=J_k(n)J_k(n').</mrow>
+</md>
+</p>
+
+<p>
+A. Blind<xref ref="ch5-fn-156" text="custom"><m>{}^{156}</m></xref> defined the function <xref ref="ch5-eq-10" text="custom">(10)</xref> also for negative values of <m>k</m>, proved <xref ref="ch5-eq-11" text="custom">(11)</xref>, and the following generalization of <xref ref="ch5-eq-4" text="custom">(4)</xref>:
+<md>
+<!-- Original: (12) -->
+<mrow xml:id="ch5-eq-12" number="yes">\Sigma J_k(d)=n^k \ (d \text{ ranging over the divisors of } n).</mrow>
+</md>
+</p>
+
+<p>
+W. E. Story<!-- Original: footnote 201 --><fn xml:id="ch5-fn-201"><pubtitle>Johns Hopkins University Circulars</pubtitle>, 1, 1881, 132.</fn> employed the symbol <m>\tau^k(n)</m> for <m>J_k(n)</m> and called it one of the two kinds of <m>k</m>th totients. The second kind is the number <m>\phi^k(n)</m> of sets of <m>k</m> integers <m>\leqq n</m> and not all divisible by any factor of <m>n</m>, such that we do not distinguish between two sets differing only by a permutation of their numbers. He stated that
+<md>
+<mrow>\phi^k(n)=\frac{1}{k!}\{\tau^k(n)+t_1{}^k\tau^{k-1}(n)+t_2{}^k\tau^{k-2}(n)+\dots+t_{k-1}^k\tau(n)\},</mrow>
+</md>
+where <m>1, t_1{}^k, t_2{}^k, \dots</m> are the coefficients of the successive descending powers of <m>x</m> in the expansion of <m>(x+1)(x+2)\dots(x+k-1)</m>.
+</p>
+
+<p>
+Story<!-- Original: footnote 202 --><fn xml:id="ch5-fn-202"><pubtitle>Ibid.</pubtitle>, p. 151. Cf. <pubtitle>Amer. Jour. Math.</pubtitle>, 3, 1880, 382<ndash/>7.</fn> defined <lq/>the <m>k</m>th totient of <m>n</m> to the condition <m>\kappa</m> to be the number of sets of <m>k</m> numbers <m>\leqq n</m> which satisfy condition <m>\kappa</m>. The number of sets of <m>k</m> numbers <m>\leqq n</m>, all containing some common divisor of <m>n</m> satisfying the condition <m>\kappa</m>, but not all containing any one divisor of <m>n</m> satisfying the condition <m>\chi</m> is (if different permutations of <m>k</m> numbers count as different sets)
+<md>
+<mrow>n^k\frac{1}{\delta^k}\frac{1}{\delta'^k}\dots\left(1-\frac{1}{\delta_1{}^k}\right)\left(1-\frac{1}{\delta_1{}'^k}\right)\dots,</mrow>
+</md>
+where <m>\delta, \delta', \dots</m> are the least divisors of <m>n</m> satisfying condition <m>\kappa</m>, while <m>\delta_1, \delta_1{}', \dots</m> are the least divisors of <m>n</m> satisfying condition <m>\chi</m>. Here a set of least divisors is a set of divisors no one of which is a multiple of any other.<rq/>
+</p>
+
+<p>
+E. Cesàro<xref ref="ch5-fn-57" text="custom"><m>{}^{57}</m></xref> (p. 345) stated that, if <m>\Phi_k(x)</m> is the number of sets of <m>k</m> integers <m>\leqq x</m> whose g. c. d. is prime to <m>x</m>, then
+<md>
+<mrow>\Sigma\Phi_k(d)=\binom{n+k-1}{k}, \qquad \Phi_k(n)=\binom{J+k-1}{k},</mrow>
+</md>
+where <m>J^s</m> is to be replaced by <m>J_s(n)</m>, and <m>d</m> ranges over the divisors of <m>n</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 203 --><fn xml:id="ch5-fn-203"><pubtitle>London, Ed. Dublin Phil. Mag.</pubtitle>, (5), 18, 1884, 531, 537<ndash/>8.</fn> proved <xref ref="ch5-eq-12" text="custom">(12)</xref> by means of a symbolic expression for the infinite series <m>\Sigma J_k(n)f(x^n)</m>. If <m>\mu(n)</m> is Merten's function,
+<md>
+<mrow>J_k(n)-\Sigma p_1{}^kJ_k\left(\frac{n}{p_1}\right)+\Sigma p_1{}^kp_2{}^kJ_k\left(\frac{n}{p_1p_2}\right)-\dots=\mu(n),</mrow>
+</md>
+where the summations relate to the distinct prime factors <m>p_i</m> of <m>n</m>. Using
+<!-- page 149 (PDF 167) -->
+these formulas for <m>n=1, 2, \dots, n</m>, we obtain two determinants of order <m>n</m>, each equal to <m>(-1)^{n-1}J_k(n)</m>:
+<md>
+<mrow>\begin{vmatrix} 1^k &amp; 2^k &amp; 3^k &amp; 4^k &amp; \dots \\ 1 &amp; 1 &amp; 1 &amp; 1 &amp; \dots \\ 0 &amp; 1 &amp; 0 &amp; 1 &amp; \dots \\ 0 &amp; 0 &amp; 1 &amp; 0 &amp; \dots \\ \dots &amp; \dots &amp; \dots &amp; \dots &amp; \dots \end{vmatrix}, \qquad \begin{vmatrix} 1 &amp; -1 &amp; -1 &amp; 0 &amp; -1 &amp; 1 &amp; \dots \\ 1 &amp; -2^k &amp; -3^k &amp; 0 &amp; -5^k &amp; 6^k &amp; \dots \\ 0 &amp; 1^k &amp; 0 &amp; -2^k &amp; 0 &amp; -3^k &amp; \dots \\ 0 &amp; 0 &amp; 1^k &amp; 0 &amp; 0 &amp; -2^k &amp; \dots \\ \dots &amp; \dots &amp; \dots &amp; \dots &amp; \dots &amp; \dots &amp; \dots \end{vmatrix}.</mrow>
+</md>
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 204 --><fn xml:id="ch5-fn-204"><pubtitle>Sitzungsber. Ak. Wiss. Wien</pubtitle> (Math.), 89 II, 1884, 37<ndash/>46. Cf. p. 841. See Gegenbauer<xref ref="ch10-fn-72" text="custom"><m>{}^{72}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>.</fn> proved <xref ref="ch5-eq-12" text="custom">(12)</xref>. For <m>n=p_1{}^{\nu_1}\dots p_q{}^{\nu_q}</m>, set
+<md>
+<mrow>\pi(n)=(-1)^qp_1\dots p_q, \qquad \lambda(n)=(-1)^{\nu_1+\dots+\nu_q},</mrow>
+<mrow>F(d)=(-1)^{(k+1)w(r/d)}\pi^k\left(\frac{r}{d}\right)J_k\left(\frac{r}{d}\right),</mrow>
+</md>
+where <m>w(n)</m> denotes the number of distinct prime factors of <m>n</m>. By means of the series <m>\zeta(s)=\Sigma n^{-s}</m>, he proved that, when <m>d</m> ranges over the divisors of <m>r</m>,
+<md>
+<mrow>\Sigma F(d)d^{2k}=r^k, \qquad \Sigma F(d)d^{3k}=r^k\Sigma d^kJ_k(d),</mrow>
+<mrow>\Sigma F(d)J_k(d)d^k=0, \qquad \Sigma(-1)^{(k+1)w(r/d)}d^k\pi^k\left(\frac{r}{d}\right)=0,</mrow>
+</md>
+the last holding if <m>r</m> has no square factor and following from the third in view of <xref ref="ch5-eq-11" text="custom">(11)</xref>,
+<md>
+<mrow>J_k(r)=\Sigma d\mu\left(\frac{r}{d}\right), \quad \Sigma F(d)d^k\mu(d)=r^{2k}\mu(r), \quad \Sigma\lambda(d)J_k(d)J_k\left(\frac{r}{d}\right)=0 \text{ or } J_{2k}(\sqrt{r}),</mrow>
+</md>
+according as <m>r</m> is or is not a square,
+<md>
+<mrow>\sum_{m,\,n}(-1)^{(k+1)w(m)}\pi^k(m)J_k(m)J_{2k}(n)n^{2k}=r^k\lambda(r)J_k(r) \qquad (mn^2=r),</mrow>
+<mrow>\Sigma F(d)J_{k+t}(d)d^k=r^{k+t}J_k(r), \qquad \Sigma d^tJ_k(d)J_t\left(\frac{r}{d}\right)=J_{k+t}(r) \qquad (t\gt 0),</mrow>
+<mrow>\Sigma J_k(n_1)\dots J_k(n_t)n_1{}^{(t-1)k}n_2{}^{(t-2)k}\dots n_{t-1}^k=r^{tk},</mrow>
+</md>
+where <m>n_1, \dots, n_t</m> range over all sets of solutions of <m>n_1n_2\dots n_{t+1}=n</m>, the case <m>k=1</m> being due to H. G. Cantor.<xref ref="ch5-fn-49" text="custom"><m>{}^{49}</m></xref>
+</p>
+
+<p>
+E. Cesàro<xref ref="ch5-fn-169" text="custom"><m>{}^{169}</m></xref> derived <xref ref="ch5-eq-10" text="custom">(10)</xref> from <xref ref="ch5-eq-12" text="custom">(12)</xref>, writing <m>\zeta_{1-k}</m> for <m>J_k</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 205 --><fn xml:id="ch5-fn-205"><pubtitle>Annali di Mat.</pubtitle>, (2), 14, 1886<ndash/>7, 142<ndash/>6.</fn> denoted <m>J_k(n)</m> by <m>\psi^k(n)</m> and gave <xref ref="ch5-eq-12" text="custom">(12)</xref>.
+</p>
+
+<p>
+L. Gegenbauer<xref ref="ch5-fn-170" text="custom"><m>{}^{170}</m></xref> gave the further generalization
+<md>
+<mrow>\sum_{x=1}^{n}(g_\rho(x))^k=\sum_{x=1}^{\nu}\left[\frac{n}{x^\rho}\right]J_k(x), \qquad \nu=[\sqrt[\rho]{n}].</mrow>
+</md>
+</p>
+
+<p>
+J. Hammond<!-- Original: footnote 206 --><fn xml:id="ch5-fn-206"><pubtitle>Messenger Math.</pubtitle>, 20, 1890<ndash/>1, 182<ndash/>190.</fn> wrote <m>\psi(n, d)</m> for <m>\Sigma f(\delta)</m>, where <m>f</m> is an arbitrary function and <m>\delta</m> ranges over all multiples <m>\leqq n</m> of the fixed divisor <m>d</m> of <m>n</m>. Then
+<md>
+<!-- Original: (13) -->
+<mrow xml:id="ch5-eq-13" number="yes">\Sigma f(t)=\psi(n,\ 1)-\Sigma\psi(n,\ p_1)+\Sigma\psi(n,\ p_1p_2)-\dots,</mrow>
+</md>
+<!-- page 150 (PDF 168) -->
+where <m>t</m> ranges over the integers <m>\leqq n</m> which are prime to <m>n</m>, while <m>p_1, p_2, \dots</m> denote the distinct prime factors of <m>n</m>. If <m>f(t)\equiv 1</m>, then <m>\psi(n, d)=n/d</m> and <xref ref="ch5-eq-13" text="custom">(13)</xref> becomes
+<md>
+<mrow>\phi(n)=n-\Sigma\frac{n}{p_1}+\Sigma\frac{n}{p_1p_2}-\dots=n\left(1-\frac{1}{p_1}\right)\left(1-\frac{1}{p_2}\right)\dots.</mrow>
+</md>
+Next, take <m>f(t)=\alpha_0+\alpha_1t+\alpha_2t^2+\dots</m>. Using hyperbolic functions,
+<md>
+<mrow>\Sigma f(t)=\tfrac{1}{2}\coth(z/2)=\frac{1}{z}+\frac{z}{12}-\frac{z^3}{720}+\dots,</mrow>
+</md>
+provided <m>z^r</m> be replaced by <m>n^rf_r(n)J_{-r}(n)</m>, where
+<md>
+<mrow>f_1(n)=f'(n)-\alpha_1, \qquad f_2(n)=f''(n)-2\alpha_2, \dots, \qquad f_{-1}(n)=\int f(n)dn.</mrow>
+</md>
+Hence, since <m>J_1(n)=\phi(n)</m>,
+<md>
+<mrow>\Sigma f(t)=\frac{\phi(n)}{n}f_{-1}(n)+\frac{n}{12}J_{-1}(n)f_1(n)-\frac{1}{720}n^3J_{-3}(n)f_3(n)+\dots.</mrow>
+</md>
+In particular, for <m>f(t)=t^k</m>, we get <m>\phi_k(n)</m>. In Prouhet's<xref ref="ch5-fn-18" text="custom"><m>{}^{18}</m></xref> first formula, <m>\delta</m> may be replaced by the g. c. d. <m>\Delta_{a,b}</m> of <m>a</m> and <m>b</m>. The generalization
+<md>
+<mrow>J_k(ab)=J_k(a)J_k(b)\frac{\Delta_{a,b}^k}{J_k(\Delta_{a,b})}</mrow>
+</md>
+is proved. From <xref ref="ch5-eq-12" text="custom">(12)</xref> we get by addition<!-- Original: footnote * (an editorial note) --><fn xml:id="ch5-fn-star-168">This work, <pubtitle>Mess. Math.</pubtitle>, 20, 1890<ndash/>1, p. 161, for <m>k=1</m>, is really due to Dirichlet.<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> Formula <xref ref="ch5-eq-14" text="custom">(14)</xref> is the case <m>\rho=1</m> of Gegenbauer's, p. 217.</fn>
+<md>
+<!-- Original: (14) -->
+<mrow xml:id="ch5-eq-14" number="yes">\sum_{j=1}^{n}\left[\frac{n}{j}\right]J_k(j)=1^k+2^k+\dots+n^k.</mrow>
+</md>
+Taking <m>n=1, 2, \dots, n</m>, we obtain equations whose solution gives <m>J_k(n)</m> expressed as a determinant of order <m>n</m> in which the elements of the last column are <m>1, 1+2^k, 1+2^k+3^k, \dots</m>, while for <m>s\lt n</m> the <m>s</m>th column consists of <m>s-1</m> zeros followed by <m>s</m> units, then <m>s</m> twos, etc. For <m>s\gt 0</m>, the element in the <m>(s+1)</m>th row and <m>r</m>th column in Glaisher's<xref ref="ch5-fn-203" text="custom"><m>{}^{203}</m></xref> first determinant is 1 or 0 according as <m>r/s</m> is integral or fractional.
+</p>
+
+<p>
+J. Vályi<!-- Original: footnote 207 --><fn xml:id="ch5-fn-207"><pubtitle>Math. Nat. Berichte aus Ungarn</pubtitle>, 9, 1890, 148; 10, 1891, 171.</fn> used <m>J_2(n)\div\phi(n)</m> in his enumeration of the <m>n</m>-fold perspective polygons of <m>n</m> sides inscribed in a cubic curve.
+</p>
+
+<p>
+H. Weber<!-- Original: footnote 208 --><fn xml:id="ch5-fn-208"><pubtitle>Elliptische Functionen</pubtitle>, 1891, 225; ed. 2, 1908 (<pubtitle>Algebra III</pubtitle>), 215.</fn> proved <xref ref="ch5-eq-10" text="custom">(10)</xref> for <m>k=2</m>.
+</p>
+
+<p>
+L. Carlini<!-- Original: footnote 209 --><fn xml:id="ch5-fn-209"><pubtitle>Periodico di Mat.</pubtitle>, 6, 1891, 119<ndash/>122.</fn> gave without references <xref ref="ch5-eq-10" text="custom">(10)</xref>, <xref ref="ch5-eq-11" text="custom">(11)</xref>, <xref ref="ch5-eq-12" text="custom">(12)</xref>, with <m>\phi\binom{k}{n}</m> for <m>J_n(k)</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 210 --><fn xml:id="ch5-fn-210"><pubtitle>Ibid.</pubtitle>, 7, 1892, 1<ndash/>6.</fn> noted that <xref ref="ch5-eq-12" text="custom">(12)</xref> implies <xref ref="ch5-eq-10" text="custom">(10)</xref>. For, if <m>\Sigma f(d)=F(n)</m>, we have by inversion (<xref ref="ch19" text="custom">Ch. XIX</xref>), <m>f(n)=\Sigma\mu(d)F(n/d)</m>. The case <m>f=J_l</m> gives
+<md>
+<mrow>\frac{J_l(n)}{n^l}=\Sigma\frac{\mu(d)}{d^l}.</mrow>
+</md>
+The latter is a case of <m>G(n)=\Sigma g(d)</m> and hence, with <xref ref="ch5-eq-12" text="custom">(12)</xref> and
+<md>
+<mrow>\Sigma f(d)G\left(\frac{n}{d}\right)\equiv\Sigma g(d)F\left(\frac{n}{d}\right),</mrow>
+</md>
+<!-- page 151 (PDF 169) -->
+yields
+<md>
+<mrow>\Sigma J_k(d)J_l\left(\frac{n}{d}\right)\left(\frac{d}{n}\right)^l=\Sigma\frac{\mu(d)}{d^l}\left(\frac{n}{d}\right)^k=n^k\frac{J_{l+k}(n)}{n^{l+k}},</mrow>
+</md>
+or
+<md>
+<mrow>J_{l+k}(n)=\Sigma d^lJ_k(d)J_l\left(\frac{n}{d}\right),</mrow>
+</md>
+which is next to the last formula of Gegenbauer's.<xref ref="ch5-fn-204" text="custom"><m>{}^{204}</m></xref> Similarly,
+<md>
+<mrow>\sigma_{l+k}(n)=\Sigma d^kJ_l(d)\sigma_k\left(\frac{n}{d}\right),</mrow>
+</md>
+which is the case <m>t=1</m> of Gegenbauer's<xref ref="ch10-fn-72" text="custom"><m>{}^{72}</m></xref> fifth formula in <xref ref="ch10" text="custom">Ch. X</xref>, <m>\sigma_k(n)</m> being the sum of the <m>k</m>th powers of the divisors of <m>n</m>.
+</p>
+
+<p>
+E. Weyr<!-- Original: footnote 211 --><fn xml:id="ch5-fn-211"><pubtitle>Sitzungsberichte Ak. Wiss. Wien</pubtitle> (Math.), 101, IIa, 1892, 1729<ndash/>1741.</fn> interpreted <m>J_2(n)</m> in connection with involutions on loci of genus 1. From the same standpoint, L. Gegenbauer<!-- Original: footnote 212 --><fn xml:id="ch5-fn-212"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 4, 1893, 330.</fn> proved <xref ref="ch5-eq-12" text="custom">(12)</xref> for <m>k=2</m> and noted that the value <xref ref="ch5-eq-10" text="custom">(10)</xref> of <m>J_2(n)</m> then follows by the usual method of number-theoretic derivatives.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 212a --><fn xml:id="ch5-fn-212a"><pubtitle>Denkschr. Ak. Wiss. Wien</pubtitle> (Math.), 60, 1893, 25<ndash/>47.</fn> wrote <m>\phi_k(m, n)</m> for the number of sets of <m>k</m> positive integers <m>\leqq m</m> whose g. c. d. is prime to <m>n=p_1{}^{\alpha_1}\dots p_r{}^{\alpha_r}</m> and proved a formula including
+<md>
+<mrow>[m]^k=\phi_k(m, n)+\sum_{\sigma=1}^{r}\sum_{\lambda_1,\dots,\lambda_\sigma=1}^{r}(\lambda_1, \dots, \lambda_\sigma)^2\phi_k\left(\frac{m}{p_{\lambda_1}\dots p_{\lambda_\sigma}},\ \frac{n}{p_{\lambda_1}{}^{\alpha_{\lambda_1}}\dots p_{\lambda_\sigma}{}^{\alpha_{\lambda_\sigma}}}\right),</mrow>
+</md>
+where <m>(\lambda_1, \dots, \lambda_\sigma)</m> is the determinant derived from that with unity throughout the main diagonal and zeros elsewhere by replacing the <m>\gamma</m>th row by the <m>\lambda_\gamma</m>th row for <m>\gamma=1, \dots, \sigma</m>. The case <m>m=n</m>, <m>k=1</m>, is due to Pepin.<xref ref="ch5-fn-37" text="custom"><m>{}^{37}</m></xref> There is an analogous formula involving the sum of the <m>k</m>th powers of the positive integers <m>\leqq m</m> and prime to <m>n</m>.
+</p>
+
+<p>
+E. Jablonski<xref ref="ch5-fn-74" text="custom"><m>{}^{74}</m></xref> used <m>J_k(n)</m> in connection with permutations.
+</p>
+
+<p>
+G. Arnoux<!-- Original: footnote 213 --><fn xml:id="ch5-fn-213"><pubtitle>Arithmétique graphique; espaces arith. hypermagiques</pubtitle>, 1894, 93.</fn> proved <xref ref="ch5-eq-10" text="custom">(10)</xref> in connection with modular space.
+</p>
+
+<p>
+*J. J. Tschistiakow<!-- Original: footnote 214 --><fn xml:id="ch5-fn-214"><pubtitle>Math. Soc. Moscow</pubtitle>, 17, 1894, 530<ndash/>7 (in Russian).</fn> (or Cistiakov) treated the function <m>J_k(n)</m>.
+</p>
+
+<p>
+R. D. von Sterneck<!-- Original: footnote 215 --><fn xml:id="ch5-fn-215"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 5, 1894, 255<ndash/>266.</fn> proved that
+<md>
+<mrow>J_k(n)=\Sigma J_r(\lambda_1)J_{k-r}(\lambda_2)=\Sigma\phi(\lambda_1)\dots\phi(\lambda_k),</mrow>
+</md>
+the <m>\lambda</m>'s ranging over all sets of integers <m>\leqq n</m> whose l. c. m. is <m>n</m>. To generalize this, let <m>J_k(n;\ m_1, \dots, m_k)</m> be the number of sets of integers <m>i_1, \dots, i_k</m>, whose g. c. d. is prime to <m>n</m>, while <m>i_j\leqq n/m_j</m> for <m>j=1, \dots, k</m>. Then
+<md>
+<mrow>J_k(n;\ m_1, \dots, m_k)=\Sigma J_r(\lambda_1;\ m'_1, \dots, m'_r)J_{k-r}(\lambda_2;\ m'_{r+1}, \dots, m'_k)</mrow>
+<mrow>=\Sigma J_1(\lambda_1;\ m_1)\dots J_1(\lambda_k;\ m_k),</mrow>
+</md>
+the <m>\lambda</m>'s ranging over all sets of integers <m>\leqq n</m> whose l. c. m. is <m>n</m>, while <m>m'_1, \dots, m'_k</m> form any fixed permutation of <m>m_1, \dots, m_k</m>, and <m>J_1(n;\ m)</m>, designated <m>\phi^{(m)}(n)</m> by the author, is the number of integers <m>\leqq n/m</m> which are prime to <m>n</m>. Also,
+<!-- page 152 (PDF 170) -->
+<md>
+<mrow>\Sigma J_k(d;\ m_1, \dots, m_k)=\left[\frac{n}{m_1}\right]\left[\frac{n}{m_2}\right]\dots\left[\frac{n}{m_k}\right],</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>n</m>, the case <m>k=1</m> being due to Laguerre.<xref ref="ch5-fn-35" text="custom"><m>{}^{35}</m></xref> In the latter case, take <m>n=1, \dots, n</m> and add. Thus
+<md>
+<mrow>\sum_{k=1}^{n}J_1(k;\ m)\left[\frac{n}{k}\right]=\sum_{j=1}^{n}\left[\frac{j}{m}\right]=\tfrac{1}{2}\left\{\frac{n^2}{m}+\frac{n}{m}-n+\left(n, \frac{n}{m}\right)\right\},</mrow>
+</md>
+the last equality, in which <m>(n, b)</m> is the g. c. d. of <m>n</m>, <m>b</m>, following from expressions for <m>(n, b)</m> given by Hacks<xref ref="ch11-fn-42" text="custom"><m>{}^{42}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>. In the present paper the above double equation was proved geometrically. For <m>m=1</m>, we get Dirichlet's<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref> formula. The g. c. d. of three numbers is expressed in terms of them and <m>[x]</m>.
+</p>
+
+<p>
+The initial formulas were proved geometrically, but were recognized to be special cases of a more general theorem. Let
+<md>
+<mrow>\Sigma f_i(d)=F_i(n) \qquad (i=1, \dots, k),</mrow>
+</md>
+where <m>d</m> ranges over all divisors of <m>n</m>. Then the function
+<md>
+<mrow>\psi(n)=\Sigma f_1(\lambda_1)\dots f_k(\lambda_k) \qquad (\text{l. c. m. of } \lambda_1, \dots, \lambda_k \text{ is } n)</mrow>
+</md>
+has the property
+<md>
+<mrow>\Sigma\psi(d)=F_1(n)\dots F_k(n).</mrow>
+</md>
+Hence in the terminology of Bougaief (<xref ref="ch19" text="custom">Ch. XIX</xref>) the number-theoretic derivative <m>\psi(n)</m> of <m>F_1(n)\dots F_k(n)</m> equals the sum of the products of the derivatives <m>f_i</m> of the factors <m>F_i</m>, the arguments ranging over all sets of <m>k</m> numbers having <m>n</m> as their g. c. d.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 215a --><fn xml:id="ch5-fn-215a"><pubtitle>Sitzungsber. Akad. Wiss. Wien</pubtitle> (Math.), 103, IIa, 1894, 115.</fn> proved easily that, if <m>[n, \dots, t]</m> is the g. c. d. of <m>n, \dots, t</m>
+<md>
+<mrow>\sum_{x_1,\dots,x_s=1}^{n}F([n, x_1, \dots, x_s])=\Sigma F(d)\,J_s\left(\frac{n}{d}\right),</mrow>
+</md>
+where <m>d</m> ranges over all divisors of <m>n</m>, and <m>F</m> is any function.
+</p>
+
+<p>
+K. Zsigmondy<!-- Original: footnote 216 --><fn xml:id="ch5-fn-216"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 7, 1896, 227<ndash/>233. For his <m>\phi</m> we write <m>\psi</m>, as did Carmichael.<!-- UNREADABLE: PDF page 170, the superscript reference number after "Carmichael." in footnote 216 is two blurred blobs even at 800 dpi; probably 225 (Carmichael's proof of Zsigmondy's formula for psi, PDF 173), not supplied --></fn> considered any abelian (commutative) group <m>G</m> with the independent generators <m>g_1, \dots, g_s</m> of periods <m>n_1, \dots, n_s</m>, respectively. Any element <m>g_1{}^{h_1}\dots g_s{}^{h_s}</m> of <m>G</m> is of period <m>\delta</m> if and only if <m>\delta</m> is the least positive value of <m>x</m> for which <m>xh_1, \dots, xh_s</m> are multiples of <m>n_1, \dots, n_s</m>, respectively. The number of elements of period <m>\delta</m> of <m>G</m> is thus the number of sets of positive integers <m>h_1, \dots, h_s</m> <m>(h_1\leqq n_1, \dots, h_s\leqq n_s)</m> such that <m>\delta</m> is the least value of <m>x</m> for which <m>xh_1, \dots, xh_s</m> are divisible by <m>n_1, \dots, n_s</m>, respectively. The number of sets is shown to be
+<md>
+<mrow>\psi(\delta;\ n_1, \dots, n_s)=\prod_{j=1}^{s}\delta_j\prod_{i=1}^{r}(1-1/q_i{}^{l_i}),</mrow>
+</md>
+where <m>\delta_j</m> is the g. c. d. of <m>\delta</m> and <m>n_j</m>; <m>q_1, \dots, q_r</m> are the distinct prime factors of <m>\delta</m>; while <m>l_i</m> is the number of those integers <m>n_1, \dots, n_s</m> which contain <m>q_i</m> at least as often as <m>\delta</m> contains it. If <m>\delta</m> and <m>\delta'</m> are relatively prime,
+<md>
+<mrow>\psi(\delta;\ n_1, \dots, n_s)\psi(\delta';\ n_1, \dots, n_s)=\psi(\delta\delta';\ n_1\dots, n_s).</mrow>
+</md>
+<!-- page 153 (PDF 171) -->
+If <m>d</m> ranges over all divisors of the product <m>n_1\dots n_s</m>,
+<md>
+<mrow>\sum_d\psi(\delta;\ n_1, \dots, n_s)=n_1n_2\dots n_s.</mrow>
+</md>
+In case <m>\delta</m> divides each <m>n_i</m> <m>(i=1, \dots, s)</m>, <m>\psi</m> becomes Jordan's <m>J_s(\delta)</m>.
+</p>
+
+<p>
+As a generalization (pp. 237<ndash/>9) consider sets of positive integers <m>\alpha_1, \dots, \alpha_s</m>, where <m>\alpha_j=1, 2, \dots, \gamma_j</m> for <m>j=1, 2, \dots, s</m>. Counting the sets not of the form
+<md>
+<mrow>n_i^{(1)}\alpha_1,\ n_i^{(2)}\alpha_2, \dots, n_i^{(s)}\alpha_s \qquad (i=1, \dots, r),</mrow>
+</md>
+we get the number
+<md>
+<mrow>\prod_{j=1}^{s}\gamma_j-\sum_i\prod_{j=1}^{s}\left[\frac{\gamma_j}{n_i^{(j)}}\right]+\sum_{i,\,i'}\prod_{j=1}^{s}\left[\frac{\gamma_j}{(n_i^{(j)}, n_{i'}^{(j)})}\right]-\dots</mrow>
+</md>
+where <m>(n_1, n_2, \dots)</m> is the l. c. m. of <m>n_1, n_2, \dots</m>. In particular, take
+<md>
+<mrow>n_i^{(1)}=\dots=n_i^{(s)}=n_i \qquad (i=1, \dots, r),</mrow>
+</md>
+where <m>n_1, \dots, n_r</m> are relatively prime in pairs, and let <m>N</m> be a positive multiple of <m>n_1, \dots, n_r</m> such that
+<md>
+<mrow>N\lt m_j, \qquad \frac{N}{\gamma}\geqq m_j\gt\frac{N}{1+\gamma_j} \qquad (j=1, \dots, s).</mrow>
+</md>
+Then the above expression equals
+<md>
+<mrow>J_s'(N;\ m_1, \dots, m_s)=\prod_{j=1}^{s}\left[\frac{N}{m_j}\right]-\sum_i\prod_{j=1}^{s}\left[\frac{N}{m_jn_i}\right]+\sum_{i,\,i'}\prod_{j=1}^{s}\left[\frac{N}{m_jn_in_{i'}}\right]-\dots,</mrow>
+</md>
+which determines the number of sets
+<md>
+<mrow>\alpha_1, \dots, \alpha_s \qquad \left(\alpha_j=1, 2, \dots, \left[\frac{N}{m_j}\right];\ j=1, \dots, s\right)</mrow>
+</md>
+whose g. c. d. is divisible by no one of <m>n_1, n_2, \dots, n_s</m>. By inversion,
+<md>
+<mrow>\Sigma J_s'\left(\frac{N}{d};\ m_1, \dots, m_s\right)=\prod_{j=1}^{s}\left[\frac{N}{m_j}\right],</mrow>
+</md>
+where <m>d</m> ranges over the divisors of <m>N</m> which are products of powers of <m>n_1, \dots, n_r</m>. When <m>n_1, \dots, n_s</m> are the distinct prime factors of <m>N</m>, <m>J_s'(N;\ m_1, \dots, m_s)</m> becomes the function <m>J_s(N;\ m_1, \dots, m_s)</m> of von Sterneck.<xref ref="ch5-fn-215" text="custom"><m>{}^{215}</m></xref> As in the case of the latter function, we have
+<md>
+<mrow>J_s'(N;\ m_1, \dots, m_s)=\Sigma J_1'(\lambda_1;\ m_1)\dots J_1'(\lambda_s;\ m_s),</mrow>
+</md>
+the <m>\lambda</m>'s ranging over all sets whose l. c. m. is <m>N</m>.
+</p>
+
+<p>
+L. Carlini<!-- Original: footnote 217 --><fn xml:id="ch5-fn-217"><pubtitle>Periodico di Mat.</pubtitle>, 12, 1897, 137<ndash/>9.</fn> proved that if <m>\alpha</m> ranges over the integers for which <m>[2n/\alpha]=2k+1</m>, then
+<md>
+<mrow>\Sigma J_k(\alpha)=s_{2n}^{(k)}-2s_n^{(k)}, \qquad s_m^{(k)}\equiv 1^k+\dots+m^k.</mrow>
+</md>
+For <m>k=1</m>, this becomes <m>\Sigma\phi(\alpha)=n^2</m> [E. Cesàro, <xref ref="ch5-p-cesaro-144" text="custom">p. 144</xref> of this History].
+</p>
+
+<p>
+D. N. Lehmer<!-- Original: footnote 218 --><fn xml:id="ch5-fn-218"><pubtitle>Amer. Jour. Math.</pubtitle>, 22, 1900, 293<ndash/>335.</fn> called <m>J_m(n)</m> the <m>m</m>-fold totient of <m>n</m> or multiple totient of <m>n</m> of multiplicity <m>m</m>. He proved that, if <m>k=p_1{}^{a_1}\dots p_r{}^{a_r}</m>,
+<md>
+<mrow>J_m(k^n)=k^{m(n-1)}J_m(k), \qquad J_m(ky)=J_m(y)\prod_{i=1}^{r}\{p_i{}^{ma_i}-p_i{}^{m(a_i-1)}\lambda(y, p_i)\},</mrow>
+</md>
+where <m>\lambda(y, p_i)=0</m> or 1 according as <m>p_i</m> is or is not a divisor of <m>y</m>. In the
+<!-- page 154 (PDF 172) -->
+second formula the product equals the similar function of <m>y'</m> if <m>y</m> and <m>y'</m> are congruent modulo <m>p_1p_2\dots p_r</m>. Consider the function
+<md>
+<mrow>\Phi_m(x, n, k)=\sum_{i=1}^{[x/k]}J_m(i^nk^n),</mrow>
+</md>
+where <m>m</m>, <m>n</m>, <m>k</m> are positive integers and <m>x</m> is a positive number. Then if <m>S(x, k)</m> denotes <m>1^k+2^k+\dots+[x]^k</m>, it is proved that
+<md>
+<mrow>\sum_{j=1}^{[x]}j^{m(n-1)}\Phi_m\left(\frac{x}{j}, n, 1\right)=S(x, mn),</mrow>
+</md>
+which for <m>m=n=1</m> becomes Sylvester's<xref ref="ch5-fn-55" text="custom"><m>{}^{55}</m></xref> formula. By inversion,
+<md>
+<mrow>\Phi_m(x, n, 1)=\sum_{i=1}^{[x]}\mu(i)i^{m(n-1)}S\left(\frac{x}{i}, mn\right),</mrow>
+</md>
+where <m>\mu(i)</m> is Merten's function. For <m>k</m> as above and <m>k'=k/p_r{}^{a_r}</m>,
+<md>
+<mrow>\Phi_m(x, n, k)=p_r{}^{m(a_rn-1)}\left\{(p_r-1)\Phi_m\left(\frac{x}{p_r{}^{a_r}}, n, k'\right)+\Phi_m\left(\frac{x}{p_r{}^{a_r}}, n, p_rk'\right)\right\}</mrow>
+<mrow>=p_r{}^{m(a_rn-1)}(p_r-1)\sum_{j=0}^{l}p_r{}^{m(n-1)j}\Phi_m\left(\frac{x}{p_r{}^{a_r+j}}, n, k'\right),</mrow>
+</md>
+where <m>l</m> is the least value of <m>j</m> for which <m>[x/p_r{}^{a_r+j}]=0</m>. Hence <m>\Phi_m(x, n, k)</m> can be expressed in terms of functions <m>\Phi_m(y, n, 1)</m>. True relations are derived from the last four equations by replacing <m>n</m> by <m>1-n</m> and <m>\Phi_m(x, 1-n, k)</m> by
+<md>
+<mrow>\Omega_m(x, n, k)=\sum_{i=1}^{[x/k]}J_m(ik)\cdot(ik)^{-nm}.</mrow>
+</md>
+</p>
+
+<p>
+Proof is given of the asymptotic formula
+<md>
+<mrow>\Phi_m(x, n, k)=\frac{x^{mn+1}}{mn+1}\,\frac{P_{m,k}}{D_{m+1}}+\epsilon, \qquad |\epsilon|\leqq Ax^{mn}\log x,</mrow>
+</md>
+where <m>A</m> is finite and independent of <m>x</m>, <m>m</m>, <m>n</m>, while
+<md>
+<mrow>D_{m+1}=\sum_{j=1}^{\infty}\frac{1}{j^{m+1}}, \qquad P_{m,k}=\prod_{i=1}^{r}\frac{p_i-1}{p_i{}^{a_i-1}(p_i{}^{m+1}-1)}, \qquad P_{m,1}=1.</mrow>
+</md>
+For <m>m=n=k=1</m>, this result becomes that of Mertens<xref ref="ch5-fn-36" text="custom"><m>{}^{36}</m></xref> (and Dirichlet<xref ref="ch5-fn-21" text="custom"><m>{}^{21}</m></xref>). The asymptotic expressions found for <m>\Omega_m(x, n, k)</m> are different for the cases <m>n=1</m>, <m>n=2</m>, <m>n\gt 2</m>.
+</p>
+
+<p>
+A set of <m>m</m> integers (not necessarily positive) having no common divisor <m>\gt 1</m> is said to define a totient point. Let one coordinate, as <m>x_m</m>, have a fixed integral value <m>\neq 0</m>, while <m>x_1, \dots, x_{m-1}</m> take integral values such that <m>[x_1/x_m], \dots, [x_{m-1}/x_m]</m> have prescribed values; we obtain a compartment in space of <m>m</m> dimensions which contains <m>J_{m-1}(x_m)</m> totient points. For example, if <m>m=3</m>, <m>x_3=6</m>, and the two prescribed values are zero, there are 24 totient points <m>(x_1, x_2, 6)</m> for which <m>0\leqq x_1\lt 6</m>, <m>0\leqq x_2\lt 6</m>, while <m>x_1</m> and <m>x_2</m> have no common divisor dividing 6. For <m>x_1=1</m> or 5, <m>x_2</m> has 6 values; for <m>x_1=2</m> or 4, <m>x_2=1, 3</m> or 5; for <m>x_1=3</m>, <m>x_2=1, 2, 5</m>; for <m>x_1=0</m>, <m>x_2=0, 1, 5</m>.
+</p>
+
+<p>
+Given a closed curve <m>r=f(\theta)</m>, decomposable into a finite number of segments for each of which <m>f(\theta)</m> is a single-valued, continuous function. Let
+<!-- page 155 (PDF 173) -->
+<m>K</m> be the area of the region bounded by this curve, and <m>N</m> the number of points <m>(x, y)</m> within it or on its boundary such that <m>x</m> is a multiple of <m>k</m> and is prime to <m>y</m>. Then
+<md>
+<mrow>\lim_{k=\infty}\frac{N}{K}=\frac{6}{\pi^2}P_{1,k},</mrow>
+</md>
+where <m>K</m> increases by uniform stretching of the figure from the origin.
+</p>
+
+<p>
+In particular, consider the number <m>N</m> of irreducible fractions <m>x/y\leqq 1</m> whose denominators are <m>\leqq n</m>. Since <m>x\leqq y</m>, the area <m>K</m> of the triangular region is <m>n^2/2</m>. Hence <m>N=(n^2/2)(6/\pi^2)</m>, approximately (Sylvester<xref ref="ch5-fn-55" text="custom"><m>{}^{55}</m></xref>). Again, the number of irreducible fractions whose numerators lie between <m>l</m> and <m>l+m</m>, and denominators between <m>l'</m> and <m>l'+m'</m>, is <m>6mm'/\pi^2</m>, approximately.
+</p>
+
+<p>
+There is a similar theorem in which the points are such that <m>y</m> is divisible by <m>k'</m>, while three new constants obey conditions of relative primality to each other or to <m>x</m>, <m>y</m>, <m>k</m>, <m>k'</m>.
+</p>
+
+<p>
+Extensions are stated for <m>m</m>-dimensional space.
+</p>
+
+<p>
+E. Cahen<!-- Original: footnote 219 --><fn xml:id="ch5-fn-219"><pubtitle>Théorie des nombres</pubtitle>, 1900, p. 36; I, 1914, 396<ndash/>400.</fn> called <m>J_k(n)</m> the indicateur of <m>k</m>th order of <m>n</m>.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 220 --><fn xml:id="ch5-fn-220"><pubtitle>Amer. Math. Monthly</pubtitle>, 11, 1904, 129<ndash/>130.</fn> evaluated <m>J_k(m)</m> by noting that it is the number of operators of period <m>m</m> in the abelian group with <m>k</m> independent generators of period <m>m</m>.
+</p>
+
+<p>
+G. A. Miller<!-- Original: footnote 221 --><fn xml:id="ch5-fn-221"><pubtitle>Amer. Jour. Math.</pubtitle>, 27, 1905, 321<ndash/>2.</fn> proved <xref ref="ch5-eq-10" text="custom">(10)</xref> and <xref ref="ch5-eq-11" text="custom">(11)</xref> by using the same abelian group.
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 222 --><fn xml:id="ch5-fn-222"><pubtitle>Math. Annalen</pubtitle>, 60, 1905, 292.</fn> indicated a proof of <xref ref="ch5-eq-10" text="custom">(10)</xref> and <xref ref="ch5-eq-12" text="custom">(12)</xref> by an extension to space of <m>k+1</m> dimensions of Kronecker's<!-- Original: footnote 223 --><fn xml:id="ch5-fn-223"><pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 1901, I, p. 242.</fn> plane, in which every point whose rectangular coordinates <m>x</m>, <m>y</m> are integers is associated with the g. c. d. of <m>x</m>, <m>y</m>.
+</p>
+
+<p>
+A. P. Minin<!-- Original: footnote 224 --><fn xml:id="ch5-fn-224"><pubtitle>Matem. Sbornik</pubtitle> (Moscow Math. Soc.), 27, 1910, 340<ndash/>5.</fn> proved <xref ref="ch5-eq-14" text="custom">(14)</xref> and some results due to Gegenbauer.<xref ref="ch5-fn-204" text="custom"><m>{}^{204}</m></xref>
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 225 --><fn xml:id="ch5-fn-225"><pubtitle>Quart. Jour. Math.</pubtitle>, 44, 1913, 94<ndash/>104.</fn> gave a simple proof of Zsigmondy's<xref ref="ch5-fn-216" text="custom"><m>{}^{216}</m></xref> formula for <m>\psi</m>.
+</p>
+
+<p>
+G. Métrod<!-- Original: footnote 226 --><fn xml:id="ch5-fn-226"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 148. Proof, <pubtitle>Sphinx-Oedipe</pubtitle>, 9, 1914, 4.</fn> stated that the number of incongruent sets of solutions of <m>xy'-x'y\equiv a \pmod{m}</m> is <m>\Sigma dmJ_2(m/d)</m>, where <m>d</m> ranges over the common divisors of <m>m</m> and <m>a</m>. When <m>a</m> takes its <m>m</m> values, the total number of sets of solutions is
+<md>
+<mrow>m^4=\sum_{D:m}\phi\left(\frac{m}{D}\right)\sum_{d:D}dmJ_2\left(\frac{m}{d}\right).</mrow>
+</md>
+It is asked if like relations hold for <m>J_k</m>, <m>k\gt 2</m>.
+</p>
+
+<p>
+Cordone<m>{}^{91}</m><!-- XREF: ch8, footnote 91 --> and Sanderson<m>{}^{115}</m><!-- XREF: ch8, footnote 115 --> (of <xref ref="ch8" text="custom">Ch. VIII</xref>) used Jordan's function in giving a generalization of Fermat's theorem to a double modulus.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch5-section-farey">
+<title>Farey Series</title>
+
+<!-- Footnote numbers 227 to 247 are not printed: footnote 226 is followed by 248 (PDF 173). -->
+<p>
+Flitcon<!-- Original: footnote 248 --><fn xml:id="ch5-fn-248"><pubtitle>Ladies' Diary</pubtitle>, 1751. Reply to Question 281, 1747<ndash/>8. T. Leybourn's <pubtitle>Math. Quest. proposed in Ladies' Diary</pubtitle>, 1, 1817, 397<ndash/>400.</fn> gave the number of irreducible fractions <m>\lt 1</m> with each denominator <m>\lt 100</m>, stating in effect the value of Euler's <m>\phi(n)</m> when <m>n</m> is a product of four or fewer primes.
+</p>
+
+<!-- page 156 (PDF 174) -->
+<p>
+C. Haros<!-- Original: footnote 249 --><fn xml:id="ch5-fn-249"><pubtitle>Jour. de l'école polyt.</pubtitle>, cah. 11, t. 4, 1802, 364<ndash/>8.</fn> proved the results rediscovered by Farey<!-- Original: footnote 250 --><fn xml:id="ch5-fn-250"><pubtitle>Philos. Mag. and Journal</pubtitle>, London, 47, 1816, 385<ndash/>6; [48, 1816, 204]; <pubtitle>Bull. Sc. Soc. Philomatique de Paris</pubtitle>, (3), 3, 1816, 112.</fn> and Cauchy.<!-- Original: footnote 252 --><fn xml:id="ch5-fn-252"><pubtitle>Bull. Sc. Soc. Philomatique de Paris</pubtitle>, (3), 3, 1816, 133<ndash/>5. Reproduced in <pubtitle>Exercices de Math.</pubtitle>, 1, 1826, 114<ndash/>6; <pubtitle>Oeuvres</pubtitle>, (2), 6, 1887, 146<ndash/>8.</fn>
+</p>
+
+<p>
+J. Farey<xref ref="ch5-fn-250" text="custom"><m>{}^{250}</m></xref> stated that if all the proper vulgar fractions in their lowest terms, having both numerator and denominator not exceeding a given number <m>n</m>, be arranged in order of magnitude, each fraction equals a fraction whose numerator and denominator equal respectively the sum of the numerators and sum of the denominators of the two fractions adjacent to it in the series. Thus, for <m>n=5</m>, the series is
+<md>
+<mrow>\tfrac{1}{5}, \tfrac{1}{4}, \tfrac{1}{3}, \tfrac{2}{5}, \tfrac{1}{2}, \tfrac{3}{5}, \tfrac{2}{3}, \tfrac{3}{4}, \tfrac{4}{5},</mrow>
+</md>
+and
+<md>
+<mrow>\frac{1}{4}=\frac{1+1}{5+3}, \qquad \frac{2}{5}=\frac{1+1}{3+2}.</mrow>
+</md>
+</p>
+
+<p>
+Henry Goodwyn mentioned this property on page 5 of the introduction to his <q>tabular series of decimal quotients</q> of 1818, published in 1816 for private circulation (see Goodwyn,<m>{}^{21, 22}</m><!-- XREF: ch6, footnotes 21, 22 --> <xref ref="ch6" text="custom">Ch. VI</xref>), and is apparently to be credited with the theorem. It was ascribed to Goodwyn by C. W. Merrifield.<!-- Original: footnote 251 --><fn xml:id="ch5-fn-251"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 9, 1868, 92<ndash/>5.</fn>
+</p>
+
+<p>
+A. L. Cauchy<xref ref="ch5-fn-252" text="custom"><m>{}^{252}</m></xref> proved that, if <m>a/b</m>, <m>a'/b'</m>, <m>a''/b''</m> are any three consecutive fractions of a Farey series, <m>b</m> and <m>b'</m> are relatively prime and <m>a'b-ab'=1</m> (so that <m>a'/b'-a/b=1/bb'</m>). Similarly, <m>a''b'-a'b''=1</m>, so that <m>a+a'':b+b''=a':b'</m>, as stated by Farey.
+</p>
+
+<p>
+Stouvenel<!-- Original: footnote 253 --><fn xml:id="ch5-fn-253"><pubtitle>Jour. de mathématiques</pubtitle>, 5, 1840, 265<ndash/>275.</fn> proved that, in a Farey series of order <m>n</m>, if two fractions <m>a/b</m> and <m>c/b</m> are complementary (i. e., have the sum unity), the same is true of the fraction preceding <m>a/b</m> and that following <m>c/b</m>. The two fractions adjacent to <m>1/2</m> are complementary and their common denominator is the greatest odd integer <m>\leqq n</m>. Hence <m>1/2</m> is the middle term of the series and two fractions equidistant from <m>1/2</m> are complementary. To find the third of three consecutive fractions <m>a/b</m>, <m>a'/b'</m>, <m>x/y</m>, we have <m>a+x=a'z</m>, <m>b+y=b'z</m> (Farey), and we easily see that <m>z</m> is the greatest integer <m>\leqq(n+b)/b'</m>.
+</p>
+
+<p>
+M. A. Stern<!-- Original: footnote 254 --><fn xml:id="ch5-fn-254"><pubtitle>Jour. für Math.</pubtitle>, 55, 1858, 193<ndash/>220.</fn> studied the sets <m>m, n</m>, and <m>m, m+n, n</m>, and <m>m, 2m+n, m+n, m+2n, n</m>, etc., obtained by interpolating the sum of consecutive terms. G. Eisenstein<!-- Original: footnote 254a --><fn xml:id="ch5-fn-254a"><pubtitle>Bericht Ak. Wiss. Berlin</pubtitle>, 1850, 41<ndash/>42.</fn> briefly considered such sets.
+</p>
+
+<p>
+*A. Brocot<!-- Original: footnote 255 --><fn xml:id="ch5-fn-255"><pubtitle>Calcul des rouages par approximation</pubtitle>, Paris, 1862. Lucas.<xref ref="ch5-fn-273" text="custom"><m>{}^{273}</m></xref></fn> considered the sets obtained by mediation [Farey] from <m>0/1, 1/0</m>:
+<md>
+<mrow>\tfrac{0}{1}, \tfrac{1}{1}, \tfrac{1}{0}; \qquad \tfrac{0}{1}, \tfrac{1}{2}, \tfrac{1}{1}, \tfrac{2}{1}, \tfrac{1}{0}; \dots.</mrow>
+</md>
+</p>
+
+<p>
+Herzer<!-- Original: footnote 256 --><fn xml:id="ch5-fn-256"><pubtitle>Tabellen</pubtitle>, Basle, 1864.</fn> and Hrabak<!-- Original: footnote 257 --><fn xml:id="ch5-fn-257"><pubtitle>Tabellen-Werk</pubtitle>, Leipzig, 1876.</fn> gave tables with the limits 57 and 50.
+</p>
+
+<p>
+G. H. Halphen<!-- Original: footnote 258 --><fn xml:id="ch5-fn-258"><pubtitle>Bull. Soc. Math. France</pubtitle>, 5, 1876<ndash/>7, 170<ndash/>5.</fn> considered a series of irreducible fractions, arranged in order of magnitude, chosen according to a law such that if any fraction <m>f</m> is excluded then also every fraction is excluded if its two terms are at least
+<!-- page 157 (PDF 175) -->
+equal to the corresponding terms of <m>f</m>. Such a series has the properties noted by Farey and Cauchy for Farey series.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 259 --><fn xml:id="ch5-fn-259"><pubtitle>Bull. Soc. Math. France</pubtitle>, 6, 1877<ndash/>8, 118<ndash/>9.</fn> considered series 1, 1 and 1, 2, 1, etc., formed as by Stern. For the <m>n</m>th series it is stated that the number of terms is <m>2^{n-1}+1</m>, their sum is <m>3^{n-1}+1</m>, the greatest two terms (of rank <m>2^{n-2}+1\pm 2^{n-1}</m>) are
+<md>
+<mrow>\frac{(1+\sqrt{5})^{n+1}-(1-\sqrt{5})^{n+1}}{2^{n+1}\sqrt{5}}.</mrow>
+</md>
+Changing <m>n</m> to <m>p</m>, we obtain the value of certain other terms.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 260 --><fn xml:id="ch5-fn-260"><pubtitle>Proc. Cambr. Phil. Soc.</pubtitle>, 3, 1878, 194.</fn> gave some of the above facts on the history of Farey series. Glaisher<!-- Original: footnote 261 --><fn xml:id="ch5-fn-261"><pubtitle>London Ed. Dub. Phil. Mag.</pubtitle>, (5), 7, 1879, 321<ndash/>336.</fn> treated the history more fully and proved (p. 328) that the properties noted by Farey and Cauchy hold also for the series of irreducible fractions of numerators <m>\leqq m</m> and denominators <m>\leqq n</m>.
+</p>
+
+<p>
+Edward Sang<!-- Original: footnote 262 --><fn xml:id="ch5-fn-262"><pubtitle>Trans. Roy. Soc. Edinburgh</pubtitle>, 28, 1879, 287.</fn> proved that any fraction between <m>A/\alpha</m> and <m>C/\gamma</m> is of the form <m>(pA+qC)/(p\alpha+q\gamma)</m>, where <m>p</m> and <m>q</m> are integers, and is irreducible if <m>p</m>, <m>q</m> are relatively prime.
+</p>
+
+<p>
+A. Minine<!-- Original: footnote 263 --><fn xml:id="ch5-fn-263"><pubtitle>Jour. de math. élém. et spéc.</pubtitle>, 1880, 278. <pubtitle>Math. Soc. Moscow</pubtitle>, 1880.</fn> considered the number <m>S(\alpha, N)</m> of irreducible fractions <m>a/b</m> such that <m>b+\alpha a\leqq N</m>. Let <m>\phi(b)_p</m> denote the number of integers <m>\leqq p</m> which are prime to <m>b</m>. Then, for <m>\alpha\gt 0</m>,
+<md>
+<mrow>S(\alpha, N)=\sum_{b=1}^{N-\alpha}\phi(b)_p, \qquad p=\left[\frac{N-b}{\alpha}\right],</mrow>
+</md>
+since for each denominator <m>b</m> there are <m>\phi(b)_p</m> integers prime to <m>b</m> for which <m>b+\alpha a\leqq N</m> and hence that number of fractions.
+</p>
+
+<p>
+A. F. Pullich<!-- Original: footnote 264 --><fn xml:id="ch5-fn-264"><pubtitle>Mathesis</pubtitle>, 1, 1881, 161<ndash/>3.</fn> proved Farey's theorem by induction, using continued fractions.
+</p>
+
+<p>
+G. Airy<!-- Original: footnote 265 --><fn xml:id="ch5-fn-265"><pubtitle>Trans. Inst. Civil Engineers</pubtitle>; cf. <pubtitle>Phil. Mag.</pubtitle>, 1881, 175.</fn> gave the 3043 irreducible fractions with numerator and denominator <m>\leqq 100</m>.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 266 --><fn xml:id="ch5-fn-266"><pubtitle>Johns Hopkins Univ. Circulars</pubtitle>, 2, 1883, 44<ndash/>5, 143; <pubtitle>Coll. Math. Papers</pubtitle>, 3, 672<ndash/>6, 687<ndash/>8.</fn> showed how to deduce the number of fractions in a Farey series by means of a functional equation.
+</p>
+
+<p>
+Sylvester,<xref ref="ch5-fn-55" text="custom"><m>{}^{55,}</m></xref><xref ref="ch5-fn-56" text="custom"><m>{}^{56}</m></xref> Cesàro,<xref ref="ch5-fn-65" text="custom"><m>{}^{65}</m></xref> Vahlen,<xref ref="ch5-fn-83" text="custom"><m>{}^{83}</m></xref> Axer,<xref ref="ch5-fn-115" text="custom"><m>{}^{115}</m></xref> and Lehmer<xref ref="ch5-fn-218" text="custom"><m>{}^{218}</m></xref> investigated the number of fractions in a Farey series.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 266a --><fn xml:id="ch5-fn-266a"><pubtitle>Amer. Jour. Math.</pubtitle>, 5, 1882, 303<ndash/>7, 327<ndash/>330; <pubtitle>Coll. Math. Papers</pubtitle>, IV, 55<ndash/>9, 78<ndash/>81.</fn> discussed the fractions <m>x/y</m> for which <m>x\lt n</m>, <m>y\lt n</m>, <m>x+y\leqq n</m>.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 267 --><fn xml:id="ch5-fn-267"><pubtitle>Annales Soc. Sc. Bruxelles</pubtitle>, 10, 1885<ndash/>6, II, 90. Extract in <pubtitle>Bull. Soc. Math. France</pubtitle>, 14, 1885<ndash/>6, 93<ndash/>7.</fn> prolonged Farey's series by adding <m>1/1</m> in the <m>p</m>th place, where <m>p=\phi(1)+\dots+\phi(n)</m>. From the first <m>p</m> terms we obtain the next <m>p</m> by adding unity, then the next <m>p</m> by adding unity, etc. Consider a series <m>S(\alpha, N)</m> of irreducible fractions <m>a_i/b_i</m> in order of magnitude such that <m>b_i+\alpha a_i\leqq N</m>, where <m>\alpha</m> is any fixed integer called the characteristic. All the series <m>S(\alpha, N)</m> with a given base <m>N</m> may be derived from Farey's series
+<!-- page 158 (PDF 176) -->
+<m>S(0, N)</m> by use of
+<md>
+<mrow>a_i(\alpha, N)=a_i(0, N), \qquad b_i(\alpha, N)=b_i(0, N)-\alpha a_i(0, N).</mrow>
+</md>
+Thus <m>a_ib_{i-1}-a_{i-1}b_i=1</m>, so that the area of <m>OA_iA_{i-1}</m> is <m>1/2</m> if the point <m>A_i</m> has the coordinates <m>a_i</m>, <m>b_i</m>. All points representing terms of the same rank in all the series of the same base lie at equally spaced intervals on a parallel to the <m>x</m>-axis, and the distance between adjacent points is the number of units between this parallel and the <m>x</m>-axis.
+</p>
+
+<p>
+A. Hurwitz<!-- Original: footnote 268 --><fn xml:id="ch5-fn-268"><pubtitle>Math. Annalen</pubtitle>, 44, 1894, 417<ndash/>436; 39, 1891, 279; 45, 1894, 85; <pubtitle>Math. Papers of the Chicago Congress</pubtitle>, 1896, 125. Cf. F. Klein, <pubtitle>Ausgewählte Kapitel der Zahlentheorie</pubtitle>, I, 1896, 196<ndash/>210. Cf. G. Humbert, <pubtitle>Jour. de Math.</pubtitle>, (7), 2, 1916, 116<ndash/>7.</fn> applied Farey series to the approximation of numbers by rational fractions and to the reduction of binary quadratic forms.
+</p>
+
+<p>
+J. Hermes<!-- Original: footnote 269 --><fn xml:id="ch5-fn-269"><pubtitle>Math. Annalen</pubtitle>, 45, 1894, 371. Cf. L. von Schrutka, 71, 1912, 574, 583.</fn> designated as numbers of Farey the numbers <m>\tau_1=1</m>, <m>\tau_2=2</m>, <m>\tau_3=\tau_4=3</m>, <m>\tau_5=4</m>, <m>\tau_6=\tau_7=5</m>, <m>\tau_8=4, \dots</m> with the recursion formula
+<md>
+<mrow>\tau_n=\tau_{n-2^\nu}+\tau_{2^{\nu+1}-n+1}, \qquad 2^\nu\lt n\leqq 2^{\nu+1},</mrow>
+</md>
+and connected with the representation of numbers to base 2. The ratios of the <m>\tau</m>'s give the Farey fractions.
+</p>
+
+<p>
+K. Th. Vahlen<!-- Original: footnote 269a --><fn xml:id="ch5-fn-269a"><pubtitle>Jour. für Math.</pubtitle>, 115, 1895, 221<ndash/>233.</fn> noted that the formation of the convergents to a fraction <m>w</m> by Farey's series coincides with the development of <m>w</m> into a continued fraction whose numerators are <m>\pm 1</m>, and made an application to the composition of linear fractional substitutions.
+</p>
+
+<p>
+H. Made<!-- Original: footnote 270 --><fn xml:id="ch5-fn-270"><pubtitle>Ueber Fareysche Doppelreihen</pubtitle>, Diss. Giessen, Darmstadt, 1903.</fn> applied Hurwitz's method to numbers <m>a+bi</m>.
+</p>
+
+<p>
+E. Busche<!-- Original: footnote 271 --><fn xml:id="ch5-fn-271"><pubtitle>Math. Annalen</pubtitle>, 60, 1905, 288.</fn> applied geometrically the series of irreducible fractions of denominators <m>\leqq a</m> and numerators <m>\leqq b</m>, and noted that the properties of Farey series <m>(a=b)</m> hold [Glaisher<xref ref="ch5-fn-261" text="custom"><m>{}^{261}</m></xref>].
+</p>
+
+<p>
+W. Sierpinski<!-- Original: footnote 272 --><fn xml:id="ch5-fn-272"><pubtitle>Bull. Inter. Acad. Sc. Cracovie</pubtitle>, 1909, II, 725<ndash/>7.</fn> used consecutive fractions of Farey series of order <m>m</m> to show that, if <m>x</m> is irrational,
+<md>
+<mrow>\lim_{x=\infty}\left\{\sum_{k=1}^{n}[kx]-\frac{xn(n+1)}{2}+\frac{n}{2}\right\}=0.</mrow>
+</md>
+</p>
+
+<p>
+Expositions of the theory of Farey series were given by E. Lucas,<!-- Original: footnote 273 --><fn xml:id="ch5-fn-273"><pubtitle>Théorie des nombres</pubtitle>, 1891, 467<ndash/>475, 508<ndash/>9.</fn> E. Cahen,<!-- Original: footnote 274 --><fn xml:id="ch5-fn-274"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 331<ndash/>5.</fn> Bachmann.<!-- Original: footnote 275 --><fn xml:id="ch5-fn-275"><pubtitle>Niedere Zahlentheorie</pubtitle>, 1, 1902, 121<ndash/>150; 2, 1910, 55<ndash/>96.</fn>
+</p>
+
+<p>
+An anonymous writer,<!-- Original: footnote 276 --><fn xml:id="ch5-fn-276"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 45, 1914, 559<ndash/>562.</fn> starting with the irreducible fractions <m>\lt 1</m>, arranged in order of magnitude, with the denominators <m>\leqq 10</m>, inserted the fractions with denominator 11 by listing the pairs of fractions <m>0/1, 1/10</m>; <m>1/6, 1/5</m>; <m>1/4, 2/7; \dots</m>, the sum of whose denominators is 11, and noting that between the two of each pair lies a fraction with denominator 11 and numerator equal the sum of their numerators.
+</p>
+</section>
 </chapter>

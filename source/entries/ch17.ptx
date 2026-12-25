@@ -1,8 +1,1025 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XVII. Recurring series; Lucas' u_n, v_n -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed for it, preceded by -->
+<!-- its printed number.  A later mention of the same reference number is an xref to that fn -->
+<!-- showing the printed number as a superscript (as in ch1, ch10, ch14). -->
+<!-- Displays numbered (1), (2), ... in print have number="yes" and an Original comment; -->
+<!-- references to them are xrefs with the printed label. -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Recurring series; Lucas' u_n, v_n</title>
-    <p>
-        Not yet transcribed (printed pages 393-411).
-    </p>
+    <title>Recurring series; Lucas' <m>u_n</m>, <m>v_n</m></title>
+    <shorttitle>Recurring series; Lucas' u_n, v_n</shorttitle>
+
+<!-- page 393 (PDF 411) -->
+<p>
+Leonardo Pisano<!-- Original: footnote 1 --><fn xml:id="ch17-fn-1">Scritti, I, 1857 (Liber Abbaci), 283<ndash/>4.</fn>, or Fibonacci, employed, in 1202 (revised manuscript, 1228), the recurring series <m>1, 2, 3, 5, 8, 13, \dots</m> in a problem on the number of offspring of a pair of rabbits. We shall write <m>U_n</m> for the <m>n</m>th term, and <m>u_n</m> for the <m>(n+1)</m>th<!-- The page sets "th" in italic, like the n before it. --> term of <m>0, 1, 1, 2, 3, 5, \dots</m> derived by prefixing 0, 1 to the former series.
+</p>
+
+<p>
+Albert Girard<!-- Original: footnote 2 --><fn xml:id="ch17-fn-2"><pubtitle>L'Arithmétique de Simon Stevin de Bruges, par Albert Girard</pubtitle>, Leyde, 1634, p. 677. <pubtitle>Les Oeuvres Math. de Simon Stevin</pubtitle>, 1634, p. 169.</fn> noted the law <m>u_{n+2}=u_{n+1}+u_n</m> for these series.
+</p>
+
+<p>
+Robert Simson<!-- Original: footnote 3 --><fn xml:id="ch17-fn-3"><pubtitle>Phil. Trans. Roy. Soc. London</pubtitle>, 48, I, 1753, 368<ndash/>376; abridged edition, 10, 1809, 430<ndash/>4.</fn> noted that this series is given by the successive convergents to the continued fraction for <m>(\sqrt{5}+1)/2</m>. The square of any term is proved to differ from the product of the two adjacent terms by <m>\pm 1</m>.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 4 --><fn xml:id="ch17-fn-4"><pubtitle>Novi Comm. Acad. Petrop.</pubtitle>, 18, 1773, 185; <pubtitle>Comm. Arith.</pubtitle>, 1, 554.</fn> noted that <m>(a+\sqrt{b})^k=A_k+B_k\sqrt{b}</m> implies
+<md>
+<mrow>A_k=\tfrac{1}{2}\{(a+\sqrt{b})^k+(a-\sqrt{b})^k\}, \qquad B_k=\frac{1}{2\sqrt{b}}\{(a+\sqrt{b})^k-(a-\sqrt{b})^k\}.</mrow>
+</md>
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 5 --><fn xml:id="ch17-fn-5"><pubtitle>Additions to Euler's Algebra</pubtitle>, 2, 1774, §§ 78<ndash/>9, pp. 599<ndash/>607. Euler, <pubtitle>Opera Omnia</pubtitle>, (1), 1, 619.</fn> noted that the residues of <m>A_k</m> and <m>B_k</m> with respect to any modulus are periodic.
+</p>
+
+<p>
+Lagrange<!-- Original: footnote 6 --><fn xml:id="ch17-fn-6"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1775 (1777), 343; <pubtitle>Oeuvres</pubtitle>, 3, 782<ndash/>3.</fn> proved that if the prime <m>p</m> divides no number of the form <m>t^2-au^2</m>, then <m>p</m> divides a number of the form
+<md>
+<mrow>\{(t+u\sqrt{a})^{p+1}-(t-u\sqrt{a})^{p+1}\}/\sqrt{a}.</mrow>
+</md>
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 7 --><fn xml:id="ch17-fn-7"><pubtitle>Théorie des nombres</pubtitle>, 1798, p. 457; ed. 2, 1808, p. 429; ed. 3, 1830, vol. 2, Art. 443, pp. 111<ndash/>2.</fn> proved that, if <m>\phi^2-A\psi^2=1</m>, then <m>(\phi+\psi\sqrt{A})^q-1</m> is of the form <m>r+s\sqrt{A}</m>, where <m>r</m> and <m>s</m> are divisible by a prime <m>\omega</m>, not dividing <m>A\psi</m>, for
+<md>
+<mrow>q=\omega-1 \text{ if } \left(\frac{A}{\omega}\right)=+1, \qquad q=\omega+1 \text{ if } \left(\frac{A}{\omega}\right)=-1.</mrow>
+</md>
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 8 --><fn xml:id="ch17-fn-8"><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 123.</fn> proved [Lagrange's<xref ref="ch17-fn-6" text="custom"><m>{}^{6}</m></xref> result] that, if <m>b</m> is a quadratic non-residue of the prime <m>p</m>, then <m>B_{p+1}</m> is divisible by <m>p</m> for every integral value of <m>a</m>. If <m>e</m> is a divisor of <m>p+1</m>, then <m>B_e</m> is divisible by <m>p</m> for <m>e-1</m> values of <m>a</m>, being a factor of <m>B_{p+1}</m>.
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 9 --><fn xml:id="ch17-fn-9"><pubtitle>De formis linearibus</pubtitle>, Breslau, 1827; <pubtitle>Werke</pubtitle>, 1, 51. Cf. Kronecker.<xref ref="ch17-fn-54" text="custom"><m>{}^{54}</m></xref></fn> proved that, if <m>b</m> is an integer not a square and <m>x</m> is any integer prime to <m>b</m>, and if <m>U</m>, <m>V</m> are polynomials in <m>x</m>, <m>b</m> such that
+<md>
+<mrow>(x+\sqrt{b})^n=U+V\sqrt{b},</mrow>
+</md>
+then <m>U</m> and <m>V</m> have no common odd divisors. If <m>n</m> is an odd prime, no prime of which <m>b</m> is a quadratic residue is a factor of <m>V</m> unless it be of the form <m>2mn+1</m>. No prime of which <m>b</m> is a quadratic non-residue is a factor of <m>V</m> unless it be of the form <m>2mn-1</m>. Lagrange<xref ref="ch17-fn-6" text="custom"><m>{}^{6}</m></xref> had proved conversely that a
+<!-- page 394 (PDF 412) -->
+prime of which <m>b</m> is a non-residue, and having the form <m>2mn-1</m>, will divide <m>V</m>. If <m>b=-n</m>, where <m>n</m> is a prime <m>4m+3</m>, no prime divides <m>V</m> unless it is of the form <m>kn\pm 1</m>, and conversely. The divisors of <m>U</m> are discussed for the case <m>n</m> a power of 2; in particular, of <m>U=x^4+6bx^2+b^2</m> when <m>n=4</m>.
+</p>
+
+<p>
+J. P. M. Binet<!-- Original: footnote 10 --><fn xml:id="ch17-fn-10"><pubtitle>Comptes Rendus Paris</pubtitle>, 17, 1843, 563.</fn> noted that the number of terms of a solution <m>v_n</m>, expressed as a function of <m>r_1, r_2, \dots</m>, of the equation <m>v_{n+2}=v_{n+1}+r_nv_n</m> in finite differences is
+<md>
+<mrow>\frac{1}{\sqrt{5}}\left\{\left(\frac{1+\sqrt{5}}{2}\right)^{n+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{n+1}\right\}.</mrow>
+</md>
+This equals <m>U_n</m> as shown by taking each <m>r_n</m> to be unity.
+</p>
+
+<p>
+G. Lamé<!-- Original: footnote 11 --><fn xml:id="ch17-fn-11"><em>Ibid.</em>, 19, 1844, 867<ndash/>9. Cf. Binet, pp. 937<ndash/>9.</fn> used the series of Pisano<xref ref="ch17-fn-1" text="custom"><m>{}^{1}</m></xref> to prove that the number of divisions necessary to find the g. c. d. of two integers by the usual process of division does not exceed five times the number of digits in the smaller integer. Lionnet<!-- Original: footnote 12 --><fn xml:id="ch17-fn-12"><pubtitle>Complément des éléments d'arithmétique</pubtitle>, 1857, 39<ndash/>42.</fn> added that the number of divisions does not exceed three times it when no remainder exceeds half the corresponding divisor. See also Serret, <pubtitle>Traité d'Arithmétique</pubtitle>; C. J. D. Hill, <pubtitle>Acta Univ. Lundensis</pubtitle>, 2, 1865, No. 1; E. Lucas, <pubtitle>Nouv. Corresp. Math.</pubtitle>, 2, 1876, 202, 214; 4, 1878, 65, and <pubtitle>Théorie des Nombres</pubtitle>, 1891, 335, Ex. 3; P. Bachmann, <pubtitle>Niedere Zahlentheorie</pubtitle>, 1902, 116<ndash/>8; L. Grosschmid, <pubtitle>Math.-Naturwiss. Blätter</pubtitle>, 8, 1911, 125<ndash/>7, for an elementary proof by induction; <pubtitle>Math. és Phys. Lapok</pubtitle>, 23, 1914, 5<ndash/>9; R. D. Carmichael, <pubtitle>Theory of Numbers</pubtitle>, p. 24, Ex. 2.
+</p>
+
+<p>
+H. Siebeck<!-- Original: footnote 13 --><fn xml:id="ch17-fn-13"><pubtitle>Jour. für Math.</pubtitle>, 33, 1846, 71<ndash/>6.</fn> considered the recurring series defined by
+<md>
+<mrow>N_r=aN_{r-1}+cN_{r-2}, \qquad N_0=0,\ N_1=1,</mrow>
+</md>
+for <m>a</m>, <m>c</m> relatively prime. By induction,
+<md>
+<mrow>N_r=a^{r-1}+\binom{r-2}{1}a^{r-3}c+\binom{r-3}{2}a^{r-5}c^2+\dots+\frac{r}{2}a^{\beta}c^{\gamma},</mrow>
+</md>
+where <m>\beta=0</m> or 1, <m>\gamma=(r-1)/2</m> or <m>(r-2)/2</m>, according as <m>r</m> is odd or even;
+<md>
+<mrow>N_{rm}=rc^{r-1}N_{m-1}^{r-1}N_mN_1+\binom{r}{2}c^{r-2}N_{m-1}^{r-2}N_m{}^2N_2+\dots+N_m{}^rN_r,</mrow>
+</md>
+whence <m>N_{rm}</m> is divisible by <m>N_m</m>. If <m>p</m> and <m>q</m> are relatively prime, <m>N_p</m> and <m>N_q</m> are relatively prime and conversely. If <m>p</m> is a prime, <m>b=a^2+4c</m>, and <m>s=(b/p)</m> is Legendre's symbol, then
+<md>
+<mrow>N_p\equiv s, \qquad N_{p-s}\equiv 0 \pmod{p},</mrow>
+</md>
+so that either <m>N_{p+1}</m> or <m>N_{p-1}</m> is divisible by <m>p</m>.
+</p>
+
+<p>
+J. Dienger<!-- Original: footnote 14 --><fn xml:id="ch17-fn-14"><pubtitle>Archiv Math. Phys.</pubtitle>, 16, 1851, 120<ndash/>4.</fn> considered the question of the number of terms of the series of Pisano with the same number of digits and the problem to find the rank of a given term.
+</p>
+
+<p>
+A. Genocchi<!-- Original: footnote 15 --><fn xml:id="ch17-fn-15"><pubtitle>Annali di Mat.</pubtitle>, (2), 2, 1868<ndash/>9, 256<ndash/>267. Cf. Genocchi<xref ref="ch17-fn-22" text="custom"><m>{}^{22,}</m></xref><xref ref="ch17-fn-51" text="custom"><m>{}^{51}</m></xref>.<!-- The superscripts read 22, 51 at 750 dpi (the OCR misread them). --></fn> took <m>a</m> and <m>b</m> to be relatively prime integers and proved that <m>B_{mn}</m> is divisible by <m>B_m</m> and that the quotient <m>Q</m> has no odd divisor in
+<!-- page 395 (PDF 413) -->
+common with <m>B_m</m> other than a divisor of <m>n</m>. If <m>p</m> is an odd divisor of <m>B_m</m> and if <m>h</m> is the least <m>k</m> for which <m>B_k</m> is divisible by <m>p</m>, then <m>h</m> is a divisor of <m>m</m>. If <m>p</m> is an odd prime, <m>B_{p-1}</m> or <m>B_{p+1}</m> is divisible by <m>p</m> according as <m>b</m> is a quadratic residue or non-residue of <m>p</m>, whatever be the value of <m>a</m>. This is used to prove the existence of primes of the two forms <m>n^iz\pm 1 (n \text{ a prime } \gt 2)</m> and the existence of an infinitude of primes of each of the forms <m>mz\pm 1</m> [<xref ref="ch18" text="custom">Ch. XVIII</xref>].
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 16 --><fn xml:id="ch17-fn-16"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 2, 1876, 74<ndash/>5.</fn> stated without proof theorems on the series of Pisano.<xref ref="ch17-fn-1" text="custom"><m>{}^{1}</m></xref> The sum of the first <m>n</m> terms equals <m>U_{n+2}-2</m>; the sum of those terms taken with alternate signs equals <m>(-1)^nU_{n-1}</m>. Also
+<md>
+<mrow>U^2_{n-1}+U^2_n=U_{2n}, \quad U_nU_{n+1}-U_{n-1}U_{n-2}=U_{2n}, \quad U^3_n+U^3_{n+1}-U^3_{n-1}=U_{3n+2}.</mrow>
+</md>
+We have the symbolic formulas
+<md>
+<mrow>U^{n+p}=U^{n-p}(U+1)^p, \qquad U^{n-p}=U^n(U-1)^p,</mrow>
+</md>
+where, after expansion, exponents are replaced by subscripts. From E. Catalan's <pubtitle>Manuel des Candidats à l'École Polytechnique</pubtitle>, I, 1857, 86, he quoted
+<md>
+<mrow>U_n=\frac{n+1}{2^n}\left\{1+\frac{5}{3}\binom{n}{2}+\frac{5^2}{5}\binom{n}{4}+\dots\right\}.</mrow>
+</md>
+</p>
+
+<p>
+Lucas<!-- Original: footnote 17 --><fn xml:id="ch17-fn-17"><em>Ibid.</em>, 201<ndash/>6.</fn> employed the roots <m>a</m>, <m>b</m> of <m>x^2=x+1</m> and set
+<md>
+<mrow>u_n=\frac{a^n-b^n}{a-b}, \qquad v_n=a^n+b^n=\frac{u_{2n}}{u_n}=u_{n-1}+u_{n+1}.</mrow>
+</md>
+The <m>u</m>'s form the series of Pisano with the terms 0, 1 prefixed, so that <m>u_0=0</m>, <m>u_1=u_2=1</m>, <m>u_3=2</m>. Since <m>5u_n{}^2-v_n{}^2=\pm 4</m>, <m>u_n</m> and <m>v_n</m> have no common factor other than 2. If <m>p</m> is a prime <m>\neq 2</m>, 5, we have <m>u_p\equiv\pm 1</m>, <m>v_p\equiv 1 \pmod{p}</m>. We have the symbolic formulas
+<md>
+<mrow>u_{n+2kp}=u^n\{v_ku^k-(-1)^k\}^p, \qquad (-1)^{kp}u_{n-kp}=u^n\{v_k-u^k\}^p.</mrow>
+</md>
+Given a law <m>U_{n+k}=A_0U_{n+p}+\dots+A_pU_n</m> of recurrence, we can replace the symbol <m>U^k</m> by <m>\phi(U)</m>, where
+<md>
+<mrow>\phi(u)=A_0u^p+A_1u^{p-1}+\dots+A_{p-1}u+A_p,</mrow>
+</md>
+since <m>U_{n+kp}=U^n\{\phi(U)\}^p</m>, symbolically.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 18 --><fn xml:id="ch17-fn-18"><pubtitle>Comptes Rendus Paris</pubtitle>, 82, 1876, 165<ndash/>7.</fn> stated theorems on the series of Pisano. We have
+<md>
+<mrow>2^n\sqrt{5}\,u_n=(1+\sqrt{5})^n-(1-\sqrt{5})^n, \qquad u_{n+1}=1+\binom{n}{1}+\binom{n-1}{2}+\dots,</mrow>
+</md>
+and his<xref ref="ch17-fn-16" text="custom"><m>{}^{16}</m></xref> symbolic formulas with <m>u</m>'s in place of <m>U</m>'s. <m>u_{pq}</m> is divisible by <m>u_p</m> and <m>u_q</m>, and by their product if <m>p</m>, <m>q</m> are relatively prime. Set <m>v_n=u_{2n}/u_n</m>. Then
+<md>
+<mrow>v_{n+2}=v_{n+1}+v_n, \qquad v_{4n}=v^2_{2n}-2, \qquad v_{4n+2}=v^2_{2n+1}+2.</mrow>
+</md>
+<!-- page 396 (PDF 414) -->
+If the term of rank <m>A+1</m> in Pisano's series is divisible by the odd number <m>A</m> of the form <m>10p\pm 3</m> and if no term whose rank is a divisor of <m>A+1</m> is divisible by <m>A</m>, then <m>A</m> is a prime. If the term of rank <m>A-1</m> is divisible by <m>A=10p\pm 1</m> and if no term of rank a divisor of <m>A-1</m> is divisible by <m>A</m>, then <m>A</m> is a prime. It is stated that <m>A=2^{127}-1</m> is a prime since <m>A=10p-3</m> and <m>u_k</m> is never divisible by <m>A</m> for <m>k=2^n</m>, except for <m>n=127</m>.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 19 --><fn xml:id="ch17-fn-19"><pubtitle>Comptes Rendus Paris</pubtitle>, 82, 1876, pp. 1303<ndash/>5.</fn> employed the roots <m>a</m>, <m>b</m> of a quadratic equation <m>x^2-Px+Q=0</m>, where <m>P</m>, <m>Q</m> are relatively prime integers. Set
+<md>
+<mrow>u_n=\frac{a^n-b^n}{a-b}, \qquad v_n=a^n+b^n, \qquad \delta=a-b.</mrow>
+</md>
+The quotients of <m>\delta u_n\sqrt{-1}</m> and <m>v_n</m> by <m>2Q^{n/2}</m> are functions analogous to the sine and cosine. It is stated that
+<md>
+<!-- Original: (1) -->
+<mrow xml:id="ch17-eq-1" number="yes">u_{2n}=u_nv_n, \qquad v_n{}^2-\delta^2u_n{}^2=4Q^n,</mrow>
+<!-- Original: (2) -->
+<mrow xml:id="ch17-eq-2" number="yes">2u_{m+n}=u_mv_n+u_nv_m, \qquad u_n{}^2-u_{n-1}u_{n+1}=Q^{n-1}.</mrow>
+</md>
+</p>
+
+<p>
+Not counting divisors of <m>Q</m> or <m>\delta^2</m>, we have the theorems:
+</p>
+
+<!-- Original: (I), a statement set as a paragraph, with no heading -->
+<theorem xml:id="ch17-thm-I">
+<title>I</title>
+<statement>
+<p>
+<m>u_{pq}</m> is divisible by <m>u_p</m>, <m>u_q</m>, and by their product if <m>p</m>, <m>q</m> are relatively prime.<!-- A speck below the line after "relatively"; ignored. -->
+</p>
+</statement>
+</theorem>
+
+<!-- Original: (II) -->
+<theorem xml:id="ch17-thm-II">
+<title>II</title>
+<statement>
+<p>
+<m>u_n</m>, <m>v_n</m> are relatively prime.
+</p>
+</statement>
+</theorem>
+
+<!-- Original: (III) -->
+<theorem xml:id="ch17-thm-III">
+<title>III</title>
+<statement>
+<p>
+If <m>d</m> is the g. c. d. of <m>m</m>, <m>n</m>, then <m>u_d</m> is the g. c. d of <m>u_m</m>, <m>u_n</m>.<!-- As printed: no period after the d of the second "g. c. d". -->
+</p>
+</statement>
+</theorem>
+
+<!-- Original: (IV) -->
+<theorem xml:id="ch17-thm-IV">
+<title>IV</title>
+<statement>
+<p>
+For <m>n</m> odd, <m>u_n</m> is a divisor of <m>x^2-Qy^2</m>.
+</p>
+</statement>
+</theorem>
+
+<p>
+By developing <m>u_{np}</m> and <m>v_{np}</m> in powers of <m>u_n</m> and <m>v_n</m>, we get formulas analogous to those for <m>\sin nx</m> and <m>\cos nx</m> in terms of <m>\sin n</m> and <m>\cos n</m>, and thus get the law of apparition of primes in the recurring series of the <m>u_n</m> [stated explicitly in Lucas<!-- Original: footnote 20 --><fn xml:id="ch17-fn-20"><pubtitle>Sur la théorie des nombres premiers</pubtitle>, <pubtitle>Atti R. Accad. Sc. Torino (Math.)</pubtitle>, 11, 1875<ndash/>6, 928<ndash/>937.</fn>], given by Fermat when <m>\delta</m> is rational and by Lagrange when <m>\delta</m> is irrational. The developments of <m>u_n{}^p</m> and <m>v_n{}^p</m> as linear functions of <m>u_n, u_{2n}, \dots</m> are like the formulas of de Moivre and Bernoulli for <m>\sin^px</m> and <m>\cos^px</m> in terms of <m>\sin kx</m>, <m>\cos kx</m>. Thus<mdash/>
+</p>
+
+<!-- Original: (V) -->
+<theorem xml:id="ch17-thm-V">
+<title>V</title>
+<statement>
+<p>
+If <m>n</m> is the rank of the first term <m>u_n</m> containing the prime factor <m>p</m> to the power <m>\lambda</m>, then <m>u_{pn}</m> is the first term divisible by <m>p^{\lambda+1}</m> and not by <m>p^{\lambda+2}</m>; this is called the law of repetition of primes in the recurring series of <m>u_n</m>.
+</p>
+</statement>
+</theorem>
+
+<!-- Original: (VI) -->
+<theorem xml:id="ch17-thm-VI">
+<title>VI</title>
+<statement>
+<p>
+If <m>p</m> is a prime <m>4q+1</m> or <m>4q+3</m>, the divisors of <m>u_{pn}/u_n</m> are divisors of <m>x^2-py^2</m> or <m>\delta^2x^2+py^2</m>, respectively.
+</p>
+</statement>
+</theorem>
+
+<!-- Original: (VII) -->
+<theorem xml:id="ch17-thm-VII">
+<title>VII</title>
+<statement>
+<p>
+If <m>u_{p\pm 1}</m> is divisible by <m>p</m>, but no term of rank a divisor of <m>p\pm 1</m> is divisible by <m>p</m>, then <m>p</m> is a prime.
+</p>
+</statement>
+</theorem>
+
+<p>
+Lucas<xref ref="ch17-fn-20" text="custom"><m>{}^{20}</m></xref> proved the theorems stated in the preceding paper. Theorems <xref ref="ch17-thm-II" text="custom">II</xref> and <xref ref="ch17-thm-IV" text="custom">IV</xref> follow from <xref ref="ch17-eq-1" text="custom"><m>(1_2)</m></xref> and <xref ref="ch17-eq-2" text="custom"><m>(2_2)</m></xref>, while <xref ref="ch17-eq-2" text="custom"><m>(2_1)</m></xref> shows that every factor common to <m>u_{m+n}</m> and <m>u_m</m> divides <m>u_n</m> and conversely.
+</p>
+
+<!-- Original: (VIII) -->
+<theorem xml:id="ch17-thm-VIII">
+<title>VIII</title>
+<statement>
+<p>
+If <m>a</m> and <m>b</m> are irrational, but real, <m>u_{p+1}</m> or <m>u_{p-1}</m> is divisible by the prime <m>p</m>, according as <m>\delta^2</m> is a quadratic non-residue or residue of <m>p</m> (law of apparition of primes in the <m>u</m>'s). If <m>a</m> and <m>b</m> are integers, <m>u_{p-1}</m> is divisible by <m>p</m>. Hence the proper divisors of <m>u_n</m> are of the form <m>kn+1</m> if <m>\delta</m> is rational, <m>kn\pm 1</m> if <m>\delta</m> is irrational.
+</p>
+</statement>
+</theorem>
+
+<!-- page 397 (PDF 415) -->
+<p>
+The law <xref ref="ch17-thm-V" text="custom">V</xref> of repetition of primes follows from
+<md>
+<mrow>\delta^{p-1}u_n{}^p=u_{pn}-Q^n\binom{p}{1}u_{(p-2)n}+Q^{2n}\binom{p}{2}u_{(p-4)n}-\dots\pm Q^{tn}\binom{p}{t}u_n,</mrow>
+</md>
+where <m>t=(p-1)/2</m>. Special cases of the law are due to Arndt,<m>{}^{33}</m><!-- XREF: ch7, footnote 33 --> p. 260, and Sancery,<m>{}^{61}</m><!-- XREF: ch7, footnote 61 --> each quoted in <xref ref="ch7" text="custom">Ch. VII</xref>. Theorem <xref ref="ch17-thm-VII" text="custom">VII</xref>, which follows from <xref ref="ch17-thm-VIII" text="custom">VIII</xref>, gives a test for the primality of <m>2^n\pm 1</m> which rests on the success of the operation, whereas Euler's test for <m>2^{31}-1</m> was based on the failure of the operation. The work to prove that <m>2^{31}-1</m> is prime is given, and it is stated that <m>2^{67}-1</m> was tested and found composite,<!-- Original: footnote 21 --><fn xml:id="ch17-fn-21">A. Cunningham, <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, 27, 1895<ndash/>6, 54, remarked that, while primality is proved by Lucas' process by the success of the procedure, his verification that a number is composite is indirect and proved by the failure of the process and hence is liable to error.</fn> contrary to Mersenne. Finally, <m>x^2+Qy^2</m> is shown to have an infinitude of prime divisors.
+</p>
+
+<p>
+A. Genocchi<!-- Original: footnote 22 --><fn xml:id="ch17-fn-22"><pubtitle>Atti. R. Accad. Sc. Torino</pubtitle>, 11, 1875<ndash/>6, 924.</fn> noted that Lucas' <m>u_n</m>, <m>v_n</m> are analogous to his<xref ref="ch17-fn-15" text="custom"><m>{}^{15}</m></xref> <m>B_n</m>, <m>A_n</m>. [If we set <m>\alpha=a+\sqrt{b}</m>, <m>\beta=a-\sqrt{b}</m>, we have
+<md>
+<mrow>u_k=\frac{\alpha^k-\beta^k}{\alpha-\beta}=B_k, \qquad v_k=\alpha^k+\beta^k=2A_k.]</mrow>
+</md>
+</p>
+
+<p>
+Lucas<!-- Original: footnote 23 --><fn xml:id="ch17-fn-23"><pubtitle>Comptes Rendus Paris</pubtitle>, 83, 1876, 1286<ndash/>8.</fn> stated that, if <m>4m+3</m> is prime, <m>p=2^{4m+3}-1</m> is prime if the first term of the series <m>3, 7, 47, \dots</m>, defined by <m>r_{n+1}=r_n{}^2-2</m>, which is divisible by <m>p</m> is of rank <m>4m+2</m>; but <m>p</m> is composite if no one of the first <m>4m+2</m> terms is divisible by <m>p</m>. Finally, if <m>\alpha</m> is the rank of the first term divisible by <m>p</m>, the divisors of <m>p</m> are of the form <m>2^{\alpha}k\pm 1</m>, together with the divisors of <m>x^2-2y^2</m>. There are analogous tests by recurring series for the primality of
+<md>
+<mrow>3\cdot 2^{4m+3}-1, \qquad 2\cdot 3^{4m+2}\pm 1, \qquad 2\cdot 3^{4m+3}-1, \qquad 2\cdot 5^{2m+1}+1.</mrow>
+</md>
+</p>
+
+<p>
+Lucas<!-- Original: footnote 24 --><fn xml:id="ch17-fn-24"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 15, 1876, 82.</fn> proposed as an exercise the determination of the last digit in the general term of the series of Pisano and for the series defined by <m>u_{n+2}=au_{n+1}+bu_n</m>; also the proof of <xref ref="ch17-thm-VIII" text="custom">VIII</xref>: If <m>p</m> is a prime,
+<md>
+<mrow>u_{p-1}=\frac{(a+\sqrt{b})^{p-1}-(a-\sqrt{b})^{p-1}}{\sqrt{b}}</mrow>
+</md>
+is divisible by <m>p</m> if <m>b</m> is a quadratic residue of <m>p</m>, excepting values of <m>a</m> for which <m>a^2-b</m> is divisible by <m>p</m>; and the corresponding result [of Lagrange<xref ref="ch17-fn-6" text="custom"><m>{}^{6}</m></xref> and Gauss<xref ref="ch17-fn-8" text="custom"><m>{}^{8}</m></xref>] for <m>u_{p+1}</m>. Moret-Blanc<!-- Original: footnote 25 --><fn xml:id="ch17-fn-25"><em>Ibid.</em>, (2), 20, 1881, 258 [p. 263, for primality of <m>2^{31}-1</m>].</fn> gave a proof by use of the binomial theorem and omission of multiples of <m>p</m>.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 26 --><fn xml:id="ch17-fn-26"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 5, 1876, 61<ndash/>67. Cf. Lucas<xref ref="ch17-fn-38" text="custom"><m>{}^{38}</m></xref>.</fn> wrote <m>s_n</m> for the sum of the <m>n</m>th powers of the roots of an equation whose coefficients are integers, the leading one being unity. Then <m>s_{np}-s_n{}^p</m> is an integral multiple of <m>p</m>. Take <m>n=1</m>. Then <m>s_1=0</m> implies <m>s_p\equiv 0 \pmod{p}</m>. It is stated that if <m>s_1=0</m> and if <m>s_k</m> is divisible by <m>p</m> for <m>k=p</m>, but not for <m>k\lt p</m>, then <m>p</m> is a prime.
+</p>
+
+<!-- page 398 (PDF 416) -->
+<p>
+By use of <xref ref="ch17-eq-1" text="custom">(1)</xref> and <xref ref="ch17-eq-2" text="custom">(2)</xref>, theorems <xref first="ch17-thm-I" last="ch17-thm-IV" text="custom">I<ndash/>IV</xref> are proved. Theorem <xref ref="ch17-thm-VIII" text="custom">VIII</xref> is stated, and <xref ref="ch17-thm-VII" text="custom">VII</xref> is proved. Employing two diagrams and working to base 2, he showed that <m>2^{31}-1</m> is a prime.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 27 --><fn xml:id="ch17-fn-27"><pubtitle>Comptes Rendus Paris</pubtitle>, 84, 1877, 439<ndash/>442. Corrected by Carmichael.<xref ref="ch17-fn-89" text="custom"><m>{}^{89}</m></xref></fn> considered a product <m>m=p^{\omega}r^{\rho}\dots</m> of powers of primes, no one dividing <m>Q</m>. Set <m>\Delta=(a-b)^2</m>, <m>(\Delta/p)=0</m>, <m>\pm 1\equiv\Delta^{(p-1)/2} \pmod{p}</m>,
+<md>
+<mrow>\psi(m)=p^{\omega-1}r^{\rho-1}\dots\left[p-\left(\frac{\Delta}{p}\right)\right]\left[r-\left(\frac{\Delta}{r}\right)\right]\dots.</mrow>
+</md>
+Then <m>u_t\equiv 0 \pmod{m}</m> for <m>t=\psi(m)</m>. The ranks <m>n</m> of terms <m>u_n</m> divisible by <m>m</m> are multiples of a certain divisor <m>\mu</m> of <m>\psi(m)</m>. This <m>\mu</m> is the exponent to which <m>a</m> or <m>b</m> belongs modulo <m>m</m>. The case <m>b=1</m> gives Euler's generalization of Fermat's theorem. The primality test<xref ref="ch17-fn-23" text="custom"><m>{}^{23}</m></xref> is reproduced and applied to show that <m>2^{19}-1</m> is a prime.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 28 --><fn xml:id="ch17-fn-28"><pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 10, 1877, 129<ndash/>170. Reprinted as <q>Recherches sur plusieurs ouvrages de Léonard de Pise.</q> Cf. von Sterneck<m>{}^{21}</m><!-- XREF: ch19, footnote 21 --> of <xref ref="ch19" text="custom">Ch. XIX</xref>.</fn> considered the series of Pisano. Taking <m>a, b=(1\pm\sqrt{5})/2</m>, we have <m>u_1=u_2=1</m>, <m>u_3=2</m>, etc. According as <m>n</m> is odd or even the divisors of <m>u_{3n}/u_n</m> are divisors of <m>5x^2-3y^2</m> or <m>5x^2+3y^2</m>; those of <m>u_{4n}/u_{2n}</m> are divisors of <m>5x^2-2y^2</m> or <m>5x^2+2y^2</m>; those of <m>v_{3n}/v_n</m> are divisors of <m>x^2+3y^2</m> or <m>x^2-3y^2</m>; those of <m>v_{2n}</m> are divisors of <m>x^2+2y^2</m> or <m>x^2-2y^2</m>; those of <m>u_{2n}/u_n</m> are divisors of <m>x^2+5y^2</m> or <m>x^2-5y^2</m>. The law <xref ref="ch17-thm-V" text="custom">V</xref> of repetition of primes and theorem <xref ref="ch17-thm-III" text="custom">III</xref> are stated. The law <xref ref="ch17-thm-VIII" text="custom">VIII</xref> of apparition of primes now takes the following form: If <m>p</m> is a prime <m>10q\pm 1</m>, <m>u_{p-1}</m> is divisible by <m>p</m>; if <m>p</m> is a prime <m>10q\pm 3</m>, <m>u_{p+1}</m> is divisible by <m>p</m>. The test<xref ref="ch17-fn-18" text="custom"><m>{}^{18}</m></xref> for the primality of <m>A</m> is given and applied to show that <m>2^{127}-1</m> and <m>2^{31}-1</m> are primes. There is a table of prime factors of <m>u_n</m> for <m>n\leqq 60</m>. Finally, <m>4u_{pn}/u_n</m> is expressible in the form <m>x^2-py^2</m> or <m>5x^2+py^2</m> according as the prime <m>p</m> is of the form <m>4q+1</m> or <m>4q+3</m>.<!-- A pencil bracket in the margin beside these two lines is a reader's mark. -->
+</p>
+
+<p>
+Lucas<!-- Original: footnote 29 --><fn xml:id="ch17-fn-29"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 6, 1877, 159<ndash/>166.</fn> considered the series defined by <m>r_{n+1}=r_n{}^2-2</m>,
+<md>
+<mrow>\sqrt{5}\,r_1=\left(\frac{1+\sqrt{5}}{2}\right)^A-\left(\frac{1-\sqrt{5}}{2}\right)^A, \qquad r_2=\left(\frac{1+\sqrt{5}}{2}\right)^A+\left(\frac{1-\sqrt{5}}{2}\right)^A.</mrow>
+</md>
+Let <m>A\equiv 3</m> or 9 <m>\pmod{10}</m>, <m>q\equiv 0 \pmod{4}</m>; or <m>A\equiv 7</m>, 9 <m>\pmod{10}</m>, <m>q\equiv 1 \pmod{4}</m><!-- The page sets "1( mod 4)", with the space inside the bracket. -->; or <m>A\equiv 1</m>, 7 <m>\pmod{10}</m>, <m>q\equiv 2 \pmod{4}</m>; or <m>A\equiv 1</m>, 3 <m>\pmod{10}</m>, <m>q\equiv 3 \pmod{4}</m>. Then <m>p=2^qA-1</m> is a prime if the rank of the first term divisible by <m>p</m> is <m>q</m>; if <m>\alpha</m> <m>(\alpha\lt q)</m> is the rank of the first term divisible by <m>p</m>, the divisors of <m>p</m> are either of the form<!-- Original: footnote * (printed at the end of footnote 29) --><fn xml:id="ch17-fn-29-star">Corrected to <m>2^{\alpha}AK\pm 1</m> in Lucas<xref ref="ch17-fn-39" text="custom"><m>{}^{39}</m></xref>; see Lucas.<xref ref="ch17-fn-42" text="custom"><m>{}^{42}</m></xref></fn> <m>2\alpha Ak+1</m>, or of the forms of the divisors of <m>x^2-2y^2</m> and <m>x^2-2Ay^2</m>. Corresponding tests are given for <m>2^qA+1</m> and <m>3^qA-1</m>. The first part of the theorem of Pepin<!-- Original: footnote 30 --><fn xml:id="ch17-fn-30"><pubtitle>Comptes Rendus Paris</pubtitle>, 85, 1877, 329<ndash/>331. See <xref ref="ch15" text="custom">Ch. XV</xref>, Pepin<m>{}^{19}</m><!-- XREF: ch15, footnote 19 -->, Lucas,<m>{}^{18,}</m><!-- XREF: ch15, footnote 18 --><m>{}^{22}</m><!-- XREF: ch15, footnote 22 --> Proth.<m>{}^{23}</m><!-- XREF: ch15, footnote 23 --></fn> for testing the primality of <m>a_n=2^{2^n}+1</m> follows from theorem <xref ref="ch17-thm-VII" text="custom">VII</xref> with <m>a=5</m>, <m>b=1</m>, <m>p=a_n</m>; the second part follows from the reciprocity theorem and the form of <m>a_n-1</m>.
+</p>
+
+<p>
+For <m>A=p</m>, let the above <m>r_1</m> become <m>r</m>. When <m>p\equiv 7</m> or 9 <m>\pmod{10}</m> and <m>p</m> is a prime, then <m>2p-1</m> is a prime if and only if <m>r\equiv 0 \pmod{2p-1}</m>. When <m>p=4q+3</m> is a prime, <m>2p+1</m> is a prime if and only if <m>2^p\equiv 1 \pmod{2p+1}</m>. When <m>p=4q+3</m> is a prime, <m>2p-1</m> is a prime if and only if
+<!-- page 399 (PDF 417) -->
+<md>
+<mrow>\frac{1}{\sqrt{2}}\{(1+\sqrt{2})^p-(1-\sqrt{2})^p\}\equiv 0 \pmod{2p-1}.</mrow>
+</md>
+To test the primality of <m>p=2^{4q+1}-1</m>, use <m>x^2-4x+1=0</m> with the roots <m>2\pm\sqrt{3}</m>. Then if <m>p</m> is a prime, <m>u_{p+1}</m> is divisible by <m>p</m>. We use the residues of the series <m>2, 7, 97, \dots</m> defined by <m>r_{n+1}=2r_n{}^2-1</m>.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 31 --><fn xml:id="ch17-fn-31"><pubtitle>Messenger Math.</pubtitle>, 7, 1877<ndash/>8, 186.</fn> stated that <m>p=2^{4m+3}-1</m> is a prime if the rank of the first term<xref ref="ch17-fn-23" text="custom"><m>{}^{23}</m></xref> of <m>3, 7, 47, \dots</m> divisible by <m>p</m> is between <m>2m</m> and <m>4m+2</m>. To test <m>P=2^{4q+1}-1</m>, form the series
+<md>
+<mrow>r_1=1, \qquad r_2=-1, \qquad r_3=-7, \qquad r_4=17, \dots, \qquad r_{n+1}=2r_n{}^2-3^{2^{n-1}};</mrow>
+</md>
+if <m>l</m> is the least integer for which <m>r_l</m> is divisible by <m>P</m>, then <m>P</m> is a prime when <m>l</m> is comprised between <m>2q</m> and <m>4q+1</m>, composite when <m>l\gt 4q+1</m>.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 32 --><fn xml:id="ch17-fn-32"><pubtitle>Sur la théorie des fonctions numériques simplement périodiques</pubtitle>, <pubtitle>Nouv. Corresp. Math.</pubtitle>, 3, 1877, 369<ndash/>376, 401<ndash/>7. These and the following five papers were reproduced by Lucas.<xref ref="ch17-fn-38" text="custom"><m>{}^{38}</m></xref></fn> expressed <m>u_n</m>, <m>v_n</m> as polynomials in <m>P</m> and <m>\Delta=P^2-4Q=\delta^2</m>, obtained various relations between them corresponding to relations between sine and cosine; in particular,
+<md>
+<mrow>u_{n+2}=Pu_{n+1}-Qu_n, \qquad u_{n+2r}=v_ru_{n+r}-Q^ru_n,</mrow>
+</md>
+and formulas derived from them by replacing <m>u</m> by <m>v</m>; also symbolic formulas generalizing those<xref ref="ch17-fn-16" text="custom"><m>{}^{16}</m></xref> for the series of Pisano.
+</p>
+
+<p>
+In the second paper, <m>u_{n+1}</m>, <m>v_n</m> are expressed as determinants of order <m>n</m> whose elements are <m>Q</m>, <m>-P</m>, 2, 1, 0. There is given a continued fraction for <m>u_{(n+1)r}/u_{nr}</m>, from which is derived <xref ref="ch17-eq-1" text="custom"><m>(1_2)</m></xref> and generalizations. The same fraction is developed into a series of fractions.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 33 --><fn xml:id="ch17-fn-33"><em>Ibid.</em>, 4, 1878, 1<ndash/>8, continuation of preceding.</fn> noted that <m>u_{nr}</m> is divisible by <m>u_r</m> since
+<md>
+<mrow>\frac{u_{nr}}{u_r}=v_{(n-1)r}+Q^rv_{(n-3)r}+Q^{2r}v_{(n-5)r}+\dots+Q^{tr}v_r,</mrow>
+</md>
+where <m>t=\frac{1}{2}n-1</m> if <m>n</m> is even, <m>t=\frac{1}{2}(n-1)</m> if <m>n</m> is odd, the final factor being then absent. Proof is given for <xref ref="ch17-eq-2" text="custom"><m>(2_1)</m></xref> and <m>2v_{m+n}=v_mv_n+\Delta u_nu_m</m>. From these are derived new formulas by changing the sign of <m>n</m> and applying
+<md>
+<mrow>u_{-n}=-u_n/Q^n, \qquad v_{-n}=v_n/Q^n.</mrow>
+</md>
+To show that
+<md>
+<mrow>[m, n]=\frac{u_{m+n}u_{m+n-1}\cdots u_{m+1}}{u_nu_{n-1}\cdots u_1}</mrow>
+</md>
+is integral, apply <xref ref="ch17-eq-2" text="custom"><m>(2_1)</m></xref> repeatedly to get
+<md>
+<mrow>2[m, n]=[m-1, n]v_n+[m, n-1]v_m.</mrow>
+</md>
+Finally, sums of squares of functions <m>u_n</m>, <m>v_n</m> are found.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 34 --><fn xml:id="ch17-fn-34"><em>Ibid.</em>, pp. 33<ndash/>40.</fn> gave a table of the linear forms <m>4\Delta+r</m> of the odd divisors of <m>x^2+\Delta y^2</m> and <m>x^2-\Delta y^2</m> for <m>\Delta=1, \dots, 30</m>. By use of <xref ref="ch17-eq-1" text="custom"><m>(1_2)</m></xref>, it is shown that the terms of odd rank in the series <m>u_n</m> are divisors of <m>x^2-Qy^2</m>; the terms of even or odd rank in the series <m>v_n</m> are divisors of <m>x^2+\Delta y^2</m> or <m>x^2+Q\Delta y^2</m>, respectively.
+</p>
+
+<!-- page 400 (PDF 418) -->
+<p>
+Lucas<!-- Original: footnote 35 --><fn xml:id="ch17-fn-35"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 65<ndash/>71.</fn> proved <xref ref="ch17-thm-III" text="custom">III</xref> by use of <xref ref="ch17-eq-2" text="custom"><m>(2_1)</m></xref> and gave
+<md>
+<mrow>u_{n+1}=\phi_nu_1-Q\phi_{n-1}u_0,</mrow>
+<mrow>\quad \phi_n=P^n-\binom{n-1}{1}P^{n-2}Q+\binom{n-2}{2}P^{n-4}Q^2-\binom{n-3}{3}P^{n-6}Q^3+\dots;</mrow>
+<mrow>u_{np}=\delta^{p-1}u_n{}^p+pQ^n\delta^{p-3}u_n{}^{p-2}+\frac{p(p-3)}{2}Q^{2n}\delta^{p-5}u_n{}^{p-4}+\dots.</mrow>
+</md>
+</p>
+
+<p>
+Lucas<!-- Original: footnote 36 --><fn xml:id="ch17-fn-36"><em>Ibid.</em>, pp. 97<ndash/>102.</fn> determined the quadratic forms of divisors of <m>v_{2n}</m> from
+<md>
+<mrow>v_{2n}=\Delta u_n{}^2+2Q^n, \qquad v_{2n}=v_n{}^2-2Q^n.</mrow>
+</md>
+In the last, take <m>Q=2q^2</m>, <m>n=2\mu+1</m>; thus <m>v_{4\mu+2}</m> factors if <m>Q</m> is the double of a square. As a special case we have the result by H. LeLasseur (p. 86):
+<md>
+<mrow>2^{2(2q+1)}+1=(2^{2q+1}+2^{q+1}+1)(2^{2q+1}-2^{q+1}+1).</mrow>
+</md>
+In the first expression for <m>v_{2n}</m>, take <m>n=\mu+1</m>, <m>\Delta=\pm 2h^2</m>, <m>Q=\mp g^2</m>; thus <m>v_{4\mu+2}</m> factors when <m>Q\Delta</m> is of the form <m>-2t^2</m>. Similarly, <m>v_{4\mu}</m> factors if <m>\Delta=-2t^2</m>.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 37 --><fn xml:id="ch17-fn-37"><em>Ibid.</em>, pp. 129<ndash/>134, 225<ndash/>8.</fn> gave the formulas
+<md>
+<mrow>\frac{u_{3n}}{u_n}=\Delta u_n{}^2+3Q^n, \qquad \frac{v_{3n}}{v_n}=v_n{}^2-3Q^n,</mrow>
+</md>
+developments of <m>u_n{}^p</m>, <m>v_n{}^p</m> as linear functions of <m>v_{kn}</m>, <m>k=p, p-2, p-4, \dots</m>, and complicated developments of <m>u_{nr}</m>, <m>v_{nr}</m>.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 38 --><fn xml:id="ch17-fn-38"><pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 184<ndash/>220. Errors noted by Carmichael.<xref ref="ch17-fn-89" text="custom"><m>{}^{89}</m></xref></fn> reproduced the preceding series of seven papers, added (p. 228) a theorem on the expression of <m>4u_{pr}/u_r</m> as a quadratic form, a proof (p. 231) of his<xref ref="ch17-fn-26" text="custom"><m>{}^{26}</m></xref> test for primality by use of the <m>s_k</m>, and results on primes and perfect numbers cited elsewhere.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 39 --><fn xml:id="ch17-fn-39"><em>Ibid.</em>, pp. 289<ndash/>321.</fn> considered series <m>u_n</m> of the first kind (in which the roots <m>a</m>, <m>b</m> are relatively prime integers) and deduced Fermat's theorem and the analogue <m>u_t\equiv 0 \pmod{m}</m>, <m>t=\phi(m)</m>, of Euler's generalization. Proof is given of the earlier theorems <xref ref="ch17-thm-VII" text="custom">VII</xref>, <xref ref="ch17-thm-VIII" text="custom">VIII</xref> and (p. 300) of his<xref ref="ch17-fn-27" text="custom"><m>{}^{27}</m></xref> generalization of the Euler-Fermat theorem. The primality test<xref ref="ch17-fn-23" text="custom"><m>{}^{23}</m></xref> is stated (p. 305) and applied to show that <m>2^{31}-1</m> and <m>2^{19}-1</m> are primes. It is stated (page 309) that <m>p=2^{4q+3}-1</m> is prime if and only if
+<md>
+<mrow>3\equiv 2\cos\pi/2^{2q+1} \pmod{p},</mrow>
+</md>
+after rationalizing with respect to the radicals in the value of the cosine. The primality tests<xref ref="ch17-fn-29" text="custom"><m>{}^{29}</m></xref> are given (page 310), with similar ones for <m>3^qA+1</m>, <m>2\cdot 5^qA+1</m>. The tests<xref ref="ch17-fn-29" text="custom"><m>{}^{29}</m></xref> for the primality of <m>2p+1</m> are given (p. 314). The primality test<xref ref="ch17-fn-29" text="custom"><m>{}^{29}</m></xref> for <m>2^{4q+1}-1</m> is proved (pp. 315<ndash/>6).
+</p>
+
+<p>
+Lucas<!-- Original: footnote 40 --><fn xml:id="ch17-fn-40"><pubtitle>Atti R. Accad. Sc. Torino</pubtitle>, 13, 1877<ndash/>8, 271<ndash/>284.</fn> reproduced his<xref ref="ch17-fn-36" text="custom"><m>{}^{36}</m></xref> earlier results, and for <m>p=3, 5, 7, 11, 13, 17</m>, expressed <m>v_{pr}/v_{2r}</m><!-- So the page prints it (600-900 dpi): the second subscript is "2r"; the v before it is slightly broken. --> in the form <m>x^2-2pQ^ry^2</m>, and, for <m>p</m> a prime <m>\leqq 31</m>, expressed
+<!-- page 401 (PDF 419) -->
+<m>u_{pr}/u_r</m> in the form <m>\Delta x^2\pm pQ^ry^2</m>. The prime factors of <m>3^{29}\pm 1</m> are given on p. 280. The proper divisors of <m>2^{4n}+1</m> are known to be of the form <m>8nq+1</m>; it is shown that <m>q</m> is even. Thus for <m>2^{32}+1</m> the first divisor to be tried is 641, for <m>2^{2^{12}}+1</m> the first one is 114689; in each case the division is exact (cf. <xref ref="ch15" text="custom">Ch. XV</xref>). The following is a generalization: If the product of two relatively prime integers <m>a</m> and <m>b</m> is of the form <m>4h+1</m>, the proper divisors of <m>a^{2abn}+b^{2abn}</m> are of the form <m>8abnq+1</m>. A primality test for <m>2^{4q+3}-1</m> is given. Finally, <m>p=2^{4nq+2n+1}-1</m> is a prime if and only if
+<md>
+<mrow>\left(2^n+\sqrt{2^{2n}+1}\right)^{\frac{p+1}{2}}+\left(2^n-\sqrt{2^{2n}+1}\right)^{\frac{p+1}{2}}\equiv 0 \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+T. Pepin<!-- Original: footnote 41 --><fn xml:id="ch17-fn-41"><pubtitle>Comptes Rendus Paris</pubtitle>, 86, 1878, 307<ndash/>310.</fn> gave a test for the primality of <m>q=2^n-1</m>. Let
+<md>
+<mrow>u_1\equiv\frac{2(a^2-b^2)}{a^2+b^2} \pmod{q}</mrow>
+</md>
+and form the series <m>u_1, u_2, \dots, u_{n-1}</m> by use of
+<md>
+<mrow>u_{a+1}\equiv u_a{}^2-2 \pmod{q}.</mrow>
+</md>
+Then <m>q</m> is a prime if and only if <m>u_{n-1}</m> is divisible by <m>q</m>. This test differs from that by Lucas<xref ref="ch17-fn-23" text="custom"><m>{}^{23}</m></xref> in the choice of <m>u_1</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 42 --><fn xml:id="ch17-fn-42"><pubtitle>Bull. Bibl. Storia Sc. Mat. e Fis.</pubtitle>, 11, 1878, 783<ndash/>798. The further results are cited in <xref ref="ch16" text="custom">Ch. XVI</xref>. <pubtitle>Comptes Rendus</pubtitle>, 90, 1880, 855<ndash/>6, reprinted in <pubtitle>Sphinx-Oedipe</pubtitle>, 5, 1910, 60<ndash/>1.</fn> reproduced his<xref ref="ch17-fn-29" text="custom"><m>{}^{29}</m></xref> test for the primality of <m>2^qA-1</m>, etc., and the test at the end of another paper,<xref ref="ch17-fn-40" text="custom"><m>{}^{40}</m></xref> with similar tests for <m>2^{4q+3}-1</m> and <m>2^{12q+5}-1</m>.
+</p>
+
+<p>
+G. de Longchamps<!-- Original: footnote 43 --><fn xml:id="ch17-fn-43"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 4, 1878, 85; errata, p. 128.</fn> noted that, if <m>d_k=u_k-au_{k-1}</m>,
+<md>
+<mrow>d_p=b^{p-1}, \qquad d_pd_q=b^{p+q-2},</mrow>
+</md>
+with the generalization
+<md>
+<mrow>\prod_{j=1}^{x}d_{p_j}=d_s, \quad s=p_1+\dots+p_x-x+1.</mrow>
+</md>
+Take <m>p_1=\dots=p_x=p</m>. Hence
+<md>
+<mrow>(u_p-au_{p-1})^x=u_{px-x+1}-au_{px-x}.</mrow>
+</md>
+There is a corresponding theorem for the <m>v</m>'s.
+</p>
+
+<p>
+J. J. Sylvester<!-- Original: footnote 44 --><fn xml:id="ch17-fn-44"><pubtitle>Comptes Rendus Paris</pubtitle>, 88, 1879, 1297; <pubtitle>Coll. Papers</pubtitle>, 3, 252.</fn> considered the g. c. d. of <m>u_x</m>, <m>u_{x+1}</m> if
+<md>
+<mrow>u_x=(2x-1)u_{x-1}-(x-1)u_{x-2}.</mrow>
+</md>
+</p>
+
+<p>
+E. Gelin<!-- Original: footnote 45 --><fn xml:id="ch17-fn-45"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 384.</fn> stated and E. Cesàro<!-- Original: footnote 46 --><fn xml:id="ch17-fn-46"><em>Ibid.</em>, 423<ndash/>4.</fn> proved by use of <m>U_{n+p}=U_pU_n+U_{p-1}U_{n-1}</m> that, in the series of Pisano, the product of the means of four consecutive terms differs from the product of the extremes by <m>\pm 1</m>; the fourth power of the middle term of five consecutive terms differs from the product of the other four terms by unity.
+</p>
+
+<!-- page 402 (PDF 420) -->
+<p>
+Magnon,<!-- Original: footnote 47 --><fn xml:id="ch17-fn-47"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 418<ndash/>420.</fn> in reply to Lucas, proved that
+<md>
+<mrow>\frac{1}{a_1}-\frac{1}{a_2}+\frac{1}{a_3}-\dots=\frac{2}{1-\sqrt{5}},</mrow>
+</md>
+if <m>a_n-1</m> is the sum of the squares of the first <m>n-1</m> terms of Pisano's series.
+</p>
+
+<p>
+H. Brocard<!-- Original: footnote 48 --><fn xml:id="ch17-fn-48"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 6, 1880, 145<ndash/>151.</fn> studied the arithmetical properties of the <m>U</m>'s defined by <m>U_{n+1}=U_n+2U_{n-1}</m>, <m>U_0=1</m>, <m>U_1=3</m>, in connection with the <m>n</m>th pedal triangle.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 49 --><fn xml:id="ch17-fn-49"><em>Ibid.</em>, 528; <pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 192; (3), 3, 1884, 533. <pubtitle>Jornal de Sc. Math. Astr.</pubtitle>, 6, 1885, 17.</fn> noted that if <m>U_n</m> is the <m>n</m>th term of Pisano's series, then <m>(2U+1)^n-U^{3n}=0</m>, symbolically.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 50 --><fn xml:id="ch17-fn-50"><pubtitle>Récréations mathématiques</pubtitle>, 2, 1883, 230.</fn> gave his<xref ref="ch17-fn-23" text="custom"><m>{}^{23}</m></xref> test for the primality of <m>2^{4q+3}-1</m>.
+</p>
+
+<p>
+A. Genocchi<!-- Original: footnote 51 --><fn xml:id="ch17-fn-51"><pubtitle>Comptes Rendus Paris</pubtitle>, 98, 1884, 411<ndash/>3.</fn> reproduced his<xref ref="ch17-fn-15" text="custom"><m>{}^{15}</m></xref> results.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 52 --><fn xml:id="ch17-fn-52"><pubtitle>Bull. Soc. Math. France</pubtitle>, 14, 1885<ndash/>6, 20<ndash/>41.</fn> proved for Pisano's series that [Lucas<xref ref="ch17-fn-16" text="custom"><m>{}^{16}</m></xref>]
+<md>
+<mrow>\sum_{i=0}^{p}u_i=u_{p-2}-1, \qquad \Sigma(-1)^iu_i=(-1)^pu_{p-1}-1, \qquad \lim_{p=\infty}\frac{u_p}{u_{p-i}}=\left(\frac{1+\sqrt{5}}{2}\right)^i,</mrow>
+<mrow>u_pu_i-u_{p+1}u_{i-1}=(-1)^{i+1}u_{p-i+1}, \qquad u_pu_{p-1}=u^2_p-u^2_{p-1}+(-1)^p.</mrow>
+</md>
+The main problem treated is that to insert <m>p</m> terms <m>\alpha_1, \dots, \alpha_p</m> between two given numbers <m>\alpha_0=a</m>, <m>\alpha_{p+1}=b</m>, such that <m>\alpha_i=\alpha_{i-1}+\alpha_{i-2}</m>. The solution is
+<md>
+<mrow>\alpha_i=\frac{bu_i+(-1)^iau_{p+1-i}}{u_{p+1}}.</mrow>
+</md>
+Most of the paper is devoted to the question of the maximum number of negative terms in the series of <m>\alpha</m>'s.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 52a --><fn xml:id="ch17-fn-52a"><pubtitle>Mém. soc. roy. sc. Liège</pubtitle>, (2), 13, 1886, 319<ndash/>21 (<m>=</m><pubtitle>Mélanges Math.</pubtitle>, II).</fn> proved that <m>U_n{}^2-U_{n-p}U_{n+p}=(-1)^{n-p+1}U^2_{p-1}</m> for Pisano's series.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 53 --><fn xml:id="ch17-fn-53"><pubtitle>Mathesis</pubtitle>, 7, 1887, 207; proofs, 9, 1889, 234<ndash/>5.</fn> stated, apropos of sums of squares, that
+<md>
+<mrow>u_{2n+1}=u^2_{n+1}+u_n{}^2, \qquad v_{2n}=u^2_{n-1}+2u^2_n+u^2_{n+1},</mrow>
+<mrow>v_{4n+2}=v^2_{2n+1}+2, \qquad v_{4n}=(2u_n)^2+u^2_n+2.</mrow>
+</md>
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 54 --><fn xml:id="ch17-fn-54"><pubtitle>Berlin Berichte</pubtitle>, 1888, 417<ndash/>423; <pubtitle>Werke</pubtitle>, 3, I, 281<ndash/>292. Cf. Kronecker<m>{}^{36}</m><!-- XREF: ch16, footnote 36 --> of <xref ref="ch16" text="custom">Ch. XVI</xref>.</fn> obtained Dirichlet's<xref ref="ch17-fn-9" text="custom"><m>{}^{9}</m></xref> theorems by use of modular systems.
+</p>
+
+<p>
+Lucas<!-- Original: footnote 54a --><fn xml:id="ch17-fn-54a"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 1888, II, 30.</fn> proved that, if <m>u_n=(a^n-b^n)/(a-b)</m>,
+<md>
+<mrow>u^n_{p-1}-u_{(p-1)n}/u_n</mrow>
+</md>
+is divisible by <m>u_p</m> when <m>p</m> is a prime and <m>n</m> is odd and not divisible by <m>p</m>, and by <m>u_p{}^2</m> when <m>n=2p+1</m>.
+</p>
+
+<p>
+L. Liebetruth<!-- Original: footnote 55 --><fn xml:id="ch17-fn-55"><pubtitle>Beitrag zur Zahlentheorie</pubtitle>, Progr., Zerbst, 1888.</fn> considered the series <m>P_1=1</m>, <m>P_2=x, \dots</m>, <m>P_n=xP_{n-1}-P_{n-2}</m>, and proved any two consecutive terms are relatively prime, and
+<md>
+<mrow>P_n=P_{\lambda}P_{n-\lambda+1}-P_{\lambda-1}P_{n-\lambda} \qquad (\lambda\lt n).</mrow>
+</md>
+Taking <m>n=2\lambda, 3\lambda, \dots</m>, we see that <m>P_{\lambda}</m> is a common factor of <m>P_{2\lambda}, P_{3\lambda}, \dots</m>. The g. c. d. of <m>P_m</m>, <m>P_n</m> is <m>P_d</m>, where <m>d</m> is the g. c. d. of <m>m</m>, <m>n</m>. Next,
+<!-- page 403 (PDF 421) -->
+<md>
+<mrow>P_1+P_3+\dots+P_{2n-1}=P_n{}^2, \qquad P_2+P_4+\dots+P_{2n}=P_nP_{n+1}.</mrow>
+</md>
+If <m>P_n\equiv P_m \pmod{P_{\lambda}}</m> then <m>n\equiv m \pmod{2\lambda}</m>. Also,
+<md>
+<mrow>P_n=x^{n-1}+\sum_{k=1}(-1)^k\frac{(n-k-1)\dots(n-2k)}{1\cdot 2\dots k}x^{n-2k-1}.</mrow>
+</md>
+If <m>a_n/b_n</m> is the <m>n</m>th convergent to <m>\frac{1}{x}-\frac{1}{x}+\frac{1}{x}-\dots</m>, then <m>a_{n+2}=xa_{n+1}-a_n</m>, <m>b_n=a_{n+1}</m>. Hence <m>a_n=P_n</m> if <m>a_1=1</m>, <m>a_2=x</m>.
+</p>
+
+<p>
+Sylvester stated and W. S. Foster<!-- Original: footnote 55a --><fn xml:id="ch17-fn-55a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 50, 1889, 54<ndash/>5.</fn> proved that if <m>f(\theta)</m> is a polynomial with integral coefficients and <m>u_{x+1}=f(u_x)</m>, <m>u_1=f(0)</m>, and <m>\delta</m> is the g. c. d. of <m>r</m>, <m>s</m>, then <m>u_{\delta}</m> is the g. c. d. of <m>u_r</m>, <m>u_s</m>.
+</p>
+
+<p>
+A. Schönflies<!-- Original: footnote 56 --><fn xml:id="ch17-fn-56"><pubtitle>Math. Annalen</pubtitle>, 35, 1890, 537.</fn> considered the numbers <m>n_0=1, n_1, \dots, n_q</m> defined by
+<md>
+<mrow>n_{\lambda}=n^{\lambda}-n^{\lambda-1}+n^{\lambda-2}-\dots+(-1)^{\lambda} \qquad (\lambda=0, 1, \dots)</mrow>
+</md>
+and proved geometrically that if <m>n_{r-1}</m> is the least of these numbers which has a common factor with <m>n_q</m>, then <m>r</m> is a divisor of <m>q+1</m>, while a relation
+<md>
+<mrow>mn_i\equiv mn_{r+i} \pmod{n_q}</mrow>
+</md>
+holds for every index <m>i</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 57 --><fn xml:id="ch17-fn-57"><pubtitle>Denkschriften Ak. Wiss. Wien (Math.)</pubtitle>, 57, 1890, 528.</fn> gave a purely arithmetical proof of this theorem.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 58 --><fn xml:id="ch17-fn-58"><pubtitle>Théorie des nombres</pubtitle>, 1891, 299<ndash/>336; 30; 127, ex. 1. A pamphlet, published privately by Lucas in 1891, is cited in <pubtitle>l'intermédiaire des math.</pubtitle>, 5, 1898, 58.</fn> gave an exposition of his theory, with an introduction to recurring series.
+</p>
+
+<p>
+M. Frolov<!-- Original: footnote 59 --><fn xml:id="ch17-fn-59"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 21, 1892, 149.</fn> used a table of quadratic residues of composite numbers to factor Lucas' numbers <m>v_n</m>.
+</p>
+
+<p>
+D. F. Seliwanov<!-- Original: footnote 60 --><fn xml:id="ch17-fn-60"><pubtitle>Math. Soc. Moscow</pubtitle>, 16, 1892, 469<ndash/>482 (in Russian).</fn> proved Lucas' results on the factors of <m>u_n</m>, <m>v_n</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 61 --><fn xml:id="ch17-fn-61"><pubtitle>Mém. Acad. R. Belgique</pubtitle>, 45, 1883; 52, 1893<ndash/>4, 11<ndash/>14.</fn> gave the first 43 terms of the series of Pisano, noted that <m>U_n</m> divides <m>U_{2n+1}</m>, that <m>U_{2n}</m> is a sum of two squares, and treated the series
+<md>
+<mrow>u_n=au_{n-1}+u_{n-2}, \qquad u_1=a, \qquad u_2=a^2+1.</mrow>
+</md>
+</p>
+
+<p>
+Fontès<!-- Original: footnote 61a --><fn xml:id="ch17-fn-61a"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 1894, II, 217<ndash/>221.</fn> proved theorems stated by Lucas<xref ref="ch17-fn-58" text="custom"><m>{}^{58}</m></xref> (p. 127), and found in an elementary way the general term of Pisano's series, as given by Binet<xref ref="ch17-fn-11" text="custom"><m>{}^{11}</m></xref>.
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 61b --><fn xml:id="ch17-fn-61b"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 1896, II, 78<ndash/>89<!-- As printed: no closing full stop. --></fn> proved that a necessary condition that every positive integer, exceeding a certain limit, shall equal (up to a limited number of units) the sum of the absolute values of a finite number of terms of a recurring series, satisfying an irreducible law of recurrence with integral coefficients, is that all the roots of the corresponding generating equation be roots of unity.
+</p>
+
+<p>
+W. Mantel<!-- Original: footnote 62 --><fn xml:id="ch17-fn-62"><pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, Amsterdam, 1, 1895, 172<ndash/>184.</fn> noted that, if the denominator <m>F(x)</m> of the generating fraction of a recurring series is irreducible modulo <m>p</m>, a prime, the residues modulo <m>p</m> of the terms of the recurring series repeat periodically, and the length of a period is at most <m>p^n-1</m>; the proof is by use of Galois' generalization of Fermat's theorem. The case of a reducible <m>F(x)</m> is also treated.
+</p>
+
+<!-- page 404 (PDF 422) -->
+<p>
+R. W. D. Christie<!-- Original: footnote 63 --><fn xml:id="ch17-fn-63"><pubtitle>Nature</pubtitle>, 56, 1897, 10.</fn> stated that, for the recurring series defined by <m>a_{n+1}=3a_n-a_{n-1}</m>, <m>2m-1</m> is a prime if and only if <m>a_m-1</m> is divisible by <m>2m-1</m>. The error of this test was pointed out by E. B. Escott.<!-- Original: footnote 64 --><fn xml:id="ch17-fn-64"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 3, 1903, 46; 4, 1903, 52<!-- As printed: no closing full stop. --></fn>
+</p>
+
+<p>
+S. Réalis<!-- Original: footnote 64a --><fn xml:id="ch17-fn-64a"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 66, 1897, 82<ndash/>3; cf. 72, 1900, 40, 71.</fn> noted that two of <m>N</m> consecutive terms of <m>7, 13, 25, \dots, 3(n^2+n)+7, \dots</m> are divisible by <m>N</m> if <m>N</m> is a prime <m>6m+1</m>.
+</p>
+
+<p>
+C. E. Bickmore<!-- Original: footnote 64b --><fn xml:id="ch17-fn-64b"><em>Ibid.</em>, 71, 1899, 49<ndash/>50.</fn> discussed factors of <m>u_n</m> in the final series of Catalan<xref ref="ch17-fn-61" text="custom"><m>{}^{61}</m></xref>. He<!-- Original: footnote 64c --><fn xml:id="ch17-fn-64c"><em>Ibid.</em>, 111; 4, 1903, 107<ndash/>8; 9, 1906, 55<ndash/>7.</fn> and others gave known formulas and properties of Pisano's series.
+</p>
+
+<p>
+R. Perrin<!-- Original: footnote 65 --><fn xml:id="ch17-fn-65"><pubtitle>L'intermédiaire des math.</pubtitle>, 6, 1899, 76<ndash/>7.</fn> employed <m>v_n=v_{n-2}+v_{n-3}</m>, <m>v_0=3</m>, <m>v_1=0</m>, <m>v_2=2</m>. Then <m>v_n</m> is divisible by <m>n</m> if <m>n</m> is a prime. This was verified to be not true when <m>n</m> is composite for a wide range of values of <m>n</m>. The same subject was considered by E. Malo<!-- Original: footnote 66 --><fn xml:id="ch17-fn-66"><em>Ibid.</em>, 7, 1900, 281, 312.</fn> and E. B. Escott<!-- Original: footnote 67 --><fn xml:id="ch17-fn-67"><pubtitle>L'intermédiaire des math.</pubtitle>, 8, 1901, 63<ndash/>64.</fn> who noted that Perrin's test is incomplete.
+</p>
+
+<p>
+Several<!-- Original: footnote 67a --><fn xml:id="ch17-fn-67a"><em>Ibid.</em>, 7, 1900, 172<ndash/>7.</fn> discussed the computation of Pisano's <m>u_n</m> for large <m>n</m>'s.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 67b --><fn xml:id="ch17-fn-67b"><em>Ibid.</em>, 9, 1902, 43<ndash/>4.</fn> computed <m>\Sigma 1/u_n</m>. E. Landau<!-- Original: footnote 67c --><fn xml:id="ch17-fn-67c"><pubtitle>Bull. Soc. Math. France</pubtitle>, 27, 1899, 198<ndash/>300.</fn> had evaluated <m>\Sigma 1/u_{2h}</m> in terms of the sum of Lambert's<xref ref="ch10-fn-7" text="custom"><m>{}^{7}</m></xref> series of <xref ref="ch10" text="custom">Ch. X</xref>, and <m>\Sigma 1/u_{2h+1}</m> in relation to theta series.
+</p>
+
+<p>
+A. Tagiuri<!-- Original: footnote 68 --><fn xml:id="ch17-fn-68"><pubtitle>Periodico di Mat.</pubtitle>, 16, 1901, 1<ndash/>12.</fn> employed the series <m>u_1=1</m>, <m>u_2=1</m>, <m>u_3=2, \dots</m> of Leonardo and the generalization <m>U_1, U_2, \dots</m>, where <m>U_n=U_{n-1}+U_{n-2}</m>, with <m>U_1=a</m>, <m>U_2=b</m> both arbitrary. Writing <m>e</m> for <m>a^2+ab-b^2</m>, it is proved that
+<md>
+<mrow>U_{n+s}=u_{s+1}U_n+u_sU_{n-1}, \qquad U_n{}^2-U_{n-k}U_{n+k}=(-1)^{n-k}u_k{}^2e,</mrow>
+<mrow>U_nU_s-U_{n-k}U_{s+k}=(-1)^{n-k}u_ku_{k+s-n}e.</mrow>
+</md>
+<m>\{U_{n+\delta}+(-1)^{\delta}U_{n-\delta}\}/U_n</m> is an integer independent of <m>a</m>, <m>b</m>, <m>n</m>; it equals <m>u_{\delta+1}+u_{\delta-1}</m>. It is shown that <m>u_r</m> is a multiple of <m>u_s</m> if and only if <m>r</m> is a multiple of <m>s</m>.
+</p>
+
+<p>
+Tagiuri<!-- Original: footnote 69 --><fn xml:id="ch17-fn-69"><pubtitle>Peridico di Mat.</pubtitle>, 97<ndash/>114.<!-- "Peridico" as printed. --></fn> obtained analogous results for the series defined by <m>V_n=hV_{n-1}+lV_{n-2}</m>, and the particular series <m>v_n</m> obtained by taking <m>v_1=1</m>, <m>v_2=h</m>. If <m>h</m> and <m>l</m> are relatively prime, <m>v_r</m> is a multiple of <m>v_s</m> if and only if <m>r</m> is a multiple of <m>s</m>. Let <m>\Phi(v_i)</m> be the number of terms of the series of <m>v</m>'s which are <m>\leqq v_i</m> and prime to it; if <m>h\gt 1</m>, <m>\Phi(v_i)</m> is Euler's <m>\phi(i)</m>; but, if <m>h=1</m>, <m>\Phi(v_i)=\phi(i)+\phi(i/2)</m>, the last term being zero if <m>i</m> is odd. If <m>i</m> and <m>j</m> are relatively prime, <m>\Phi(v_{ij})=\Phi(v_i)\Phi(v_j)</m>.
+</p>
+
+<p>
+Tagiuri<!-- Original: footnote 70 --><fn xml:id="ch17-fn-70"><em>Ibid.</em>, 17, 1902, 77<ndash/>88, 119<ndash/>127.</fn> proved that, for his series of <m>v</m>'s, the terms between <m>v_{kp}</m> and <m>v_{k(p+1)}</m> are incongruent modulo <m>v_k</m> if <m>h\gt 1</m>, and for <m>h=1</m> except for <m>v_{kp+1}\equiv v_{kp+2}</m>. If <m>\mu</m> is not divisible by <m>k</m> and <m>\epsilon</m> is the least solution of <m>l^{2k\epsilon}\equiv 1 \pmod{v_k}</m>, then
+<md>
+<mrow>v_x\equiv v_{\mu} \pmod{v_k} \qquad \text{if } x\equiv\mu \pmod{4k\epsilon}.</mrow>
+</md>
+If <m>\mu</m> is not divisible by <m>k</m>, and <m>k</m> is odd, and <m>\epsilon_1</m> is the least positive solution of <m>l^{k\epsilon}\equiv 1 \pmod{v_k}</m>, then <m>v_x\equiv v_{\mu} \pmod{v_k}</m> if <m>x\equiv\mu \pmod{2k\epsilon_1}</m>.
+</p>
+
+<p>
+A. Emmerich<!-- Original: footnote 71 --><fn xml:id="ch17-fn-71"><pubtitle>Mathesis</pubtitle>, (3), 1, 1901, 98<ndash/>9.</fn> proved that, in the series of Pisano,
+<!-- page 405 (PDF 423) -->
+<md>
+<mrow>u_{n+5}\equiv u_n \pmod{2}, \qquad u_{n+5}\equiv 3u_n \pmod{5}, \qquad u_{n+60}\equiv u_n \pmod{10},</mrow>
+</md>
+<!-- The first subscript is printed "n+5" (900 dpi), though the next line has u_0, u_3, u_6 even; kept as printed. -->
+so that <m>u_0, u_3, u_6, u_9, \dots</m> alone are even, <m>u_0, u_5, u_{10}, \dots</m> are multiples of 5.
+</p>
+
+<p>
+J. Wasteels<!-- Original: footnote 72 --><fn xml:id="ch17-fn-72"><pubtitle>Mathesis</pubtitle>, (3), 2, 1902, 60<ndash/>62.</fn> proved that two positive integers <m>x</m>, <m>y</m>, for which <m>y^2-xy-x^2</m> equals <m>+1</m> or <m>-1</m>, are consecutive terms of the series of Pisano. If <m>5x^2\pm 4</m> is a square, <m>x</m> is a term of the series of Pisano. These are converses of theorems by Lucas.<xref ref="ch17-fn-17" text="custom"><m>{}^{17}</m></xref>
+</p>
+
+<p>
+G. Candido<!-- Original: footnote 73 --><fn xml:id="ch17-fn-73"><pubtitle>Periodico di Mat.</pubtitle>, 17, 1902, 320<ndash/>5; <pubtitle>l'intermédiaire des math.</pubtitle>, 23, 1916, 175<ndash/>6.</fn> treated <m>u_n</m>, <m>v_n</m>, by algebra and function-theory.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 74 --><fn xml:id="ch17-fn-74"><pubtitle>L'intermédiaire des math.</pubtitle>, 10, 1903, 288.</fn> proved the last result in Lucas' paper.<xref ref="ch17-fn-40" text="custom"><m>{}^{40}</m></xref>
+</p>
+
+<p>
+A. Arista<!-- Original: footnote 75 --><fn xml:id="ch17-fn-75"><pubtitle>Giornale di Mat.</pubtitle>, 42, 1904, 186<ndash/>196.</fn> expressed <m>\Sigma_{n=1}^{n=\infty}u_n^{-1}</m> in finite form.
+</p>
+
+<p>
+M. Cipolla<!-- Original: footnote 76 --><fn xml:id="ch17-fn-76"><pubtitle>Rendiconto Ac. Sc. Fis. e Mat. Napoli</pubtitle>, (3), 10, 1904, 135<ndash/>150.</fn> gave extensive references and a collection of known formulas and theorems on <m>u_n</m>, <m>v_n</m>. His application to binomial congruences is given under that topic.
+</p>
+
+<p>
+G. Candido<!-- Original: footnote 77 --><fn xml:id="ch17-fn-77"><pubtitle>Periodico di Mat.</pubtitle>, 20, 1905, 281<ndash/>285.</fn> gave the necessary and sufficient conditions, involving the <m>u_k</m>, that a polynomial <m>x</m> has the factor <m>x^2-Px+Q</m>, whose roots are <m>a</m>, <m>b</m>.
+</p>
+
+<p>
+A. Laparewicz<!-- Original: footnote 78 --><fn xml:id="ch17-fn-78"><pubtitle>Wiadomosci Matematyczne</pubtitle>, Warsaw, 11, 1907, 247<ndash/>256 (Polish).</fn> treated the factoring of <m>2^m\pm 1</m> by Lucas' method.<xref ref="ch17-fn-39" text="custom"><m>{}^{39}</m></xref>
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 78a --><fn xml:id="ch17-fn-78a"><pubtitle>The Open Court</pubtitle>, August, 1907. Reproduced by W. F. White, <pubtitle>A Scrap-Book of Elementary Mathematics, Notes, Recreations, Essays</pubtitle>, The Open Court Co., Chicago, 1908, 109<ndash/>113.</fn> showed the connection between Pisano's series and the puzzle to convert a square into a rectangle with one more (or fewer) units of area than the square.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 79 --><fn xml:id="ch17-fn-79"><pubtitle>L'intermédiaire des math.</pubtitle>, 15, 1908, 248<ndash/>9.</fn> applied Lucas' theory to the case <m>u_n=2u_{n-1}+u_{n-2}</m>.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 79a --><fn xml:id="ch17-fn-79a"><pubtitle>Amer. Math. Monthly</pubtitle>, 15, 1908, 209.</fn> proved that if <m>z_k</m> is the sum of the <m>k</m>th powers of the roots of <m>a^m+p_1a^{m-1}+\dots+p_m=0</m>, where the <m>p</m>'s are integers and <m>p_1=0</m>, then, in the series defined by <m>z_{x+m}+p_1z_{x+m-1}+\dots+p_mz_x=0</m>, <m>z_t</m> is divisible by <m>t</m> if <m>t</m> is a prime.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 80 --><fn xml:id="ch17-fn-80"><pubtitle>Handbuch<ellipsis/>Verteilung der Primzahlen</pubtitle>, I, 1909, 442<ndash/>5.</fn> proved theorems on the divisors of <m>U_m</m>, <m>V_m</m>, where
+<md>
+<mrow>(x+i)^m=U_m(x)+iV_m(x), \quad i=\sqrt{-1}.</mrow>
+</md>
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 81 --><fn xml:id="ch17-fn-81"><pubtitle>Niedere Zahlentheorie</pubtitle>, II, 1910, 55<ndash/>96, 124.</fn> treated at length recurring series.
+</p>
+
+<p>
+C. Ruggieri<!-- Original: footnote 82 --><fn xml:id="ch17-fn-82"><pubtitle>Periodico di Mat.</pubtitle>, 25, 1910, 266<ndash/>276.</fn> used Pisano's series for <m>u_{-n}</m> to solve for <m>\xi</m> and <m>\eta</m>
+<md>
+<mrow>a\xi^2+b\xi\eta+c\eta^2=k, \qquad b^2-4ac=5m^2.</mrow>
+</md>
+</p>
+
+<p>
+E. Zeuthen<!-- Original: footnote 83 --><fn xml:id="ch17-fn-83"><pubtitle>Nyt Tidsskr. for Math.</pubtitle>, Kjobenhavn, A 22, 1911, 1<ndash/>9. Solution by Fransen and Damm.</fn> proposed a problem on the series of Pisano.
+</p>
+
+<p>
+H. Mathieu<!-- Original: footnote 84 --><fn xml:id="ch17-fn-84"><pubtitle>L'intermédiaire des math.</pubtitle>, 18, 1911, 222; 19, 1912, 87<ndash/>90; 23, 1916, 14 (generalizations).</fn> noted that in <m>1, 3, 8, \dots</m>, <m>x_{n+1}=3x_n-x_{n-1}</m>, the expressions <m>x_nx_{n+1}+1</m>, <m>x_{n-1}x_{n+1}+1</m> are squares.
+</p>
+
+<p>
+Valroff<!-- Original: footnote 85 --><fn xml:id="ch17-fn-85"><em>Ibid.</em>, 19, 1912, 145, 212, 285.</fn> stated in imperfect form theorems of Lucas.
+</p>
+
+<p>
+A. Aubry<!-- Original: footnote 86 --><fn xml:id="ch17-fn-86"><pubtitle>L'enseignement math.</pubtitle>, 15, 1913, 217<ndash/>224<!-- As printed: no closing full stop. --></fn> gave a summary of results by Genocchi<xref ref="ch17-fn-15" text="custom"><m>{}^{15}</m></xref> and Lucas.
+</p>
+
+<!-- page 406 (PDF 424) -->
+<p>
+R. Niewiadomski<!-- Original: footnote 87 --><fn xml:id="ch17-fn-87"><pubtitle>L'intermédiaire des math.</pubtitle>, 20, 1913, 51, 53<ndash/>6.</fn> noted that, for a series of Pisano,
+<md>
+<mrow>U^Z_{N\pm\alpha}\equiv U^Z_{\pm\alpha+1} \quad\text{or}\quad -U^Z_{\pm\alpha-1} \pmod{N},</mrow>
+</md>
+according as the prime <m>N=10m\pm 1</m> or <m>10m\pm 3</m>. He showed how to compute rapidly distant terms of the series of Pisano and similar series, and factored numerous terms.
+</p>
+
+<p>
+L. Bastien<!-- Original: footnote 88 --><fn xml:id="ch17-fn-88"><pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 33<ndash/>38, 145<ndash/>155.</fn> employed a prime <m>p</m> and integer <m>a_1\lt p</m> and determined <m>a_2, a_3, \dots</m>, each <m>\lt p</m>, by means of <m>a_1a_2\equiv Q</m>, <m>a_2+a_3\equiv P</m>, <m>a_3a_4\equiv Q</m>, <m>a_4+a_5\equiv P, \dots \pmod{p}</m>. Then
+<md>
+<mrow>a_{2h+1}\equiv\frac{K_{h+1}a_1-QK_h}{K_ha_1-QK_{h-1}} \pmod{p}, \quad K_{h+1}=PK_h-QK_{h-1}.</mrow>
+</md>
+The types of series are found and enumerated. Every divisor of <m>K_p</m> is of the form <m>\lambda p\pm 1</m>. Some of Lucas' results are given.
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 89 --><fn xml:id="ch17-fn-89"><pubtitle>Annals of Math.</pubtitle>, (2), 15, 1913, 30<ndash/>70.</fn> generalized many of Lucas'<xref ref="ch17-fn-38" text="custom"><m>{}^{38,}</m></xref><xref ref="ch17-fn-39" text="custom"><m>{}^{39}</m></xref> theorems and corrected several. The following is a generalization (p. 46) of Fermat's theorem: If <m>\alpha+\beta</m> and <m>\alpha\beta</m> are integers and <m>\alpha\beta</m> is prime to <m>n=p_1{}^{a_1}\dots p_k{}^{a_k}</m>, where <m>p_1, \dots, p_k</m> are distinct primes, <m>u_{\lambda}=(\alpha^{\lambda}-\beta^{\lambda})/(\alpha-\beta)</m> is divisible by <m>n</m> when <m>\lambda</m> is the l. c. m. of
+<md>
+<!-- Original: (3) -->
+<mrow xml:id="ch17-eq-3" number="yes">p_i^{a_i-1}\{p_i-(\alpha, \beta)_{p_i}\} \qquad (i=1, \dots, k).</mrow>
+</md>
+Here, if <m>p</m> is an odd prime, the symbol <m>(\alpha, \beta)_p</m> denotes 0, <m>+1</m> or <m>-1</m>, according as <m>(\alpha-\beta)^2</m> is divisible by <m>p</m>, is a quadratic residue of <m>p</m>, or is a quadratic non-residue of <m>p</m>; while <m>(\alpha, \beta)_2</m> denotes <m>+1</m> if <m>\alpha\beta</m> is even, 0 if <m>\alpha\beta</m> is odd and <m>\alpha+\beta</m> is even, and <m>-1</m> if <m>\alpha\beta(\alpha+\beta)</m> is odd. In particular, if <m>\phi</m> is the product of the numbers <xref ref="ch17-eq-3" text="custom">(3)</xref>, <m>u_{\phi}\equiv 0 \pmod{n}</m>, which is the corrected form of the theorem of Lucas'<xref ref="ch17-fn-27" text="custom"><m>{}^{27}</m></xref>.
+</p>
+
+<p>
+Relations have been noted<!-- Original: footnote 90 --><fn xml:id="ch17-fn-90"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 23, 1913, 55; 25, 1914, 89<ndash/>91.</fn> between terms of recurring series defined by one of the equations
+<md>
+<mrow>u_n+u_{n+1}=u_{n+2}, \quad u_n+u_{n+2}=u_{n+3}, \quad v_{n+1}+v_{n-1}=4v_n, \quad v_1=1,\ v_2=3.</mrow>
+</md>
+</p>
+
+<p>
+E. Malo<!-- Original: footnote 91 --><fn xml:id="ch17-fn-91"><pubtitle>L'intermédiaire des math.</pubtitle>, 21, 1914, 86<ndash/>8.</fn> and Prompt<!-- Original: footnote 92 --><fn xml:id="ch17-fn-92"><em>Ibid.</em>, 22, 1915, 31<ndash/>6.</fn> considered the residues with respect to a prime modulus <m>10m\pm 1</m> of the series <m>u_0, u_1, u_2=u_0+u_1, \dots, u_n=u_{n-1}+u_{n-2}</m>.
+</p>
+
+<p>
+A. Boutin<!-- Original: footnote 93 --><fn xml:id="ch17-fn-93"><pubtitle>Mathesis</pubtitle>, (4), 4, 1914, 125.</fn> noted relations between terms of Pisano's series.
+</p>
+
+<p>
+A. Agronomof<!-- Original: footnote 94 --><fn xml:id="ch17-fn-94"><pubtitle>Mathesis</pubtitle>, (4), 4, 1914, 126.</fn> treated <m>u_n=u_{n-1}+u_{n-2}+u_{n-3}</m>.
+</p>
+
+<p>
+Boutin<!-- Original: footnote 95 --><fn xml:id="ch17-fn-95"><pubtitle>L'intermédiaire des math.</pubtitle>, 23, 1916, 42<ndash/>3.</fn> and Malo<xref ref="ch17-fn-95" text="custom"><m>{}^{95}</m></xref><!-- The page prints the same number 95 after both names, with one footnote 95. --> treated sums of terms of Pisano's series.
+</p>
+
+<p>
+A. Pellet<!-- Original: footnote 96 --><fn xml:id="ch17-fn-96"><pubtitle>L'intermédiaire des math.</pubtitle>, 23, 1916, 64<ndash/>7<!-- As printed: no closing full stop. --></fn> generalized Lucas'<xref ref="ch17-fn-28" text="custom"><m>{}^{28}</m></xref> law of apparition of primes.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 97 --><fn xml:id="ch17-fn-97"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 16, 1916, 361<ndash/>7.</fn> proved theorems on the divisors of terms of Pisano's series.
+</p>
+
+<!-- page 407 (PDF 425) -->
+<p>
+E. Piccioli<!-- Original: footnote 98 --><fn xml:id="ch17-fn-98"><pubtitle>Periodico di Mat.</pubtitle>, 31, 1916, 284<ndash/>7.</fn> noted that in Pisano's series <m>1, 1, 2, 3, \dots</m>,
+<md>
+<mrow>u_k=\binom{k}{0}+\binom{k-1}{1}+\binom{k-2}{2}+\dots+t, \qquad t=\binom{\frac{1}{2}(k+1)}{\frac{1}{2}(k-1)} \text{ or } \binom{\frac{1}{2}k}{\frac{1}{2}k},</mrow>
+</md>
+according as <m>k</m> is odd or even.
+</p>
+
+<p>
+T. A. Pierce<!-- Original: footnote 99 --><fn xml:id="ch17-fn-99"><pubtitle>Annals of Math.</pubtitle>, (2), 18, 1916, 53<ndash/>64.</fn> proved for the two functions <m>\Pi_{i=1}^{i=n}(1\pm\alpha_i{}^m)</m> of the roots <m>\alpha_i</m> of an equation with integral coefficients properties analogous to those of Lucas' <m>u_n</m>, <m>v_n</m>.
+</p>
+
+<!-- Original: unnumbered heading in small capitals, "Algebraic Theory of Recurring Series." -->
+<!-- It is the chapter's only heading and stands near its end, so it is a titled paragraphs -->
+<!-- block running to the end of the chapter (as ch1 and ch12 treat such headings). -->
+<paragraphs xml:id="ch17-algebraic-theory">
+<title>Algebraic Theory of Recurring Series</title>
+
+<p>
+J. D. Cassini<!-- Original: footnote 100 --><fn xml:id="ch17-fn-100"><pubtitle>Histoire acad. roy. sc. Paris</pubtitle>, année 1680, 309.</fn> and A. de Moivre<!-- Original: footnote 101 --><fn xml:id="ch17-fn-101"><pubtitle>Phil. Trans. London</pubtitle>, 32, 1722, 176; <pubtitle>Miscellanea analytica</pubtitle>, 1730, 27, 107<ndash/>8; <pubtitle>Doctrine of chances</pubtitle>, ed. 2, 1738, 220<ndash/>9.</fn> treated series whose general term is a sum of a given number of preceding terms each multiplied by a constant. D. Bernoulli<!-- Original: footnote 102 --><fn xml:id="ch17-fn-102"><pubtitle>Comm. Acad. Petrop.</pubtitle>, 3, ad annum 1728, 85<ndash/>100.</fn> used such recurring series to solve algebraic equations. J. Stirling<!-- Original: footnote 103 --><fn xml:id="ch17-fn-103"><pubtitle>Methodus differentialis</pubtitle>, London, 1730, 1764.</fn> permitted variable multipliers.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 104 --><fn xml:id="ch17-fn-104"><pubtitle>Introductio in analysin infinitorum</pubtitle>, 1748, I, Chs. 4, 13, 17. Cf. C. F. Degen, <pubtitle>Det K. Danske Vidensk. Selskabs Afhand.</pubtitle>, 1, 1824, 135; <pubtitle>Oversigt<ellipsis/>Forhand.</pubtitle>, 1818<ndash/>9, 4.</fn> studied ordinary recurring series and their application to solving equations.
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 105 --><fn xml:id="ch17-fn-105"><pubtitle>Miscellanea Taurinensia</pubtitle>, 1, 1759, Math., 33<ndash/>42; <pubtitle>Oeuvres</pubtitle>, I, 23<ndash/>36.</fn> made the subject depend on the integration of linear equations in finite differences, treating also recurring series with an additive term. The general term of such a series was found by V. Riccati.<!-- Original: footnote 106 --><fn xml:id="ch17-fn-106"><pubtitle>Mém. présentés div. sav. Paris</pubtitle>, 5, 1768, 153<ndash/>174; <pubtitle>Comm. Bonon.</pubtitle>, 5, 1767. Cf. M. Cantor, <pubtitle>Geschichte Math.</pubtitle>, IV, 1908, 261.</fn>
+</p>
+
+<p>
+P. S. Laplace<!-- Original: footnote 107 --><fn xml:id="ch17-fn-107"><pubtitle>Mém. sav. étr. ac. sc. Paris</pubtitle>, 6, année 1771, 1774, p. 353; 7, année 1773, 1776; <pubtitle>Oeuvres</pubtitle>, VIII, 5<ndash/>24, 69<ndash/>197. <pubtitle>Mém. ac. roy. sc. Paris</pubtitle>, année, 1779, 1782, 207; <pubtitle>Oeuvres</pubtitle>, X, 1<ndash/>89 (année 1777, 99).</fn> made systematic use of generating functions and applied recurring series to questions on probability.
+</p>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 108 --><fn xml:id="ch17-fn-108"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1775, 1777, 183<ndash/>272; <pubtitle>Oeuvres</pubtitle>, IV, 151.</fn> noted that if <m>Ay_k+By_{k+1}+\dots+Ny_{k+n}=0</m> is the recurring relation and if <m>A+Bt+\dots+Nt^n=0</m> has distinct roots <m>\alpha, \beta, \dots</m>, the general term of the series is <m>y_x=a\alpha^x+b\beta^x+\dots</m>. For the case of multiple roots he stated a formula which G. F. Malfatti<!-- Original: footnote 109 --><fn xml:id="ch17-fn-109"><pubtitle>Mem. mat. fis. soc. Ital.</pubtitle>, 3, 1786<ndash/>7, 571.</fn> proved to be erroneous; the latter gave a new process explained for 2, 3 or 4 equal roots.
+</p>
+
+<p>
+Lagrange<!-- Original: footnote 110 --><fn xml:id="ch17-fn-110"><pubtitle>Nouv. Mém. Ac. Sc. Berlin</pubtitle>, années 1792<ndash/>3, 247; <pubtitle>Oeuvres</pubtitle>, V, 625<ndash/>641 (p. 639 on the error).</fn> had noticed independently his error and now gave the general term of a recurring series in the case of multiple roots by a more direct process than that of Malfatti.
+</p>
+
+<p>
+Pietro Paoli<!-- Original: footnote 111 --><fn xml:id="ch17-fn-111"><pubtitle>Mem. Acad. Mantova</pubtitle>, 1, 1795, 121. See Partitions in Vol. III of this History.<!-- XREF: Volume III, not in this book --></fn> investigated the sum of a recurring series.
+</p>
+
+<!-- page 408 (PDF 426) -->
+<p>
+J. B. Fourier's<!-- Original: footnote 111a --><fn xml:id="ch17-fn-111a"><pubtitle>Analyse des équations</pubtitle>, Paris, 1831.</fn> error in applying recurring series to the solution of numerical equations was pointed out by R. Murphy.<!-- Original: footnote 111b --><fn xml:id="ch17-fn-111b"><pubtitle>Phil. Mag.</pubtitle>, (3), 11, 1837, 38<ndash/>40.</fn>
+</p>
+
+<p>
+P. Frisiani<!-- Original: footnote 111c --><fn xml:id="ch17-fn-111c"><pubtitle>Effemeridi Astronomiche di Milano</pubtitle>, 1850, 3.</fn> applied recurring series to the solution of equations.
+</p>
+
+<p>
+E. Betti<!-- Original: footnote 111d --><fn xml:id="ch17-fn-111d"><pubtitle>Annali di Sc. Mat. Fis.</pubtitle>, 8, 1857, 48<ndash/>61.</fn> employed doubly recurring series to solve equations in two unknowns, by extending the method of Bernoulli.<xref ref="ch17-fn-102" text="custom"><m>{}^{102}</m></xref>
+</p>
+
+<p>
+W. Scheibner<!-- Original: footnote 112 --><fn xml:id="ch17-fn-112"><pubtitle>Berichte Gesell. Wiss. Leipzig (Math.)</pubtitle>, 16, 1864, 44<ndash/>68.</fn> considered a series with a three-term recursion formula, deduced the linear relation between any three terms, not necessarily consecutive, and applied his results to continued fractions and Gauss' hypergeometric series.
+</p>
+
+<p>
+D. André<!-- Original: footnote 113 --><fn xml:id="ch17-fn-113"><pubtitle>Bull. Soc. Math. France</pubtitle>, 6, 1877<ndash/>8, 166<ndash/>170.</fn> deduced the generating equation of a recurring series <m>V_i</m> from that of a recurring series <m>U_i</m>, given a linear homogeneous relation between the terms <m>V_i</m> multiplied by constants and the terms <m>U_n, U_{n-1}, \dots</m>, multiplied by polynomials in <m>n</m>.
+</p>
+
+<p>
+D. André<!-- Original: footnote 114 --><fn xml:id="ch17-fn-114"><pubtitle>Ann. sc. l'école norm. sup.</pubtitle>, (2), 7, 1878, 375<ndash/>408; 9, 1880, 209<ndash/>226. Summary in <pubtitle>Bull. des Sc. Math.</pubtitle>, (2), 1, I, 1877, 350<ndash/>5.</fn> considered a series <m>U_1, U_2, \dots</m>, with
+<md>
+<mrow>U_n=u_n+\sum_{k=1}^{\lambda_n}A_k^{(n)}U_{n-k},</mrow>
+</md>
+where <m>u_n</m>, <m>\lambda_n</m> are given functions of <m>n</m>, <m>\lambda_n</m> being an integer <m>\leqq n-1</m>, while <m>A_k^{(n)}</m> is a given function of <m>k</m>, <m>n</m>. It is proved that
+<md>
+<mrow>U_n=\sum_{p=1}^{n}\Psi(n, p)u_p, \qquad \Psi(n, p)=\Sigma A_{k_1}^{(n_1)}A_{k_2}^{(n_2)}\dots,</mrow>
+</md>
+where the second summation extends over all sets of integral solutions of
+<md>
+<mrow>k_1+k_2+\dots=n-p, \qquad n_1=k_1+p, \qquad n_t=k_t+n_{t-1} \qquad (0\lt k_t\lt \lambda_{n_t}).</mrow>
+</md>
+Application is made to eight special types of series.
+</p>
+
+<p>
+D. André<!-- Original: footnote 115 --><fn xml:id="ch17-fn-115"><pubtitle>Comptes Rendus Paris</pubtitle>, 86, 1878, 1017<ndash/>9; 87, 1878, 973<ndash/>5.</fn> discussed the sums of the series whose general terms are
+<md>
+<mrow>\frac{u_nx^n}{n(n+1)\dots(n+p-1)}, \qquad \frac{u_nx^{\alpha n+\beta}}{(\alpha n+\beta)!},</mrow>
+</md>
+where <m>u_n</m> is the general term of any recurring series.
+</p>
+
+<p>
+G. de Longchamps<!-- Original: footnote 115a --><fn xml:id="ch17-fn-115a"><pubtitle>Assoc. franç.</pubtitle>, 9, 1880, 91<ndash/>6.</fn> proved the first result by Lagrange<xref ref="ch17-fn-108" text="custom"><m>{}^{108}</m></xref> and expressed <m>y_x</m> as a symmetric function of the distinct roots <m>\alpha, \beta, \dots</m>. He<!-- Original: footnote 115b --><fn xml:id="ch17-fn-115b"><em>Ibid.</em>, 1885, II, 94<ndash/>100.</fn> reduced <m>U_n=A_1U_{n-1}+\dots+A_gU_{n-g}+f(n)</m>, where <m>f</m> is a polynomial of degree <m>p</m>, to the case <m>f(n)\equiv 0</m> by making a substitution <m>U_n=V_n+\lambda_0n^p+\dots+\lambda_p</m>.<!-- In both formulas of this sentence the page prints two dots, "+..+", where \dots is written. -->
+</p>
+
+<p>
+C. A. Laisant<!-- Original: footnote 115c --><fn xml:id="ch17-fn-115c"><pubtitle>Bull. des Sc. Math.</pubtitle>, (2), 5, I, 1881, 218<ndash/>249.</fn> studied the ratios of consecutive terms of recurring series, in particular for Pisano's series.
+</p>
+
+<!-- page 409 (PDF 427) -->
+<p>
+M. d'Ocagne<!-- Original: footnote 116 --><fn xml:id="ch17-fn-116"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 220<ndash/>6; 3, 1884, 65<ndash/>90; 9, 1890, 93<ndash/>7; 11, 1892, 526<ndash/>532 (5, 1886, 257<ndash/>272). <pubtitle>Bull. Soc. Math. France</pubtitle>, 12, 1883<ndash/>4, 78<ndash/>90 (case <m>p=2</m>); 15, 1886<ndash/>7, 143<ndash/>4; 19, 1890<ndash/>1, 37<ndash/>9 (minor applications). <pubtitle>Nieuw Archief voor Wiskunde</pubtitle>, 17, 1890, 229<ndash/>232 (applications to <m>\sin ma</m> as function of <m>\sin a</m> and <m>\cos a</m>).</fn> considered the recurring series <m>U_i</m> with
+<md>
+<mrow>U_n=a_1U_{n-1}+a_2U_{n-2}+\dots+a_pU_{n-p},</mrow>
+</md>
+and with <m>U_0, \dots, U_{p-1}</m> arbitrary; and the series <m>u</m> with the same law, but with <m>u_i=0</m> <m>(i=0, \dots, p-2)</m>, <m>u_{p-1}=1</m>. Then
+<md>
+<mrow>U_n=U_0u_{n+p-1}+(U_1-a_1U_0)u_{n+p-2}+\dots+(U_{p-1}-a_1U_{p-2}-\dots-a_{p-1}U_0)u_n.</mrow>
+</md>
+For each series he found the sum of any fixed number of consecutive terms and the limit of that sum.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 117 --><fn xml:id="ch17-fn-117"><pubtitle>Comptes Rendus Paris</pubtitle>, 104, 1887, 419<ndash/>420; errata, 534.</fn> treated <m>u_{p+n}=u_{p+n-1}+\dots+u_n</m>. He<!-- Original: footnote 118 --><fn xml:id="ch17-fn-118"><em>Ibid.</em>, 108, 1889, 499<ndash/>501.</fn> discussed the convergents to a periodic continued fraction by use of <m>u_n=a_ku_{n-1}+(-1)^ku_{n-2}</m>, <m>u_0=0</m>, <m>u_1=1</m>.
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 118a --><fn xml:id="ch17-fn-118a"><pubtitle>Sitzungsber Ak. Wiss. Wien (Math.)</pubtitle>, 97, IIa, 1888, 82<ndash/>89.</fn> found the solution <m>P_m</m> of <m>g_nP_n=2^{\lambda}u_nP_{n-1}+\psi_nP_{n-2}</m>, where
+<md>
+<mrow>P_0=1, \qquad P_1=2^{\lambda}, \qquad g_n=2^{\kappa na}u_{1n}, \qquad \psi_n=2^{2\lambda+\rho+a\sigma_n}u_{2n}.</mrow>
+</md>
+<!-- The exponent letter read as rho (1200 dpi) has an open bowl and a descender, and could be an italic g; the two a's in the exponents are read as Latin a.  Listed in the notes. -->
+</p>
+
+<p>
+S. Pincherle<!-- Original: footnote 118b --><fn xml:id="ch17-fn-118b"><pubtitle>Atti R. Accad. Lincei, Rendiconti</pubtitle>, 5, 1889, I, 8<ndash/>12, 323<ndash/>7.</fn> applied <m>p_{n+1}(x)=(x-\alpha_n)(x-\beta_n)p_n(x)</m> to developments in series.
+</p>
+
+<p>
+E. Study<!-- Original: footnote 118c --><fn xml:id="ch17-fn-118c"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 2, 1891, 22<ndash/>54.</fn> showed how to express the general term of a recurring series as a sum of the general terms of simpler recurring series, exhibited explicitly the general term when <m>n=3</m>, and applied the theory to bilinear forms.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 119 --><fn xml:id="ch17-fn-119"><pubtitle>Bull. Soc. Math. France</pubtitle>, 20, 1892, 121<ndash/>2.</fn> considered a recurring series with the law of recurrence
+<md>
+<mrow>(A_1, \dots, A_p): \qquad Y_n+A_1Y_{n-1}+\dots+A_pY_{n-p}=0</mrow>
+</md>
+of order <m>p</m> and generating equation
+<md>
+<mrow>\Phi(x)=x^p+A_1x^{p-1}+\dots+A_p=0.</mrow>
+</md>
+Set
+<md>
+<mrow>Q_i(x)=x^i+A_1x^{i-1}+\dots+A_i, \qquad \Psi(x)=Y_{p-1}+Q_1(x)Y_{p-2}+\dots+Q_{p-1}(x)Y_0.</mrow>
+</md>
+The existence of a common root <m>\alpha</m> of <m>\Phi(x)=0</m>, <m>\Psi(x)=0</m> is a necessary and sufficient condition that the <m>Y</m>'s satisfy also a law of recurrence of order <m>p-1</m>, viz., <m>(Q_1(\alpha), \dots, Q_{p-1}(\alpha))</m>, and then the initial law of recurrence is said to be reducible to one of order <m>p-1</m>.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 120 --><fn xml:id="ch17-fn-120"><pubtitle>Comptes Rendus Paris</pubtitle>, 115, 1892, 790<ndash/>2; errata, 904.</fn> considered the series with the law of recurrence
+<md>
+<mrow>u^i_n=a^i_0u^i_{n-1}+a^i_1u^i_{n-2}+\dots+a^i_{p_i-1}u^i_{n-p_i}</mrow>
+</md>
+and generating equation
+<md>
+<mrow>\phi_i(x)=x^{p_i}-a^i_0x^{p_i-1}-\dots-a^i_{p_i-1},</mrow>
+</md>
+<!-- page 410 (PDF 428) -->
+such that, for <m>i=0</m>, <m>u_0=\dots=u_{p-2}=0</m>, <m>u_{p-1}=1</m>. If <m>\phi_0(x)=\phi_1(x)\cdots\phi_m(x)</m>,
+<md>
+<mrow>u^0_{n+p-1}=\Sigma u^1_{n_1+p_1-1}\cdots u^m_{n_m+p_m-1},</mrow>
+</md>
+summed for all combinations of <m>n</m>'s for which <m>n_1+\dots+n_m=n</m>. Application is made to the sum of a recurring series with a variable law of recurrence.
+</p>
+
+<p>
+M. d'Ocagne<!-- Original: footnote 121 --><fn xml:id="ch17-fn-121"><pubtitle>Jour. de l'école polyt.</pubtitle>, 64, 1894, 151<ndash/>224.</fn> reproduced the last result, and gave a connected exposition of his earlier results and new ones.
+</p>
+
+<p>
+R. Perrin<!-- Original: footnote 122 --><fn xml:id="ch17-fn-122"><pubtitle>Comptes Rendus Paris</pubtitle>, 119, 1894, 990<ndash/>3.</fn> considered a recurring series <m>U</m> of order <m>p</m> with the terms <m>u_0, u_1, \dots</m>. The general term of the <m>k</m>th derived series of <m>U</m> is defined to be
+<md>
+<mrow>u_n^{(k)}=\begin{vmatrix} u_n \amp u_{n+1} \amp \dots \amp u_{n+k} \\ u_{n+1} \amp u_{n+2} \amp \dots \amp u_{n+k+1} \\ \dots \amp \dots \amp \dots \amp \dots \\ u_{n+k} \amp u_{n+k+1} \amp \dots \amp u_{n+2k} \end{vmatrix}.</mrow>
+</md>
+If any term of the <m>(p-1)</m>th derived series is zero, the law of recurrence of the given series <m>U</m> is reducible (to one of lower order). If also any term of the <m>(p-2)</m>th derived series is zero, continue until we get a non-vanishing determinant; then its order is the minimum order of <m>U</m>. This criterion is only a more convenient form of that of d'Ocagne.<xref ref="ch17-fn-119" text="custom"><m>{}^{119,}</m></xref><xref ref="ch17-fn-121" text="custom"><m>{}^{121}</m></xref>
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 123 --><fn xml:id="ch17-fn-123"><pubtitle>Mém. Acad. Sc. Toulouse</pubtitle>, (9), 7, 1895, 179<ndash/>180, 182<ndash/>190; <pubtitle>Assoc. franç.</pubtitle>, 1895, III, 233 [report with miscellaneous Dioph. equations of order <m>n</m>, Vol. 11<!-- XREF: Volume II, not in this book --><!-- The page prints "Vol. 11" (two figures), where Vol. II is probably meant. -->]; <pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 14, 1895, 152<ndash/>7, 197<ndash/>206.</fn> noted that a necessary condition that a law of recurrence of order <m>p</m> be reducible to one of order <m>p-q</m> is that <m>\Phi(x)</m> and <m>\Psi(x)</m> of d'Ocagne<xref ref="ch17-fn-119" text="custom"><m>{}^{119}</m></xref> have <m>q</m> roots in common, the condition being also sufficient if <m>\Phi(x)=0</m> has only distinct roots. He found independently a criterion analogous to that of Perrin<xref ref="ch17-fn-122" text="custom"><m>{}^{122}</m></xref> and studied series with two laws of recurrence.
+</p>
+
+<p>
+J. Neuberg<!-- Original: footnote 124 --><fn xml:id="ch17-fn-124"><pubtitle>Mathesis</pubtitle>, (2), 6, 1896, 88<ndash/>92; <pubtitle>Archivo de mat.</pubtitle>, 1, 1896, 230.</fn> considered <m>u_n=au_{n-1}+bu_{n-2}</m> and found the general term of the series of Pisano.
+</p>
+
+<p>
+C. A. Laisant<!-- Original: footnote 125 --><fn xml:id="ch17-fn-125"><pubtitle>Bull. Soc. Math. France</pubtitle>, 29, 1901, 145<ndash/>9.</fn> treated the case <m>F</m> a constant of d'Ocagne's<xref ref="ch17-fn-121" text="custom"><m>{}^{121}</m></xref> <m>u_k\{f(u)\}=F(k)</m>.
+</p>
+
+<p>
+S. Lattès<!-- Original: footnote 126 --><fn xml:id="ch17-fn-126"><pubtitle>Comptes Rendus Paris</pubtitle>, 150, 1910, 1106<ndash/>9.</fn> treated <m>u_{n+p}=f(u_{n+p-1}, \dots, u_n)</m>, where <m>f</m> is an analytic function.
+</p>
+
+<p>
+M. Amsler<!-- Original: footnote 127 --><fn xml:id="ch17-fn-127"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 10, 1910, 90<ndash/>5.</fn> discussed recurring series by partial fractions.
+</p>
+
+<p>
+E. Netto,<!-- Original: footnote 127a --><fn xml:id="ch17-fn-127a"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 6, 1895, 285<ndash/>290.</fn> L. E. Dickson,<!-- Original: footnote 127b --><fn xml:id="ch17-fn-127b"><pubtitle>Amer. Math. Monthly</pubtitle>, 10, 1903, 223<ndash/>6.</fn> A. Ranum,<!-- Original: footnote 128 --><fn xml:id="ch17-fn-128"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 17, 1911, 457<ndash/>461.</fn> and T. Hayashi<!-- Original: footnote 129 --><fn xml:id="ch17-fn-129"><em>Ibid.</em>, 18, 1912, 191<ndash/>2.</fn> gave the general term of a recurring series. N. Traverso<!-- Original: footnote 130 --><fn xml:id="ch17-fn-130"><pubtitle>Periodico di Mat.</pubtitle>, 29, 1913<ndash/>4, 101<ndash/>4; 145<ndash/>160.</fn> gave the general term for <m>Q_n=(n-1)(Q_{n-1}+Q_{n-2})</m> and <m>u_n=au_{n-1}+bu_{n-2}</m>.
+</p>
+
+<p>
+Traverso<!-- Original: footnote 131 --><fn xml:id="ch17-fn-131"><em>Ibid.</em>, 31, 1915<ndash/>6, 1<ndash/>23, 49<ndash/>70, 97<ndash/>120, 145<ndash/>163, 193<ndash/>207.</fn> applied the theory of combinations with repetitions to express, as a function of <m>p</m>, the solution of <m>Q_m=p(Q_{m-1}+Q_{m-2}+\dots+Q_{m-n})</m>.
+</p>
+
+<!-- page 411 (PDF 429) -->
+<p>
+F. Nicita<!-- Original: footnote 132 --><fn xml:id="ch17-fn-132"><pubtitle>Periodico di Mat.</pubtitle>, 32, 1917, 200<ndash/>210, 226<ndash/>36.</fn> found many relations like <m>2a_n{}^2-b_n{}^2=-(-1)^n</m> between the two series <m>a_1=1</m>, <m>a_2=2, \dots</m>,<!-- The page prints two dots here, "a_2=2,..". --> <m>a_n=\frac{1}{2}(a_{n+1}-a_{n-1}), \dots</m>; <m>b_1=1</m>, <m>b_2=3, \dots</m>, <m>b_n=\frac{1}{2}(b_{n+1}-b_{n-1}), \dots</m>.
+</p>
+
+<p>
+Reference may be made to the text by A. Vogt<!-- Original: footnote 133 --><fn xml:id="ch17-fn-133"><pubtitle>Theorie der Zahlenreihen u. der Reihengleichung</pubtitle>, Leipzig, 1911, 133 pp.</fn> and to texts and papers on difference equations cited in <pubtitle>Encyklopädie der Math. Wiss.</pubtitle>, I, 2, pp. 918, 935; <pubtitle>Encyclopédie des Sc. Math.</pubtitle>, I, 4, 47<ndash/>85.
+</p>
+
+<p>
+A. Weiss<!-- Original: footnote 134 --><fn xml:id="ch17-fn-134"><pubtitle>Jour. für Math.</pubtitle>, 38, 1849, 148<ndash/>157.</fn> expressed the general term <m>t_k</m> of a recurring series of order <m>r</m> linearly in terms of <m>t_q, t_{q-1}, \dots, t_{q-r+1}</m>, where <m>q</m> is an integer.
+</p>
+
+<p>
+W. A. Whitworth<!-- Original: footnote 135 --><fn xml:id="ch17-fn-135"><pubtitle>Oxford, Cambridge and Dublin Mess. Math.</pubtitle>, 3, 1866, 117<ndash/>121; <pubtitle>Math. Quest. Educ. Times</pubtitle>, 3, 1865, 100<ndash/>1.</fn> proved that, if <m>c_0+c_1x+c_2x^2+\dots</m> is a convergent recurring series of order <m>r</m> whose first <m>2r</m> terms are given, its scale of relation and sum to infinity are the quotients of certain determinants.
+</p>
+
+<p>
+H. F. Scherk<!-- Original: footnote 136 --><fn xml:id="ch17-fn-136"><pubtitle>Abh. Naturw. Vereine zu Bremen</pubtitle>, 1, 1868, 225<ndash/>236.</fn> started with any triangle <m>ABC</m> and on its sides constructed outwards squares <m>BCED</m>, <m>ACFG</m>, <m>ABJH</m>. Join the end points to form the hexagon <m>DEFGHJ</m>. Then construct squares on the three joining lines <m>EF</m>, <m>GH</m>, <m>JD</m> and again join the end points to form a new hexagon, etc. If <m>a_i</m>, <m>b_i</m>, <m>c_i</m> are the lengths of the joining lines in the <m>i</m>th set, <m>a_{n+1}=5a_{n-1}-a_{n-3}</m>. The <m>n</m>th term is found as usual.
+</p>
+
+<p>
+Sylvester<!-- Original: footnote 137 --><fn xml:id="ch17-fn-137"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 13, 1870, 50.</fn> solved <m>u_x=u_{x-1}+(x-1)(x-2)u_{x-2}</m>. A. Tarn<!-- Original: footnote 138 --><fn xml:id="ch17-fn-138"><pubtitle>Math. Quest. and Solutions</pubtitle>, 1, 1916, 8<ndash/>12.</fn> treated recurring series connected with the approximations to <m>\sqrt{2}</m>, <m>\sqrt{3}</m>, <m>\sqrt{5}</m>.
+</p>
+
+<p>
+V. Schlegel<!-- Original: footnote 139 --><fn xml:id="ch17-fn-139"><pubtitle>El Progreso Mat.</pubtitle>, 4, 1894, 171<ndash/>4.</fn> called the development of <m>(1-x-x^2-\dots-x^n)^{-1}</m> the <m>(n-1)</m>th series of Lamé; each coefficient is the sum of the <m>n</m> preceding. For <m>n=2</m>, the series is that of Pisano.
+</p>
+
+<p>
+References on the connection between Pisano's series and leaf arrangement and golden section (Kepler, Braun, etc.) have been collected by R. C. Archibald.<!-- Original: footnote 140 --><fn xml:id="ch17-fn-140"><pubtitle>Amer. Math. Monthly</pubtitle>, 25, 1918, 232<ndash/>8.</fn>
+</p>
+
+<p>
+Papers by C. F. Degen,<!-- Original: footnote 141 --><fn xml:id="ch17-fn-141"><pubtitle>Mém. Acad. Sc. St. Pétersbourg</pubtitle>, 1821<ndash/>2, 71.</fn> A. F. Svanberg,<!-- Original: footnote 142 --><fn xml:id="ch17-fn-142"><pubtitle>Nova Acta R. Soc. Sc. Upsaliensis</pubtitle>, 11, 1839, 1.</fn> and J. A. Vész<!-- Original: footnote 143 --><fn xml:id="ch17-fn-143"><pubtitle>Értekez. a Math., Magyar Tudom. Ak.</pubtitle> (<pubtitle>Math. Memoirs Hungarian Ac. Sc.</pubtitle>), 3, 1875, No. 1.</fn> were not available for report.
+</p>
+</paragraphs>
+
+
 </chapter>

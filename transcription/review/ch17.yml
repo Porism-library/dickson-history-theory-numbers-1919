@@ -1,0 +1,10 @@
+entry: ch17
+decisions:
+  - pdf_page: 419
+    where: "Pepin (footnote 41), display u_{a+1} ≡ u_a^2 - 2 (mod q)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi beside a^2-b^2 just above: the subscript has the same shape as the italic a there, with the closed bowl and short stem, and no open Greek alpha tail. It is only a dummy index either way, so the reading does not change the mathematics. The file keeps a, as printed."
+summary: "One low-confidence finding: the Latin-or-Greek subscript in Pepin's recurrence on p. 419. On the zoomed scan it is the italic a, the same letter as in a^2-b^2, so the finding is rejected and the entry is unchanged."

@@ -172,7 +172,7 @@ are integers, provided <m>m</m>, <m>n</m> are relatively prime in the first frac
 
 <!-- page 266 (PDF 284) -->
 <p>
-P. Bachmann<!-- Original: footnote 22 --><fn xml:id="ch9-fn-22"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 20, 1875, 161<ndash/>3. <pubtitle>Die Elemente der Zahlentheorie</pubtitle>, 1892, 37-39.</fn> gave arithmetical proofs of Catalan's results.
+P. Bachmann<!-- Original: footnote 22 --><fn xml:id="ch9-fn-22"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 20, 1875, 161<ndash/>3. <pubtitle>Die Elemente der Zahlentheorie</pubtitle>, 1892, 37<ndash/>39.</fn> gave arithmetical proofs of Catalan's results.
 </p>
 
 <p>
@@ -628,7 +628,7 @@ F. Mertens<!-- Original: footnote 91 --><fn xml:id="ch9-fn-91"><pubtitle>Sitzung
 </p>
 
 <p>
-J. W. L. Glaisher<!-- Original: footnote 92 --><fn xml:id="ch9-fn-92"><pubtitle>Quar. Jour. Math.</pubtitle>, 30, 1899, 150<ndash/>6, 349-366.</fn> gave Dickson's<xref ref="ch9-fn-90" text="custom"><m>{}^{90}</m></xref> result for the case of binomial coefficients. He considered (349<ndash/>60) their residues modulo <m>p^n</m>, and proved (pp. 361<ndash/>6) that if <m>(n)_r</m> denotes the number of combinations of <m>n</m> things <m>r</m> at a time, <m>\Sigma(n)_r\equiv(j)_k\pmod{p}</m>, where <m>p</m> is any prime, <m>n</m> any integer <m>\equiv j\pmod{p-1}</m>, while the summation extends over all positive integers <m>r</m>, <m>r\leqq n</m>, <m>r\equiv k\pmod{p-1}</m>, and <m>j</m>, <m>k</m> are any of the integers <m>1, \dots, p-1</m>. He evaluated <m>\Sigma[(n)_r\div p]</m> when <m>r</m> is any number divisible by <m>p-1</m>, and <m>(n)_r</m> is divisible by <m>p</m>, distinguishing three cases to obtain simple results.
+J. W. L. Glaisher<!-- Original: footnote 92 --><fn xml:id="ch9-fn-92"><pubtitle>Quar. Jour. Math.</pubtitle>, 30, 1899, 150<ndash/>6, 349<ndash/>366.</fn> gave Dickson's<xref ref="ch9-fn-90" text="custom"><m>{}^{90}</m></xref> result for the case of binomial coefficients. He considered (349<ndash/>60) their residues modulo <m>p^n</m>, and proved (pp. 361<ndash/>6) that if <m>(n)_r</m> denotes the number of combinations of <m>n</m> things <m>r</m> at a time, <m>\Sigma(n)_r\equiv(j)_k\pmod{p}</m>, where <m>p</m> is any prime, <m>n</m> any integer <m>\equiv j\pmod{p-1}</m>, while the summation extends over all positive integers <m>r</m>, <m>r\leqq n</m>, <m>r\equiv k\pmod{p-1}</m>, and <m>j</m>, <m>k</m> are any of the integers <m>1, \dots, p-1</m>. He evaluated <m>\Sigma[(n)_r\div p]</m> when <m>r</m> is any number divisible by <m>p-1</m>, and <m>(n)_r</m> is divisible by <m>p</m>, distinguishing three cases to obtain simple results.
 </p>
 
 <p>

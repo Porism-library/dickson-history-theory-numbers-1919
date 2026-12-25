@@ -215,7 +215,7 @@ contains at least as many distinct prime divisors as <m>m</m> contains divisors 
 </p>
 
 <p>
-Sylvester<!-- Original: footnote 40 --><fn xml:id="ch16-fn-40"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 446; <pubtitle>Coll. Papers</pubtitle>, 4, 607.</fn> called the above <m>\theta_m</m> a reduced Fermatian of index <m>m</m>. If <m>m=np^\alpha</m>, <m>n</m> not divisible by the odd prime <m>p</m>, <m>\theta_m</m> is divisible by <m>p^\alpha</m>, but not by <m>p^{\alpha+1}</m>, if <m>\theta-1</m> is divisible by <m>p</m>. If <m>m</m> is odd and <m>\theta-1</m> is divisible by each prime factor of <m>m</m>, then <m>\theta_m</m> is divisible by <m>m</m> and the quotient is prime to <m>m</m>.
+Sylvester<!-- Original: footnote 40 --><fn xml:id="ch16-fn-40"><pubtitle>Comptes Rendus Paris</pubtitle>, 106, 1888, 446; <pubtitle>Coll. Papers</pubtitle>, 4, 607.</fn> called the above <m>\theta_m</m> a reduced Fermatian of index <m>m</m>. If <m>m=np^a</m>, <m>n</m> not divisible by the odd prime <m>p</m>, <m>\theta_m</m> is divisible by <m>p^a</m>, but not by <m>p^{a+1}</m>, if <m>\theta-1</m> is divisible by <m>p</m>.<!-- The exponent a of p in this paragraph is read as Latin a (it has a stem), like Fontene's p^a on PDF 408 and unlike the round alpha of "alpha p^k+1" on this page. --> If <m>m</m> is odd and <m>\theta-1</m> is divisible by each prime factor of <m>m</m>, then <m>\theta_m</m> is divisible by <m>m</m> and the quotient is prime to <m>m</m>.
 </p>
 
 <p>

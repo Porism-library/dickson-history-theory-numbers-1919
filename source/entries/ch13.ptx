@@ -1,8 +1,502 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XIII. Factor tables, lists of primes -->
+<!-- Footnotes: each reference footnote is an fn at the first mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  Any other mention of the same reference number (earlier or -->
+<!-- later) is an xref to that fn showing the printed number as a superscript (as in ch1, ch10, ch12). -->
+<!-- The chapter has no section headings and no displayed formulas. -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Factor tables, lists of primes</title>
-    <p>
-        Not yet transcribed (printed pages 347-356).
-    </p>
+
+<!-- page 347 (PDF 365) -->
+<p>
+Eratosthenes (third century B.C.) gave a method, called the sieve or crib of Eratosthenes, of determining all the primes under a given limit <m>l</m>, which serves also to construct the prime factors of numbers <m>\lt l</m>. From the series of odd numbers 3, 5, 7,<ellipsis/>, strike out the square of 3 and every third number after 9, then the square of 5 and every fifth number after 25, etc. Proceed until the first remaining number, directly following that one whose multiples were last cancelled, has its square <m>\gt l</m>. The remaining numbers are primes.
+</p>
+
+<p>
+Nicomachus and Boethius<!-- Original: footnote 1 --><fn xml:id="ch13-fn-1"><pubtitle>Introd. in Arith. Nicomachi</pubtitle>; <pubtitle>Arith. Boethii</pubtitle>, lib. 1, cap. 17 (full titles in <xref ref="ch1" text="custom">the chapter on perfect numbers</xref>). Extracts of the parts on the crib, with numerous annotations, were given by Horsley.<xref ref="ch13-fn-2" text="custom"><m>{}^{2}</m></xref> Cf. G. Bernhardy, <pubtitle>Eratosthenica</pubtitle>, Berlin, 1822, 173<ndash/>4.</fn> began with 5 instead of with <m>5^2</m>, 7 instead of with <m>7^2</m>, etc., and so obtained the prime factors of the numbers <m>\lt l</m>.
+</p>
+
+<p>
+A table containing all the divisors of each odd number <m>\leqq 113</m> was printed at the end of an edition of Aratus, Oxford, 1672, and ascribed to Eratosthenes by the editor, who incorrectly considered the table to be the sieve of Eratosthenes. Samuel Horsley<!-- Original: footnote 2 --><fn xml:id="ch13-fn-2"><pubtitle>Phil. Trans. London</pubtitle>, 62, 1772, 327<ndash/>347.</fn> believed that the table was copied by some monk in a barbarous age either from a Greek commentary on the <pubtitle>Arithmetic</pubtitle> of Nicomachus or else from a Latin translation of a Greek manuscript, published by Camerarius, in which occurs such a table to 109.
+</p>
+
+<p>
+Leonardo Pisano<!-- Original: footnote 3 --><fn xml:id="ch13-fn-3"><pubtitle>Il Liber Abbaci di L. Pisano</pubtitle> (1202, revised 1228), Roma, 1852, ch. 5; <pubtitle>Scritti</pubtitle>, 1, 1857, 38.</fn> gave a table of the 21 primes from 11 to 97 and a table giving the factors of composite numbers from 12 to 100; to determine whether <m>n</m> is prime or not, one can restrict attention to divisors <m>\leqq\sqrt{n}</m>.
+</p>
+
+<p>
+Ibn Albannâ in his <pubtitle>Talkhys</pubtitle><!-- Original: footnote 4 --><fn xml:id="ch13-fn-4">Transl. by A. Marre, <pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 17, 1863<ndash/>4, 307.</fn> (end of 13th century) noted that in using the crib of Eratosthenes we may restrict ourselves to numbers <m>\leqq\sqrt{l}</m>.
+</p>
+
+<p>
+Cataldi<!-- Original: footnote 5 --><fn xml:id="ch13-fn-5"><pubtitle>Trattato de' numeri perfetti</pubtitle>, Bologna, 1603. Libri, <pubtitle>Histoire des Sciences Math. en Italie</pubtitle>, ed. 2, vol. 4, 1865, 91, stated erroneously that the table extended to 1000.</fn> gave a table of all the factors of all numbers up to 750, with a separate list of primes to 750, and a supplement extending the factor table from 751 to 800.
+</p>
+
+<p>
+Frans van Schooten<!-- Original: footnote 6 --><fn xml:id="ch13-fn-6"><pubtitle>Exercitat. Math.</pubtitle>, libri 5, cap. 5, p. 394, Leiden, 1657.</fn> gave a table of primes to 9979.
+</p>
+
+<p>
+J. H. Rahn<!-- Original: footnote 7 --><fn xml:id="ch13-fn-7"><pubtitle>Algebra</pubtitle>, Zürich, 1659. Wallis,<xref ref="ch13-fn-10" text="custom"><m>{}^{10}</m></xref> p. 214, attributed this book to John Pell.</fn> (Rhonius) gave a table of the least factors of numbers, not divisible by 2 or 5, up to 24000.
+</p>
+
+<p>
+T. Brancker<!-- Original: footnote 8 --><fn xml:id="ch13-fn-8"><pubtitle>An Introduction to Algebra, translated out of the High-Dutch [of Rahn's<xref ref="ch13-fn-7" text="custom"><m>{}^{7}</m></xref> Algebra] into English by Thomas Brancker, augmented by D. P. [=Dr. Pell]</pubtitle>, London, 1668. It is cited in <pubtitle>Phil. Trans. London</pubtitle>, 3, 1668, 688. The Algebra and the translation were described by G. Wertheim, <pubtitle>Bibliotheca Math.</pubtitle>, (3), 3, 1902, 113<ndash/>126.</fn> constructed a table of the least divisors of numbers, not divisible by 2 or 5, up to 100 000. [Reprinted by Hinkley.<xref ref="ch13-fn-55" text="custom"><m>{}^{55}</m></xref>]
+</p>
+
+<!-- page 348 (PDF 366) -->
+<p>
+D. Schwenter<!-- Original: footnote 9 --><fn xml:id="ch13-fn-9"><pubtitle>Geometria Practica</pubtitle>, Nurnb., 1667, I, 312.</fn> gave all the factors of the odd numbers <m>\lt 1000</m>.
+</p>
+
+<p>
+John Wallis<!-- Original: footnote 10 --><fn xml:id="ch13-fn-10"><pubtitle>Treatise of Algebra</pubtitle>, additional treatise, Ch. III, §22, London, 1685.</fn> gave a list of errata in Brancker's<xref ref="ch13-fn-8" text="custom"><m>{}^{8}</m></xref> table.
+</p>
+
+<p>
+John Harris,<!-- Original: footnote 11 --><fn xml:id="ch13-fn-11"><pubtitle>Lexicon Technicum, or an Universal English Dictionary of Arts and Sciences</pubtitle>, London, vol. 2, 1710 (under Incomposite Numbers). In ed. 5, London, 2, 1736, the table was omitted, but the text describing it kept. Wallis, <pubtitle>Opera</pubtitle>, 2, 511, listed 30 errors.</fn> D. D., F. R. S., reprinted Brancker's<xref ref="ch13-fn-8" text="custom"><m>{}^{8}</m></xref> table.
+</p>
+
+<p>
+De Traytorens<!-- Original: footnote 12 --><fn xml:id="ch13-fn-12"><pubtitle>Histoire de l'Acad. Roy. Science</pubtitle>, année 1717, Paris, 1741, Hist., 42<ndash/>47.</fn> emphasized the utility of a factor table. To form a table showing all prime factors of numbers to 1000, begin by multiplying 2, 3,<ellipsis/> by all other primes <m>\lt 1000</m>, then multiply <m>2\times 3</m> by all the primes, then <m>2\times 3\times 5</m>, etc.
+</p>
+
+<p>
+Joh. Mich. Poetius<!-- Original: footnote 13 --><fn xml:id="ch13-fn-13"><pubtitle>Anleitung zu der Arith. Wissenschaft vermittelst einer parallel Algebra</pubtitle>, Frkf. u. Leipzig, 1728.</fn> gave a table (anatomiae numerorum) of all the prime factors of numbers, not divisible by 2, 3, 5, up to 10200. It was reprinted by Christian Wolf,<!-- Original: footnote 14 --><fn xml:id="ch13-fn-14"><pubtitle>Vollst. Math. Lexicon</pubtitle>, 2, Leipzig, 1742, 530.</fn> Willigs,<!-- Original: footnote 19 --><fn xml:id="ch13-fn-19"><pubtitle>Gründliche Vorstellung der Reesischen allgemeinen Regel<ellipsis/>Rechnungsarten</pubtitle>, Bremen u. Göttingen, 2, 1760, 831<ndash/>976.</fn> and Lambert.<!-- Original: footnote 22 --><fn xml:id="ch13-fn-22"><pubtitle>Beyträge zum Gebrauche der Math. u. deren Anwendung</pubtitle>, Berlin, 1770, II, 42.</fn>
+</p>
+
+<p>
+Johann Gottlob Krüger<!-- Original: footnote 15 --><fn xml:id="ch13-fn-15"><pubtitle>Gedancken von der Algebra, nebst den Primzahlen von 1 bis 1 000 000</pubtitle>, Halle im Magd., 1746. Cf. Lambert.<xref ref="ch13-fn-23" text="custom"><m>{}^{23}</m></xref></fn> gave a table of primes to 100 999 (not to 1 million, as in the title), stating that the table was computed by Peter Jäger of Nürnberg.
+</p>
+
+<p>
+James Dodson<!-- Original: footnote 16 --><fn xml:id="ch13-fn-16"><pubtitle>The Calculator<ellipsis/>Tables for Computation</pubtitle>, London, 1747.</fn> gave the least divisors of numbers to 10000 not divisible by 2 or 5 and the primes from 10000 to 15000.
+</p>
+
+<p>
+Etienne François du Tour<!-- Original: footnote 17 --><fn xml:id="ch13-fn-17"><pubtitle>Histoire de l'Acad. Roy. Sc.</pubtitle>, Paris, année 1754, Hist., 88<ndash/>90.</fn> described the construction of a table of all composite odd numbers to 10000 by multiplying 3, 5,<ellipsis/>, 3333 by 3,<ellipsis/>, 99.
+</p>
+
+<p>
+Giuseppe Pigri<!-- Original: footnote 18 --><fn xml:id="ch13-fn-18"><pubtitle>Nuove tavole degli elementi dei numeri dall' 1 al 10 000</pubtitle>, Pisa, 1758.</fn> gave all prime factors of numbers to 10000.
+</p>
+
+<p>
+Michel Lorenz Willigs<xref ref="ch13-fn-19" text="custom"><m>{}^{19}</m></xref> (Willich) gave all divisors of numbers to 10000.
+</p>
+
+<p>
+Henri Anjema<!-- Original: footnote 20 --><fn xml:id="ch13-fn-20"><pubtitle>Table des diviseurs de tous les nombres naturels, depuis 1 jusqu'à 10 000</pubtitle>, Leyden, 1767, 302 pp.</fn> gave all divisors of numbers to 10000.
+</p>
+
+<p>
+Rallier des Ourmes<!-- Original: footnote 21 --><fn xml:id="ch13-fn-21"><pubtitle>Mém. de math. et de physique</pubtitle>, Paris, 5, 1768, 485<ndash/>499.</fn> gave as if new the sieve of Eratosthenes, placing 3 above 9 and every third odd number after it, a 7 above 49, etc. He expressed each number up to 500 as a product of powers of primes.
+</p>
+
+<p>
+J. H. Lambert<xref ref="ch13-fn-22" text="custom"><m>{}^{22}</m></xref> described a method of making a factor table and gave Poetius'<xref ref="ch13-fn-13" text="custom"><m>{}^{13}</m></xref> table and expressed a desire for a table to 102 000. Lagrange called his attention to Brancker's<xref ref="ch13-fn-8" text="custom"><m>{}^{8}</m></xref> table.
+</p>
+
+<p>
+Lambert<!-- Original: footnote 23 --><fn xml:id="ch13-fn-23"><pubtitle>Zusätze zu den logarithmischen und trig. Tabellen</pubtitle>, Berlin, 1770.</fn> gave [Krüger's<xref ref="ch13-fn-15" text="custom"><m>{}^{15}</m></xref>] table showing the least factor of numbers not divisible by 2, 3, 5 up to 102000, and a table of primes to 102 000, errata in which were noted by Klügel<!-- Original: footnote 24 --><fn xml:id="ch13-fn-24"><pubtitle>Math. Wörterbuch</pubtitle>, 3, 1808, 892<ndash/>900.</fn>.
+</p>
+
+<!-- page 349 (PDF 367) -->
+<p>
+J. Ozanam<!-- Original: footnote 25 --><fn xml:id="ch13-fn-25"><pubtitle>Recreations Math.</pubtitle>, new ed., Paris, 1723, 1724, 1735, etc., I, p. 47.</fn> gave a table of primes to 10000.
+</p>
+
+<p>
+A. F. Marci<!-- Original: footnote 26 --><fn xml:id="ch13-fn-26">Primes <q>in quater centenis millibus,</q> Amstelodami, 1772.</fn> gave in 1772 a list of primes to 400 000.
+</p>
+
+<p>
+Jean Bernoulli<!-- Original: footnote 26a --><fn xml:id="ch13-fn-26a"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, année 1771, 1773, 323.</fn> tabulated the primes <m>16n+1</m> up to 21601.
+</p>
+
+<p>
+L. Euler<!-- Original: footnote 27 --><fn xml:id="ch13-fn-27"><pubtitle>Novi Comm. Acad. Petrop.</pubtitle>, 19, 1774, 132; <pubtitle>Comm. Arith.</pubtitle>, 2, 64.</fn> discussed the construction of a factor table to one million. Given a prime <m>p=30a\pm t</m> (<m>t=1, 7, 11, 13</m>), he determined for each <m>r=1, 7, 11, 13, 17, 19, 23, 29</m>, the least <m>q</m> for which <m>30q+r</m> is divisible by <m>p</m>, and arranged the results in a single table with <m>p</m> ranging over the primes from 7 to 1000. He showed how to use this auxiliary table to construct a factor table between given limits.
+</p>
+
+<p>
+C. F. Hindenburg<!-- Original: footnote 28 --><fn xml:id="ch13-fn-28"><pubtitle>Beschreibung einer ganz neuen Art nach einem bekannten Gesetze fortgehende Zahlen durch Abzählen oder Abmessen bequem u. sicher zu finden. Nebst Anwendung der Methode auf verschiedene Zahlen, besonders auf eine darnach zu fertigende Factorentafel<ellipsis/></pubtitle>, Leipzig, 1776, 120 pp.</fn> employed in the construction of factor tables a <q>patrone</q> or strip of thick paper with holes at proper intervals to show the multiples of <m>p</m>, for the successive primes <m>p</m>.
+</p>
+
+<p>
+A. Felkel<!-- Original: footnote 29 --><fn xml:id="ch13-fn-29"><pubtitle>Tabula omnium factorum simplicium, numerorum per 2, 3, 5 non divisibilium ab 1 usque 10 000 000 [!]. Elaborata ab Antonio Felkel. Pars I. Exhibens factores ab 1 usque 144 000</pubtitle>, Vindobonae, 1776. Then there is a table to 408 000, given in three sections. There is a copy of this complete table in the Graves Library, University College, London. <pubtitle>Tafel aller einfachen Factoren der durch 2, 3, 5 nicht theilbaren Zahlen von 1 bis 10 000 000. Entworfen von Anton Felkel. I. Theil. Enthaltend die Factoren von 1 bis 144 000</pubtitle>, Wien, 1776. There is a copy of this incomplete table in the libraries of the Royal Society of London and Göttingen University.</fn> gave in 1776 a table of all the prime factors (designated by letters or pairs of letters) of numbers, not divisible by 2, 3, or 5, up to 408 000, requiring for entry two auxiliary tables. In manuscript<!-- Original: footnote 30 --><fn xml:id="ch13-fn-30">Cf. Zach's <pubtitle>Monatliche Correspondenz</pubtitle>, 2, 1800, 223; <pubtitle>Allgemeine deutsche Bibliothek</pubtitle>, 33, II, 495.</fn>, the table extended to 2 million; but as there were no purchasers of the part printed, the entire edition, except for a few copies, was used for cartridges in the Turkish war. The imperial treasury at Vienna, at the cost of which the table was printed, retained the further manuscript. [See Felkel.<xref ref="ch13-fn-38" text="custom"><m>{}^{38}</m></xref>]
+</p>
+
+<p>
+L. Bertrand<!-- Original: footnote 31 --><fn xml:id="ch13-fn-31"><pubtitle>Dévelop. nouveau de la partie él. math.</pubtitle>, Genève, 1774.</fn> discussed the construction of factor tables.
+</p>
+
+<p>
+The <pubtitle>Encyclopédie</pubtitle> of d'Alembert, ed. 1780, end of vol. 2, contains a factor table to 100 000.
+</p>
+
+<p>
+Franz Schaffgotsch<!-- Original: footnote 32 --><fn xml:id="ch13-fn-32"><pubtitle>Gesetz, welches zur Fortsetzung der bekannten Pellischen Tafeln dient</pubtitle>, <pubtitle>Abhand. Privatgesellschaft in Böhmen</pubtitle>, Prag, 5, 1782, 354<ndash/>382.</fn> gave a method, equivalent to that of a stencil for each prime <m>p</m>, for entering the factor <m>p</m> in a factor table with eight headings <m>30m+k</m>, <m>k=1, 7, 11, 13, 17, 19, 23, 29</m>, and hence of numbers not divisible by 2, 3, or 5. Proofs were given by Beguelin and Tessanek, <em>ibid.</em>, 362, 379.
+</p>
+
+<p>
+The strong appeals by Lambert<xref ref="ch13-fn-23" text="custom"><m>{}^{23}</m></xref> that some one should construct a factor table to one million led L. Oberreit, von Stamford, Rosenthal, Felkel, and Hindenburg to consider methods of constructing factor tables and to prepare such tables to one million, with plans for extension to 5 or 10
+<!-- page 350 (PDF 368) -->
+million. Their extended correspondence with Lambert<!-- Original: footnote 33 --><fn xml:id="ch13-fn-33"><pubtitle>Joh. Heinrich Lamberts deutscher gelehrter Briefwechsel, herausgegeben von Joh. Bernoulli</pubtitle>, Berlin, 1785, Leipzig, 1787, vol. 5.</fn> was published. Of the tables constructed by these computers, the only one published is that by Felkel.<xref ref="ch13-fn-29" text="custom"><m>{}^{29}</m></xref> The history of their connection with factor tables has been treated by J. W. L. Glaisher.<!-- Original: footnote 34 --><fn xml:id="ch13-fn-34"><pubtitle>Proc. Cambridge Phil. Soc.</pubtitle>, 3, 1878, 99<ndash/>138.</fn>
+</p>
+
+<p>
+Johann Neumann<!-- Original: footnote 35 --><fn xml:id="ch13-fn-35"><pubtitle>Tabellen der Primzahlen und der Faktoren der Zahlen, welche unter 100 100, und durch 2, 3 oder 5 nicht theilbar sind</pubtitle>, Dessau, 1785, 200 pp.</fn> gave all the prime factors of numbers to 100 100.
+</p>
+
+<p>
+Desfaviaae gave a like table in the same year.
+</p>
+
+<p>
+F. Maseres<!-- Original: footnote 36 --><fn xml:id="ch13-fn-36"><pubtitle>The Doctrine of Permutations and Combinations<ellipsis/></pubtitle>, London, 1795.</fn> reprinted the table of Brancker.<xref ref="ch13-fn-8" text="custom"><m>{}^{8}</m></xref>
+</p>
+
+<p>
+G. Vega<!-- Original: footnote 37 --><fn xml:id="ch13-fn-37"><pubtitle>Tabulæ logarithmico-trigonometricae</pubtitle>, 1797, vol. 2.</fn> gave all the prime factors of numbers not divisible by 2, 3, or 5 to 102 000 and a list of primes from 102 000 to 400 031. Chernac listed errors in both tables. In Hülsse's edition, 1840, of Vega, the list of primes extends to 400 313.
+</p>
+
+<p>
+A. Felkel,<!-- Original: footnote 38 --><fn xml:id="ch13-fn-38">J. H. Lambert, <pubtitle>Supplementa tab. log. trig.</pubtitle>, Lisbon, 1798.</fn> in his Latin translation of Lambert's<xref ref="ch13-fn-23" text="custom"><m>{}^{23}</m></xref> <pubtitle>Zusätze</pubtitle>, gave all the prime factors except the greatest of numbers not divisible by 2, 3, 5 up to 102 000, large primes being denoted by letters. In the preface he stated that, being unable to obtain his extensive manuscript<xref ref="ch13-fn-30" text="custom"><m>{}^{30}</m></xref> in 1785, he calculated again a factor table from 408 000 to 2 856 000.
+</p>
+
+<p>
+J. P. Grüson<!-- Original: footnote 39 --><fn xml:id="ch13-fn-39"><pubtitle>Pinacothéque, ou collection de Tables<ellipsis/></pubtitle>, Berlin, 1798.</fn> gave all prime factors of numbers not divisible by 2, 3, 5 to 10500. He<!-- Original: footnote 39a --><fn xml:id="ch13-fn-39a"><pubtitle>Enthüllte Zaubereyen u. Geheimnisse d. Arith.</pubtitle>, Berlin, 1796, I, 82<ndash/>4.</fn> gave a table of primes to 10000.
+</p>
+
+<p>
+F. W. D. Snell<!-- Original: footnote 40 --><fn xml:id="ch13-fn-40"><pubtitle>Ueber eine neue und bequeme Art, die Factorentafeln einzurichten, nebst einer Kupfertafel der einfachen Factoren von 1 bis 30000</pubtitle>, Giessen and Darmstadt, 1800.</fn> gave the prime factors of numbers to 30000.
+</p>
+
+<p>
+A. G. Kästner<!-- Original: footnote 41 --><fn xml:id="ch13-fn-41"><pubtitle>Fortsetzung der Rechenkunst</pubtitle>, ed. 2, Göttingen, 1801, 566<ndash/>582.</fn> gave a report on factor tables.
+</p>
+
+<p>
+K. C. F. Krause<!-- Original: footnote 42 --><fn xml:id="ch13-fn-42"><pubtitle>Factoren- und Primzahlentafel von 1 bis 100 000 neu berechnet</pubtitle>, Jena u. Leipzig, 1804.</fn> gave a table of 22 pages showing all products <m>\lt 100\,000</m> of two primes, a table of primes <m>\lt 100\,000</m> with letters for 01, 03,<ellipsis/>, 99, and (pp. 25<ndash/>28)<!-- Pages of Krause's book, not of this volume. --> a factor table to 10000 by use of letters for numbers <m>\lt 100</m>.
+</p>
+
+<p>
+N. J. Lidonne<!-- Original: footnote 43 --><fn xml:id="ch13-fn-43"><pubtitle>Tables de tous les diviseurs des nombres <m>\lt 102\,000</m></pubtitle>, Paris, 1808.</fn> gave all prime factors of numbers to 102 000.
+</p>
+
+<p>
+Jacob Struve<!-- Original: footnote 43a --><fn xml:id="ch13-fn-43a"><pubtitle>Handbuch der Math.</pubtitle>, Altona, II, 1809, 108.</fn> made a factor table to 100 by de Traytorens'<xref ref="ch13-fn-12" text="custom"><m>{}^{12}</m></xref> method.
+</p>
+
+<p>
+L. Chernac<!-- Original: footnote 44 --><fn xml:id="ch13-fn-44"><pubtitle>Cribrum Arithmeticum<ellipsis/></pubtitle> Daventriæ, 1811, 1020 pp. Reviewed by Gauss, <pubtitle>Göttingische gelehrte Anzeigen</pubtitle>, 1812; <pubtitle>Werke</pubtitle> 2, 181<ndash/>2. Errata, Cunningham.<xref ref="ch13-fn-85" text="custom"><m>{}^{85}</m></xref></fn> gave all the prime factors of numbers, not divisible by 2, 3 or 5, up to 1 020 000.
+</p>
+
+<p>
+J. C. Burckhardt<!-- Original: footnote 45 --><fn xml:id="ch13-fn-45"><pubtitle>Tables des diviseurs<ellipsis/>1 à 3 036 000</pubtitle>, Paris, 1817, 1814, 1816 (for the respective three millions), and 1817 (in one volume).</fn> gave the least factor of numbers to 3 million. He did not compute the first million, but compared Chernac's table with a manuscript (mentioned in <pubtitle>Briefwechsel</pubtitle>,<xref ref="ch13-fn-33" text="custom"><m>{}^{33}</m></xref> p. 140)<!-- A page of the Briefwechsel, not of this volume. --> by Schenmarck which extended to 1 008 000. Cf. Meissel.<xref ref="ch13-fn-66" text="custom"><m>{}^{66}</m></xref>
+</p>
+
+<!-- page 351 (PDF 369) -->
+<p>
+P. Barlow<!-- Original: footnote 46 --><fn xml:id="ch13-fn-46"><pubtitle>New Mathematical Tables</pubtitle>, London, 1814. Errata, Cunningham.<xref ref="ch13-fn-85" text="custom"><m>{}^{85}</m></xref></fn> gave the prime and power of prime factors of numbers to 10000 and a list of primes to 100 103.
+</p>
+
+<p>
+C. Hutton<!-- Original: footnote 47 --><fn xml:id="ch13-fn-47"><pubtitle>Phil. and Math. Dictionary</pubtitle>, 1815, vol. 2, 236<ndash/>8.</fn> gave the least factor of numbers to 10000.
+</p>
+
+<p>
+Rees' <pubtitle>Cyclopaedia</pubtitle>, 1819, vol. 28, lists the primes to 217 219.
+</p>
+
+<p>
+Peter Barlow<!-- Original: footnote 48 --><fn xml:id="ch13-fn-48"><pubtitle>New Series of Math. Repository</pubtitle> (ed., Th. Leybourn), London, 4, 1819, II, 30<ndash/>39.</fn> gave a two-page table for finding factors of a number <m>N\lt 100\,000</m>. The primes <m>p=7</m> to <m>p=313</m> are at the head of the columns, while the 18 numbers 1000,<ellipsis/>, 9000, 10000, 20000,<ellipsis/>, 90000 are in the left-hand column. In the body of the table is the remainder of each of the latter when divided by the primes <m>p</m>. To test if <m>p</m> is a factor of <m>N</m>, add its last two digits to the remainders in the line of hundreds and thousands in the column headed <m>p</m> and test whether the sum is divisible by <m>p</m>.
+</p>
+
+<p>
+J. P. Kulik<!-- Original: footnote 49 --><fn xml:id="ch13-fn-49"><pubtitle>Tafeln der einfachen Faktoren aller Zahlen unter 1 million</pubtitle>, Graz, 1825.</fn> gave a factor table to 1 million.
+</p>
+
+<p>
+J. Hantschl<!-- Original: footnote 50 --><fn xml:id="ch13-fn-50"><pubtitle>Log.-trig. Handbuch</pubtitle>, Wien, 1827.</fn> gave a factor table to 18277; J. M. Salomon,<!-- Original: footnote 51 --><fn xml:id="ch13-fn-51"><pubtitle>Log. Tafeln</pubtitle>, Wien, 1827.</fn> to 102 011.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 52 --><fn xml:id="ch13-fn-52"><pubtitle>Jour. für Math.</pubtitle>, 10, 1833, 208.</fn> gave the number of primes <m>4n+1</m> and the number of primes <m>4n+3</m> in each thousand up to the fiftieth.
+</p>
+
+<p>
+A. Guyot<!-- Original: footnote 53 --><fn xml:id="ch13-fn-53"><pubtitle>Théorie générale de la divisibilité des nombres, suivie d'applications variées et d'une table de nombres premiers compris entre 0 et 100 000</pubtitle>, Paris, 1835.</fn> listed the primes to 100 000.
+</p>
+
+<p>
+A. F. Möbius,<!-- Original: footnote 53a --><fn xml:id="ch13-fn-53a"><pubtitle>Jour. für Math.</pubtitle>, 22, 1841, 276<ndash/>284.</fn> using square ruled paper, inserted from right to left 0, 1, 2,<ellipsis/> in the top row of cells, and inserted <m>n</m> in each cell of the <m>n</m>th row below the top row whenever the corresponding number in the top row is divisible by <m>n</m>. We thus have a factor table. Certain numbers of the table lie in straight lines, others in parabolas, etc.
+</p>
+
+<p>
+P. A. G. Colombier<!-- Original: footnote 53b --><fn xml:id="ch13-fn-53b"><pubtitle>Nouv. Ann. Math.</pubtitle>, 2, 1843, 408<ndash/>410.</fn> discussed the determination of the primes <m>\lt l'</m>, given those <m>\lt l</m>.
+</p>
+
+<p>
+H. G. Köhler<!-- Original: footnote 54 --><fn xml:id="ch13-fn-54"><pubtitle>Log.-trig. Handbuch</pubtitle>, Leipzig, 1848. Errata, Cunningham.<xref ref="ch13-fn-85" text="custom"><m>{}^{85}</m></xref></fn> gave a factor table to 21524.
+</p>
+
+<p>
+E. Hinkley<!-- Original: footnote 55 --><fn xml:id="ch13-fn-55"><pubtitle>Tables of the prime numbers and prime factors of the composite numbers from 1 to 100 000</pubtitle>, Baltimore, 1853. Reproduction of Brancker's<xref ref="ch13-fn-8" text="custom"><m>{}^{8}</m></xref> table.</fn> gave a factor table to 100 000, listing all factors of odd numbers to 20000 and of even numbers to 12500.
+</p>
+
+<p>
+F. Schallen<!-- Original: footnote 55a --><fn xml:id="ch13-fn-55a"><pubtitle>Primzahlen-Tafel von 1 bis 10000<ellipsis/></pubtitle>, Weimar, 1855. For 99 errata, see Cunningham.<xref ref="ch13-fn-85" text="custom"><m>{}^{85}</m></xref></fn> gave the prime and prime-power factors of numbers <m>\lt 10000</m>.
+</p>
+
+<p>
+F. Landry<!-- Original: footnote 56 --><fn xml:id="ch13-fn-56"><pubtitle>Tables des nombres entiers non divisibles par 2, 3, 5, et 7, jusqu' à 10201, avec leurs diviseurs simples en regard, et des carrés des 1000 premiers nombres</pubtitle>, Paris, 1855. <pubtitle>Tables des nombres premiers, de 1 à 10000</pubtitle>, Paris, 1855.</fn> gave factor and prime tables to 10000.
+</p>
+
+<p>
+A. L. Crelle<!-- Original: footnote 57 --><fn xml:id="ch13-fn-57"><pubtitle>Jour. für Math.</pubtitle>, 51, 1856, 61<ndash/>99.</fn> discussed the expeditious construction of a factor table, and in particular a method of extending Chernac's<xref ref="ch13-fn-44" text="custom"><m>{}^{44}</m></xref> table to 7 million.
+</p>
+
+<p>
+J. Hoüel<!-- Original: footnote 58 --><fn xml:id="ch13-fn-58"><pubtitle>Tables de log.</pubtitle>, Paris, 1858.</fn> gave a factor table to 10841.
+</p>
+
+<p>
+Jacob Philip Kulik (1773<ndash/>1863) spent 20 years constructing a factor
+<!-- page 352 (PDF 370) -->
+table to 100 million; the manuscript<!-- Original: footnote 59 --><fn xml:id="ch13-fn-59">Cited by Kulik, <pubtitle>Abh. Böhm. Gesell. Wiss.</pubtitle>, Prag, (5), 11, 1860, 24, footnote. A report on the manuscript was made by J. Petzval, <pubtitle>Sitzungsberichte Ak. Wiss. Wien (Math.)</pubtitle>, 53, 1866, II, 460. Cited by J. Perott, <pubtitle>l'intermédiaire des math.</pubtitle>, 2, 1895, 40; 11, 1904, 103.</fn> has been in the library of the Vienna Royal Academy since 1867. Lehmer<xref ref="ch13-fn-92" text="custom"><m>{}^{92}</m></xref> gave an account of the first of the eight volumes of the manuscript, listed 226 errors in the tenth million, and concluded that Kulik's manuscript is certainly not accurate enough to warrant publication, though of inestimable value in checking a newly constructed table. Lehmer<xref ref="ch13-fn-95" text="custom"><m>{}^{95}</m></xref> gave a further account of this manuscript which he examined in Vienna. Volume 2, running from 12 642 600 to 22 852 800 is missing. The eight volumes contained 4,212 pages.
+</p>
+
+<p>
+B. Goldberg<!-- Original: footnote 60 --><fn xml:id="ch13-fn-60"><pubtitle>Primzahlen- u. Faktortafeln von 1 bis 251 647</pubtitle>, Leipzig, 1862. Errata, Cunningham.<xref ref="ch13-fn-85" text="custom"><m>{}^{85}</m></xref></fn> gave all factors of numbers prime to 2, 3, 5, to 251 647.
+</p>
+
+<p>
+Zacharias Dase,<!-- Original: footnote 61 --><fn xml:id="ch13-fn-61"><pubtitle>Factoren-Tafeln für alle Zahlen der siebenten Million<ellipsis/></pubtitle>, Hamburg, 1862;<ellipsis/><pubtitle>der achten Million</pubtitle>, 1863;<ellipsis/><pubtitle>der neunten Million</pubtitle> (ergänzt von H. Rosenberg), 1865.</fn> in the introduction to the table for the seventh million, printed a letter from Gauss, dated 1850, giving a brief history of previous tables and referring to the manuscript factor table for the fourth, fifth and sixth millions presented to the Berlin Academy by A. L. Crelle. Although Gauss was confident this manuscript would be published, and hence urged Dase to undertake the seventh million, etc., the Academy found the manuscript to be so inaccurate that its publication was not advisable. Dase died in 1861 leaving the seventh million complete and remarkably accurate, the eighth nearly complete, and a large part of the factors for the ninth and tenth millions. The work was completed by Rosenberg, but with numerous errors. The table for the tenth million has not been printed; the manuscript was presented to the Berlin Academy in 1878, but no trace of it was found when Lehmer<xref ref="ch13-fn-92" text="custom"><m>{}^{92}</m></xref> desired to compare it with his table of 1909.
+</p>
+
+<p>
+C. F. Gauss<!-- Original: footnote 62 --><fn xml:id="ch13-fn-62">Posthumous manuscript, <pubtitle>Werke</pubtitle>, 2, 1863, 435<ndash/>447.</fn> gave a table showing the number of primes in each thousand up to one million and in each ten thousand from one to three million, with a comparison with the approximate formula <m>\int dx/\log x</m>.
+</p>
+
+<p>
+V. A. Lebesgue<!-- Original: footnote 63 --><fn xml:id="ch13-fn-63"><pubtitle>Tables diverses pour la décomposition des nombres en leurs facteurs premiers</pubtitle>, <pubtitle>Mém. soc. sc. phys. et nat. de Bordeaux</pubtitle>, 3, cah. 1, 1864, 1<ndash/>37.</fn> discussed the formation of factor tables and gave that to 115 500 constructed by Hoüel.
+</p>
+
+<p>
+W. H. Oakes<!-- Original: footnote 64 --><fn xml:id="ch13-fn-64"><pubtitle>Machine table for determining primes and the least factors of composite numbers up to 100 000</pubtitle>, London, 1865.</fn> used a complicated apparatus consisting of three tables on six sheets of various sizes and nine perforated cards (cf. Committee,<xref ref="ch13-fn-68" text="custom"><m>{}^{68}</m></xref> p. 39).<!-- A page of the Committee's Report, not of this volume. -->
+</p>
+
+<p>
+W. B. Davis<!-- Original: footnote 65 --><fn xml:id="ch13-fn-65"><pubtitle>Jour. de Math.</pubtitle>, (2), 11, 1866, 188<ndash/>190; <pubtitle>Proc. London Math. Soc.</pubtitle>, 4, 1873, 416<ndash/>7. <pubtitle>Math. Quest. Educ. Times</pubtitle>, 7, 1867, 77; 8, 1868, 30<ndash/>1.</fn> considered numbers in the vicinity of <m>10^8</m><!-- The top of the exponent 8 is faint on the page. -->, and of <m>10^{11}</m>.
+</p>
+
+<p>
+E. Meissel<!-- Original: footnote 66 --><fn xml:id="ch13-fn-66"><pubtitle>Math. Annalen</pubtitle>, 2, 1870, 636<ndash/>642. Cf. 3, p. 523; 21, 1883, p. 304; 25, 1885, p. 251.</fn> computed the number of primes in the successive sets of 100 000 numbers to one million and concluded that Burckhardt's<xref ref="ch13-fn-45" text="custom"><m>{}^{45}</m></xref> table gives correctly the primes to one million.
+</p>
+
+<!-- page 353 (PDF 371) -->
+<p>
+J. W. L. Glaisher<!-- Original: footnote 67 --><fn xml:id="ch13-fn-67"><pubtitle>Report British Association for 1872</pubtitle>, 1873, trans., 19<ndash/>21. Cf. W. W. Johnson, <pubtitle>Des Moines Analyst</pubtitle>, 2, 1875, 9<ndash/>11.</fn> gave for the second and ninth millions the number of primes in each interval of 50000 and a comparison with <m>lix'-lix</m>, where <m>lix=\int dx/\log x</m> [more precise definition at the end of <xref ref="ch18" text="custom">Ch. XVIII</xref>]<!-- XREF: ch18, the end of the chapter (the definition of li x) -->.
+</p>
+
+<p>
+A committee<!-- Original: footnote 68 --><fn xml:id="ch13-fn-68"><pubtitle>Report British Association for 1873</pubtitle>, 1874, pp. 1<ndash/>175. Continued in 1875, 305<ndash/>336; French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 8, 1913, 50<ndash/>60, 72<ndash/>79; 9, 1914, 8<ndash/>14.</fn> consisting of Cayley, Stokes, Thompson, Smith, and Glaisher prepared the <pubtitle>Report on Mathematical Tables</pubtitle>, which includes (pp. 34<ndash/>9)<!-- Pages of the Report, not of this volume. --> a list of factor and prime tables.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 69 --><fn xml:id="ch13-fn-69"><pubtitle>Proc. Cambridge Phil. Soc.</pubtitle>, 3, 1878, 99<ndash/>138, 228<ndash/>9.</fn> described in detail the method used by his father<!-- Original: footnote 70 --><fn xml:id="ch13-fn-70"><pubtitle>Factor tables for the fourth, fifth and sixth millions</pubtitle>, London, 1879, 1880, 1883.</fn> and gave an account of the history of factor tables.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 69a --><fn xml:id="ch13-fn-69a"><em>Ibid.</em>, 17<ndash/>23, 47<ndash/>56; <pubtitle>Report British Assoc.</pubtitle>, 1877, 20 (sect.). Extracts by W. W. Johnson, <pubtitle>Des Moines Analyst</pubtitle>, 5, 1878, 7.</fn> enumerated the primes in the tables of Burckhardt and Dase.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 69b --><fn xml:id="ch13-fn-69b"><pubtitle>Messenger Math.</pubtitle>, 7, 1877<ndash/>8, 102<ndash/>6, 171<ndash/>6; French transl., <pubtitle>Sphinx-Oedipe</pubtitle>, 7, 1912, 161<ndash/>8.</fn> tabulated long sets of consecutive composite numbers. He<!-- Original: footnote 69c --><fn xml:id="ch13-fn-69c"><em>Ibid.</em>, 8, 1879, 28<ndash/>33.</fn> enumerated the prime pairs (as 11, 13) in each successive thousand to 3 million and in the seventh, eighth, and ninth millions.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 69d --><fn xml:id="ch13-fn-69d"><em>Ibid.</em>, p. 81. C. Gill, <pubtitle>Ladies' Diary</pubtitle>, 1825, 36<ndash/>7, had noted that <m>xP(q)+j</m> is composite for <m>j=2, \dots, q-1</m>.</fn> wrote <m>P(q)</m> for the product of all the primes <m>\leqq q</m>, where <m>q</m> is the largest prime <m>\lt n</m>. If <m>xP(q)\pm 1</m> are both composite, <m>xP(q)-n, \dots, xP(q), \dots, xP(q)+n</m> give <m>2n+1</m> composite numbers.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 69e --><fn xml:id="ch13-fn-69e"><pubtitle>Report British Assoc.</pubtitle>, 1878, 470<ndash/>1; <pubtitle>Proc. Roy. Soc. London</pubtitle>, 29, 1879, 192<ndash/>7.</fn> enumerated the primes <m>4n+1</m> and the primes <m>4n+3</m> for intervals of 10000 in the <m>k</m>th million for <m>k=1, 2, 3, 7, 8, 9</m>.
+</p>
+
+<p>
+James Glaisher<xref ref="ch13-fn-70" text="custom"><m>{}^{70}</m></xref> filled the gap between the tables by Burckhardt<xref ref="ch13-fn-45" text="custom"><m>{}^{45}</m></xref> and Dase<xref ref="ch13-fn-61" text="custom"><m>{}^{61}</m></xref>. The introduction to the table for the fourth million gives a history of factor tables and their construction. Lehmer<xref ref="ch13-fn-92" text="custom"><m>{}^{92}</m></xref> praised the accuracy of Glaisher's table, finding in the sixth million a single error besides two misprints.
+</p>
+
+<p>
+Tuxen<!-- Original: footnote 71 --><fn xml:id="ch13-fn-71"><pubtitle>Tidsskrift for Mat.</pubtitle>, (4), 5, 1881, 16<ndash/>25.</fn> gave a process to construct tables of primes.
+</p>
+
+<p>
+Groscurth and Gudila-Godlewksi, Moscow, 1881, gave factor tables.
+</p>
+
+<p>
+*V. Bouniakowsky<!-- Original: footnote 71a --><fn xml:id="ch13-fn-71a"><pubtitle>Memoirs Imperial Acad. Science, St. Petersburg</pubtitle>, 41, 1882, Suppl., No. 3, 32 pp.</fn> gave an extension of the sieve of Eratosthenes.
+</p>
+
+<p>
+W. W. Johnson<!-- Original: footnote 71b --><fn xml:id="ch13-fn-71b"><pubtitle>Annals of Math.</pubtitle>, 1, 1884<ndash/>5, 15-23.</fn> repeated Glaisher's<xref ref="ch13-fn-70" text="custom"><m>{}^{70}</m></xref> remarks on the history of tables.
+</p>
+
+<p>
+P. Seelhoff<!-- Original: footnote 72 --><fn xml:id="ch13-fn-72"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 31, 1886, 380. Reprinted, <pubtitle>Sphinx-Oedipe</pubtitle>, 4, 1909, 95<ndash/>6.</fn> gave large primes <m>k\cdot 2^n+1</m> (<m>k\lt 100</m>) and composite cases.
+</p>
+
+<p>
+Simony<!-- Original: footnote 73 --><fn xml:id="ch13-fn-73"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 96, II, 1887, 191<ndash/>286.</fn> gave the digits to base 2 of primes to <m>2^{14}=16384</m>.
+</p>
+
+<p>
+L. Saint-Loup<!-- Original: footnote 74 --><fn xml:id="ch13-fn-74"><pubtitle>Comptes Rendus Paris</pubtitle>, 107, 1888, 24; <pubtitle>Ann. de l'école norm.</pubtitle>, (3), 7, 1890, 89<ndash/>100.</fn> gave a graphical exposition of Eratosthenes' sieve.
+</p>
+
+<p>
+H. Vollprecht<!-- Original: footnote 75 --><fn xml:id="ch13-fn-75"><pubtitle>Ueber die Herstellung von Faktorentafeln</pubtitle>, Diss. Leipzig, 1891.</fn> discussed the construction of factor tables.
+</p>
+
+<!-- page 354 (PDF 372) -->
+<p>
+C. A. Laisant<!-- Original: footnote 75a --><fn xml:id="ch13-fn-75a"><pubtitle>Assoc. franç.</pubtitle>, 1891, II, 165<ndash/>8.</fn> would exhibit a factor table by use of shaded and unshaded squares on square-ruled paper without using numbers for entries.
+</p>
+
+<p>
+G. Speckmann<!-- Original: footnote 75b --><fn xml:id="ch13-fn-75b"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 11, 1892, 439<ndash/>441.</fn> made trivial remarks on the construction of a list of primes.
+</p>
+
+<p>
+P. Valerio<!-- Original: footnote 76 --><fn xml:id="ch13-fn-76"><pubtitle>La revue scientifique de France</pubtitle>, (3), 52, 1893, 764<ndash/>5.</fn> arranged the odd numbers prime to 5 in four columns according to the endings 1, 3, 7, 9. From the first column cross out the first multiple 21 of 3, then the third following number 51, etc. Similarly for the other columns. Then use the primes 7, 11, etc., instead of 3.
+</p>
+
+<p>
+J. P. Gram<!-- Original: footnote 77 --><fn xml:id="ch13-fn-77"><pubtitle>Acta Math.</pubtitle>, 17, 1893, 301<ndash/>314. List of errors reproduced in <pubtitle>Sphinx<ndash/>Oedipe</pubtitle>, 5, 1910, 49<ndash/>51.</fn> published the computation by N. P. Bertelsen of the number of primes to ten million in intervals of 50000 or less, which led to the detection of numerous errors in the tables of Burckhardt<xref ref="ch13-fn-45" text="custom"><m>{}^{45}</m></xref> and Dase.<xref ref="ch13-fn-61" text="custom"><m>{}^{61}</m></xref>
+</p>
+
+<p>
+G. L. Bourgerel<!-- Original: footnote 78 --><fn xml:id="ch13-fn-78"><pubtitle>La revue scientifique de France</pubtitle>, (4), 1, 1894, 411<ndash/>2.</fn> gave a table with 0, 1,<ellipsis/>, 9 in the first row, 10,<ellipsis/>, 19 in the second row (with 10 under 0), etc. Then all multiples of a chosen number lie in straight lines forming a paralellogram lattice, with one branch through 0. For example, the multiples of 3 appear in the line through 0, 12, 24, 36,<ellipsis/>, the parallel through 3, 15, 27,<ellipsis/>, the parallel 21, 33, 45,<ellipsis/>; also in a second set of parallels 3, 12, 21, 30; 6, 15, 24, 33, 42, 51, 60; etc.
+</p>
+
+<p>
+E. Suchanek<!-- Original: footnote 79 --><fn xml:id="ch13-fn-79"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 103, II a, 1894, 443<ndash/>610.</fn> continued to 100 000 Simony's<xref ref="ch13-fn-73" text="custom"><m>{}^{73}</m></xref> table of primes to base 2.
+</p>
+
+<p>
+D. von Sterneck<!-- Original: footnote 80 --><fn xml:id="ch13-fn-80"><pubtitle>Anzeiger K. Akad. Wiss. Wien (Math.)</pubtitle>, 31, 1894, 2<ndash/>4. Cf. Kronecker, p. 416<!-- XREF: ch18, page 416 (PDF 434), the report on Kronecker --> below.</fn> counted the number of primes <m>100n+1</m> in each tenth of a million up to 9 million and noted the relatively small variation from one-fortieth of the total number of primes in the interval.
+</p>
+
+<p>
+H. Vollprecht<!-- Original: footnote 81 --><fn xml:id="ch13-fn-81"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 40, 1895, 118<ndash/>123.</fn> discussed the determination of the number of primes <m>\lt N</m> by use of the primes <m>\lt\sqrt{N}</m>.
+</p>
+
+<p>
+A. Cunningham and H. J. Woodall<!-- Original: footnote 82 --><fn xml:id="ch13-fn-82"><pubtitle>Report British Assoc.</pubtitle>, 1901, 553; 1903, 561; <pubtitle>Messenger Math.</pubtitle>, 31, 1901<ndash/>2, 165; 34, 1904<ndash/>5, 72, 184; 37, 1907<ndash/>8, 65<ndash/>83; 41, 1911, 1<ndash/>16.</fn> discussed the problem to find all the primes in a given range and gave many successive primes <m>\gt 9</m> million.
+</p>
+
+<p>
+They<!-- Original: footnote 82a --><fn xml:id="ch13-fn-82a"><pubtitle>Report British Assoc.</pubtitle>, 1900, 646.</fn> listed 117 primes between <m>2^{24}\pm 1020</m>.
+</p>
+
+<p>
+H. Schapira<!-- Original: footnote 82b --><fn xml:id="ch13-fn-82b"><pubtitle>Jahresber. d. Deutschen Math. Verein.</pubtitle>, 5, 1901, I, 69<ndash/>72.</fn> discussed algebraic operations equivalent to the sieve of Eratosthenes.
+</p>
+
+<p>
+*V. Di Girio, Alba, 1901, applied indeterminate analysis of the first degree to define a new sieve of Eratosthenes and to factoring.
+</p>
+
+<p>
+John Tennant<!-- Original: footnote 83 --><fn xml:id="ch13-fn-83"><pubtitle>Quar. Jour. Math.</pubtitle>, 32, 1901, 322<ndash/>342.</fn> wrote numbers to the base 900 and used auxiliary tables.
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 83a --><fn xml:id="ch13-fn-83a"><em>Ibid.</em>, 35, 1903, 10<ndash/>21; <pubtitle>Mess. Math.</pubtitle>, 36, 1907, 145<ndash/>174; 38, 1908, 81<ndash/>104; 38, 1909, 145-175<!-- The page prints a short hyphen here, where the other ranges have an en dash. -->; 39, 1909, 33<ndash/>63, 97<ndash/>128; 40, 1910, 1<ndash/>36; 45, 1915, 49<ndash/>75; <pubtitle>Proc. London Math. Soc.</pubtitle>, 27, 1896, 327; 28, 1897, 377<ndash/>9; 29, 1898, 381<ndash/>438, 518; 34, 1902, 49.</fn> gave long lists of primes between <m>9\cdot 10^6</m> and <m>10^{11}</m>.
+</p>
+
+<p>
+Ph. Jolivald<!-- Original: footnote 84 --><fn xml:id="ch13-fn-84"><pubtitle>L'intermédiaire des math.</pubtitle>, 11, 1904, 97<ndash/>98.</fn> noted that a table of all factors of the first <m>2n</m> numbers serves to tell readily whether a number <m>\lt 4n+2</m> is prime or not.
+</p>
+
+<!-- page 355 (PDF 373) -->
+<p>
+A. Cunningham<!-- Original: footnote 85 --><fn xml:id="ch13-fn-85"><pubtitle>Messenger Math.</pubtitle>, 34, 1904<ndash/>5, 24<ndash/>31; 35, 1905<ndash/>6, 24.</fn> noted errata in various factor tables.
+</p>
+
+<p>
+*J. R. Akerlund<!-- Original: footnote 85a --><fn xml:id="ch13-fn-85a"><pubtitle>Nyt Tidsskrift for Mat.</pubtitle>, Kjobenhavn, 16A, 1905, 97<ndash/>103.</fn> discussed the determination of primes by a machine.
+</p>
+
+<p>
+Gaston Tarry<!-- Original: footnote 86 --><fn xml:id="ch13-fn-86"><pubtitle>Bull. Soc. Philomathique de Paris</pubtitle>, (9), 8, 1906, 174<ndash/>6, 194<ndash/>6; 9, 1907, 56<ndash/>9. <pubtitle>Sphinx-Oedipe</pubtitle>, Nancy, 1906<ndash/>7, 39<ndash/>41.<!-- A speck above the period makes it look like a colon on the page. --> <pubtitle>Tablettes des Cotes</pubtitle>, Gauthier-Villars, Paris, 1906. <pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 36, 1907, II, 32<ndash/>42; 41, 1912, 38<ndash/>43.</fn> would use an auxiliary table (as did Barlow in 1819) to tell by the addition of two entries (<m>\lt \frac{1}{2}p</m>) if a given number <m>\lt N</m> is divisible by a chosen prime <m>p</m>. For <m>N=10000</m>, he used the base <m>b=100</m>, and gave a table showing the numerically least residues of the numbers <m>r\lt b</m> and the multiples of <m>b</m> for each prime <m>p\lt b</m>. Then <m>nb+r</m> is divisible by <m>p</m> if the residues of <m>nb</m> and <m>r</m> are equal and of opposite sign. For <m>N=100\,000</m>, he used <m>b=60060=2\cdot 91\cdot 330</m> and wrote numbers in the form <m>mb+330q+r</m>, <m>q\lt 90</m>, <m>r\lt 330</m>; or, again, <m>b=20580</m>. Ernest Lebon<!-- Original: footnote 87 --><fn xml:id="ch13-fn-87"><pubtitle>Comptes Rendus Paris</pubtitle>, 151, 1905, 78. <pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 13, 1906<ndash/>7, 74. <pubtitle>L'enseignement math.</pubtitle>, 9, 1907, 185. <pubtitle>Bull. Soc. Philomathique de Paris</pubtitle>, (9), 8, 1906, 168, 270; (9), 10, 1908, 4<ndash/>9, 66<ndash/>83; (10), 2, 1910, 171<ndash/>7. <pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 36, 1907, II, 11<ndash/>20, 49<ndash/>55; 37, 1909, 33<ndash/>6; 41, 1912, 44<ndash/>53; 43, 1914, 29<ndash/>35. <pubtitle>Rend. Accad. Lincei</pubtitle>, Rome, (5), 15, 1906, I, 439; 26, 1917, I, 401<ndash/>5. <pubtitle>Sphinx-Oedipe</pubtitle>, 1908<ndash/>9, 81, 97. <pubtitle>Bull. Sc. Math. Élém.</pubtitle>, 12, 1907, 292<ndash/>3. <pubtitle>Il Pitagora</pubtitle>, Palermo, 13, 1906<ndash/>7, 81<ndash/>91 (table serving to factor numbers from 30030 to 510 510). <pubtitle>Table de caractéristiques relatives à le base 2310 des facteurs premiers d'un nombre inférieur à 30030</pubtitle>, Paris, 1906, 32 pp. <pubtitle>Comptes Rendus Paris</pubtitle>, 159, 1914, 597<ndash/>9; 160, 1915, 758<ndash/>760; 162, 1916, 346<ndash/>8; 163, 1916, 259<ndash/>261; 164, 1917, 482<ndash/>4.</fn> used such tables with the base <m>30030=2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13</m>, or its product by 17.
+</p>
+
+<p>
+Ernest Lebon,<!-- Original: footnote 88 --><fn xml:id="ch13-fn-88"><pubtitle>Jornal de sciencias math., phys. e nat., acad. sc. Lisbona</pubtitle>, (2), 7, 1906, 209<ndash/>218.</fn> J. Deschamps,<!-- Original: footnote 89 --><fn xml:id="ch13-fn-89"><pubtitle>Bull. Soc. Philomathique de Paris</pubtitle>, (9), 9, 1907, 112<ndash/>128; 10, 1908, 10<ndash/>41.</fn> and C. A. Laisant<!-- Original: footnote 89a --><fn xml:id="ch13-fn-89a"><pubtitle>Assoc. franç.</pubtitle>, 41, 1912, 32<ndash/>7.</fn> discussed the construction of factor tables.
+</p>
+
+<p>
+J. C. Morehead<!-- Original: footnote 90 --><fn xml:id="ch13-fn-90"><pubtitle>Annals of Math.</pubtitle>, (2), 10, 1908<ndash/>9, 88<ndash/>104.</fn> extended the sieve of Eratosthenes to numbers <m>ma^k+b</m> (<m>m=1, 2, 3, \dots</m>) in any arithmetical progression. The case <m>a=2</m>, <m>b=\pm 1</m>, is discussed in detail, with remarks on the construction of a table to serve as a factor table for numbers <m>m\cdot 2^k\pm 1</m>.
+</p>
+
+<p>
+L. L. Dines<!-- Original: footnote 91 --><fn xml:id="ch13-fn-91"><em>Ibid.</em>, pp. 105<ndash/>115.</fn> treated the case <m>a=6</m>, <m>b=\pm 1</m>, and the factorization of numbers <m>m\cdot 6^k\pm 1</m>.
+</p>
+
+<p>
+D. N. Lehmer<!-- Original: footnote 92 --><fn xml:id="ch13-fn-92"><pubtitle>Factor table for the first ten millions</pubtitle>, Carnegie Inst. Wash. Pub. No. 105, 1909.</fn> gave a factor table to 10 million and listed the errata in the tables by Burckhardt, Glaisher, Dase, Dase and Rosenberg, and Kulik's tenth million, and gave references to other (shorter) lists of errata.
+</p>
+
+<p>
+E. B. Escott<!-- Original: footnote 92a --><fn xml:id="ch13-fn-92a"><pubtitle>Quar. Jour. Math.</pubtitle>, 41, 1910, 160<ndash/>7; <pubtitle>l'intermédiaire des math.</pubtitle>, 11, 1904, 65; <pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 7, 1905, 81<ndash/>5.</fn> listed 94 pairs of consecutive large numbers all of whose prime factors are small.
+</p>
+
+<p>
+L. Aubry<!-- Original: footnote 92b --><fn xml:id="ch13-fn-92b"><pubtitle>Sphinx-Oedipe</pubtitle>, 6, 1911, 187<ndash/>8; Problem of Lionnet, <pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 2, 1883, 310.</fn> proved that a group of 30 consecutive odd numbers does not contain more than 15 primes or numbers all of whose prime factors exceed 7.
+</p>
+
+<p>
+Cunningham<!-- Original: footnote 92c --><fn xml:id="ch13-fn-92c"><pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 21, 1912, 82<ndash/>3.</fn> listed the numbers of 5 digits with prime factors <m>\leqq 11</m>.
+</p>
+
+<!-- page 356 (PDF 374) -->
+<p>
+E. Lebon<!-- Original: footnote 93 --><fn xml:id="ch13-fn-93"><pubtitle>L'intermédiaire des math.</pubtitle>, 19, 1912, 237.</fn> stated that he constructed in 1911 a table of residues <m>\rho</m>, <m>\rho'</m> permitting the rapid factorization of numbers to 100 million, the manuscript being in the Bibliothèque de l'Institut.
+</p>
+
+<p>
+H. W. Stager<!-- Original: footnote 94 --><fn xml:id="ch13-fn-94"><pubtitle>University of California Public. in Math.</pubtitle>, 1, 1912, No. 1, 1<ndash/>26.</fn> gave theorems on numbers which contain no factors of the form <m>p(kp+1)</m>, where <m>k\gt 0</m> and <m>p</m> is a prime, and listed all such numbers <m>\lt 12230</m>.
+</p>
+
+<p>
+Lehmer<!-- Original: footnote 95 --><fn xml:id="ch13-fn-95"><pubtitle>List of prime numbers from 1 to 10,006,721</pubtitle>. Carnegie Inst. Wash. Pub. No. 165, 1914. The introduction gives data on the distribution of primes.</fn> listed the primes to ten million.
+</p>
+
+<p>
+A. Gérardin<!-- Original: footnote 96 --><fn xml:id="ch13-fn-96"><pubtitle>Math. Gazette</pubtitle>, 7, 1913<ndash/>4, 192<ndash/>3.</fn> discussed the finding of all primes between assigned limits by use of stencils for 3, 5, 7, 11,<ellipsis/>. He<!-- Original: footnote 97 --><fn xml:id="ch13-fn-97"><pubtitle>Assoc. franç. avanc. sc.</pubtitle>, 42, 1913, 2<ndash/>8; 43, 1914, 26<ndash/>8.</fn> described his manuscript of an auxiliary table permitting the factoring of numbers to 200 million. He<!-- Original: footnote 98a --><fn xml:id="ch13-fn-98a"><pubtitle>Sphinx-Oedipe</pubtitle>, série spéciale, No. 1, Dec., 1913.</fn> gave a five-page table serving to factor numbers of the second million. Corresponding to each prime <m>M\leqq 14867</m> is an entry <m>P</m> such that <m>N=1\,000\,000+P</m> is divisible by <m>M</m>. If a value of <m>P</m> is not in the table, <m>N</m> is prime (the <m>P</m>'s range up to 28719 and are not in their natural order). By a simple division one obtains the least odd number in any million which is divisible by the given prime <m>M\leqq 14867</m>.
+</p>
+
+<p>
+C. Boulogne<!-- Original: footnote 98 --><fn xml:id="ch13-fn-98"><em>Ibid.</em>, 43, 1914, 17<ndash/>26.</fn> made use of lists of residues modulis 30 and 300.
+</p>
+
+<p>
+H. E. Hansen<!-- Original: footnote 99 --><fn xml:id="ch13-fn-99"><pubtitle>L'enseignement math.</pubtitle>, 17, 1915, 93<ndash/>9. Cf. pp. 244<ndash/>5 for remarks by Gérardin.</fn> gave an impracticable method of forming a table of primes based on the fact that all composite numbers prime to 6 are products of two numbers <m>6x\pm 1</m>, while such a product is <m>6N\pm 1</m>, where <m>N=6xy\pm x+y</m> or <m>6xy-x-y</m>. A table of values of these <m>N</m>'s up to <m>k</m> serves to find the composite numbers up to <m>6k</m>. To apply this method to factor <m>6N\pm 1</m>, seek an expression for <m>N</m> in one of the above three forms.
+</p>
+
+<p>
+N. Alliston<!-- Original: footnote 100 --><fn xml:id="ch13-fn-100"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 28, 1915, 53.</fn> described a sieve (a modification of that by Eratosthenes) to determine the primes <m>4n+1</m> and the primes <m>4n-1</m>.
+</p>
+
+<p>
+H. W. Stager<!-- Original: footnote 101 --><fn xml:id="ch13-fn-101"><pubtitle>A Sylow factor table of the first twelve thousand numbers</pubtitle>. Carnegie Inst. Wash. Pub. No. 151, 1916.</fn> expressed each number <m>\lt 12000</m> as a product of powers of primes, and for each odd prime factor gave the values <m>\gt 0</m> of <m>k</m> for all divisors of the form <m>p(kp+1)</m>. The table thus gives a list of numbers which include the numbers of Sylow subgroups of a group of order <m>\leqq 12000</m>.
+</p>
+
+<p>
+In <xref ref="ch16" text="custom">Ch. XVI</xref> are cited the tables of factors of <m>a^2+1</m> by Euler,<m>{}^{4, 7}</m><!-- XREF: ch16, footnotes 4, 7 --> Escott,<m>{}^{58}</m><!-- XREF: ch16, footnote 58 --> Cunningham<m>{}^{63}</m><!-- XREF: ch16, footnote 63 --> and Woodall<m>{}^{64}</m><!-- XREF: ch16, footnote 64 -->; those of <m>a^2+k^2</m> (<m>k=1, \dots, 9</m>) of Gauss<m>{}^{13}</m><!-- XREF: ch16, footnote 13 -->; those of <m>y^n+1</m>, <m>y^4\pm 2</m>, <m>y^y\pm 1</m>, <m>x^y\pm y^x</m>, <m>2^q\pm q</m>, etc., of Cunningham.<m>{}^{68,\, 84\text{–}9}</m><!-- XREF: ch16, footnotes 68, 84-9 --> Concerning the sieve of Eratosthenes, see Noviomagus<xref ref="ch1-fn-29" text="custom"><m>{}^{29}</m></xref> of <xref ref="ch1" text="custom">Ch..I</xref><!-- Printed "Ch..I" with two periods. -->, Poretzky<m>{}^{66}</m><!-- XREF: ch5, footnote 66 --> of <xref ref="ch5" text="custom">Ch. V</xref>, Merlin<m>{}^{139}</m><!-- XREF: ch18, footnote 139 --> and de Polignac<m>{}^{305\text{–}7}</m><!-- XREF: ch18, footnotes 305-7 --> of <xref ref="ch18" text="custom">Ch. XVIII</xref>. Saint-Loup<xref ref="ch11-fn-13" text="custom"><m>{}^{13}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, Reymond<m>{}^{151}</m><!-- XREF: ch14, footnote 151 --> and Kempner<m>{}^{152}</m><!-- XREF: ch14, footnote 152 --> of <xref ref="ch14" text="custom">Ch. XIV</xref>, represented graphically the divisors of numbers, while Kulik<m>{}^{134}</m><!-- XREF: ch14, footnote 134 --> gave a graphical determination of primes.
+</p>
+
 </chapter>

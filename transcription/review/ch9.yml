@@ -1,0 +1,17 @@
+entry: ch9
+decisions:
+  - pdf_page: 284
+    where: "footnote 22 (Bachmann), page range of Die Elemente der Zahlentheorie"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "page range 37-39 was set with a hyphen; now <ndash/>, like every other range in the entry (161<ndash/>3 in the same footnote)"
+  - pdf_page: 291
+    where: "footnote 92 (Glaisher), second page range"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "page range 349-366 was set with a hyphen; now <ndash/>, matching 150<ndash/>6 beside it"
+summary: "Both findings were real: the page ranges in footnotes 22 and 92 used a plain hyphen instead of <ndash/>. Both are fixed and nothing else was changed."

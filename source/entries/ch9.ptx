@@ -1,8 +1,920 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: IX. Divisibility of factorials and multinomial coefficients -->
+<!-- Footnotes: each reference footnote is an fn at the mark printed on the page that carries it, -->
+<!-- preceded by its printed number.  A later (or earlier) mention of the same reference number -->
+<!-- is an xref to that fn showing the printed number as a superscript (as in ch1, ch5, ch10). -->
+<!-- Displays numbered (1), (2), ... in print have number="yes" and an Original comment; -->
+<!-- references to them are xrefs with the printed label. -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Divisibility of factorials and multinomial coefficients</title>
-    <p>
-        Not yet transcribed (printed pages 263-278).
-    </p>
+
+<!-- page 263 (PDF 281) -->
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch9-section-highest-power">
+<title>Highest Power of a Prime Dividing <m>m!</m></title>
+
+<p>
+Genty<!-- Original: footnote 1 --><fn xml:id="ch9-fn-1"><pubtitle>Hist. et Mém. Ac. R. Sc. Inscript. et Belles Lettres de Toulouse</pubtitle>, 3, 1788, 97<ndash/>101 (read Dec. 4, 1783).</fn> noted that the highest power of 2 dividing <m>(2^n)!</m> is <m>2^{2^n-1}</m>, and the quotient is <m>3^{n-1}(5\cdot 7)^{n-2}(9\cdot 11\cdot 13\cdot 15)^{n-3}(17\dots 31)^{n-4}\dots(2^n-1)</m>. In general if <m>P=2^{n_1}+2^{n_2}+\dots+2^{n_r}</m>, where the <m>n</m>'s decrease, the highest power of 2 dividing <m>P!</m> is <m>2^{P-r}</m>.
+</p>
+
+<p>
+A. M. Legendre<!-- Original: footnote 2 --><fn xml:id="ch9-fn-2"><pubtitle>Théorie des nombres</pubtitle>, ed. 2, 1808, p. 8; ed. 3, 1830, I, p. 10.</fn> proved that if <m>p^\mu</m> is the highest power of the prime <m>p</m> which divides <m>m!</m>, and if <m>[x]</m> denotes the greatest integer <m>\leqq x</m>,
+<!-- Original: (1) -->
+<md xml:id="ch9-eq-1" number="yes">\mu=\left[\frac{m}{p}\right]+\left[\frac{m}{p^2}\right]+\left[\frac{m}{p^3}\right]+\dots=\frac{m-s}{p-1},</md>
+where <m>s=a_0+\dots+a_n</m> is the sum of the digits of <m>m</m> to the base <m>p</m>:
+<md>
+<mrow>m=a_0p^n+a_1p^{n-1}+\dots+a_n \qquad (0\leqq a_i\lt p).</mrow>
+</md>
+</p>
+
+<p>
+Th. Bertram<!-- Original: footnote 3 --><fn xml:id="ch9-fn-3"><pubtitle>Einige Sätze aus der Zahlenlehre</pubtitle>, Progr. Cöln, Berlin, 1849, 18 pp.</fn> stated Legendre's result in an equivalent form.
+</p>
+
+<p>
+H. Anton<!-- Original: footnote 4 --><fn xml:id="ch9-fn-4"><pubtitle>Archiv Math. Phys.</pubtitle>, 49, 1869, 298<ndash/>9.</fn> proved that, if <m>n=vp+a</m>, <m>a\lt p</m>, <m>v\lt p</m>, and <m>p</m> is a prime,
+<md>
+<mrow>\frac{n!}{p^v}\equiv(p-1)^v a!v! \pmod{p},</mrow>
+</md>
+while, if <m>v=v'p+a'</m>, <m>a'\lt p</m>, <m>v'\lt p</m>,
+<md>
+<!-- As printed: a!a'!v!v'! (checked at 487 dpi). -->
+<mrow>\frac{n!}{p^{v+v'}}\equiv(p-1)^{v+v'}a!a'!v!v'! \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+D. André<!-- Original: footnote 5 --><fn xml:id="ch9-fn-5"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 13, 1874, 185.</fn> stated that the highest power <m>p^\mu</m> of the prime <m>p</m> dividing <m>n!</m> is given explicitly by <m>\mu=\Sigma_{k=1}^{k=\infty}[n/p^k]</m> and claimed that merely the method of finding <m>\mu</m> had been given earlier. He applied this result to prove that the product of <m>n</m> consecutive integers is divisible by <m>n!</m>.
+</p>
+
+<p>
+J. Neuberg<!-- Original: footnote 6 --><fn xml:id="ch9-fn-6"><pubtitle>Mathesis</pubtitle>, 7, 1887, 68<ndash/>69. Cf. A. J. Kempner, <pubtitle>Amer. Math. Monthly</pubtitle>, 25, 1918, 204<ndash/>10.</fn> determined the least integer <m>m</m> such that <m>m!</m> is divisible by a given power of a prime, but overlooked exceptional cases.
+</p>
+
+<p>
+L. Stickelberger<!-- Original: footnote 7 --><fn xml:id="ch9-fn-7"><pubtitle>Math. Annalen</pubtitle>, 37, 1890, 321.</fn> and K. Hensel<!-- Original: footnote 8 --><fn xml:id="ch9-fn-8"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 2, 1902, 294.</fn> gave the formula [cf. Anton<xref ref="ch9-fn-4" text="custom"><m>{}^{4}</m></xref>].
+<!-- Original: (2) -->
+<md xml:id="ch9-eq-2" number="yes">\frac{m!}{p^\mu}\equiv(-1)^\mu a_0!a_1!\dots a_n! \pmod{p}.</md>
+</p>
+
+<p>
+F. de Brun<!-- Original: footnote 9 --><fn xml:id="ch9-fn-9"><pubtitle>Arkiv för Matematik, Astr., Fysik</pubtitle>, 5, 1904, No. 25 (French).</fn> wrote <m>g[u]</m> for the exponent of the highest power of the prime <m>p</m> dividing <m>u</m>. He gave expressions for
+<md>
+<mrow>\psi(n;k)=\prod_{j=1}^{n} j^{j^k}, \qquad g[\psi(n;k)]</mrow>
+</md>
+in terms of the functions <m>h(\alpha;k)=1^k+2^k+\dots+\alpha^k</m>. A special case gives <xref ref="ch9-eq-1" text="custom">(1)</xref>.
+</p>
+
+<!-- page 264 (PDF 282) -->
+<p>
+R. D. Carmichael<!-- Original: footnote 10 --><fn xml:id="ch9-fn-10"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 14, 1907<ndash/>8, 74<ndash/>77; <pubtitle>Amer. Math. Monthly</pubtitle>, 15, 1908, 15<ndash/>17.</fn> treated the problem to find <m>m</m>, given the prime <m>p</m> and <m>s=\Sigma a_i</m>, in Legendre's formula; a given solution <m>m_2</m> leads to an infinitude of solutions <m>m_2p^k</m>, <m>k</m> arbitrary. Again, to find <m>m</m> such that <m>p^{m-t}</m> is the highest power of <m>p\gt 2</m> dividing <m>m!</m>, we have <m>m-t=(m-s)/(p-1)</m>, and see that <m>m</m> has a limited number of values; there is always at least one solution <m>m</m>.
+</p>
+
+<p>
+Carmichael<!-- Original: footnote 11 --><fn xml:id="ch9-fn-11"><em>Ibid.</em>, 15, 1908<ndash/>9, 217.</fn> used the notation <m>H\{y\}</m> for the index of the highest power of the prime <m>p</m> dividing <m>y</m>, and evaluated
+<md>
+<mrow>h=H\left\{\prod_{x=0}^{n-1}(xa+c)\right\},</mrow>
+</md>
+where <m>a</m>, <m>c</m> are relatively prime positive integers. Set <m>c_0=c</m> and let <m>i_r</m> be the least integer such that <m>i_ra+c_{r-1}</m> is divisible by <m>p</m>, the quotient being <m>c_r</m>. Let
+<md>
+<mrow>e_1=\left[\frac{n-1-i_1}{p}\right], \qquad e_r=\left[\frac{e_{r-1}-i_r}{p}\right], \quad r\gt 1.</mrow>
+</md>
+Then <m>h=\sum_{r=1}^{t-1}(e_r+1)</m>, where <m>t</m> is the least subscript for which
+<md>
+<mrow>c_t(a+c_t)(2a+c_t)\dots(e_ta+c_t)</mrow>
+</md>
+is not divisible by <m>p</m>. It follows that
+<md>
+<mrow>\left[\frac{n}{p}\right]+\left[\frac{n}{p^2}\right]+\dots\leqq h\leqq\left[\frac{n-1}{p}\right]+\left[\frac{n-1}{p^2}\right]+\dots+R,</mrow>
+</md>
+where <m>R</m> is the index of the highest power of <m>p</m> not exceeding <m>n-1</m>. If <m>n</m> is a power of <m>p</m>, <m>h=(n-1)/(p-1)</m>. But if <m>n=\delta_kp^k+\dots+\delta_1p+\delta_0</m>, <m>\delta_k\neq 0</m>, and at least one further <m>\delta</m> is not zero,
+<md>
+<mrow>\frac{n-\sigma}{p-1}\leqq h\leqq k+\frac{n-\sigma}{p-1}, \qquad \sigma=\delta_k+\dots+\delta_0.</mrow>
+</md>
+In case the first <m>x</m> for which <m>xa+c</m> is divisible by <m>p</m> gives <m>c</m> as the quotient, all the <m>c_r</m> are equal and hence all the <m>i_r</m>; then
+<md>
+<mrow>h=\left[\frac{n-1-i+p}{p}\right]+\left[\frac{n-1-i-ip+p^2}{p^2}\right]+\left[\frac{n-1-i-ip-ip^2+p^3}{p^3}\right]+\dots.</mrow>
+</md>
+The case <m>a=c=1</m> yields Legendre's<xref ref="ch9-fn-2" text="custom"><m>{}^{2}</m></xref> result. The case <m>a=2</m>, <m>c=1</m>, gives
+<md>
+<mrow>H\{1\cdot 3\cdot 5\dots(2n-1)\}=\left[\frac{2n-1+p}{2p}\right]+\left[\frac{2n-1+p^2}{2p^2}\right]+\dots.</mrow>
+</md>
+</p>
+
+<p>
+E. Stridsberg<!-- Original: footnote 12 --><fn xml:id="ch9-fn-12"><pubtitle>Arkiv för Matematik, Astr., Fysik</pubtitle>, 6, 1911, No. 34.</fn> wrote <m>H_m</m> for <xref ref="ch9-eq-1" text="custom">(1)</xref> and considered
+<md>
+<mrow>\pi_t=a(a+m)\dots(a+mt),</mrow>
+</md>
+where <m>a</m> is any integer not divisible by the positive integer <m>m</m>. Let <m>p</m> be a prime not dividing <m>m</m>. Write <m>a_j</m> for the residue of <m>aj</m> modulo <m>m</m>. He noted that, if <m>pj\equiv 1\pmod{m}</m>,
+<!-- page 265 (PDF 283) -->
+<md>
+<mrow>(p^{k+1}a_j^{k+1}-a)/m</mrow>
+</md>
+is an integer, and wrote <m>L_k</m> for its residue modulo <m>p^{k+1}</m>. Set
+<md>
+<mrow>t=\sum_{\nu=0}^{k}\tau_\nu p^\nu \quad (0\leqq\tau_\nu\leqq p-1), \qquad T_\mu=\sum_{\nu=0}^{\mu}\tau_\nu p^\nu \quad (\mu\leqq k),</mrow>
+<mrow>\Sigma_\mu=\left[\frac{p^{\mu+1}-1+T_\mu/L_\mu}{p^{\mu+1}}\right].</mrow>
+</md>
+He proved that <m>\pi_t</m> is divisible by <m>p^s</m>, where <m>s=H_t+\Sigma_{\mu=0}^{\mu=k}\Sigma_\mu</m>. If <m>\tau_\sigma</m> is the first one of the numbers <m>\tau_0, \tau_1, \dots</m> which is <m>\lt p-1</m>, <m>\pi_t</m> is divisible by <m>p^v</m>,
+<md>
+<mrow>v=H_{t+1}+A_t, \quad 0\leqq A_t=\sum_{\mu=\sigma}^{k}\Sigma_\mu\leqq k+1.</mrow>
+</md>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 13 --><fn xml:id="ch9-fn-13"><pubtitle>L'intermédiaire des math.</pubtitle>, 19, 1912, 283<ndash/>5. Text modified at suggestion of E. Maillet.</fn> proved that if <m>z^\zeta</m> is the highest power of the prime <m>z</m> dividing <m>p</m>, the number of times <m>p</m> is a factor of <m>p^n!</m> is the least of the numbers
+<md>
+<mrow>\frac{p^n}{z^{\zeta n}}\cdot\frac{z^{\zeta n-\zeta+1}-1}{z-1},</mrow>
+</md>
+for the various primes <m>z</m> dividing <m>p</m>.
+</p>
+
+<p>
+W. Jänichen<!-- Original: footnote 14 --><fn xml:id="ch9-fn-14"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 13, 1908, 361; 24, 1916, 86<ndash/>7.</fn> stated and G. Szegö proved that
+<md>
+<mrow>\Sigma\mu(n/d)\nu(d)=\phi(n)/(p-1),</mrow>
+</md>
+summed for the divisors <m>d</m> of <m>n</m>, where <m>\nu(d)</m> is the exponent of the highest power of <m>p</m> (a prime factor of <m>n</m>) which divides <m>d!</m>, for <m>\mu</m> as in <xref ref="ch19" text="custom">Ch. XIX</xref>.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch9-section-integral-quotients">
+<title>Integral Quotients Involving Factorials</title>
+
+<p>
+Th. Schönemann<!-- Original: footnote 18 (footnotes 15-17 are not printed in this chapter) --><fn xml:id="ch9-fn-18"><pubtitle>Jour. für Math.</pubtitle>, 19, 1839, 231<ndash/>243.</fn> proved, by use of symmetric functions of <m>p</m>th roots of unity, that if <m>\delta</m> is the g. c. d. of <m>\mu, \nu, \dots</m>,<!-- A speck above the comma after ν; not a mark. -->
+<md>
+<mrow>\frac{\delta\cdot(m-1)!}{\mu!\nu!\dots}=\text{integer}, \qquad (m=\mu+\nu+\dots).</mrow>
+</md>
+He gave (p. 289) an arithmetical proof by showing that the fractions obtained by replacing <m>\delta</m> by <m>\mu, \nu, \dots</m> are integers.
+</p>
+
+<p>
+A. Cauchy<!-- Original: footnote 19 --><fn xml:id="ch9-fn-19"><pubtitle>Comptes Rendus Paris</pubtitle>, 12, 1841, 705<ndash/>7; <pubtitle>Oeuvres</pubtitle>, (1), 6, 109.</fn> proved the last theorem and that
+<md>
+<mrow>\frac{(a+2b+\dots+nk)\cdot(m-1)!}{a!\dots k!}=\text{integer}, \quad (m=a+\dots+k).</mrow>
+</md>
+</p>
+
+<p>
+D. André<!-- Original: footnote 20 --><fn xml:id="ch9-fn-20"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 11, 1872, 314.</fn> noted that, except when <m>n=1</m>, <m>a=4</m>, <m>n(n+1)\dots(na-1)</m> is not or is divisible by <m>a^n</m> according as <m>a</m> is a prime or not.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 21 --><fn xml:id="ch9-fn-21"><em>Ibid.</em>, (2), 13, 1874, 207, 253. Arith. proofs, <pubtitle>Amer. Math. Monthly</pubtitle>, 18, 1911, 41<ndash/>3.</fn> found by use of elliptic functions that
+<md>
+<mrow>\frac{(m+n-1)!}{m!n!}, \qquad \frac{(2m)!(2n)!}{m!n!(m+n)!}</mrow>
+</md>
+are integers, provided <m>m</m>, <m>n</m> are relatively prime in the first fraction.
+</p>
+
+<!-- page 266 (PDF 284) -->
+<p>
+P. Bachmann<!-- Original: footnote 22 --><fn xml:id="ch9-fn-22"><pubtitle>Zeitschrift Math. Phys.</pubtitle>, 20, 1875, 161<ndash/>3. <pubtitle>Die Elemente der Zahlentheorie</pubtitle>, 1892, 37<ndash/>39.</fn> gave arithmetical proofs of Catalan's results.
+</p>
+
+<p>
+D. André<!-- Original: footnote 23 --><fn xml:id="ch9-fn-23"><pubtitle>Bull. Soc. Math. France</pubtitle>, 1, 1875, 84.</fn> proved that, if <m>\alpha_1, \dots, \alpha_n</m> have the sum <m>N</m> and if <m>k</m> of the <m>\alpha</m>'s are not divisible by the integer <m>\gt 1</m> which divides the greatest number of the <m>\alpha</m>'s, then <m>(N-k)!</m> is divisible by <m>\alpha_1!\dots\alpha_n!</m>.
+</p>
+
+<p>
+J. Bourguet<!-- Original: footnote 24 --><fn xml:id="ch9-fn-24"><pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 14, 1875, 89; he wrote <m>\Gamma(n)</m> incorrectly for <m>n!</m>; see p. 179.<!-- XREF: ch6, page 179 (PDF 197), probably; what it points to is not clear --></fn> proved that, if <m>k\geqq 2</m>,
+<md>
+<mrow>\frac{(km_1)!\,(km_2)!\dots(km_k)!}{m_1!\dots m_k!\,(m_1+\dots+m_k)!}=\text{integer}.</mrow>
+</md>
+</p>
+
+<p>
+M. Weill<!-- Original: footnote 25 --><fn xml:id="ch9-fn-25"><pubtitle>Comptes Rendus Paris</pubtitle>, 93, 1881, 1066; <pubtitle>Mathesis</pubtitle>, 2, 1882, 48; 4, 1884, 20; Lucas, <pubtitle>Théorie des nombres</pubtitle>, 1891, 365, ex. 3. Proof by induction, <pubtitle>Amer. M. Monthly</pubtitle>, 17, 1910, 147.</fn> proved that the multinomial coefficient <m>(tq)!\div(q!)^t</m> is divisible by <m>t!</m>.
+</p>
+
+<p>
+Weill<!-- Original: footnote 26 --><fn xml:id="ch9-fn-26"><pubtitle>Bull. Soc. Math. France</pubtitle>, 9, 1880<ndash/>1, 172. Special case, <pubtitle>Amer. M. Monthly</pubtitle>, 23, 1916, 352<ndash/>3.</fn> stated that the following expression is an integer:
+<md>
+<mrow>\frac{(\alpha+\beta+\dots+pq+p_1q_1+\dots+rst)!}{\alpha!\beta!\dots(p!)^qq!(p_1!)^{q_1}q_1!\dots(r!)^{st}(s!)^tt!}.</mrow>
+</md>
+</p>
+
+<p>
+Weill<!-- Original: footnote 27 --><fn xml:id="ch9-fn-27"><pubtitle>Mathesis</pubtitle>, 2, 1882, 48; proof by Liénard, 4, 1884, 20<ndash/>23.</fn> stated the special case that <m>(\alpha+\beta+pq+rs)!</m> is divisible by <m>\alpha!\beta!(q!)^pp!(s!)^rr!</m>.
+</p>
+
+<p>
+D. André<!-- Original: footnote 28 --><fn xml:id="ch9-fn-28"><pubtitle>Comptes Rendus Paris</pubtitle>, 94, 1882, 426.</fn> proved that <m>(tq)!\div(q!)^t</m> is divisible by <m>(t!)^k</m> if for every prime <m>p</m> the sum of the digits of <m>q</m> to base <m>p</m> is <m>\geqq k</m>.
+</p>
+
+<p>
+Ch. Hermite<!-- Original: footnote 29 --><fn xml:id="ch9-fn-29"><pubtitle>Faculté des Sc. de Paris, Cours de Hermite</pubtitle>, 1882, 138; ed. 3, 1887, 175; ed. 4, 1891, 196. Cf. Catalan, <pubtitle>Mém. Soc. Sc. de Liège</pubtitle>, (2), 13, 1886, 262<ndash/>4 (<m>=</m> <pubtitle>Mélanges Math.</pubtitle>); Heine.<!-- The page prints the mark 29a (checked at 600 dpi); Heine's note is 39a, on p. 267. --><xref ref="ch9-fn-39a" text="custom"><m>{}^{29a}</m></xref></fn> proved that <m>n!</m> divides
+<md>
+<mrow>m(m+k)(m+2k)\dots\{m+(n-1)k\}k^{n-1}.</mrow>
+</md>
+</p>
+
+<p>
+C. de Polignac<!-- Original: footnote 30 --><fn xml:id="ch9-fn-30"><pubtitle>Comptes Rendus Paris</pubtitle>, 96, 1883, 485<ndash/>7. Cf. Bachmann, <pubtitle>Niedere Zahlentheorie</pubtitle>, I, 1902, 59<ndash/>62.</fn> gave a simple proof of the theorem by Weill<xref ref="ch9-fn-25" text="custom"><m>{}^{25}</m></xref> and expressed the generalization by André<xref ref="ch9-fn-28" text="custom"><m>{}^{28}</m></xref> in another and more general form.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 31 --><fn xml:id="ch9-fn-31"><pubtitle>Atti Accad. Pont. Nouvi Lincei</pubtitle>, 37, 1883<ndash/>4, 110<ndash/>3.</fn> noted that, if <m>s</m> is the number of powers of 2 having the sum <m>a+b</m>,
+<md>
+<mrow>\frac{(2a)!\,(2b)!}{a!\,b!(a+b)!}</mrow>
+</md>
+is an even integer and the product of <m>2^s</m> by an odd number.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 32 --><fn xml:id="ch9-fn-32"><pubtitle>Mathesis</pubtitle>, 3, 1883, 48; proof by Cesàro, p. 118.</fn> noted that, if <m>n=a+b+\dots+t</m>,
+<md>
+<mrow>\frac{n!(n+t)}{a!\,b!\dots t!}</mrow>
+</md>
+is divisible by <m>a+t, b+t, \dots, a+b+t, \dots, a+b+c+t, \dots</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 33 --><fn xml:id="ch9-fn-33"><em>Ibid.</em>, 5, 1885, 84.</fn> stated and Neuberg proved that <m>\binom{n}{p}</m> is divisible by <m>n(n-1)</m> if <m>p</m> is prime to <m>n(n-1)</m>, and <m>p-1</m> prime to <m>n-1</m>; and divisible by <m>(p+1)\times(p+2)</m> if <m>p+1</m> is prime to <m>n+1</m>, and <m>p+2</m> is prime to <m>(n+1)(n+2)</m>.
+</p>
+
+<!-- page 267 (PDF 285) -->
+<p>
+E. Catalan<!-- Original: footnote 34 --><fn xml:id="ch9-fn-34"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 4, 1885, 487. Proof by Landau, (4), 1, 1901, 282.</fn> noted that
+<md>
+<mrow>\binom{2n-2p}{n-p}^2\binom{2p}{p}^2\div\binom{n}{p}=\text{integer}.</mrow>
+</md>
+</p>
+
+<p>
+F. Gomes Teixeira<!-- Original: footnote 35 --><fn xml:id="ch9-fn-35"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 2 1885, 265<ndash/>8.<!-- As printed: no comma after "2". --></fn> discussed the result due to Weill.<xref ref="ch9-fn-26" text="custom"><m>{}^{26}</m></xref>
+</p>
+
+<p>
+De Presle<!-- Original: footnote 36 --><fn xml:id="ch9-fn-36"><pubtitle>Bull. Soc. Math. France</pubtitle>, 16, 1887<ndash/>8, 159.</fn> proved that
+<md>
+<mrow>\frac{(k+1)(k+2)\dots(k+hl)}{l!(h!)^l}=\text{integer},</mrow>
+</md>
+being the product of an evident integer by <m>(hl)!/\{l!(h!)^l\}</m>.<!-- A dot in the right margin of the page; not part of the text. -->
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 37 --><fn xml:id="ch9-fn-37"><pubtitle>Mém. Soc. Roy. Sc. Liège</pubtitle>, (2), 15, 1888, 111 (<pubtitle>Mélanges Math.</pubtitle> III). <pubtitle>Mathesis</pubtitle>, 9, 1889, 170.</fn> noted that, if <m>n</m> is prime to 6,
+<md>
+<mrow>\frac{(2n-4)!}{n!(n-2)!}=\text{integer}.</mrow>
+</md>
+</p>
+
+<p>
+H. W. Lloyd Tanner<!-- Original: footnote 38 --><fn xml:id="ch9-fn-38"><pubtitle>Proc. London Math. Soc.</pubtitle>, 20, 1888<ndash/>9, 287.</fn> proved that
+<md>
+<mrow>\frac{\{(\lambda_1+\dots+\lambda_h)g\}!}{(\lambda_1!\dots\lambda_h!)^g(g!)^h}=\text{integer}.</mrow>
+</md>
+</p>
+
+<p>
+L. Gegenbauer stated and J. A. Gmeiner<!-- Original: footnote 39 --><fn xml:id="ch9-fn-39"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 1, 1890, 159<ndash/>162.</fn> proved arithmetically that, if <m>n=\Sigma_{j=1}^{j=r}a_{j1}a_{j2}\dots a_{js}</m>, the product
+<md>
+<mrow>m(m+k)(m+2k)\dots\{m+(n-1)k\}k^{n-r}</mrow>
+</md>
+is divisible by
+<md>
+<mrow>\prod_{j=1}^{r}\ \prod_{\nu=1}^{s}(a_{j\nu}!)^{a_{j\nu+1}\dots a_{js}},</mrow>
+</md>
+where <m>m, k, n, a_{11}, \dots, a_{rs}</m> are positive integers. This gives Hermite's<xref ref="ch9-fn-29" text="custom"><m>{}^{29}</m></xref> result by taking <m>r=s=1</m>. The case <m>m=k=1</m>, <m>s=2</m>, is included in the result by Weill.<xref ref="ch9-fn-26" text="custom"><m>{}^{26}</m></xref>
+</p>
+
+<p>
+Heine<!-- Original: footnote 39a --><fn xml:id="ch9-fn-39a"><pubtitle>Jour. für Math.</pubtitle>, 45, 1853, 287<ndash/>8. Cf. <pubtitle>Math. Quest. Educ. Times</pubtitle>, 56, 1892, 62<ndash/>63.</fn> and A. Thue<!-- Original: footnote 40 --><fn xml:id="ch9-fn-40"><pubtitle>Archiv for Math. og Natur.</pubtitle>, Kristiania, 14, 1890, 247<ndash/>250.</fn> proved that a fraction, whose denominator is <m>k!</m> and whose numerator is a product of <m>k</m> consecutive terms of an arithmetical progression, can always be reduced until the new denominator contains only such primes as divide the difference of the progression [a part of Hermite's<xref ref="ch9-fn-29" text="custom"><m>{}^{29}</m></xref> result].
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 41 --><fn xml:id="ch9-fn-41"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 10, 1891, 93.</fn> noted that, if <m>P</m> be the product of the primes between <m>(p-1)/2</m> and <m>p+1</m>, while <m>n</m> is any integer not divisible by the prime <m>p</m>,
+<md>
+<mrow>(n-1)(n-2)\dots(n-p+1)P/p\equiv 0 \pmod{P}.</mrow>
+</md>
+</p>
+
+<p>
+S. Pincherle<!-- Original: footnote 42 --><fn xml:id="ch9-fn-42"><pubtitle>Rendiconto Sess. Accad. Sc. Istituto di Bologna</pubtitle>, 1892<ndash/>3, 17.</fn> noted that, if <m>n</m> is a prime,
+<md>
+<mrow>P=(x+1)(x+2)\dots(x+n-1)</mrow>
+</md>
+is divisible by <m>n</m> and, if <m>x</m> is not divisible by <m>n</m>, by <m>n!</m>. If <m>n=\Pi p^\alpha</m>, <m>P</m> is divisible
+<!-- page 268 (PDF 286) -->
+by <m>n!</m> if and only if divisible by <m>\Pi p^{\alpha+\beta}</m>,<!-- The exponent letter is small; its round bowl without a stem (600 dpi), and the pairing with beta, read as alpha. --> where <m>\beta</m> is the exponent of the power of <m>p</m> dividing <m>(n-1)!</m>.
+</p>
+
+<p>
+G. Bauer<!-- Original: footnote 43 --><fn xml:id="ch9-fn-43"><pubtitle>Sitzungsber. Ak. Wiss. München (Math.)</pubtitle>, 24, 1894, 346<ndash/>8.</fn> proved that the multinomial coefficient <m>(n+n_1+n_2+\dots)!\div\{n!n_1!\dots\}</m> is an integer, and is even if two or more <m>n</m>'s are equal.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 44 --><fn xml:id="ch9-fn-44"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 19, 1900, 344<ndash/>362, 576; (4), 1, 1901, 282; <pubtitle>Archiv Math. Phys.</pubtitle>, (3), 1, 1901, 138. Correction, Landau.<xref ref="ch9-fn-53" text="custom"><m>{}^{53}</m></xref></fn> generalized most of the preceding results. For integers <m>a_{ij}</m>, <m>b_{ij}</m>, each <m>\geqq 0</m>, and positive integers <m>x_j</m>, set
+<md>
+<mrow>f=\frac{u_1!\dots u_m!}{v_1!\dots v_n!}, \qquad u_i=\sum_{j=1}^{r}a_{ij}x_j, \qquad v_i=\sum_{j=1}^{r}b_{ij}x_j.</mrow>
+</md>
+Then <m>f</m> is an integer if and only if
+<md>
+<!-- As printed: no brackets round u_i and v_i (checked at 600 dpi). -->
+<mrow>\sum_{i=1}^{m}u_i\geqq\sum_{i=1}^{n}v_i</mrow>
+</md>
+for all real values of the <m>x_j</m> for which <m>0\leqq x_j\leqq 1</m>. A new example is
+<md>
+<mrow>\frac{(4m)!(4n)!}{m!n!(2m+n)!(m+2n)!}=\text{integer}.</mrow>
+</md>
+</p>
+
+<p>
+P. A. MacMahon<!-- Original: footnote 45 --><fn xml:id="ch9-fn-45"><pubtitle>Trans. Cambr. Phil. Soc.</pubtitle>, 18, 1900, 12<ndash/>34.</fn> treated the problem to find all <m>\alpha</m>'s for which
+<md>
+<mrow>\left(\frac{n+1}{1}\right)^{\alpha_1}\left(\frac{n+2}{2}\right)^{\alpha_2}\dots\left(\frac{n+m}{m}\right)^{\alpha_m}</mrow>
+</md>
+is an integer for all values of <m>n</m>; in particular, to find those <q>ground forms</q> from which all the forms may be generated by multiplication. For <m>m=2</m>, the ground forms have <m>(\alpha_1, \alpha_2)=(1, 0)</m> or <m>(1, 1)</m>. For <m>m=3</m>, the additional ground forms are <m>(1, 1, 1)</m>, <m>(1, 2, 1)</m>, <m>(1, 3, 1)</m>. For <m>m=4</m>, there are 3 new ground forms; for <m>m=5</m>, 13 new.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 46 --><fn xml:id="ch9-fn-46"><pubtitle>Proc. London Math. Soc.</pubtitle>, 32, 1900, 172.</fn> noted that, if <m>B_p(x)</m> is Bernoulli's function, <em>i. e.</em>, the polynomial expression in <m>x</m> for <m>1^{p-1}+2^{p-1}+\dots+(x-1)^{p-1}</m> [Bernoulli<xref ref="ch5-fn-150a" text="custom"><m>{}^{150a}</m></xref> of <xref ref="ch5" text="custom">Ch. V</xref>],
+<md>
+<mrow>x(x+1)\dots(x+p-1)/p\equiv B_p(x)-x \pmod{p}.</mrow>
+</md>
+He gave (<em>ibid.</em>, 33, 1901, 29) related congruences involving the left member and <m>B_{p-1}(x)</m>.
+</p>
+
+<p>
+Glaisher<!-- Original: footnote 47 --><fn xml:id="ch9-fn-47"><pubtitle>Messenger Math.</pubtitle>, 30, 1900<ndash/>1, 71<ndash/>92.</fn> noted that, if <m>r</m> is not divisible by the odd prime <m>p</m>, and <m>l=kp+t</m>, <m>0\leqq t\lt p</m>,
+<md>
+<mrow>l(r+l)(2r+l)\dots\{(p-1)r+l\}/p\equiv-\left\{\left[\frac{t}{p}\right]_r+k\right\} \pmod{p},</mrow>
+</md>
+where <m>[t/p]_r</m> denotes the least positive root of <m>px\equiv t\pmod{r}</m>. The residues mod <m>p^3</m> of the same product <m>l(r+l)\dots</m> are found to be complicated.
+</p>
+
+<p>
+E. Maillet<!-- Original: footnote 48 --><fn xml:id="ch9-fn-48"><pubtitle>Mém. Prés. Ac. Sc. Paris</pubtitle>, (2), 32, 1902, No. 8, p. 19.</fn> gave a group of order <m>t!(q!)^t</m> contained in the symmetric group on <m>tq</m> letters, whence follows Weill's<xref ref="ch9-fn-25" text="custom"><m>{}^{25}</m></xref> result.
+</p>
+
+<!-- page 269 (PDF 287) -->
+<p>
+M. Jenkins<!-- Original: footnote 48a --><fn xml:id="ch9-fn-48a"><pubtitle>Quar. Jour. Math.</pubtitle>, 33, 1902, 174<ndash/>9.</fn> counted in two ways the arrangements of <m>n=\phi f+\gamma g+\dots</m> elements in <m>\phi</m> cycles of <m>f</m> letters each, <m>\gamma</m> cycles of <m>g</m> letters, <m>\dots</m>, where <m>f, g, \dots</m> are distinct integers <m>\gt 1</m>, and obtained the result
+<md>
+<mrow>\frac{n!}{f^\phi\phi!g^\gamma\gamma!\dots}=n!\left(\frac{1}{2!}-\frac{1}{3!}+\frac{1}{4!}-\dots+(-1)^n\frac{1}{n!}\right).</mrow>
+</md>
+</p>
+
+<p>
+C. de Polignac<!-- Original: footnote 49 --><fn xml:id="ch9-fn-49"><pubtitle>Bull. Soc. Math. France</pubtitle>, 32, 1904, 5<ndash/>43.</fn> investigated at length the highest power of <m>n!</m> dividing <m>(nx)!/(x!)^n</m>. Let <m>n_p</m> be the sum of the digits of <m>n</m> to base <m>p</m>. Then
+<md>
+<mrow>(x+n)_p=x_p+n_p-k(p-1), \qquad (xn)_p=x_p\cdot n_p-k'(p-1),</mrow>
+</md>
+where <m>k</m> is the number of units <q>carried</q> in making the addition <m>x+n</m>, and <m>k'</m> the corresponding number for the multiplication <m>x\cdot n</m>.
+</p>
+
+<p>
+E. Schönbaum<!-- Original: footnote 50 --><fn xml:id="ch9-fn-50"><pubtitle>Casopis</pubtitle>, Prag, 34, 1905, 265<ndash/>300 (Bohemian).</fn> gave a simplified exposition of Landau's first paper.<xref ref="ch9-fn-44" text="custom"><m>{}^{44}</m></xref>
+</p>
+
+<p>
+S. K. Maitra<!-- Original: footnote 51 --><fn xml:id="ch9-fn-51"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 12, 1907, 84<ndash/>5.</fn> proved that <m>(n-1)(2n-1)\dots\{(n-2)n-1\}</m> is divisible by <m>(n-1)!</m> if and only if <m>n</m> is a prime.
+</p>
+
+<p>
+E. Stridsberg<!-- Original: footnote 52 --><fn xml:id="ch9-fn-52"><pubtitle>Acta Math.</pubtitle>, 33, 1910, 243.</fn> gave a very elementary proof of Hermite's<xref ref="ch9-fn-29" text="custom"><m>{}^{29}</m></xref> result.
+</p>
+
+<p>
+E. Landau<!-- Original: footnote 53 --><fn xml:id="ch9-fn-53"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 13, 1913, 353<ndash/>5.</fn> corrected an error in his<xref ref="ch9-fn-44" text="custom"><m>{}^{44}</m></xref> proof of the result in No. III of his paper, no use of which had been made elsewhere.
+</p>
+
+<p>
+Birkeland<xref ref="ch11-fn-18" text="custom"><m>{}^{18}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref> noted that a product of <m>2^pk</m> consecutive odd integers is <m>\equiv 1\pmod{2^p}</m>.
+</p>
+
+<p>
+Among the proofs that binomial coefficients are integers may be cited those by:
+<ul marker="">
+<li>G. W. Leibniz, <pubtitle>Math. Schriften</pubtitle>, pub. by C. I. Gerhardt, 7, 1863, 102.</li>
+<li>B. Pascal, <pubtitle>Oeuvres</pubtitle>, 3, 1908, 278<ndash/>282.</li>
+<li>Gioachino Pessuti, <pubtitle>Memorie di Mat. Soc. Italiana</pubtitle>, 11, 1804, 446.</li>
+<li>W. H. Miller, <pubtitle>Jour. für Math.</pubtitle>, 13, 1835, 257.</li>
+<li>S. S. Greatheed, <pubtitle>Cambr. Math. Jour.</pubtitle>, 1, 1839, 102, 112.</li>
+</ul>
+</p>
+
+<p>
+Proofs that multinomial coefficients are integers were given by:
+<ul marker="">
+<li>C. F. Gauss, <pubtitle>Disq. Arith.</pubtitle>, 1801, art. 41.</li>
+<li>Lionnet, <pubtitle>Complément des éléments d'arith.</pubtitle>, Paris, 1857, 52.</li>
+<li>V. A. Lebesgue, <pubtitle>Nouv. Ann. Math.</pubtitle>, (2), 1, 1862, 219, 254.</li>
+</ul>
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch9-section-product-differences">
+<title>Factorials Dividing the Product of Differences of <m>r</m> Integers</title>
+
+<p>
+H. W. Segar<!-- Original: footnote 60 (footnotes 54-59 are not printed in this chapter) --><fn xml:id="ch9-fn-60"><pubtitle>Messenger Math.</pubtitle>, 22, 1892<ndash/>3, 59.</fn> noted that the product of the differences of any <m>r</m> distinct integers is divisible by <m>(r-1)!(r-2)!\dots 2!</m>. For the special case of the integers <m>1, 2, \dots, n, r+1</m>, the theorem shows that the product of any <m>n</m> consecutive integers is divisible by <m>n!</m>.
+</p>
+
+<p>
+A. Cayley<!-- Original: footnote 61 --><fn xml:id="ch9-fn-61"><pubtitle>Messenger Math.</pubtitle> 22, 1892<ndash/>3, p. 186. Cf. Hermite.<xref ref="ch9-fn-29" text="custom"><m>{}^{29}</m></xref></fn> used Segar's theorem to prove that
+<md>
+<mrow>m(m-n)\dots(m-\overline{r-1}\,n)\cdot n^r</mrow>
+</md>
+is divisible by <m>r!</m> if <m>m</m>, <m>n</m> are relatively prime [a part of Hermite's<xref ref="ch9-fn-29" text="custom"><m>{}^{29}</m></xref> result].
+</p>
+
+<p>
+Segar<!-- Original: footnote 62 --><fn xml:id="ch9-fn-62"><em>Ibid.</em>, 23, 1893<ndash/>4, 31. Results cited in <pubtitle>l'intermédiaire des math.</pubtitle>, 2, 1895, 132<ndash/>3, 200; 5, 1898, 197; 8, 1901, 145.</fn> gave another proof of his theorem. Applying it to the set
+<!-- page 270 (PDF 288) -->
+<m>a, a+N, \dots, a+N^n</m>, we conclude that the product of their differences is divisible by <m>n!(n-1)!\dots 2!=\nu</m>. But the product equals
+<md>
+<mrow>P=(N-1)^{n-1}\,(N^2-1)^{n-2}\dots(N^{n-2}-1)^2(N^{n-1}-1),</mrow>
+</md>
+multiplied by a power of <m>N</m>. Hence, if <m>N</m> is prime to <m>n!</m>, <m>P</m> is divisible by <m>\nu</m>; in any case a least number <m>\lambda</m> is found such that <m>N^\lambda P</m> is divisible by <m>\nu</m>. It is shown that the product of the differences of <m>m_1, \dots, m_k</m> is divisible by <m>k!(k-1)!\dots 2!</m> if there be any integer <m>p</m> such that <m>m_1+p, \dots, m_k+p</m> are relatively prime to each of <m>1, 2, \dots, k</m>. It is proved that the product of any <m>n</m> distinct integers multiplied by the product of all their differences is a multiple of <m>n!(n-1)!\dots 2!</m>.
+</p>
+
+<p>
+E. de Jonquières<!-- Original: footnote 63 --><fn xml:id="ch9-fn-63"><pubtitle>Comptes Rendus Paris</pubtitle>, 120, 1895, 408<ndash/>10, 534<ndash/>7.</fn> and F. J. Studnička<!-- Original: footnote 64 --><fn xml:id="ch9-fn-64"><pubtitle>Vestnik. Ceske Ak.</pubtitle>, 7, 1898, No. 3, 165 (Bohemian).<!-- As printed: a point after "Vestnik", faint but present (390 dpi). --></fn> proved the last theorem.
+</p>
+
+<p>
+E. B. Elliott<!-- Original: footnote 65 --><fn xml:id="ch9-fn-65"><pubtitle>Messinger Math.</pubtitle>, 27, 1897<ndash/>8, 12<ndash/>15.<!-- As printed: "Messinger" (390 dpi). --></fn> proved Segar's theorem in the form: The product of the differences of <m>n</m> distinct numbers is divisible by the product of the differences of <m>0, 1, \dots, n-1</m>. He added the new theorems: The product of the differences of <m>n</m> distinct squares is divisible by the product of the differences of <m>0^2, 1^2, \dots, (n-1)^2</m>; that for the squares of <m>n</m> distinct odd numbers, multiplied by the product of the <m>n</m> numbers, is divisible by the product of the differences of the squares of the first <m>n</m> odd numbers, multiplied by their product.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch9-section-residues-multinomial">
+<title>Residues of Multinomial Coefficients</title>
+
+<p>
+Leibniz<m>{}^{4,\,7}</m><!-- XREF: ch3, footnotes 4, 7 --> of <xref ref="ch3" text="custom">Ch. III</xref> noted that the coefficients in <m>(\Sigma a)^p-\Sigma a^p</m> are divisible by <m>p</m>.
+</p>
+
+<p>
+Ch. Babbage<!-- Original: footnote 69 (footnotes 66-68 are not printed in this chapter) --><fn xml:id="ch9-fn-69"><pubtitle>Edinburgh Phil. Jour.</pubtitle>, 1, 1819, 46.</fn> proved that, if <m>n</m> is a prime, <m>\binom{2n-1}{n-1}-1</m> is divisible by <m>n^2</m>, while <m>\binom{p+n}{p}-1</m> is divisible by <m>p</m> if and only if <m>p</m> is a prime.
+</p>
+
+<p>
+G. Libri<!-- Original: footnote 70 --><fn xml:id="ch9-fn-70"><pubtitle>Jour. für Math.</pubtitle>, 9, 1832, 73. Proofs by Stern, 12, 1834, 288.</fn> noted that, if <m>m=6p+1</m> is a prime,
+<md>
+<mrow>6p-\binom{6p}{3}3+\binom{6p}{5}3^2-\dots\equiv 0,</mrow>
+<mrow>2^{6p-2}+6p-1-\binom{6p-1}{3}3+\binom{6p-1}{5}3^2-\dots\equiv 0 \pmod{m}.</mrow>
+</md>
+</p>
+
+<p>
+E. Kummer<!-- Original: footnote 71 --><fn xml:id="ch9-fn-71"><em>Ibid.</em>, 44, 1852, 115<ndash/>6. Cayley, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 10, 1868, 88<ndash/>9.</fn> determined the highest power <m>p^N</m> of a prime <m>p</m> dividing
+<md>
+<mrow>\frac{(A+B)!}{A!\,B!}, \qquad A\equiv a_0+a_1p+\dots+a_lp^l, \quad B\equiv b_0+b_1p+\dots+b_lp^l,</mrow>
+</md>
+where the <m>a_i</m> and <m>b_i</m> belong to the set <m>0, 1, \dots, p-1</m>. We may determine <m>c_i</m> in this set and <m>\epsilon_i=0</m> or 1 such that
+<!-- Original: (3) -->
+<md xml:id="ch9-eq-3" number="yes">a_0+b_0=\epsilon_0p+c_0, \qquad \epsilon_0+a_1+b_1=\epsilon_1p+c_1, \qquad \epsilon_1+a_2+b_2=\epsilon_2p+c_2, \dots.</md>
+Multiply the first equation by 1, the second by <m>p</m>, the third by <m>p^2</m>, etc., and add. Thus
+<md>
+<mrow>A+B=c_0+c_1p+\dots+c_lp^l+\epsilon_lp^{l+1}.</mrow>
+</md>
+<!-- page 271 (PDF 289) -->
+Hence, by Legendre's formula <xref ref="ch9-eq-1" text="custom">(1)</xref>,
+<md>
+<mrow>(p-1)N=A+B-\gamma-\epsilon_l-(A-\alpha)-(B-\beta), \quad \alpha=\Sigma a_i, \quad \beta=\Sigma b_i, \quad \gamma=\Sigma c_i.</mrow>
+</md>
+Insert the value of <m>\alpha+\beta</m> obtained by adding equations <xref ref="ch9-eq-3" text="custom">(3)</xref>. Thus
+<md>
+<mrow>N=\epsilon_0+\epsilon_1+\dots+\epsilon_l.</mrow>
+</md>
+</p>
+
+<p>
+A. Genocchi<!-- Original: footnote 72 --><fn xml:id="ch9-fn-72"><pubtitle>Nouv. Ann. Math.</pubtitle>, 14, 1855, 241<ndash/>3.</fn> proved that, if <m>m</m> is the sum of <m>n</m> integers <m>a, b, \dots, k</m>, each divisible by <m>p-1</m>, and if <m>m\lt p^n-1</m>, then <m>m!\div\{a!b!\dots k!\}</m> is divisible by the prime <m>p</m>.
+</p>
+
+<p>
+J. Wolstenholme<!-- Original: footnote 73 --><fn xml:id="ch9-fn-73"><pubtitle>Quar. Jour. Math.</pubtitle>, 5, 1862, 35<ndash/>9. For mod. <m>n^2</m>, <pubtitle>Math. Quest. Educ. Times</pubtitle>, (2), 3, 1903, 33.</fn> proved that <m>\binom{2n-1}{n-1}\equiv 1\pmod{n^3}</m> if <m>n</m> is a prime <m>\gt 3</m>.
+</p>
+
+<p>
+H. Anton<xref ref="ch9-fn-4" text="custom"><m>{}^{4}</m></xref> (303<ndash/>6) proved that if <m>n=vp+a</m>, <m>r=wp+b</m>, where <m>a, b, v, w</m> are all less than the prime <m>p</m>,
+<md>
+<mrow>\binom{n}{r}\equiv\binom{a}{b}\binom{v}{w}, \qquad \frac{1}{p}\binom{n}{r}\equiv\frac{1}{p}\binom{p+a}{b}\binom{v-1}{w}v \pmod{p},</mrow>
+</md>
+according as <m>a\geqq b</m> or <m>a\lt b</m>.
+</p>
+
+<p>
+M. Jenkins<!-- Original: footnote 73a --><fn xml:id="ch9-fn-73a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 12, 1869, 29.</fn> considered for an odd prime <m>p</m> the sum
+<md>
+<mrow>\sigma_r=\Sigma\binom{(m+n)r}{mr+k(p-1)},</mrow>
+</md>
+extended over all the integers <m>k</m> between <m>nr/(p-1)</m> and <m>-mr/(p-1)</m>, inclusive, and proved that <m>\sigma_r\equiv\sigma_\rho\pmod{p}</m> if the g. c. d. of <m>r</m>, <m>p-1</m> equals that of <m>\rho</m>, <m>p-1</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 74 --><fn xml:id="ch9-fn-74"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 1, 1874<ndash/>5, 76.</fn> noted that <m>\binom{np-1}{p-1}\equiv 1\pmod{p}</m>, if <m>p</m> is a prime.
+</p>
+
+<p>
+Ch. Hermite<!-- Original: footnote 75 --><fn xml:id="ch9-fn-75"><pubtitle>Jour. für Math.</pubtitle>, 81, 1876, 94.</fn> proved by use of roots of unity that the odd prime <m>p</m> divides
+<md>
+<mrow>\binom{2n+1}{p-1}+\binom{2n+1}{2p-2}+\binom{2n+1}{3p-3}+\dots.</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 76 --><fn xml:id="ch9-fn-76"><pubtitle>Bull. Soc. Math. France</pubtitle>, 6, 1877<ndash/>8, 52.</fn> noted that, if <m>m=pm_1+\mu</m>, <m>n=pn_1+\nu</m>, <m>\mu\lt p</m>, <m>\nu\lt p</m>, and <m>p</m> is a prime,
+<md>
+<mrow>\binom{n}{m}\equiv\binom{n_1}{m_1}\binom{\nu}{\mu} \pmod{p}.</mrow>
+</md>
+In general, if <m>\mu_1, \mu_2, \dots</m> denote the residues of <m>m</m> and the integers contained in the fractions <m>m/p, m/p^2, \dots</m>, while the <m>\nu</m>'s are the residues of <m>n, [n/p], \dots</m>,
+<md>
+<mrow>\binom{n}{m}\equiv\binom{\nu_1}{\mu_1}\binom{\nu_2}{\mu_2}\dots \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 77 --><fn xml:id="ch9-fn-77"><pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 229, 230. For the second, anon.<m>{}^{43}</m><!-- XREF: ch3, footnote 43 --> of <xref ref="ch3" text="custom">Ch. III</xref> (in 1830).</fn> proved the preceding results and
+<md>
+<mrow>\binom{p}{n}\equiv 0, \qquad \binom{p-1}{n}\equiv(-1)^n, \qquad \binom{p+1}{n}\equiv 0 \pmod{p},</mrow>
+</md>
+according as <m>n</m> is between 0 and <m>p</m>, 0 and <m>p-1</m>, or 1 and <m>p</m>.
+</p>
+
+<!-- page 272 (PDF 290) -->
+<p>
+J. Wolstenholme<!-- Original: footnote 78 --><fn xml:id="ch9-fn-78"><pubtitle>Jour. de math. élém. et spéc.</pubtitle>, 1877<ndash/>81, ex. 360.</fn> noted that the highest power of 2 dividing <m>\binom{2m-1}{m}</m> is <m>q-p-1</m>, where <m>q</m> is the sum of the digits of <m>2m-1</m> to base 2, and <m>2^p</m> is the highest power of 2 dividing <m>m</m>.
+</p>
+
+<p>
+J. Petersen<!-- Original: footnote 79 --><fn xml:id="ch9-fn-79"><pubtitle>Tidsskrift for Math.</pubtitle>, (4), 6, 1882, 138<ndash/>143.</fn> proved by Legendre's formula that <m>\binom{a+b}{a}</m> equals the product of the powers of all primes <m>p</m>, the exponent of <m>p</m> being <m>(t_a+t_b-t_{a+b})\div(p-1)</m>, where <m>t_a</m> is the sum of the digits of <m>a</m> to base <m>p</m>.
+</p>
+
+<p>
+E. Cesàro<!-- Original: footnote 80 --><fn xml:id="ch9-fn-80"><pubtitle>Mathesis</pubtitle>, 4, 1884, 109<ndash/>110.</fn> treated Kummer's<xref ref="ch9-fn-71" text="custom"><m>{}^{71}</m></xref> problem. He stated (Ex. 295) and Van den Broeck<!-- Original: footnote 81 --><fn xml:id="ch9-fn-81"><em>Ibid.</em>, 6, 1886, 179.</fn> proved that the exponent of the highest power of the prime <m>p</m> dividing <m>\binom{2n}{n}</m> is the number of odd integers among <m>[2n/p], [2n/p^2], [2n/p^3], \dots</m>.
+</p>
+
+<p>
+O. Schlömilch<!-- Original: footnote 81a --><fn xml:id="ch9-fn-81a"><pubtitle>Zeitschrift Math. Naturw. Unterricht</pubtitle>, 17, 1886, 281.</fn> stated in effect that <m>\binom{kn}{n+1}</m> is divisible by <m>n</m>.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 82 --><fn xml:id="ch9-fn-82"><pubtitle>Mém. Soc. Roy. Sc. de Liège</pubtitle>, (2), 13, 1886, 237<ndash/>241 (<m>=</m> <pubtitle>Mélanges Math.</pubtitle>). <pubtitle>Mathesis</pubtitle>, 10, 1890, 257<ndash/>8.</fn> proved that if <m>n</m> is odd,
+<md>
+<mrow>\binom{2n}{n}+10\binom{2n-2}{n-1}\equiv 0 \pmod{n+2}.</mrow>
+</md>
+</p>
+
+<p>
+W. J. C. Sharp<!-- Original: footnote 82a --><fn xml:id="ch9-fn-82a"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 49, 1888, 74.</fn> noted that <m>(p+n)!-p!n!</m> is divisible by <m>p^2</m>, if <m>p</m> is a prime <m>\gt n</m>. This follows also from <m>\binom{p+n}{n}\equiv 1\pmod{p}</m> [Dickson<xref ref="ch9-fn-90" text="custom"><m>{}^{90}</m></xref>].
+</p>
+
+<p>
+L. Gegenbauer<!-- Original: footnote 83 --><fn xml:id="ch9-fn-83"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 98, 1889, II<em>a</em>, 672.</fn> noted that, if <m>\sigma</m> is any integer, <m>\tau</m> one of the form <m>6s</m> or <m>3s</m> according as <m>n</m> is odd or even,
+<md>
+<mrow>(\tau-\sigma)\binom{2n}{n}+5\sigma\binom{2n-2}{n-1}\equiv 0 \pmod{n+2}.</mrow>
+</md>
+The case <m>n</m> odd, <m>\sigma=2</m>, <m>\tau=3</m>, gives Catalan's result.
+</p>
+
+<p>
+E. Catalan<!-- Original: footnote 84 --><fn xml:id="ch9-fn-84"><pubtitle>Mém. Soc. Sc. Liège</pubtitle>, (2), 15, 1888, 253<ndash/>4 (<pubtitle>Mélanges Math.</pubtitle> III).</fn> proved Hermite's<xref ref="ch9-fn-75" text="custom"><m>{}^{75}</m></xref> theorem.
+</p>
+
+<p>
+Ch. Hermite<!-- Original: footnote 85 --><fn xml:id="ch9-fn-85"><pubtitle>Jour. de math. spéciales</pubtitle>, problems 257<ndash/>8. Proofs by Catalan, <em>ibid.</em>, 1889, 19<ndash/>22; 1891, 70; by G. B. Mathews, <pubtitle>Math. Quest. Educ. Times</pubtitle>, 52, 1890, 63; by H. J. Woodall, 57, 1892, 91.</fn> stated that <m>\binom{m}{n}</m> is divisible by <m>m-n+1</m> if <m>m</m> is divisible by <m>n</m>; by <m>(m-n+1)/\epsilon</m> if <m>\epsilon</m> is the g. c. d. of <m>m+1</m> and <m>n</m>; by <m>m/\delta</m>, if <m>\delta</m> is the g. c. d. of <m>m</m>, <m>n</m>.
+</p>
+
+<p>
+E. Lucas<!-- Original: footnote 86 --><fn xml:id="ch9-fn-86"><pubtitle>Théorie des nombres</pubtitle>, 1891, 420.</fn> noted that, if <m>n\leqq p-1</m>, <m>p-2</m>, <m>p-3</m>, respectively,
+<md>
+<mrow>\binom{p-1}{n}\equiv(-1)^n, \qquad \binom{p-2}{n}\equiv(-1)^n(n+1),</mrow>
+<mrow>\binom{p-3}{n}\equiv(-1)^n\frac{(n+1)(n+2)}{2} \pmod{p},</mrow>
+</md>
+if <m>p</m> is a prime, and proved Hermite's<xref ref="ch9-fn-75" text="custom"><m>{}^{75}</m></xref> result (p. 506).
+</p>
+
+<p>
+F. Rogel<!-- Original: footnote 87 --><fn xml:id="ch9-fn-87"><pubtitle>Archiv Math. Phys.</pubtitle>, (2), 11, 1892, 81<ndash/>3.</fn> proved Hermite's<xref ref="ch9-fn-75" text="custom"><m>{}^{75}</m></xref> theorem by use of Fermat's.
+</p>
+
+<!-- page 273 (PDF 291) -->
+<p>
+C. Szily<!-- Original: footnote 88 --><fn xml:id="ch9-fn-88"><pubtitle>Nouv. Ann. Math.</pubtitle>, (3), 12, 1893, Exercices, p. 52.* Proof, (4), 16, 1916, 39<ndash/>42.</fn> noted that no prime <m>\gt 2a</m> divides
+<md>
+<mrow>\sum_{k=0}^{a}\binom{a}{k}^2,</mrow>
+</md>
+and specified the intervals in which its prime factors occur.
+</p>
+
+<p>
+F. Morley<!-- Original: footnote 89 --><fn xml:id="ch9-fn-89"><pubtitle>Annals of Math.</pubtitle>, 9, 1895, 168<ndash/>170.</fn> proved that, if <m>p=2n+1</m> is a prime, <m>\binom{2n}{n}-(-1)^n2^{4n}</m> is divisible by <m>p^3</m> if <m>p\gt 3</m>. That it is divisible by <m>p^2</m> was stated as an exercise in Mathews' <pubtitle>Theory of Numbers</pubtitle>, 1892, p. 318, Ex. 16.
+</p>
+
+<p>
+L. E. Dickson<!-- Original: footnote 90 --><fn xml:id="ch9-fn-90"><em>Ibid.</em>, (1), 11, 1896<ndash/>7, 75<ndash/>6; <pubtitle>Quart. Jour. Math.</pubtitle>, 33, 1902, 378<ndash/>384.</fn> extended Kummer's<xref ref="ch9-fn-71" text="custom"><m>{}^{71}</m></xref> results to a multinomial coefficient <m>M</m> and noted the useful corollary that it is not divisible by a given prime <m>p</m> if and only if the partition of <m>m</m> into <m>m_1, \dots, m_t</m> arises by the separate partition of each digit of <m>m</m> written to the base <m>p</m> into the corresponding digits of <m>m_1, \dots, m_t</m>. In this case he proved that
+<md>
+<mrow>M\equiv\prod_{i=0}^{n}\frac{a_i!}{a_i^{(1)}!\dots a_i^{(t)}!} \pmod{p}, \qquad m_k=a_0^{(k)}p^n+\dots+a_n^{(k)}.</mrow>
+</md>
+This also follows from <xref ref="ch9-eq-2" text="custom">(2)</xref> and from
+<md>
+<!-- The exponent p^n of x_1 in the last factor has a small mark over the n (worn type); read as p^n, like the x_t^{p^n} beside it. -->
+<mrow>(x_1+\dots+x_t)^m\equiv(x_1+\dots+x_t)^{a_n}(x_1^p+\dots+x_t^p)^{a_{n-1}}\dots(x_1^{p^n}+\dots+x_t^{p^n})^{a_0}</mrow>
+<mrow>\pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+F. Mertens<!-- Original: footnote 91 --><fn xml:id="ch9-fn-91"><pubtitle>Sitzungsber. Ak. Wiss. Wien (Math.)</pubtitle>, 106, II<em>a</em>, 1897, 255<ndash/>6.</fn> considered a prime <m>p\leqq n</m>, the highest powers <m>p^\pi</m> and <m>2^\nu</m> of <m>p</m> and 2 which are <m>\leqq n</m>, and set <m>n_a=[n/2^a]</m>. Then <m>n!\div\{n_1!n_2!\dots n_\nu!\}</m> is divisible by <m>\Pi p^\pi</m>, where <m>p</m> ranges over all the primes <m>p</m>.
+</p>
+
+<p>
+J. W. L. Glaisher<!-- Original: footnote 92 --><fn xml:id="ch9-fn-92"><pubtitle>Quar. Jour. Math.</pubtitle>, 30, 1899, 150<ndash/>6, 349<ndash/>366.</fn> gave Dickson's<xref ref="ch9-fn-90" text="custom"><m>{}^{90}</m></xref> result for the case of binomial coefficients. He considered (349<ndash/>60) their residues modulo <m>p^n</m>, and proved (pp. 361<ndash/>6) that if <m>(n)_r</m> denotes the number of combinations of <m>n</m> things <m>r</m> at a time, <m>\Sigma(n)_r\equiv(j)_k\pmod{p}</m>, where <m>p</m> is any prime, <m>n</m> any integer <m>\equiv j\pmod{p-1}</m>, while the summation extends over all positive integers <m>r</m>, <m>r\leqq n</m>, <m>r\equiv k\pmod{p-1}</m>, and <m>j</m>, <m>k</m> are any of the integers <m>1, \dots, p-1</m>. He evaluated <m>\Sigma[(n)_r\div p]</m> when <m>r</m> is any number divisible by <m>p-1</m>, and <m>(n)_r</m> is divisible by <m>p</m>, distinguishing three cases to obtain simple results.
+</p>
+
+<p>
+Dickson<!-- Original: footnote 93 --><fn xml:id="ch9-fn-93"><em>Ibid.</em>, 33, 1902, 381<ndash/>4.</fn> generalized Glaisher's<xref ref="ch9-fn-92" text="custom"><m>{}^{92}</m></xref> theorem to multinomial coefficients: Let <m>k</m> be that one of the numbers <m>1, 2, \dots, p-1</m> to which <m>m</m> is congruent modulo <m>p-1</m>, and let <m>k_1, \dots, k_t</m> be fixed numbers of that set such that <m>k_1+\dots+k_t\equiv k\pmod{p-1}</m>. Then if <m>p</m> is a prime,
+<md>
+<mrow>\sum_{m_1, \dots, m_t}(m_1, m_2, \dots, m_t)\equiv\begin{cases}(k_1, k_2, \dots, k_t) \amp \text{if } k_1+\dots+k_t=k\\ 0 \amp \text{if } k_1+\dots+k_t\gt k\end{cases} \pmod{p},</mrow>
+</md>
+where
+<md>
+<mrow>(m_1, \dots, m_t)=\frac{(m_1+\dots+m_t)!}{m_1!\dots m_t!}.</mrow>
+</md>
+The second of the two proofs given is much the simpler.
+</p>
+
+<!-- page 274 (PDF 292) -->
+<p>
+Glaisher<!-- Original: footnote 94 --><fn xml:id="ch9-fn-94"><pubtitle>Quar. Jour. Math.</pubtitle>, 31, 1900, 110<ndash/>124.</fn> discussed the residues modulo <m>p^3</m> of binomial coefficients.
+</p>
+
+<p>
+T. Hayashi<!-- Original: footnote 95 --><fn xml:id="ch9-fn-95"><pubtitle>Jour. of the Physics School in Tokio</pubtitle>, 10, 1901, 391<ndash/>2; <pubtitle>Abh. Geschichte Math. Wiss.</pubtitle>, 28, 1910, 26<ndash/>28.</fn> proved that if <m>p</m> is a prime and <m>\mu+\nu=p</m>,
+<md>
+<mrow>\binom{rp+\mu+s-1}{rp+s}\equiv(-1)^s\binom{\nu}{s}, 0, 1 \pmod{p},</mrow>
+</md>
+according as <m>0\lt s\leqq\nu</m>, <m>\nu\lt s\lt p</m>, or <m>s=0</m>.
+</p>
+
+<p>
+T. Hayashi<!-- Original: footnote 96 --><fn xml:id="ch9-fn-96"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 5, 1903, 67<ndash/>9.</fn> proved that, if <m>l_0</m> is the least positive residue of <m>l</m> modulo <m>p</m>, and if <m>\nu=p-\mu</m>,
+<md>
+<mrow>\binom{l+\mu-1}{l}\equiv(-1)^{l_0}\binom{\nu}{l_0}\equiv\binom{\nu+l-1}{l}+\binom{\nu+l-p-1}{l-p}+\binom{\nu+l-2p-1}{l-2p}+\dots</mrow>
+</md>
+modulo <m>p</m>. Special cases of the first result had been given by Lucas.<xref ref="ch9-fn-86" text="custom"><m>{}^{86}</m></xref>
+</p>
+
+<p>
+A. Cunningham<!-- Original: footnote 97 --><fn xml:id="ch9-fn-97"><pubtitle>Math. Quest. Educat. Times</pubtitle>, (2), 12, 1907, 94<ndash/>5.</fn> proved that, if <m>p</m> is a prime,
+<md>
+<mrow>\binom{p-1}{x}\equiv(-1)^x \pmod{p}, \qquad \tfrac{1}{2}\binom{2p}{p}\equiv 1 \ (\text{mod } p^3,\ p\gt 3).</mrow>
+</md>
+</p>
+
+<p>
+B. Ram<!-- Original: footnote 98 --><fn xml:id="ch9-fn-98"><pubtitle>Jour. of the Indian Math. Club</pubtitle>, Madras, 1, 1909, 39<ndash/>43.</fn> noted that, if <m>\binom{n}{m}</m>, <m>m=1, \dots, n-1</m>, have a common factor <m>a\gt 1</m>, then <m>a</m> is a prime and <m>n=a^r</m>. There is at most one prime <m>\lt n</m> which does not divide <m>\Pi\binom{n}{m}</m> for <m>m=1, \dots, n-2</m>, and then only when <m>n+1=qa^r</m>, where <m>a</m> is a prime and <m>q\lt a</m>. For <m>m=0, 1, \dots, n</m>, the number of odd <m>\binom{n}{m}</m> is always a power of 2.
+</p>
+
+<p>
+P. Bachmann<!-- Original: footnote 99 --><fn xml:id="ch9-fn-99"><pubtitle>Niedere Zahlentheorie</pubtitle>, II, 1910, 46.</fn> proved that, if <m>h(p-1)</m> is the greatest multiple <m>\lt k</m> of <m>p-1</m>,
+<md>
+<mrow>\binom{k}{p-1}+\binom{k}{2(p-1)}+\dots+\binom{k}{h(p-1)}\equiv 0 \pmod{p},</mrow>
+</md>
+the case <m>k</m> odd being due to Hermite.<xref ref="ch9-fn-75" text="custom"><m>{}^{75}</m></xref>
+</p>
+
+<p>
+G. Fontené stated and L. Grosschmid<!-- Original: footnote 100 --><fn xml:id="ch9-fn-100"><pubtitle>Nouv. Ann. Math.</pubtitle>, (4), 13, 1913, 521<ndash/>4.</fn> proved that
+<md>
+<!-- Exponent and inequality letter read as alpha: round bowl with a flick and no stem, against the stemmed Latin a of Fleck's a+b just below (600 dpi). -->
+<mrow>\binom{Pk}{P(p-1)}\equiv(-1)^k \pmod{p}, \qquad P=p^\alpha,\ \alpha\geqq 0.</mrow>
+</md>
+</p>
+
+<p>
+A. Fleck<!-- Original: footnote 101 --><fn xml:id="ch9-fn-101"><pubtitle>Sitzungs. Berlin Math. Gesell.</pubtitle>, 13, 1913<ndash/>4, 2<ndash/>6. Cf. H. Kapferer, <pubtitle>Archiv Math. Phys.</pubtitle> (3), 23, 1915, 122.</fn> proved that, if <m>0\leqq\rho\lt p</m>, <m>a+b\equiv 0\pmod{p}</m>,
+<md>
+<mrow>\sum_{k=0}^{\infty}\binom{m}{\rho+kp}a^{m-\rho-kp}b^{\rho+kp}\equiv 0 \pmod{p^e}, \quad e=\left[\frac{m-1}{p-1}\right].</mrow>
+</md>
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 102 --><fn xml:id="ch9-fn-102"><pubtitle>Annali di mat.</pubtitle>, (3), 22, 1914, 253.</fn> proved Bachmann's<xref ref="ch9-fn-99" text="custom"><m>{}^{99}</m></xref> result by use of Bernoulli numbers.
+</p>
+
+<!-- page 275 (PDF 293) -->
+<p>
+A. Fleck<!-- Original: footnote 103 --><fn xml:id="ch9-fn-103"><pubtitle>Sitzungs. Berlin Math. Gesell.</pubtitle>, 15, 1915, 7<ndash/>8.</fn> proved that
+<md>
+<mrow>\binom{\alpha}{\alpha}\binom{\alpha+1}{\alpha}\binom{\alpha+2}{\alpha}\dots\binom{p-1}{\alpha}\equiv(-1)^{\alpha(\alpha+1)/2}\binom{\alpha}{1}\binom{\alpha}{2}\dots\binom{\alpha}{\alpha-1} \pmod{p}</mrow>
+</md>
+if and only if <m>p</m> is a prime. The case <m>\alpha=1</m> is Wilson's theorem.
+</p>
+
+<p>
+Guérin<!-- Original: footnote 104 --><fn xml:id="ch9-fn-104"><pubtitle>L'intermédiaire des math.</pubtitle>, 23, 1916, 174.</fn> asked if Wolstenholme's<xref ref="ch9-fn-73" text="custom"><m>{}^{73}</m></xref> result is new and added that
+<md>
+<mrow>\binom{kp-1}{p-1}\equiv k-1 \pmod{p^3}, \quad p \text{ prime } \gt 3.</mrow>
+</md>
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch9-section-half-wilson">
+<title>The Congruence <m>1\cdot 2\cdot 3\dots(p-1)/2\equiv\pm 1\pmod{p}</m></title>
+
+<p>
+J. L. Lagrange<!-- Original: footnote 110 (footnotes 105-109 are not printed in this chapter) --><fn xml:id="ch9-fn-110"><pubtitle>Nouv. Mém. Ac. Berlin</pubtitle>, 2, 1773, année 1771, 125; <pubtitle>Oeuvres</pubtitle>, 3, 432.</fn> noted that <m>p-1, p-2, \dots, (p+1)/2</m> are congruent modulo <m>p</m> to <m>-1, -2, \dots, -(p-1)/2</m>, respectively, so that Wilson's theorem gives
+<!-- Original: (4) -->
+<md xml:id="ch9-eq-4" number="yes">\left(1\cdot 2\cdot 3\dots\frac{p-1}{2}\right)^2\equiv(-1)^{\frac{p+1}{2}} \pmod{p}.</md>
+For <m>p</m> a prime of the form <m>4n+3</m>, he noted that
+<!-- Original: (5) -->
+<md xml:id="ch9-eq-5" number="yes">1\cdot 2\cdot 3\dots\frac{p-1}{2}\equiv\pm 1 \pmod{p}.</md>
+</p>
+
+<p>
+E. Waring<!-- Original: footnote 111 --><fn xml:id="ch9-fn-111"><pubtitle>Meditat. Algebr.</pubtitle>, 1770, 218; ed. 3, 1782, 380.</fn> and an anonymous writer<!-- Original: footnote 112 --><fn xml:id="ch9-fn-112"><pubtitle>Jour. für Math.</pubtitle>, 6, 1830, 105.</fn> derived <xref ref="ch9-eq-4" text="custom">(4)</xref> in the same manner.
+</p>
+
+<p>
+G. L. Dirichlet<!-- Original: footnote 113 --><fn xml:id="ch9-fn-113"><em>Ibid.</em>, 3, 1828, 407<ndash/>8; <pubtitle>Werke</pubtitle>, 1, 107. Cf. Lucas, <pubtitle>Théorie des nombres</pubtitle>, 438; <pubtitle>l'intermédiaire des math.</pubtitle>, 7, 1900, 347.</fn> noted that, since <m>-1</m> is a non-residue of <m>p=4n+3</m>, the sign in <xref ref="ch9-eq-5" text="custom">(5)</xref> is <m>+</m> or <m>-</m>, according as the left member is a quadratic residue or non-residue of <m>p</m>. Hence if <m>m</m> is the number of quadratic non-residues <m>\lt p/2</m> of <m>p</m>,
+<md>
+<mrow>1\cdot 2\cdot 3\dots\frac{p-1}{2}\equiv(-1)^m \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+C. G. J. Jacobi<!-- Original: footnote 114 --><fn xml:id="ch9-fn-114"><em>Ibid.</em>, 9, 1832, 189<ndash/>92; <pubtitle>Werke</pubtitle>, 6, 240<ndash/>4.</fn> observed that, for <m>p\gt 3</m>, <m>m</m> is of the same parity as <m>N</m>, where <m>2N-1=(Q-P)/p</m>, <m>P</m> being the sum of the least positive quadratic residues of <m>p</m>, and <m>Q</m> that of the non-residues. Writing the quadratic residues in the form <m>\pm k</m>, <m>1\leqq k\leqq\frac{1}{2}(p-1)</m>, let <m>m</m> be the number of negative terms <m>-k</m>, and <m>-T</m> their sum. Since <m>-1</m> is a non-residue, <m>m</m> is the number of non-residues <m>\lt\frac{1}{2}p</m> and
+<md>
+<mrow>\Sigma(\pm k)=Sp, \qquad P=\Sigma(+k)+\Sigma(p-k)=mp+Sp,</mrow>
+<mrow>P+Q=1+\dots+p-1=\frac{p(p-1)}{2}, \quad 2N-1=\frac{P+Q}{p}-\frac{2P}{p}=\frac{p-1}{2}-2(m+S).</mrow>
+</md>
+Since <m>p=4n+3</m>, <m>N=n+1-m-S</m>. But <m>n+1</m> and <m>S</m> are of the same parity since
+<md>
+<mrow>pS+2T=1+2+\dots+\tfrac{1}{2}(p-1)=\tfrac{1}{8}(p^2-1)=(2n+1)(n+1).</mrow>
+</md>
+<!-- page 276 (PDF 294) -->
+He stated empirically that <m>N</m> is the number of reduced forms <m>ay^2+byz+cz^2</m>, <m>4ac-b^2=p</m> for <m>b</m> odd, <m>ac-\frac{1}{4}b^2=p</m> for <m>b</m> even, where <m>b\lt a</m>, <m>b\lt c</m>.
+</p>
+
+<p>
+C. F. Arndt<!-- Original: footnote 115 --><fn xml:id="ch9-fn-115"><pubtitle>Archiv Math. Phys.</pubtitle>, 2, 1842, 32, 34<ndash/>35.</fn> proved in two ways that the product of all integers relatively prime to <m>M=p^n</m> or <m>2p^n</m>, and not exceeding <m>(M-1)/2</m>, is <m>\equiv\pm 1\pmod{M}</m>, when <m>p</m> is a prime <m>4k+3</m>, the sign being <m>+</m> or <m>-</m> according as the number of residues <m>\gt M/2</m> of <m>M</m> is even or odd.<!-- A speck after the full stop after "odd"; not a second point. --> Again,
+<md>
+<mrow>\{1\cdot 3\cdot 5\cdot 7\dots(p-2)\}^2\equiv\pm 1 \pmod{p},</mrow>
+</md>
+the sign being <m>+</m> or <m>-</m> according as the prime <m>p</m> is of the form <m>4n+3</m> or <m>4n+1</m>. In the first case, <m>1\cdot 3\dots(p-2)\equiv\pm 1\pmod{p}</m>.
+</p>
+
+<p>
+L. Kronecker<!-- Original: footnote 116 --><fn xml:id="ch9-fn-116"><pubtitle>Jour. de Math.</pubtitle>, (2), 5, 1860, 127.</fn> obtained, for Dirichlet's<xref ref="ch9-fn-113" text="custom"><m>{}^{113}</m></xref> exponent <m>m</m>, the result <m>m\equiv\nu\pmod{2}</m>, where <m>\nu</m> is the number of positive integers of the form <m>q^{4l+1}r^2</m> in the set <m>p-2^2, p-4^2, p-6^2, \dots</m>, and <m>q</m> is a prime not dividing <m>r</m>. Liouville (p. 267) gave <m>m\equiv k+\nu''\pmod{2}</m>, when <m>p=8k+3</m> and <m>\nu''</m> is the number of positive integers of the form <m>q^{4l+1}r^2</m> in the set <m>p-4^2, p-8^2, p-12^2, \dots</m>.
+</p>
+
+<p>
+J. Liouville<!-- Original: footnote 117 --><fn xml:id="ch9-fn-117"><em>Ibid.</em>, 128.</fn> gave the result <m>m\equiv\sigma+\tau\pmod{2}</m>, for the case <m>p=8k+3</m>, where <m>\tau</m> is the number of positive integers of the form <m>2q^{4l+1}r^2</m> (<m>q</m> a prime not dividing <m>r</m>) in the set <m>p-1^2, p-3^2, p-5^2, \dots</m>, and <m>\sigma</m> is the number of equal or distinct primes <m>4g+1</m> dividing <m>b</m>, where <m>p=a^2+2b^2</m> (uniquely).
+</p>
+
+<p>
+A. Korkine<!-- Original: footnote 118 --><fn xml:id="ch9-fn-118"><pubtitle>L'intermédiaire des math.</pubtitle>, 1, 1894, 95.</fn> stated that, if <m>[x]</m> is the greatest integer <m>\leqq x</m>,
+<md>
+<!-- As printed: (mod p). -->
+<mrow>m\equiv\frac{p-3}{4}+\sum_{k=1}^{(p-3)/4}\left[\sqrt{pk}\right] \pmod{p}.</mrow>
+</md>
+</p>
+
+<p>
+J. Franel<!-- Original: footnote 119 --><fn xml:id="ch9-fn-119"><em>Ibid.</em>, 2, 1895, 35<ndash/>37.</fn> proved the last result by use of Legendre's symbol and
+<md>
+<mrow>(-1)^m\equiv\prod_{r=1}^{(p-1)/2}\left(\frac{r}{p}\right), \qquad \left(\frac{r}{p}\right)=(-1)^\mu, \qquad \mu\equiv\sum_{s=1}^{(p-1)/2}\left[\frac{rs}{p}\right] \qquad \pmod{2}.</mrow>
+</md>
+</p>
+
+<p>
+M. Lerch<!-- Original: footnote 120 --><fn xml:id="ch9-fn-120"><pubtitle>Prag Sitzungsber. (Math.)</pubtitle>, 1898, No. 2.</fn> obtained Jacobi's<xref ref="ch9-fn-114" text="custom"><m>{}^{114}</m></xref> result.
+</p>
+
+<p>
+H. S. Vandiver<!-- Original: footnote 120a --><fn xml:id="ch9-fn-120a"><pubtitle>Amer. Math. Monthly</pubtitle>, 11, 1904, 51<ndash/>6.</fn> proved Dirichlet's<xref ref="ch9-fn-113" text="custom"><m>{}^{113}</m></xref> result and that
+<md>
+<mrow>m\equiv\sum_{j=1}^{(p-1)/2}\left[\frac{j^2}{p}\right] \pmod{2}.</mrow>
+</md>
+</p>
+
+<p>
+R. D. Carmichael<!-- Original: footnote 121 --><fn xml:id="ch9-fn-121"><em>Ibid.</em>, 12, 1905, 106<ndash/>8.</fn> noted that <xref ref="ch9-eq-4" text="custom">(4)</xref> holds if and only if <m>p</m> is a prime.
+</p>
+
+<p>
+E. Malo<!-- Original: footnote 122 --><fn xml:id="ch9-fn-122"><pubtitle>L'intermédiaire des math.</pubtitle>, 13, 1906, 131<ndash/>2.</fn> considered the residue <m>\pm r</m> of <m>1\cdot 2\dots(p-1)/2</m> modulo <m>p</m>, where <m>p</m> is a prime <m>4m+1</m>, and <m>0\lt r\lt p/2</m>. Thus <m>r^2\equiv -1</m>. The numbers <m>2, 3, \dots, (p-1)/2</m>, with <m>r</m> excluded, may be paired so that the product of the two of a pair is <m>\equiv\pm 1\pmod{p}</m>. If this sign is minus for <m>k</m> pairs, <m>1\cdot 2\dots(p-1)/2\equiv(-1)^kr\pmod{p}</m>.
+</p>
+
+<p>
+*J. Ouspensky<!-- Original: footnote 123.  The page prints no mark 123 in the text (600 dpi), only the asterisk before the name; footnote 123 is printed at the foot of the page, and is hung here, where it belongs. --><fn xml:id="ch9-fn-123"><pubtitle>Bull. Soc. Phys. Math. Kasan</pubtitle>, (2), 21.</fn> gave a rule to find the sign in <xref ref="ch9-eq-5" text="custom">(5)</xref>.
+</p>
+</section>
+
+<!-- Original: unnumbered section, small capitals -->
+<section xml:id="ch9-section-other-congruences">
+<title>Other Congruences Involving Factorials</title>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 129 (footnotes 124-128 are not printed in this chapter) --><fn xml:id="ch9-fn-129"><pubtitle>Mém. Ac. Sc. St. Pétersbourg</pubtitle>, (6), 1, 1831, 564.</fn> noted that <m>(p-1)!=PP'</m>, <m>P\pm P'\equiv 0\pmod{p}</m> according as <m>p=4k\mp 1</m>. For, if <m>\rho</m> is a primitive root of <m>p</m>, we may set <m>P=\rho\rho^2</m>
+<!-- page 277 (PDF 295) -->
+<m>\dots\rho^t</m>, <m>P'=\rho^{t+1}\dots\rho^{p-1}</m> with <m>t=(p-1)/2</m>, when <m>p=4k-1</m>; but <m>P=\rho\rho^{p-1}\rho^3\rho^{p-3}\dots</m>, <m>P'=\rho^2\rho^{p-2}\,\rho^4\rho^{p-4}\dots</m>, when <m>p=4k+1</m>.<!-- Specks over the rho of rho^3 and of rho^2; not accents. -->
+</p>
+
+<p>
+G. Oltramare<!-- Original: footnote 130 --><fn xml:id="ch9-fn-130"><pubtitle>Mém. de l'Institut Nat. Genevois</pubtitle>, 4, 1856, 33<ndash/>6.</fn> gave several algebraic series for the reciprocal of the binomial coefficient <m>\binom{2m}{m}</m> and concluded that, if the moduli are primes,
+<md>
+<mrow>1+(m!)^4\equiv -2\left\{\left(\frac{1}{3}\right)^2+\left(\frac{1\cdot 5}{3\cdot 7}\right)^2+\left(\frac{1\cdot 5\cdot 9}{3\cdot 7\cdot 11}\right)^2+\dots\right\} \pmod{4m+1},</mrow>
+<mrow>2^5+(m!)^4\equiv -2^6\left\{\left(\frac{3}{1}\right)^2+\left(\frac{3\cdot 7}{1\cdot 5}\right)^2+\left(\frac{3\cdot 7\cdot 11}{1\cdot 5\cdot 9}\right)^2+\dots\right\} \pmod{4m+3}.</mrow>
+</md>
+</p>
+
+<p>
+V. Bouniakowsky<!-- Original: footnote 131 --><fn xml:id="ch9-fn-131"><pubtitle>Bull. Ac. Sc. St. Pétersbourg</pubtitle>, 15, 1857, 202<ndash/>5.</fn> considered the integers <m>q_1, \dots, q_s</m>, each <m>\lt N</m> and prime to <m>N</m>, arranged in ascending order of magnitude. If <m>\lambda</m> is any chosen integer <m>\leqq s</m>, multiply
+<md>
+<mrow>q_s=N-q_1, \qquad q_{s-1}=N-q_2, \dots, \qquad q_{s-\lambda+1}=N-q_\lambda</mrow>
+</md>
+together and multiply the resulting equation by <m>q_1\dots q_{s-\lambda}</m>. Apply the generalized Wilson theorem <m>q_1\dots q_s+(-1)^\delta\equiv 0\pmod{N}</m>. Hence
+<md>
+<mrow>q_1q_2\dots q_\lambda\cdot q_1q_2\dots q_{s-\lambda}+(-1)^{\delta+\lambda}\equiv 0 \pmod{N}.</mrow>
+</md>
+For <m>N</m> a prime, we have <m>s=N-1</m> and
+<md>
+<mrow>\lambda!(N-1-\lambda)!+(-1)^\lambda\equiv 0 \pmod{N} \qquad (1\leqq\lambda\leqq N-1).</mrow>
+</md>
+</p>
+
+<p>
+C. A. Laisant and E. Beaujeux<!-- Original: footnote 132 --><fn xml:id="ch9-fn-132"><pubtitle>Nouv. Corresp. Math.</pubtitle>, 5, 1879, 156 (177).</fn> gave the last result and
+<md>
+<mrow>\binom{p-1}{k}\equiv(-1)^k \pmod{p}, \qquad k=\frac{p-1}{2}.</mrow>
+</md>
+</p>
+
+<p>
+F. G. Teixeira<!-- Original: footnote 133 --><fn xml:id="ch9-fn-133"><pubtitle>Jornal de Sciencias Math. e Astr.</pubtitle>, 3, 1881, 105<ndash/>115.</fn> proved that if <m>a=2^{2p-1}p-\alpha</m>, <m>\alpha\lt 2p-1</m>,
+<md>
+<mrow>a(a+1)\dots(a+2p-1)\equiv 3^2\cdot 5^2\dots(2p-1)^2p</mrow>
+<mrow>\pmod{a+a+1+a+2+\dots+a+2p-1}.</mrow>
+</md>
+Thus, for <m>p=3</m>, <m>\alpha=1</m>, <m>a=95</m>,
+<md>
+<!-- A speck over the = after 585; not a mark. -->
+<mrow>95\cdot 96\cdot 97\cdot 98\cdot 99\cdot 100\equiv 3^2\cdot 5^2\cdot 3 \pmod{585=95+\dots+100}.</mrow>
+</md>
+</p>
+
+<p>
+M. Vecchi<!-- Original: footnote 134 --><fn xml:id="ch9-fn-134"><pubtitle>Periodico di Mat.</pubtitle>, 16, 1901, 22<ndash/>4.</fn> noted that the final formula by Bouniakowsky<xref ref="ch9-fn-131" text="custom"><m>{}^{131}</m></xref> follows by induction. Taking <m>\lambda=(N-1)/2</m>, we get Lagrange's formula <xref ref="ch9-eq-4" text="custom">(4)</xref>. From the latter, we get
+<md>
+<mrow>\{3\cdot 5\cdot 7\dots(2y-1)\}^2\left\{\left(\frac{p-2y-1}{2}\right)!\right\}^2/2^{2y}\equiv(-1)^{\frac{p+1}{2}} \pmod{p}.</mrow>
+</md>
+The case <m>y=(p-1)/2</m> gives Arndt's<xref ref="ch9-fn-115" text="custom"><m>{}^{115}</m></xref> result
+<!-- Original: (6) -->
+<md xml:id="ch9-eq-6" number="yes">\{3\cdot 5\cdot 7\dots(p-2)\}^2\equiv(-1)^{\frac{p+1}{2}} \pmod{p}.</md>
+</p>
+
+<p>
+Vecchi<!-- Original: footnote 135 --><fn xml:id="ch9-fn-135"><em>Ibid.</em>, 22, 1907, 285<ndash/>8.</fn> proved that, if <m>\nu</m> is the number of odd quadratic non-residues of a prime <m>p=4n+3</m>, then <m>1\cdot 3\cdot 5\dots(p-2)\equiv(-1)^\nu\pmod{p}</m>. If <m>\mu</m> is the number of non-residues <m>\lt p/2</m>, <m>1\cdot 3\cdot 5\dots(p-2)\equiv(-1)^{\mu+1}2^{(p-1)/2}\pmod{p}</m>.
+</p>
+
+<!-- page 278 (PDF 296) -->
+<p>
+R. D. Carmichael<xref ref="ch9-fn-121" text="custom"><m>{}^{121}</m></xref> proved that, if <m>a+1</m> and <m>2a+1</m> are both primes, <m>(a!)^4-1</m> is divisible by <m>(a+1)(2a+1)</m>, and conversely.
+</p>
+
+<p>
+A. Arévalo<!-- Original: footnote 136 --><fn xml:id="ch9-fn-136"><pubtitle>Revista de la Sociedad Mat. Española</pubtitle>, 2, 1913, 130<ndash/>1.</fn> proved <xref ref="ch9-eq-6" text="custom">(6)</xref> and Lucas'<xref ref="ch9-fn-77" text="custom"><m>{}^{77}</m></xref> residues of binomial coefficients.
+</p>
+
+<p>
+N. G. W. H. Beeger<!-- Original: footnote 137 --><fn xml:id="ch9-fn-137"><pubtitle>Messenger Math.</pubtitle>, 43, 1913<ndash/>4, 83<ndash/>4.</fn> proved that [if <m>p</m> is a prime]
+<md>
+<!-- A speck before (p-1)^{p-1}; not a mark. -->
+<mrow>(p-1)!+1\equiv s-p+1 \pmod{p^2}, \qquad s=1+2^{p-1}+\dots+(p-1)^{p-1}=ph_{p-1},</mrow>
+</md>
+where <m>h</m> is a Bernoulli number defined by the symbolical equation <m>(h+1)^n=h^n</m>, <m>h_1=1/2</m>. By use of Adams'<!-- Original: footnote 137a --><fn xml:id="ch9-fn-137a"><pubtitle>Jour. für Math.</pubtitle>, 85, 1878, 269<ndash/>72.</fn> table of <m>h_i</m>, <m>i\lt 114</m>, it was verified that <m>p=5</m>, <m>p=13</m> are the only <m>p\lt 114</m> for which <m>(p-1)!+1\equiv 0\pmod{p^2}</m>.
+</p>
+
+<p>
+T. E. Mason<!-- Original: footnote 138 --><fn xml:id="ch9-fn-138"><pubtitle>Tôhoku Math. Jour.</pubtitle>, 5, 1914, 137.</fn> and J. M. Child<!-- Original: footnote 139 --><fn xml:id="ch9-fn-139"><pubtitle>Math. Quest. Educat. Times</pubtitle>, 26, 1914, 19.</fn> noted that, if <m>p</m> is a prime <m>\gt 3</m>,
+<md>
+<mrow>(np)!\equiv n!(p!)^n \pmod{p^{n+3}}.</mrow>
+</md>
+</p>
+
+<p>
+N. Nielsen<!-- Original: footnote 140 --><fn xml:id="ch9-fn-140"><pubtitle>Annali di mat.</pubtitle>, (3), 22, 1914, 81<ndash/>2.</fn> proved that, if <m>p=2n+1</m>, <m>P=1\cdot 3\cdot 5\dots(2n-1)</m>,
+<md>
+<mrow>P^2\equiv(-1)^n2^{2n}(2n)! \pmod{p^2},</mrow>
+<mrow>(-1)^n2^{2n}\,P^2\equiv 2^{2n}\cdot 3\cdot 5\dots(4n-1) \pmod{16n^2}.</mrow>
+</md>
+If <m>p</m> is a prime <m>\gt 3</m>, <m>P\equiv(-1)^n2^{3n}n!\pmod{p^3}</m>. He gave the last result also elsewhere.<!-- Original: footnote 141 --><fn xml:id="ch9-fn-141"><pubtitle>K. Danske Vidensk. Selsk. Skrifter</pubtitle>, (7), 10 1913, 353.<!-- As printed: no comma after "10". --></fn>
+</p>
+
+<p>
+C. I. Marks<!-- Original: footnote 142 --><fn xml:id="ch9-fn-142"><pubtitle>Math. Quest. Educ. Times</pubtitle>, 21, 1912, 84<ndash/>6.</fn> found the smallest integer <m>x</m> such that <m>2\cdot 4\dots(2n)x</m> is divisible by <m>3\cdot 5\dots(2n-1)</m>.
+</p>
+</section>
 </chapter>

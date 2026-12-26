@@ -123,7 +123,7 @@ Poinsot<!-- Original: footnote 11 --><fn xml:id="ch7-fn-11"><pubtitle>Mém. Ac. 
 </md>
 But <m>\sqrt{-3}\equiv\pm 4</m>, <m>\sqrt[3]{-7}\equiv 4</m>, <m>\sqrt[3]{-11}\equiv 2 \pmod{19}</m>. Thus the six primitive roots of 19 are <m>x=-4, 2, -9, -5, -6, 3</m>. In general, the algebraic expressions for the <m>n</m>th roots of unity represent the different integral roots of <m>x^n\equiv 1 \pmod{p}</m>, where <m>p</m> is a prime <m>kn+1</m>, after suitable integers are added to the numbers under the radical signs. Since unity is the only (integral)
 <!-- page 184 (PDF 202) -->
-root of <m>x^p\equiv 1 \pmod{p}</m>, if <m>p</m> is a prime <m>\gt 2</m>, he concluded (p. 165) that <m>p</m> is a factor of the numbers under the radical signs in the formula for a primitive <m>p</m>th root of unity. Cf. Smith<m>{}^{159}</m><!-- XREF: ch8, footnote 159 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
+root of <m>x^p\equiv 1 \pmod{p}</m>, if <m>p</m> is a prime <m>\gt 2</m>, he concluded (p. 165) that <m>p</m> is a factor of the numbers under the radical signs in the formula for a primitive <m>p</m>th root of unity. Cf. Smith<xref ref="ch8-fn-159" text="custom"><m>{}^{159}</m></xref> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
 </p>
 
 <p>
@@ -691,7 +691,7 @@ K. A. Posse<!-- Original: footnote 119 --><fn xml:id="ch7-fn-119"><em>Ibid.</em>
 
 <!-- page 202 (PDF 220) -->
 <p>
-R. D. Carmichael<!-- Original: footnote 120 --><fn xml:id="ch7-fn-120"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 16, 1909<ndash/>10, 232<ndash/>7. Also, <pubtitle>Theory of Numbers</pubtitle>, pp. 71<ndash/>4.</fn> called a number a primitive <m>\lambda</m>-root modulo <m>n</m> if it belongs to the exponent <m>\lambda(n)</m>, defined in <xref ref="ch3" text="custom">Ch. III</xref>, Lucas.<m>{}^{110}</m><!-- XREF: ch3, footnote 110 --> The existence of primitive <m>\lambda</m>-roots <m>g</m> is proved. The product of those powers of <m>g</m> which are primitive <m>\lambda</m>-roots is <m>\equiv 1 \pmod{n}</m> if <m>\lambda(n)\gt 2</m>. A method is given to solve <m>\lambda(x)=a</m>, and the solutions tabulated for <m>a\leqq 24</m>.
+R. D. Carmichael<!-- Original: footnote 120 --><fn xml:id="ch7-fn-120"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 16, 1909<ndash/>10, 232<ndash/>7. Also, <pubtitle>Theory of Numbers</pubtitle>, pp. 71<ndash/>4.</fn> called a number a primitive <m>\lambda</m>-root modulo <m>n</m> if it belongs to the exponent <m>\lambda(n)</m>, defined in <xref ref="ch3" text="custom">Ch. III</xref>, Lucas.<xref ref="ch3-fn-110" text="custom"><m>{}^{110}</m></xref> The existence of primitive <m>\lambda</m>-roots <m>g</m> is proved. The product of those powers of <m>g</m> which are primitive <m>\lambda</m>-roots is <m>\equiv 1 \pmod{n}</m> if <m>\lambda(n)\gt 2</m>. A method is given to solve <m>\lambda(x)=a</m>, and the solutions tabulated for <m>a\leqq 24</m>.
 </p>
 
 <p>
@@ -728,7 +728,7 @@ L. von Schrutka<!-- Original: footnote 127 --><fn xml:id="ch7-fn-127"><pubtitle>
 <mrow>\left(x^{\frac{p-1}{q}}-1\right)\left(x^{\frac{p-1}{r}}-1\right)\dots\equiv 0 \pmod{p}.</mrow>
 </md>
 <!-- page 203 (PDF 221) -->
-To this congruence he applied Hurwitz's<m>{}^{42}</m><!-- XREF: ch8, footnote 42 --> method (<xref ref="ch8" text="custom">Ch. VIII</xref>) of finding the number of roots and concluded that there are <m>p-1-\phi(p-1)</m> roots. Hence there exist <m>\phi(p-1)</m> primitive roots of <m>p</m>.
+To this congruence he applied Hurwitz's<xref ref="ch8-fn-42" text="custom"><m>{}^{42}</m></xref> method (<xref ref="ch8" text="custom">Ch. VIII</xref>) of finding the number of roots and concluded that there are <m>p-1-\phi(p-1)</m> roots. Hence there exist <m>\phi(p-1)</m> primitive roots of <m>p</m>.
 </p>
 
 <p>
@@ -740,7 +740,7 @@ C. Posse<!-- Original: footnote 129 --><fn xml:id="ch7-fn-129"><pubtitle>Acta Ma
 </p>
 
 <p>
-C. Krediet<!-- Original: footnote 130 --><fn xml:id="ch7-fn-130"><pubtitle>Wiskundig Tijdskrift</pubtitle>, Haarlem, 8, 1912, 177<ndash/>188; 9, 1912, 14<ndash/>38; 10, 1913, 40<ndash/>46, 87<ndash/>97. (Dutch.)</fn> treated <m>x^\varphi\equiv 1 \pmod{n}</m><!-- The letter here is the open phi, unlike the closed phi of Euler's function. --> of Lucas,<m>{}^{110}</m><!-- XREF: ch3, footnote 110 --> <xref ref="ch3" text="custom">Ch. III</xref>, and called <m>x</m> a primitive root if it belongs to the exponent <m>\varphi</m>. The powers of such a root are placed at equal intervals on a circle for various <m>n</m>'s.
+C. Krediet<!-- Original: footnote 130 --><fn xml:id="ch7-fn-130"><pubtitle>Wiskundig Tijdskrift</pubtitle>, Haarlem, 8, 1912, 177<ndash/>188; 9, 1912, 14<ndash/>38; 10, 1913, 40<ndash/>46, 87<ndash/>97. (Dutch.)</fn> treated <m>x^\varphi\equiv 1 \pmod{n}</m><!-- The letter here is the open phi, unlike the closed phi of Euler's function. --> of Lucas,<xref ref="ch3-fn-110" text="custom"><m>{}^{110}</m></xref> <xref ref="ch3" text="custom">Ch. III</xref>, and called <m>x</m> a primitive root if it belongs to the exponent <m>\varphi</m>. The powers of such a root are placed at equal intervals on a circle for various <m>n</m>'s.
 </p>
 
 <p>
@@ -773,7 +773,7 @@ A. Cunningham<!-- Original: footnote 137 --><fn xml:id="ch7-fn-137"><pubtitle>Ma
 </p>
 
 <p>
-On exponents and indices, see Lebesgue<xref ref="ch7-fn-174" text="custom"><m>{}^{174-6}</m></xref><!-- Printed 174-6: footnotes 174 to 176; the link goes to the first. --> and Bouniakowsky<xref ref="ch7-fn-179" text="custom"><m>{}^{179}</m></xref>; also Reuschle<m>{}^{69}</m><!-- XREF: ch6, footnote 69 --> of <xref ref="ch6" text="custom">Ch. VI</xref>, Bouniakowsky<xref ref="ch14-fn-111" text="custom"><m>{}^{111}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref>, and Calvitti<xref ref="ch20-fn-48" text="custom"><m>{}^{48}</m></xref> of <xref ref="ch20" text="custom">Ch. XX</xref>.
+On exponents and indices, see Lebesgue<xref ref="ch7-fn-174" text="custom"><m>{}^{174-6}</m></xref><!-- Printed 174-6: footnotes 174 to 176; the link goes to the first. --> and Bouniakowsky<xref ref="ch7-fn-179" text="custom"><m>{}^{179}</m></xref>; also Reuschle<xref ref="ch6-fn-69" text="custom"><m>{}^{69}</m></xref> of <xref ref="ch6" text="custom">Ch. VI</xref>, Bouniakowsky<xref ref="ch14-fn-111" text="custom"><m>{}^{111}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref>, and Calvitti<xref ref="ch20-fn-48" text="custom"><m>{}^{48}</m></xref> of <xref ref="ch20" text="custom">Ch. XX</xref>.
 </p>
 
 </section>
@@ -954,11 +954,11 @@ M. A. Stern<xref ref="ch7-fn-15" text="custom"><m>{}^{15}</m></xref> (p. 152) pr
 </p>
 
 <p>
-G. Libri<!-- Original: footnote 161 --><fn xml:id="ch7-fn-161"><pubtitle>Jour. für Math.</pubtitle>, 9, 1832, 175<ndash/>7. See Libri,<m>{}^{18}</m><!-- XREF: ch8, footnote 18 --> <xref ref="ch8" text="custom">Ch. VIII</xref>.</fn> gave a long formula, involving sums of trigonometric functions, for the number of roots of <m>x^2+c\equiv 0 \pmod{p}</m>.
+G. Libri<!-- Original: footnote 161 --><fn xml:id="ch7-fn-161"><pubtitle>Jour. für Math.</pubtitle>, 9, 1832, 175<ndash/>7. See Libri,<xref ref="ch8-fn-18" text="custom"><m>{}^{18}</m></xref> <xref ref="ch8" text="custom">Ch. VIII</xref>.</fn> gave a long formula, involving sums of trigonometric functions, for the number of roots of <m>x^2+c\equiv 0 \pmod{p}</m>.
 </p>
 
 <p>
-V. A. Lebesgue<xref ref="ch7-fn-13" text="custom"><m>{}^{13}</m></xref> applied a theorem on <m>f(x_1, \dots, x_k)\equiv 0</m> to derive Legendre's<xref ref="ch7-fn-154" text="custom"><m>{}^{154}</m></xref> condition <m>B^{p'}\equiv 1</m> for the existence of roots of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref>, and the number of roots. Cf. Lebesgue<m>{}^{17}</m><!-- XREF: ch8, footnote 17 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
+V. A. Lebesgue<xref ref="ch7-fn-13" text="custom"><m>{}^{13}</m></xref> applied a theorem on <m>f(x_1, \dots, x_k)\equiv 0</m> to derive Legendre's<xref ref="ch7-fn-154" text="custom"><m>{}^{154}</m></xref> condition <m>B^{p'}\equiv 1</m> for the existence of roots of <xref ref="ch7-eq-binomial-legendre-1" text="custom">(1)</xref>, and the number of roots. Cf. Lebesgue<xref ref="ch8-fn-17" text="custom"><m>{}^{17}</m></xref> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
 </p>
 
 <p>
@@ -971,7 +971,7 @@ has <m>2^\mu</m>, <m>2^\mu</m>, <m>2^{\mu+1}</m> or <m>2^{\mu+2}</m> roots accor
 </p>
 
 <p>
-For the last result and the like number of roots of <m>x^2\equiv a</m>, see the reports, in <xref ref="ch3" text="custom">Ch. III</xref> on Fermat's theorem, of the papers by Brennecke<m>{}^{57}</m><!-- XREF: ch3, footnote 57 --> and Crelle<m>{}^{58}</m><!-- XREF: ch3, footnote 58 --> of 1839, Crelle,<m>{}^{66}</m><!-- XREF: ch3, footnote 66 --> Poinsot<m>{}^{67}</m><!-- XREF: ch3, footnote 67 --> (erroneous) and Prouhet<m>{}^{69}</m><!-- XREF: ch3, footnote 69 --> of 1845, and Schering<m>{}^{102}</m><!-- XREF: ch3, footnote 102 --> of 1882.
+For the last result and the like number of roots of <m>x^2\equiv a</m>, see the reports, in <xref ref="ch3" text="custom">Ch. III</xref> on Fermat's theorem, of the papers by Brennecke<xref ref="ch3-fn-57" text="custom"><m>{}^{57}</m></xref> and Crelle<xref ref="ch3-fn-58" text="custom"><m>{}^{58}</m></xref> of 1839, Crelle,<xref ref="ch3-fn-66" text="custom"><m>{}^{66}</m></xref> Poinsot<xref ref="ch3-fn-67" text="custom"><m>{}^{67}</m></xref> (erroneous) and Prouhet<xref ref="ch3-fn-69" text="custom"><m>{}^{69}</m></xref> of 1845, and Schering<xref ref="ch3-fn-102" text="custom"><m>{}^{102}</m></xref> of 1882.
 </p>
 
 <p>
@@ -1011,7 +1011,7 @@ Hoëné Wronski<!-- Original: footnote 169 --><fn xml:id="ch7-fn-169"><pubtitle>
 <mrow>a=(-1)^{\omega+1}\{hK+(-1)^{k+1}\}^mA[M/K, \omega]^{\omega-2}+Mi,</mrow>
 <mrow>x=h+(-1)^{\pi+k}A[M/K, \pi]^{\pi-1}+Mj,</mrow>
 </md>
-and that <m>M</m> must be a factor of <m>aK^m-\{hK-(-1)^{k+1}\}^m</m>. Here the <q>alephs</q> <m>A[M/K, \omega]^r</m>, for <m>r=0, 1, \dots</m>, are the numerators of the reduced fractions obtained in the development of <m>M/K</m> as a continued fraction. In place of <m>K</m>, Wronski wrote the square of <m>1^{k/1}=k!</m>. Concerning these formulas, see Hanegraeff,<xref ref="ch7-fn-171" text="custom"><m>{}^{171}</m></xref> Bukaty,<xref ref="ch7-fn-180" text="custom"><m>{}^{180}</m></xref> Dickstein.<xref ref="ch7-fn-194" text="custom"><m>{}^{194}</m></xref> Cf. Wronski<m>{}^{151}</m><!-- XREF: ch8, footnote 151 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
+and that <m>M</m> must be a factor of <m>aK^m-\{hK-(-1)^{k+1}\}^m</m>. Here the <q>alephs</q> <m>A[M/K, \omega]^r</m>, for <m>r=0, 1, \dots</m>, are the numerators of the reduced fractions obtained in the development of <m>M/K</m> as a continued fraction. In place of <m>K</m>, Wronski wrote the square of <m>1^{k/1}=k!</m>. Concerning these formulas, see Hanegraeff,<xref ref="ch7-fn-171" text="custom"><m>{}^{171}</m></xref> Bukaty,<xref ref="ch7-fn-180" text="custom"><m>{}^{180}</m></xref> Dickstein.<xref ref="ch7-fn-194" text="custom"><m>{}^{194}</m></xref> Cf. Wronski<xref ref="ch8-fn-151" text="custom"><m>{}^{151}</m></xref> of <xref ref="ch8" text="custom">Ch. VIII</xref>.
 </p>
 
 <p>

@@ -685,7 +685,7 @@ led Cesàro (pp. 36<ndash/>59) to various formulas of Liouville<xref ref="ch10-f
 <md>
 <mrow>\sum_{n=1}^{\infty}\frac{F(n)}{n^m}=\zeta(m)\sum_{n=1}^{\infty}\frac{f(n)}{n^m},</mrow>
 </md>
-for <m>\zeta</m> and <m>F</m> as in <xref ref="ch10-eq-12" text="custom">(12)</xref>, <xref ref="ch10-eq-13" text="custom">(13)</xref>. For <m>f(n)=\phi(n)</m>, we have the result quoted under Cesàro<m>{}^{57}</m><!-- XREF: footnote 57 of Chapter V (ch5) --> in <xref ref="ch5" text="custom">Ch. V</xref>. For <m>f(n)=1</m> and <m>n^k</m>, <m>m-k\gt 1</m>,
+for <m>\zeta</m> and <m>F</m> as in <xref ref="ch10-eq-12" text="custom">(12)</xref>, <xref ref="ch10-eq-13" text="custom">(13)</xref>. For <m>f(n)=\phi(n)</m>, we have the result quoted under Cesàro<xref ref="ch5-fn-57" text="custom"><m>{}^{57}</m></xref> in <xref ref="ch5" text="custom">Ch. V</xref>. For <m>f(n)=1</m> and <m>n^k</m>, <m>m-k\gt 1</m>,
 <md>
 <mrow>\sum_{n=1}^{\infty}\frac{\tau(n)}{n^m}=\zeta^2(m), \qquad \sum_{n}\frac{\sigma_k(n)}{n^m}=\zeta(m)\zeta(m-k).</mrow>
 </md>
@@ -884,7 +884,7 @@ the latter for <m>t=1</m> being Liouville's<xref ref="ch10-fn-29" text="custom">
 <md>
 <mrow>\Sigma d^{\nu}\rho_{k,t}\left(\frac{r}{d}\right)=\Sigma d^k\rho_{\nu,t}\left(\frac{r}{d}\right), \qquad \Sigma J_{\nu}(d)d^k\rho_{k,t}\left(\frac{r}{d}\right)=\rho_{k+\nu,t}(r),</mrow>
 </md>
-the latter for <m>t=\nu=1</m>, <m>k=0</m>, being the second formula of Liouville<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref>, while for <m>t=1</m> it is the final formula by Cesàro<m>{}^{210}</m><!-- XREF: footnote 210 of Chapter V (ch5) --> of <xref ref="ch5" text="custom">Ch. V</xref>;
+the latter for <m>t=\nu=1</m>, <m>k=0</m>, being the second formula of Liouville<xref ref="ch10-fn-25" text="custom"><m>{}^{25}</m></xref>, while for <m>t=1</m> it is the final formula by Cesàro<xref ref="ch5-fn-210" text="custom"><m>{}^{210}</m></xref> of <xref ref="ch5" text="custom">Ch. V</xref>;
 <md>
 <mrow>\Sigma\lambda(d)d^k\rho_{k,2t}\left(\frac{r}{d}\right)=\Sigma\lambda(d)\rho_{k,t}(d)\rho_{k,t}\left(\frac{r}{d}\right)=0\text{ or }\rho_{2k,t}(\sqrt{r}),</mrow>
 </md>
@@ -1308,7 +1308,7 @@ This reduces to his <xref ref="ch10-eq-15" text="custom">(15)</xref> for <m>a=1<
 In case <m>m</m> and <m>n</m> are relatively prime, the right member equals the number <m>\phi(a, n)</m> of integers <m>\leqq a</m> which are prime to <m>n</m>. Finally, it is stated that
 <!-- Original: (17) -->
 <md xml:id="ch10-eq-17" number="yes">\sum_{\alpha=0}^{c}\psi(m-\alpha n, \alpha)=\sum_{\alpha=0}^{c}\chi(m-\alpha n, n), \qquad c=\left[\frac{m-1}{n}\right].</md>
-Gegenbauer,<m>{}^{29}</m><!-- XREF: footnote 29 of Chapter VIII (ch8) --> <xref ref="ch8" text="custom">Ch. VIII</xref>, proved <xref ref="ch10-eq-16" text="custom">(16)</xref> and the formula preceding it.
+Gegenbauer,<xref ref="ch8-fn-29" text="custom"><m>{}^{29}</m></xref> <xref ref="ch8" text="custom">Ch. VIII</xref>, proved <xref ref="ch10-eq-16" text="custom">(16)</xref> and the formula preceding it.
 </p>
 
 <!-- page 308 (PDF 326) -->
@@ -1791,7 +1791,7 @@ E. Landau<!-- Original: footnote 139 --><fn xml:id="ch10-fn-139"><em>Ibid.</em>,
 </p>
 
 <p>
-Elliott<m>{}^{96}</m><!-- XREF: footnote 96 of Chapter V (ch5) --> of <xref ref="ch5" text="custom">Ch. V</xref> gave formulas involving <m>\sigma(n)</m> and <m>\tau(n)</m>.
+Elliott<xref ref="ch5-fn-96" text="custom"><m>{}^{96}</m></xref> of <xref ref="ch5" text="custom">Ch. V</xref> gave formulas involving <m>\sigma(n)</m> and <m>\tau(n)</m>.
 </p>
 
 <p>

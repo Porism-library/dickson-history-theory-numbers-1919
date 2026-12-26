@@ -36,7 +36,7 @@ where the summations extend over all the combinations <m>1, 2, 3, \dots</m> at a
 </p>
 
 <p>
-For another example, see Dedekind<m>{}^{71}</m><!-- XREF: ch8, footnote 71 --> of <xref ref="ch8" text="custom">Ch. VIII</xref>. Similarly, <m>F(m)=\prod f(d)</m> implies
+For another example, see Dedekind<xref ref="ch8-fn-71" text="custom"><m>{}^{71}</m></xref> of <xref ref="ch8" text="custom">Ch. VIII</xref>. Similarly, <m>F(m)=\prod f(d)</m> implies
 <md>
 <mrow>f(m)=\frac{F(m)\prod F\left(\frac{m}{ab}\right)\dots}{\prod F\left(\frac{m}{a}\right)\prod F\left(\frac{m}{abc}\right)\dots}.</mrow>
 </md>
@@ -179,7 +179,7 @@ A. Berger<!-- Original: footnote 17a --><fn xml:id="ch19-fn-17a"><pubtitle>Nova 
 </p>
 
 <p>
-K. Zsigmondy<!-- Original: footnote 18 --><fn xml:id="ch19-fn-18"><pubtitle>Jour. für Math.</pubtitle>, 111, 1893, 346. Applied in <xref ref="ch5" text="custom">Ch. V</xref>, Zsigmondy.<m>{}^{77}</m><!-- XREF: ch5, footnote 77 --></fn> stated that if, for every positive integer <m>r</m>,
+K. Zsigmondy<!-- Original: footnote 18 --><fn xml:id="ch19-fn-18"><pubtitle>Jour. für Math.</pubtitle>, 111, 1893, 346. Applied in <xref ref="ch5" text="custom">Ch. V</xref>, Zsigmondy.<xref ref="ch5-fn-77" text="custom"><m>{}^{77}</m></xref></fn> stated that if, for every positive integer <m>r</m>,
 <md>
 <mrow>\sum_c f(r_c)=F(r),</mrow>
 </md>
@@ -308,7 +308,7 @@ H. von Koch<!-- Original: footnote 29a --><fn xml:id="ch19-fn-29a"><pubtitle>Öf
 
 <!-- page 447 (PDF 465) -->
 <p>
-E. B. Elliott<m>{}^{96}</m><!-- XREF: ch5, footnote 96 --> of <xref ref="ch5" text="custom">Ch. V</xref> gave<!-- The page shows a speck under the v of "gave". --> a generalization of <m>\mu(n)</m>.
+E. B. Elliott<xref ref="ch5-fn-96" text="custom"><m>{}^{96}</m></xref> of <xref ref="ch5" text="custom">Ch. V</xref> gave<!-- The page shows a speck under the v of "gave". --> a generalization of <m>\mu(n)</m>.
 </p>
 
 <p>
@@ -360,7 +360,7 @@ where <m>\mu</m> is the number of combinations of the distinct prime factors <m>
 <p>
 L. Gegenbauer<!-- Original: footnote 32 --><fn xml:id="ch19-fn-32"><pubtitle>Verslag. Wiss. Ak. Wetenschappen</pubtitle>, Amsterdam, 10, 1901<ndash/>2, 195<ndash/>207 (German.) English transl. in <pubtitle>Proc. Sect. Sc. Ak. Wet.</pubtitle>, 4, 1902, 169<ndash/>181.</fn> defined <m>\mu(x)</m> to be <m>+1</m> if <m>x</m> is a unit of the field <m>R(i)</m> of complex integers or a product of an even number of distinct primes of
 <!-- page 448 (PDF 466) -->
-<m>R(i)</m>, <m>-1</m> if a product of an odd number, 0 if <m>x</m> is divisible by the square of a prime of <m>R(i)</m>. Let <m>\{m\}</m> denote a complete set of residues <m>\neq 0</m> of complex integers modulo <m>m</m>. Then the sum of the values of <m>f(x)</m> for all complex integers <m>x</m> relatively prime to a given one <m>n</m>, which are in <m>\{m\}</m>, equals <m>\sum\mu(d)\sum f(dx)</m>, where <m>d</m> ranges over all divisors of <m>n</m> in <m>\{m\}</m>, and <m>x</m> ranges over <m>\{m/d\}</m><!-- The page shows only a faint low mark between m and d, the remains of a worn stroke; read as the slash of m/d (compare the worn bar of d|m in Fleck's formula below). -->. This is due, for the case of real numbers, to Nazimov<m>{}^{167}</m><!-- XREF: ch5, footnote 167 --> of <xref ref="ch5" text="custom">Chapter V</xref>. Again, <m>\sum\mu(d)=1</m> or 0 according as norm <m>n</m> is 1 or <m>\gt 1</m>. Also <m>\sum f(d)=F(n)</m> implies <m>\sum\mu(d)F(n/d)=f(n)</m>.
+<m>R(i)</m>, <m>-1</m> if a product of an odd number, 0 if <m>x</m> is divisible by the square of a prime of <m>R(i)</m>. Let <m>\{m\}</m> denote a complete set of residues <m>\neq 0</m> of complex integers modulo <m>m</m>. Then the sum of the values of <m>f(x)</m> for all complex integers <m>x</m> relatively prime to a given one <m>n</m>, which are in <m>\{m\}</m>, equals <m>\sum\mu(d)\sum f(dx)</m>, where <m>d</m> ranges over all divisors of <m>n</m> in <m>\{m\}</m>, and <m>x</m> ranges over <m>\{m/d\}</m><!-- The page shows only a faint low mark between m and d, the remains of a worn stroke; read as the slash of m/d (compare the worn bar of d|m in Fleck's formula below). -->. This is due, for the case of real numbers, to Nazimov<xref ref="ch5-fn-167" text="custom"><m>{}^{167}</m></xref> of <xref ref="ch5" text="custom">Chapter V</xref>. Again, <m>\sum\mu(d)=1</m> or 0 according as norm <m>n</m> is 1 or <m>\gt 1</m>. Also <m>\sum f(d)=F(n)</m> implies <m>\sum\mu(d)F(n/d)=f(n)</m>.
 </p>
 
 <p>
@@ -400,7 +400,7 @@ A. Fleck<!-- Original: footnote 40a --><fn xml:id="ch19-fn-40a"><pubtitle>Sitzun
 <md>
 <mrow>\mu_k(m)=\prod_{i=1}^{\lambda}(-1)^{\alpha_i}\binom{k}{\alpha_i},\qquad m=\prod_{i=1}^{\lambda}p_i^{\alpha_i}.</mrow>
 </md>
-Using the zeta function (12)<!-- XREF: ch10, (12) --> of <xref ref="ch10" text="custom">Ch. X</xref>, and <m>\phi_k</m> of Fleck<m>{}^{125}</m><!-- XREF: ch5, footnote 125 --> of <xref ref="ch5" text="custom">Ch. V</xref>, we have
+Using the zeta function (12)<!-- XREF: ch10, (12) --> of <xref ref="ch10" text="custom">Ch. X</xref>, and <m>\phi_k</m> of Fleck<xref ref="ch5-fn-125" text="custom"><m>{}^{125}</m></xref> of <xref ref="ch5" text="custom">Ch. V</xref>, we have
 <md>
 <!-- Printed on one line; set on two so that it fits the page. -->
 <!-- The bar of d|m under both sums is worn to a faint dot on the page; read as d|m. -->
@@ -466,7 +466,7 @@ for any integer <m>\mu</m>, positive or negative. There are formulas like
 <mrow>n=\sum_{u=1}^{n}\mu^2(u)[\sqrt{n/u}],\qquad \sum_{u=1}^{n}\phi(u)=\tfrac{1}{2}+\tfrac{1}{2}\sum\mu(u)\left[\frac{n}{u}\right]^2,</mrow>
 <mrow>\sum\theta\left(\frac{n}{a}\right)\equiv\theta(\sqrt{n})\pmod{2},\qquad \sum\theta\left(\frac{n}{a^2}\right)-\sum\theta\left(\frac{n}{ab}\right)\equiv\theta(\sqrt[3]{n})\pmod{3},</mrow>
 </md>
-where <m>\theta(n)</m> is the number of primes <m>a\leqq n</m>. Other special results were cited under 155<!-- XREF: ch5, footnote 155 -->, <xref ref="ch5" text="custom">Ch. V</xref>; <xref ref="ch11-fn-6" text="custom">6</xref>, <xref ref="ch11" text="custom">Ch. XI</xref>; <xref ref="ch18-fn-217" text="custom">217</xref>, <xref ref="ch18" text="custom">Ch. XVIII</xref>.
+where <m>\theta(n)</m> is the number of primes <m>a\leqq n</m>. Other special results were cited under <xref ref="ch5-fn-155" text="custom">155</xref>, <xref ref="ch5" text="custom">Ch. V</xref>; <xref ref="ch11-fn-6" text="custom">6</xref>, <xref ref="ch11" text="custom">Ch. XI</xref>; <xref ref="ch18-fn-217" text="custom">217</xref>, <xref ref="ch18" text="custom">Ch. XVIII</xref>.
 </p>
 
 <p>

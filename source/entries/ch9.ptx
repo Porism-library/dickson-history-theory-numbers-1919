@@ -533,7 +533,7 @@ In general, if <m>\mu_1, \mu_2, \dots</m> denote the residues of <m>m</m> and th
 </p>
 
 <p>
-E. Lucas<!-- Original: footnote 77 --><fn xml:id="ch9-fn-77"><pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 229, 230. For the second, anon.<m>{}^{43}</m><!-- XREF: ch3, footnote 43 --> of <xref ref="ch3" text="custom">Ch. III</xref> (in 1830).</fn> proved the preceding results and
+E. Lucas<!-- Original: footnote 77 --><fn xml:id="ch9-fn-77"><pubtitle>Amer. Jour. Math.</pubtitle>, 1, 1878, 229, 230. For the second, anon.<xref ref="ch3-fn-43" text="custom"><m>{}^{43}</m></xref> of <xref ref="ch3" text="custom">Ch. III</xref> (in 1830).</fn> proved the preceding results and
 <md>
 <mrow>\binom{p}{n}\equiv 0, \qquad \binom{p-1}{n}\equiv(-1)^n, \qquad \binom{p+1}{n}\equiv 0 \pmod{p},</mrow>
 </md>

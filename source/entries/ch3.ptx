@@ -1266,7 +1266,7 @@ For the generalization by Lucas, see <xref ref="ch17" text="custom">Ch. XVII</xr
 </p>
 
 <p>
-On <m>x^I\equiv 1 \pmod{n}</m> for <m>x</m> prime to <m>n</m>, see Cauchy,<m>{}^{26}</m><!-- XREF: ch7, footnote 26 --> Moreau,<m>{}^{93}</m><!-- XREF: ch7, footnote 93 --> Epstein,<m>{}^{112}</m><!-- XREF: ch7, footnote 112 --> of <xref ref="ch7" text="custom">Ch. VII</xref>.
+On <m>x^I\equiv 1 \pmod{n}</m> for <m>x</m> prime to <m>n</m>, see Cauchy,<xref ref="ch7-fn-26" text="custom"><m>{}^{26}</m></xref> Moreau,<xref ref="ch7-fn-93" text="custom"><m>{}^{93}</m></xref> Epstein,<xref ref="ch7-fn-112" text="custom"><m>{}^{112}</m></xref> of <xref ref="ch7" text="custom">Ch. VII</xref>.
 </p>
 
 <p>
@@ -1276,7 +1276,7 @@ The products of the various <m>X_s</m> by any one of them are congruent modulo <
 <md>
 <mrow>X_s^{\tau_s(k)}\equiv R_s \quad \pmod{k},</mrow>
 </md>
-where <m>R_s</m> is the corresponding one of the <m>2^i</m> roots of <m>x^2\equiv x \pmod{k}</m>. The analogous extension of Wilson's theorem is <m>\Pi X_s\equiv \pm R_s \pmod{k}</m>, the sign being minus only when <m>k/\sigma=p^\pi</m>, <m>2p^\pi</m> or 4 and at the same time <m>\sigma/s</m> is odd. Here <m>\sigma=\Pi p_j^{e_j}</m> if <m>s=\Pi p_j</m>. Cf. Mitchell,<m>{}^{50}</m><!-- XREF: ch5, footnote 50 --> <xref ref="ch5" text="custom">Ch. V</xref>.
+where <m>R_s</m> is the corresponding one of the <m>2^i</m> roots of <m>x^2\equiv x \pmod{k}</m>. The analogous extension of Wilson's theorem is <m>\Pi X_s\equiv \pm R_s \pmod{k}</m>, the sign being minus only when <m>k/\sigma=p^\pi</m>, <m>2p^\pi</m> or 4 and at the same time <m>\sigma/s</m> is odd. Here <m>\sigma=\Pi p_j^{e_j}</m> if <m>s=\Pi p_j</m>. Cf. Mitchell,<xref ref="ch5-fn-50" text="custom"><m>{}^{50}</m></xref> <xref ref="ch5" text="custom">Ch. V</xref>.
 </p>
 
 <p>
@@ -1756,7 +1756,7 @@ J. J. Sylvester<!-- Original: footnote 269 --><fn xml:id="ch3-fn-269"><pubtitle>
 </p>
 
 <p>
-E. Fergola<!-- Original: footnote 270 --><fn xml:id="ch3-fn-270"><em>Ibid.</em>, 318<ndash/>9. Cf. Wronski<m>{}^{151}</m><!-- XREF: ch8, footnote 151 (the superscript is tiny; probably 151) --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.</fn> stated that, if <m>(a, b, \dots, l)^n</m> represents the expression obtained from the expansion of <m>(a+b+\dots+l)^n</m> by replacing each numerical coefficient by unity, then
+E. Fergola<!-- Original: footnote 270 --><fn xml:id="ch3-fn-270"><em>Ibid.</em>, 318<ndash/>9. Cf. Wronski<xref ref="ch8-fn-151" text="custom"><m>{}^{151}</m></xref><!-- XREF: probably 151) --> of <xref ref="ch8" text="custom">Ch. VIII</xref>.</fn> stated that, if <m>(a, b, \dots, l)^n</m> represents the expression obtained from the expansion of <m>(a+b+\dots+l)^n</m> by replacing each numerical coefficient by unity, then
 <md>
 <mrow>(x, x+1, \dots, x+r)^n=\sum_{j=0}^{n}\binom{r+n}{j}(1, 2, \dots, r)^{n-j}x^j.</mrow>
 </md>
@@ -1947,7 +1947,7 @@ K. Hensel<!-- Original: footnote 297 --><fn xml:id="ch3-fn-297"><pubtitle>Archiv
 </p>
 
 <p>
-W. F. Meyer<!-- Original: footnote 298 --><fn xml:id="ch3-fn-298"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 2, 1902, 141. Cf. Meissner<m>{}^{39}</m><!-- XREF: ch4, footnote 39 --> of <xref ref="ch4" text="custom">Ch. IV</xref>.</fn> gave the generalization that, if <m>a_1, \dots, a_{p-1}</m> are incongruent modulo <m>p^n</m>, and each <m>a_i^{p-1}-1</m> is divisible by <m>p^n</m>, any integral symmetric function of degree <m>v</m> of <m>a_1, \dots, a_{p-1}</m> is divisible by <m>p^n</m> if <m>v</m> is not a multiple of <m>p-1</m>. Of the <m>\phi(p^n)</m> residues modulo <m>p^n</m>, prime to <m>p</m>, there are <m>p^k(p-1)^2</m> for which <m>a^{p-1}-1</m> is divisible by <m>p^{n-1-k}</m>, but by no higher power of <m>p</m>, where <m>k=1, \dots, n-1</m>; the remaining <m>p-1</m> residues give the above <m>a_1, \dots, a_{p-1}</m>.
+W. F. Meyer<!-- Original: footnote 298 --><fn xml:id="ch3-fn-298"><pubtitle>Archiv Math. Phys.</pubtitle>, (3), 2, 1902, 141. Cf. Meissner<xref ref="ch4-fn-39" text="custom"><m>{}^{39}</m></xref> of <xref ref="ch4" text="custom">Ch. IV</xref>.</fn> gave the generalization that, if <m>a_1, \dots, a_{p-1}</m> are incongruent modulo <m>p^n</m>, and each <m>a_i^{p-1}-1</m> is divisible by <m>p^n</m>, any integral symmetric function of degree <m>v</m> of <m>a_1, \dots, a_{p-1}</m> is divisible by <m>p^n</m> if <m>v</m> is not a multiple of <m>p-1</m>. Of the <m>\phi(p^n)</m> residues modulo <m>p^n</m>, prime to <m>p</m>, there are <m>p^k(p-1)^2</m> for which <m>a^{p-1}-1</m> is divisible by <m>p^{n-1-k}</m>, but by no higher power of <m>p</m>, where <m>k=1, \dots, n-1</m>; the remaining <m>p-1</m> residues give the above <m>a_1, \dots, a_{p-1}</m>.
 </p>
 
 <p>

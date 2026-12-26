@@ -23,7 +23,7 @@ noted in 1603 that <m>2^p-1</m> is composite if <m>p</m> is composite and verifi
 </p>
 
 <p>
-Descartes stated in 1638 that he could prove that every even perfect number is of Euclid's type and that every odd perfect number must be of the form <m>ps^2</m>, where <m>p</m> is a prime. Euler's proofs (p. 19<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), page 19 (PDF 37), Euler's proofs -->) were published after his death. An immediate proof of the former fact was given by Dickson (p. 30<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), page 30 (PDF 48), Dickson's proof -->). According to Sylvester (pp. 26<ndash/>27<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), pages 26 (PDF 44) to 27 (PDF 45), Sylvester on odd perfect numbers -->), there exists no odd perfect number with fewer than six distinct prime factors, and none with fewer than eight if not divisible by 3. But the question of the existence of odd perfect numbers remains unanswered.
+Descartes stated in 1638 that he could prove that every even perfect number is of Euclid's type and that every odd perfect number must be of the form <m>ps^2</m>, where <m>p</m> is a prime. Euler's proofs (<xref ref="ch1-section-perfect-abundant-deficient" text="custom">p. 19</xref>) were published after his death. An immediate proof of the former fact was given by Dickson (<xref ref="ch1-section-perfect-abundant-deficient" text="custom">p. 30</xref>). According to Sylvester (pp. 26<ndash/>27<!-- XREF: ch1, Perfect, Abundant, and Deficient Numbers (ch1-section-perfect-abundant-deficient), pages 26 (PDF 44) to 27 (PDF 45), Sylvester on odd perfect numbers -->), there exists no odd perfect number with fewer than six distinct prime factors, and none with fewer than eight if not divisible by 3. But the question of the existence of odd perfect numbers remains unanswered.
 </p>
 
 <p>
@@ -36,7 +36,7 @@ Two numbers are called amicable if each equals the sum of the aliquot divisors o
 <!-- page v (PDF 11) -->
 
 <p>
-Interesting amicable triples and amicable numbers of higher order have been recently found by Dickson and Poulet (p. 50<!-- XREF: ch1, Generalizations of Amicable Numbers (ch1-section-generalizations-amicable), page 50 (PDF 68), Dickson and Poulet -->).
+Interesting amicable triples and amicable numbers of higher order have been recently found by Dickson and Poulet (<xref ref="ch1-section-generalizations-amicable" text="custom">p. 50</xref>).
 </p>
 
 <p>

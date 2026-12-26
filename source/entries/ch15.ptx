@@ -284,6 +284,6 @@ R. C. Archibald<!-- Original: footnote 64 --><fn xml:id="ch15-fn-64"><pubtitle>A
 </p>
 
 <p>
-For a remark on <m>F_n</m>, see Cunningham<m>{}^{101}</m><!-- XREF: ch7, footnote 101 --> of <xref ref="ch7" text="custom">Ch. VII</xref>.
+For a remark on <m>F_n</m>, see Cunningham<xref ref="ch7-fn-101" text="custom"><m>{}^{101}</m></xref> of <xref ref="ch7" text="custom">Ch. VII</xref>.
 </p>
 </chapter>

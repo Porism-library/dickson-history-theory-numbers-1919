@@ -1204,7 +1204,7 @@ R. Goormaghtigh<!-- Original: footnote 130 --><fn xml:id="ch5-fn-130"><pubtitle>
 </p>
 
 <p>
-Formulas involving <m>\phi</m> are cited under Lipschitz,<xref ref="ch10-fn-50" text="custom"><m>{}^{50,}</m></xref><xref ref="ch10-fn-56" text="custom"><m>{}^{56}</m></xref> Cesàro,<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref> Hammond,<xref ref="ch10-fn-111" text="custom"><m>{}^{111}</m></xref> and Knopp<xref ref="ch10-fn-160" text="custom"><m>{}^{160}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>, Hammond<xref ref="ch11-fn-43" text="custom"><m>{}^{43}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, and Rogel<xref ref="ch18-fn-243" text="custom"><m>{}^{243}</m></xref> of <xref ref="ch18" text="custom">Ch. XVIII</xref>. Cunningham<m>{}^{95}</m><!-- XREF: ch7, footnote 95 --> of <xref ref="ch7" text="custom">Ch. VII</xref> gave the factors of <m>\phi(p^k)</m>. Dedekind<m>{}^{71}</m><!-- XREF: ch8, footnote 71 --> of <xref ref="ch8" text="custom">Ch. VIII</xref> generalized <m>\phi</m> to a double modulus. Minin<xref ref="ch10-fn-120" text="custom"><m>{}^{120}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref> solved <m>\phi(N)=\tau(N)</m>.
+Formulas involving <m>\phi</m> are cited under Lipschitz,<xref ref="ch10-fn-50" text="custom"><m>{}^{50,}</m></xref><xref ref="ch10-fn-56" text="custom"><m>{}^{56}</m></xref> Cesàro,<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref> Hammond,<xref ref="ch10-fn-111" text="custom"><m>{}^{111}</m></xref> and Knopp<xref ref="ch10-fn-160" text="custom"><m>{}^{160}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref>, Hammond<xref ref="ch11-fn-43" text="custom"><m>{}^{43}</m></xref> of <xref ref="ch11" text="custom">Ch. XI</xref>, and Rogel<xref ref="ch18-fn-243" text="custom"><m>{}^{243}</m></xref> of <xref ref="ch18" text="custom">Ch. XVIII</xref>. Cunningham<xref ref="ch7-fn-95" text="custom"><m>{}^{95}</m></xref> of <xref ref="ch7" text="custom">Ch. VII</xref> gave the factors of <m>\phi(p^k)</m>. Dedekind<xref ref="ch8-fn-71" text="custom"><m>{}^{71}</m></xref> of <xref ref="ch8" text="custom">Ch. VIII</xref> generalized <m>\phi</m> to a double modulus. Minin<xref ref="ch10-fn-120" text="custom"><m>{}^{120}</m></xref> of <xref ref="ch10" text="custom">Ch. X</xref> solved <m>\phi(N)=\tau(N)</m>.
 </p>
 </section>
 
@@ -1965,7 +1965,7 @@ It is asked if like relations hold for <m>J_k</m>, <m>k\gt 2</m>.
 </p>
 
 <p>
-Cordone<m>{}^{91}</m><!-- XREF: ch8, footnote 91 --> and Sanderson<m>{}^{115}</m><!-- XREF: ch8, footnote 115 --> (of <xref ref="ch8" text="custom">Ch. VIII</xref>) used Jordan's function in giving a generalization of Fermat's theorem to a double modulus.
+Cordone<xref ref="ch8-fn-91" text="custom"><m>{}^{91}</m></xref> and Sanderson<xref ref="ch8-fn-115" text="custom"><m>{}^{115}</m></xref> (of <xref ref="ch8" text="custom">Ch. VIII</xref>) used Jordan's function in giving a generalization of Fermat's theorem to a double modulus.
 </p>
 </section>
 

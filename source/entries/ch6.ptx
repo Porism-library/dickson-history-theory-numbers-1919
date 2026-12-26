@@ -330,7 +330,7 @@ The further results are either evident or not novel.
 </p>
 
 <p>
-For G. Barillari<m>{}^{60a}</m><!-- XREF: ch7, footnote 60a --> on the length of the period, see <xref ref="ch7" text="custom">Ch. VII</xref>.
+For G. Barillari<xref ref="ch7-fn-60a" text="custom"><m>{}^{60a}</m></xref> on the length of the period, see <xref ref="ch7" text="custom">Ch. VII</xref>.
 </p>
 
 <!-- page 168 (PDF 186) -->
@@ -640,7 +640,7 @@ Reynolds<!-- Original: footnote 112 --><fn xml:id="ch6-fn-112"><em>Ibid.</em>, 2
 <p>
 A. Cunningham<!-- Original: footnote 113 --><fn xml:id="ch6-fn-113"><em>Ibid.</em>, 29, 1899<ndash/>1900, 145<ndash/>179. Errata.<xref ref="ch6-fn-128" text="custom"><m>{}^{128}</m></xref></fn> applied to the question of the length of the period of a periodic fraction to any base the theory of binomial congruences [see
 <!-- page 176 (PDF 194) -->
-201<!-- XREF: ch7, footnote 201 --> of <xref ref="ch7" text="custom">Ch. VII</xref>]. He gave extensive tables, and references to papers on higher residues and to tables relating to period lengths.
+<xref ref="ch7-fn-201" text="custom">201</xref> of <xref ref="ch7" text="custom">Ch. VII</xref>]. He gave extensive tables, and references to papers on higher residues and to tables relating to period lengths.
 </p>
 
 <p>
@@ -838,7 +838,7 @@ M. Jenkins<!-- Original: footnote 154 --><fn xml:id="ch6-fn-154"><pubtitle>Math.
 </p>
 
 <p>
-Kraitchik<m>{}^{125}</m><!-- XREF: ch7, footnote 125 --> of <xref ref="ch7" text="custom">Ch. VII</xref> and Levänen<xref ref="ch12-fn-37" text="custom"><m>{}^{37}</m></xref> of <xref ref="ch12" text="custom">Ch. XII</xref> gave tables of exponents to which 10 belongs. Bickmore and Cullen<xref ref="ch14-fn-115" text="custom"><m>{}^{115}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref> factored <m>10^{25}+1</m>.
+Kraitchik<xref ref="ch7-fn-125" text="custom"><m>{}^{125}</m></xref> of <xref ref="ch7" text="custom">Ch. VII</xref> and Levänen<xref ref="ch12-fn-37" text="custom"><m>{}^{37}</m></xref> of <xref ref="ch12" text="custom">Ch. XII</xref> gave tables of exponents to which 10 belongs. Bickmore and Cullen<xref ref="ch14-fn-115" text="custom"><m>{}^{115}</m></xref> of <xref ref="ch14" text="custom">Ch. XIV</xref> factored <m>10^{25}+1</m>.
 </p>
 
 <!-- Original: unnumbered heading, small capitals -->

@@ -28,7 +28,7 @@ Euler<!-- Original: footnote 4 --><fn xml:id="ch16-fn-4"><em>Ibid.</em>, 588<nda
 </p>
 
 <p>
-Euler<!-- Original: footnote 5 --><fn xml:id="ch16-fn-5"><pubtitle>Novi Comm. Petrop.</pubtitle>, 1, 1747<ndash/>8, 20; <pubtitle>Comm. Arith. Coll.</pubtitle>, 1, 57<ndash/>61, and posthumous paper, <em>ibid.</em>, 2, 530<ndash/>5; <pubtitle>Opera postuma</pubtitle>, I, 1862, 33<ndash/>35. Cf. Euler<m>{}^{152}</m><!-- XREF: ch7, footnote 152 --> of <xref ref="ch7" text="custom">Ch. VII</xref> and the topic Quadratic Residues in Vol. III.<!-- XREF: Volume III, not in this book --></fn> proved that, if <m>m</m> is a prime and <m>a</m>, <m>b</m> are relatively prime, a factor of <m>a^m-b^m</m>, not a divisor of <m>a-b</m>, is of the form <m>kn+1</m>. If <m>p=kn+1</m> is a prime and <m>a=f^n\pm p\alpha</m>, then <m>a^k-1</m> is divisible by <m>p</m>. If <m>af^n-bg^n</m> is divisible by a prime <m>p=mn+1</m>, while <m>f</m> and <m>g</m> are not both divisible by <m>p</m>, then <m>a^m-b^m</m> is divisible by <m>p</m>; the converse is true if <m>m</m> and <m>n</m> are relatively prime.
+Euler<!-- Original: footnote 5 --><fn xml:id="ch16-fn-5"><pubtitle>Novi Comm. Petrop.</pubtitle>, 1, 1747<ndash/>8, 20; <pubtitle>Comm. Arith. Coll.</pubtitle>, 1, 57<ndash/>61, and posthumous paper, <em>ibid.</em>, 2, 530<ndash/>5; <pubtitle>Opera postuma</pubtitle>, I, 1862, 33<ndash/>35. Cf. Euler<xref ref="ch7-fn-152" text="custom"><m>{}^{152}</m></xref> of <xref ref="ch7" text="custom">Ch. VII</xref> and the topic Quadratic Residues in Vol. III.<!-- XREF: Volume III, not in this book --></fn> proved that, if <m>m</m> is a prime and <m>a</m>, <m>b</m> are relatively prime, a factor of <m>a^m-b^m</m>, not a divisor of <m>a-b</m>, is of the form <m>kn+1</m>. If <m>p=kn+1</m> is a prime and <m>a=f^n\pm p\alpha</m>, then <m>a^k-1</m> is divisible by <m>p</m>. If <m>af^n-bg^n</m> is divisible by a prime <m>p=mn+1</m>, while <m>f</m> and <m>g</m> are not both divisible by <m>p</m>, then <m>a^m-b^m</m> is divisible by <m>p</m>; the converse is true if <m>m</m> and <m>n</m> are relatively prime.
 </p>
 
 <p>
@@ -244,7 +244,7 @@ E. Lucas<!-- Original: footnote 43 --><fn xml:id="ch16-fn-43"><pubtitle>Théorie
 </p>
 
 <p>
-K. Zsigmondy<!-- Original: footnote 44 --><fn xml:id="ch16-fn-44"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 3, 1892, 283. Details in <xref ref="ch7" text="custom">Ch. VII</xref>, Zsigmondy.<m>{}^{78}</m><!-- XREF: ch7, footnote 78 --></fn> proved the existence of a prime dividing <m>a^\gamma-b^\gamma</m>, but no similar binomial with a lower exponent, exceptions apart (cf. Bang,<xref ref="ch16-fn-33" text="custom"><m>{}^{33,}</m></xref><xref ref="ch16-fn-34" text="custom"><m>{}^{\,34}</m></xref> Birkhoff<xref ref="ch16-fn-62" text="custom"><m>{}^{62}</m></xref>).
+K. Zsigmondy<!-- Original: footnote 44 --><fn xml:id="ch16-fn-44"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 3, 1892, 283. Details in <xref ref="ch7" text="custom">Ch. VII</xref>, Zsigmondy.<xref ref="ch7-fn-78" text="custom"><m>{}^{78}</m></xref></fn> proved the existence of a prime dividing <m>a^\gamma-b^\gamma</m>, but no similar binomial with a lower exponent, exceptions apart (cf. Bang,<xref ref="ch16-fn-33" text="custom"><m>{}^{33,}</m></xref><xref ref="ch16-fn-34" text="custom"><m>{}^{\,34}</m></xref> Birkhoff<xref ref="ch16-fn-62" text="custom"><m>{}^{62}</m></xref>).
 </p>
 
 <p>

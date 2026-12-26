@@ -541,7 +541,7 @@ the impossibility of which is evident when the exponents <m>\beta, \gamma, \dots
 </p>
 
 <p>
-C. G. Reuschle<!-- Original: footnote 108 --><fn xml:id="ch1-fn-108"><pubtitle>Mathematische Abhandlung, enthaltend neue Zahlentheoretische Tabellen sammt einer dieselben betreffenden Correspondenz mit dem verewigten C. G. J. Jacobi</pubtitle>. Prog., Stuttgart, 1856, 61 pp. Described by Kummer, <pubtitle>Jour. für Math.</pubtitle>, 53, 1857, 379.</fn> gave in his table C the exponent to which 2 belongs modulo <m>p</m>, for each prime <m>p\lt 5000</m>. Thus <m>2^n-1</m> has the factor 1399 for <m>n=233</m>, the factor 2687 for <m>n=79</m>, and 3391 for <m>n=113</m> [as stated explicitly by Le Lasseur<xref ref="ch1-fn-119" text="custom"><m>{}^{119,}</m></xref><xref ref="ch1-fn-132" text="custom"><m>{}^{132}</m></xref>]; also <m>2351\cdot 4513</m> for <m>n=47</m>, 1433 for <m>n=179</m>, and 1913 for <m>n=239</m>. In the addition (p. 22) to Table A, he gave the prime factors of <m>2^n-1</m> for various <m>n</m>'s to 156, 37 being the least <m>n</m> for which the decomposition is not given completely, while 41 is the least <m>n</m> for which no factor is known. For 34 errata in Table C, see Cunningham<m>{}^{110}</m><!-- XREF: footnote 110 of chapter VII (ch7) --> of <xref ref="ch7" text="custom">Ch. VII</xref>.
+C. G. Reuschle<!-- Original: footnote 108 --><fn xml:id="ch1-fn-108"><pubtitle>Mathematische Abhandlung, enthaltend neue Zahlentheoretische Tabellen sammt einer dieselben betreffenden Correspondenz mit dem verewigten C. G. J. Jacobi</pubtitle>. Prog., Stuttgart, 1856, 61 pp. Described by Kummer, <pubtitle>Jour. für Math.</pubtitle>, 53, 1857, 379.</fn> gave in his table C the exponent to which 2 belongs modulo <m>p</m>, for each prime <m>p\lt 5000</m>. Thus <m>2^n-1</m> has the factor 1399 for <m>n=233</m>, the factor 2687 for <m>n=79</m>, and 3391 for <m>n=113</m> [as stated explicitly by Le Lasseur<xref ref="ch1-fn-119" text="custom"><m>{}^{119,}</m></xref><xref ref="ch1-fn-132" text="custom"><m>{}^{132}</m></xref>]; also <m>2351\cdot 4513</m> for <m>n=47</m>, 1433 for <m>n=179</m>, and 1913 for <m>n=239</m>. In the addition (p. 22) to Table A, he gave the prime factors of <m>2^n-1</m> for various <m>n</m>'s to 156, 37 being the least <m>n</m> for which the decomposition is not given completely, while 41 is the least <m>n</m> for which no factor is known. For 34 errata in Table C, see Cunningham<xref ref="ch7-fn-110" text="custom"><m>{}^{110}</m></xref> of <xref ref="ch7" text="custom">Ch. VII</xref>.
 </p>
 
 <p>
@@ -1037,7 +1037,7 @@ A. Gérardin<!-- Original: footnote 203 --><fn xml:id="ch1-fn-203"><pubtitle>Sph
 </p>
 
 <p>
-On tables of exponents to which 2 belongs, see <xref ref="ch7" text="custom">Ch. VII</xref>, Cunningham and Woodall<m>{}^{128}</m><!-- XREF: footnote 128 of chapter VII (ch7) -->, Kraitchik.<m>{}^{125}</m><!-- XREF: footnote 125 of chapter VII (ch7) -->
+On tables of exponents to which 2 belongs, see <xref ref="ch7" text="custom">Ch. VII</xref>, Cunningham and Woodall<xref ref="ch7-fn-128" text="custom"><m>{}^{128}</m></xref>, Kraitchik.<xref ref="ch7-fn-125" text="custom"><m>{}^{125}</m></xref>
 </p>
 
 <!-- Original: unnumbered run-in list heading, small capitals -->

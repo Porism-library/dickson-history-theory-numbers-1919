@@ -22,7 +22,7 @@ N. H. Abel<!-- Original: footnote 1 --><fn xml:id="ch4-fn-1"><pubtitle>Jour. fü
 </p>
 
 <p>
-C. G. J. Jacobi<!-- Original: footnote 2 --><fn xml:id="ch4-fn-2"><em>Ibid.</em>, 301<ndash/>2; <pubtitle>Werke</pubtitle>, 6, 238<ndash/>9; <pubtitle>Canon Arithmeticus</pubtitle>, Berlin, 1839, Introd., xxxiv.</fn> noted that, for <m>p\leqq 37</m>, <xref ref="ch4-eq-1" text="custom">(1)</xref> holds only when <m>p=11</m>, <m>\alpha=3</m> or 9; <m>p=29</m>, <m>\alpha=14</m>; <m>p=37</m>, <m>\alpha=18</m>. Cf. Thibault<m>{}^{31}</m><!-- XREF: ch6, footnote 31 --> of <xref ref="ch6" text="custom">Ch. VI</xref>.
+C. G. J. Jacobi<!-- Original: footnote 2 --><fn xml:id="ch4-fn-2"><em>Ibid.</em>, 301<ndash/>2; <pubtitle>Werke</pubtitle>, 6, 238<ndash/>9; <pubtitle>Canon Arithmeticus</pubtitle>, Berlin, 1839, Introd., xxxiv.</fn> noted that, for <m>p\leqq 37</m>, <xref ref="ch4-eq-1" text="custom">(1)</xref> holds only when <m>p=11</m>, <m>\alpha=3</m> or 9; <m>p=29</m>, <m>\alpha=14</m>; <m>p=37</m>, <m>\alpha=18</m>. Cf. Thibault<xref ref="ch6-fn-31" text="custom"><m>{}^{31}</m></xref> of <xref ref="ch6" text="custom">Ch. VI</xref>.
 </p>
 
 <p>
@@ -143,7 +143,7 @@ J. S. Aladow<!-- Original: footnote 13 --><fn xml:id="ch4-fn-13"><pubtitle>St. P
 </p>
 
 <p>
-A. Cunningham<!-- Original: footnote 13a --><fn xml:id="ch4-fn-13a"><pubtitle>Messenger Math.</pubtitle>, 29, 1899<ndash/>1900, 158. See Cunningham<m>{}^{128}</m><!-- XREF: ch6, footnote 128 -->, <xref ref="ch6" text="custom">Ch. VI</xref>.</fn> listed 27 cases in which <m>r^{p-1}\equiv 1</m> or <m>r^l\equiv 1 \pmod{p^t}</m>, <m>r\lt p^{t-1}</m>, where <m>l</m> is a divisor of <m>p-1</m>. For the 11 cases of the first kind, <m>p=5, 7, 17, 19, 29, 37, 43, 71, 487</m>.
+A. Cunningham<!-- Original: footnote 13a --><fn xml:id="ch4-fn-13a"><pubtitle>Messenger Math.</pubtitle>, 29, 1899<ndash/>1900, 158. See Cunningham<xref ref="ch6-fn-128" text="custom"><m>{}^{128}</m></xref>, <xref ref="ch6" text="custom">Ch. VI</xref>.</fn> listed 27 cases in which <m>r^{p-1}\equiv 1</m> or <m>r^l\equiv 1 \pmod{p^t}</m>, <m>r\lt p^{t-1}</m>, where <m>l</m> is a divisor of <m>p-1</m>. For the 11 cases of the first kind, <m>p=5, 7, 17, 19, 29, 37, 43, 71, 487</m>.
 </p>
 
 <p>

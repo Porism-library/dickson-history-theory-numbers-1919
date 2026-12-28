@@ -22,4 +22,14 @@ decisions:
     verdict: fixed
     cause: punctuation
     note: "The page prints a space after the comma that follows the article title. The markup had no space, so the title ran into the journal name. Added the space."
+  - pdf_page: 105
+    where: 'p. 87'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x_1^{pm-1}'
+    corrected: 'x_1^{p^{m-1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of the three findings, two are fixed in footnotes: the accent in Liège (PDF 95) and a missing space after the article title (PDF 101). The third, Greek ν against italic v in 'ν=φ(N)' on PDF 89, is rejected: the archive's full-size photograph shows Greek ν, which the entry already has. No questions remain."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

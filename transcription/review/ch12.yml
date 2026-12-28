@@ -1,3 +1,13 @@
 entry: ch12
-decisions: []
+decisions:
+  - pdf_page: 361
+    where: 'p. 343'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'supressing'
+    corrected: 'suppressing'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 355-364 and reported no findings; there was nothing to settle and no change was made to source/entries/ch12.ptx."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

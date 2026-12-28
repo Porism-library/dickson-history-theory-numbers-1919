@@ -14,4 +14,50 @@ decisions:
     verdict: fixed
     cause: punctuation
     note: "page range 349-366 was set with a hyphen; now <ndash/>, matching 150<ndash/>6 beside it"
+  - pdf_page: 281
+    where: 'p. 263'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a!a''!v!v''!'
+    corrected: 'a!a''!v''!'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 268'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{i=1}^{m}u_i\geqq\sum_{i=1}^{n}v_i'
+    corrected: '\sum_{i=1}^{m}[u_i]\geqq\sum_{i=1}^{n}[v_i]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 284
+    where: 'p. 266, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Nouvi Lincei'
+    corrected: 'Nuovi Lincei'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 270, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Messinger'
+    corrected: 'Messenger'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 294
+    where: 'p. 276'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\right] \pmod{p}.'
+    corrected: '\right] \pmod{2}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were real: the page ranges in footnotes 22 and 92 used a plain hyphen instead of <ndash/>. Both are fixed and nothing else was changed."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

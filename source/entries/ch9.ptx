@@ -36,10 +36,9 @@ H. Anton<!-- Original: footnote 4 --><fn xml:id="ch9-fn-4"><pubtitle>Archiv Math
 <md>
 <mrow>\frac{n!}{p^v}\equiv(p-1)^v a!v! \pmod{p},</mrow>
 </md>
-while, if <m>v=v'p+a'</m>, <m>a'\lt p</m>, <m>v'\lt p</m>,
+while, if <m>v=v'p+a'</m>, <m>a'\lt p</m>, <m>v'\lt p</m>,<fn xml:id="ch9-corrected-1">The original prints the factor <m>v!</m>, an apparent misprint. The exact power of <m>p</m> in <m>n!</m> is <m>p^{v+v'}</m>, and <m>v!</m> has already been replaced.</fn>
 <md>
-<!-- As printed: a!a'!v!v'! (checked at 487 dpi). -->
-<mrow>\frac{n!}{p^{v+v'}}\equiv(p-1)^{v+v'}a!a'!v!v'! \pmod{p}.</mrow>
+<mrow>\frac{n!}{p^{v+v'}}\equiv(p-1)^{v+v'}a!a'!v'! \pmod{p}.</mrow>
 </md>
 </p>
 
@@ -217,7 +216,7 @@ C. de Polignac<!-- Original: footnote 30 --><fn xml:id="ch9-fn-30"><pubtitle>Com
 </p>
 
 <p>
-E. Catalan<!-- Original: footnote 31 --><fn xml:id="ch9-fn-31"><pubtitle>Atti Accad. Pont. Nouvi Lincei</pubtitle>, 37, 1883<ndash/>4, 110<ndash/>3.</fn> noted that, if <m>s</m> is the number of powers of 2 having the sum <m>a+b</m>,
+E. Catalan<!-- Original: footnote 31 --><fn xml:id="ch9-fn-31"><pubtitle>Atti Accad. Pont. Nuovi Lincei</pubtitle>, 37, 1883<ndash/>4, 110<ndash/>3.</fn><fn xml:id="ch9-corrected-2">The original prints <q>Nouvi Lincei</q>, an apparent typo.</fn> noted that, if <m>s</m> is the number of powers of 2 having the sum <m>a+b</m>,
 <md>
 <mrow>\frac{(2a)!\,(2b)!}{a!\,b!(a+b)!}</mrow>
 </md>
@@ -312,10 +311,9 @@ E. Landau<!-- Original: footnote 44 --><fn xml:id="ch9-fn-44"><pubtitle>Nouv. An
 <md>
 <mrow>f=\frac{u_1!\dots u_m!}{v_1!\dots v_n!}, \qquad u_i=\sum_{j=1}^{r}a_{ij}x_j, \qquad v_i=\sum_{j=1}^{r}b_{ij}x_j.</mrow>
 </md>
-Then <m>f</m> is an integer if and only if
+Then <m>f</m> is an integer if and only if<fn xml:id="ch9-corrected-3">The original prints <m>u_i</m> and <m>v_i</m> without brackets, an apparent misprint.</fn>
 <md>
-<!-- As printed: no brackets round u_i and v_i (checked at 600 dpi). -->
-<mrow>\sum_{i=1}^{m}u_i\geqq\sum_{i=1}^{n}v_i</mrow>
+<mrow>\sum_{i=1}^{m}[u_i]\geqq\sum_{i=1}^{n}[v_i]</mrow>
 </md>
 for all real values of the <m>x_j</m> for which <m>0\leqq x_j\leqq 1</m>. A new example is
 <md>
@@ -439,7 +437,7 @@ E. de Jonquières<!-- Original: footnote 63 --><fn xml:id="ch9-fn-63"><pubtitle>
 </p>
 
 <p>
-E. B. Elliott<!-- Original: footnote 65 --><fn xml:id="ch9-fn-65"><pubtitle>Messinger Math.</pubtitle>, 27, 1897<ndash/>8, 12<ndash/>15.<!-- As printed: "Messinger" (390 dpi). --></fn> proved Segar's theorem in the form: The product of the differences of <m>n</m> distinct numbers is divisible by the product of the differences of <m>0, 1, \dots, n-1</m>. He added the new theorems: The product of the differences of <m>n</m> distinct squares is divisible by the product of the differences of <m>0^2, 1^2, \dots, (n-1)^2</m>; that for the squares of <m>n</m> distinct odd numbers, multiplied by the product of the <m>n</m> numbers, is divisible by the product of the differences of the squares of the first <m>n</m> odd numbers, multiplied by their product.
+E. B. Elliott<!-- Original: footnote 65 --><fn xml:id="ch9-fn-65"><pubtitle>Messenger Math.</pubtitle>, 27, 1897<ndash/>8, 12<ndash/>15.</fn><fn xml:id="ch9-corrected-4">The original prints <q>Messinger</q>, an apparent typo.</fn> proved Segar's theorem in the form: The product of the differences of <m>n</m> distinct numbers is divisible by the product of the differences of <m>0, 1, \dots, n-1</m>. He added the new theorems: The product of the differences of <m>n</m> distinct squares is divisible by the product of the differences of <m>0^2, 1^2, \dots, (n-1)^2</m>; that for the squares of <m>n</m> distinct odd numbers, multiplied by the product of the <m>n</m> numbers, is divisible by the product of the differences of the squares of the first <m>n</m> odd numbers, multiplied by their product.
 </p>
 </section>
 
@@ -774,10 +772,9 @@ J. Liouville<!-- Original: footnote 117 --><fn xml:id="ch9-fn-117"><em>Ibid.</em
 </p>
 
 <p>
-A. Korkine<!-- Original: footnote 118 --><fn xml:id="ch9-fn-118"><pubtitle>L'intermédiaire des math.</pubtitle>, 1, 1894, 95.</fn> stated that, if <m>[x]</m> is the greatest integer <m>\leqq x</m>,
+A. Korkine<!-- Original: footnote 118 --><fn xml:id="ch9-fn-118"><pubtitle>L'intermédiaire des math.</pubtitle>, 1, 1894, 95.</fn> stated that, if <m>[x]</m> is the greatest integer <m>\leqq x</m>,<fn xml:id="ch9-corrected-5">The original prints the modulus <m>p</m>, an apparent misprint.</fn>
 <md>
-<!-- As printed: (mod p). -->
-<mrow>m\equiv\frac{p-3}{4}+\sum_{k=1}^{(p-3)/4}\left[\sqrt{pk}\right] \pmod{p}.</mrow>
+<mrow>m\equiv\frac{p-3}{4}+\sum_{k=1}^{(p-3)/4}\left[\sqrt{pk}\right] \pmod{2}.</mrow>
 </md>
 </p>
 

@@ -21,4 +21,23 @@ decisions:
     verdict: fixed
     cause: dropped
     note: "The full-size photograph (zoom fn216-carmichael-mark-photo, -max) shows the mark after 'Carmichael.' as two digits in the bold small type of footnote reference marks, with no third digit (compare the three-digit 'Hammond.123' mark in footnote 85, PDF 151). Both digits have a curved top and a flat foot, like the 2 in 'Dirichlet's 21' and in '227' on the same page, not the rounded, notched bottom of the 3 in '233' and 'Laguerre.35'. So the page prints 22. That rests on the shapes only. Footnote 22 is Tchebychef, so this is a misprint, probably for 225 (Carmichael, PDF 173). That guess comes from the context, not from the page. The mark is now added as printed, as an unlinked superscript, with a comment. The UNREADABLE comment is gone."
+  - pdf_page: 145
+    where: 'p. 127'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\phi\left(\frac{n}{\phantom{d}}\right)'
+    corrected: '\phi\left(\frac{n}{d}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 167
+    where: 'p. 149'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'J_k(r)=\Sigma d\mu\left(\frac{r}{d}\right)'
+    corrected: 'J_k(r)=\Sigma d^k\mu\left(\frac{r}{d}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed three departures from the page: unwanted quotation marks around a footnote title removed; a missing printed denominator that had been filled in (now kept as printed, with a comment); and the reference mark in footnote 216. The full-size photograph shows it as 22, a misprint (probably for 225). It is now kept as printed, with a comment. No questions remain."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

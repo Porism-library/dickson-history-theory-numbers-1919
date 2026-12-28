@@ -297,11 +297,11 @@ Gegenbauer<!-- Original: footnote 35 --><fn xml:id="ch8-fn-35"><pubtitle>Monatsh
 <md>
 <mrow xml:id="ch8-eq-4" number="yes">\sum_{k=0}^{p-2}b_{k+\rho}y_k\equiv 0 \pmod{p} \qquad (\rho=0, 1, \dots, p-2)</mrow>
 </md>
-has all its sets of solutions of the form
+has all its sets of solutions of the form<fn xml:id="ch8-corrected-1">The original prints <m>\alpha_r</m>, an apparent misprint. The sum is over <m>\lambda</m>.</fn>
 <!-- Original: (5) -->
 <md>
-<mrow xml:id="ch8-eq-5" number="yes">y_k\equiv\sum_{\lambda=0}^{r-1}a_rz_\lambda^k \qquad (k=0, 1, \dots, p-2)</mrow>
-</md><!-- As printed (600 dpi): the coefficient's subscript is r, not lambda. -->
+<mrow xml:id="ch8-eq-5" number="yes">y_k\equiv\sum_{\lambda=0}^{r-1}\alpha_\lambda z_\lambda^k \qquad (k=0, 1, \dots, p-2)</mrow>
+</md>
 or not, according as the matrix <m>(b_{k+\rho})</m>, <m>k=r, r+1, \dots, p-2</m>; <m>\rho=0, \dots, p-2</m>, has a <m>p-r-1</m> rowed determinant prime to <m>p</m> or not. Next, if
 <!-- Original: (6) -->
 <md>
@@ -925,7 +925,7 @@ A. E. Pellet<!-- Original: footnote 85 --><fn xml:id="ch8-fn-85"><pubtitle>Compt
 </p>
 
 <p>
-O. H. Mitchell<!-- Original: footnote 86 --><fn xml:id="ch8-fn-86"><pubtitle>Amer. Jour. Math.</pubtitle>, 4, 1881, 25<ndash/>38.</fn> defined the prime totient of <m>f(x)</m> to mean the number of polynomials in <m>x</m>, incongruent modulo <m>p</m>, of degree less than the degree of <m>(x)</m><!-- As printed (600 dpi): "(x)" with no f before it. --> and having no factor in common with <m>f</m> modulo <m>p</m>. Those which contain <m>S</m>, but no prime factor of <m>f</m> not contained in <m>S</m>, are called <m>S</m>-totitives of <m>f</m>.
+O. H. Mitchell<!-- Original: footnote 86 --><fn xml:id="ch8-fn-86"><pubtitle>Amer. Jour. Math.</pubtitle>, 4, 1881, 25<ndash/>38.</fn> defined the prime totient of <m>f(x)</m> to mean the number of polynomials in <m>x</m>, incongruent modulo <m>p</m>, of degree less than the degree of <m>f(x)</m><fn xml:id="ch8-corrected-2">The original prints <m>(x)</m>, an apparent misprint.</fn> and having no factor in common with <m>f</m> modulo <m>p</m>. Those which contain <m>S</m>, but no prime factor of <m>f</m> not contained in <m>S</m>, are called <m>S</m>-totitives of <m>f</m>.
 </p>
 
 <p>
@@ -1020,11 +1020,11 @@ with integral coefficients. The product of two such forms is defined by Boole's 
 <mrow>Ay\cdot By=(a_k\frac{d^k}{dx^k}+\dots+a_0)(b_l\frac{d^l}{dx^l}+\dots+b_1\frac{d}{dx}+b_0)y.</mrow>
 </md>
 <!-- page 249 (PDF 267) -->
-If the product is <m>\equiv Cy \pmod{p}</m>, <m>Ay</m> and <m>By</m> are called divisors modulo <m>p</m> of <m>Cy</m>. Let <m>\Delta y</m><!-- As printed: Delta y here and in the next lines, where the forms are called Ay above. --> be of order <m>n</m> and irreducible modulo <m>p</m>. Then <m>Ay</m> is congruent modulis <m>p</m>, <m>\Delta y</m> to one and but one of the <m>p^n</m> forms
+If the product is <m>\equiv Cy \pmod{p}</m>, <m>Ay</m> and <m>By</m> are called divisors modulo <m>p</m> of <m>Cy</m>. Let <m>\Delta y</m><!-- As printed: Delta y here and in the next lines, where the forms are called Ay above. --> be of order <m>n</m> and irreducible modulo <m>p</m>. Then <m>Ay</m> is congruent modulis <m>p</m>, <m>\Delta y</m> to one and but one of the <m>p^n</m> forms<fn xml:id="ch8-corrected-3">The original prints <m>dx_i</m>, an apparent misprint.</fn>
 <!-- Original: (4) -->
 <md>
-<mrow xml:id="ch8-eq-guldberg-4" number="yes">\sum_{i=0}^{n-1}c_i\frac{d^iy}{dx_i} \qquad (c_i=0, 1, \dots, p-1).</mrow>
-</md><!-- As printed (600 dpi): dx_i with a subscript i. -->
+<mrow xml:id="ch8-eq-guldberg-4" number="yes">\sum_{i=0}^{n-1}c_i\frac{d^iy}{dx^i} \qquad (c_i=0, 1, \dots, p-1).</mrow>
+</md>
 If <m>u</m> is any one of these forms <xref ref="ch8-eq-guldberg-4" text="custom">(4)</xref> and if <m>e=p^n-1</m>, Guldberg stated the analogue of Fermat's theorem
 <md>
 <mrow>\frac{d^eu}{dx^e}\equiv u \pmod{p, \Delta y},</mrow>
@@ -1041,7 +1041,7 @@ where the symbol in the left member is that of Legendre [see quadratic residues]
 </p>
 
 <p>
-L. E. Dickson<!-- Original: footnote 99 --><fn xml:id="ch8-fn-99"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 6, 1900, 203<ndash/>4.</fn> proved the existence of the Galois field <m>GF[p^r]</m> of order <m>p^n</m><!-- As printed: "of order p^n"; the order of GF[p^r] is p^r. --> by induction from <m>r=n</m> to <m>r=qn</m>, by showing that
+L. E. Dickson<!-- Original: footnote 99 --><fn xml:id="ch8-fn-99"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 6, 1900, 203<ndash/>4.</fn> proved the existence of the Galois field <m>GF[p^r]</m> of order <m>p^r</m><fn xml:id="ch8-corrected-4">The original prints <m>p^n</m>, an apparent misprint.</fn> by induction from <m>r=n</m> to <m>r=qn</m>, by showing that
 <md>
 <mrow>(x^{p^{nq}}-x)/(x^{p^n}-x)</mrow>
 </md>
@@ -1061,7 +1061,7 @@ L. E. Dickson<!-- Original: footnote 102 --><fn xml:id="ch8-fn-102"><pubtitle>Li
 </p>
 
 <p>
-M. Bauer<!-- Original: footnote 103 --><fn xml:id="ch8-fn-103"><pubtitle>Math. Naturw. Berichte aus Ungarn</pubtitle>, 20, 1902, 39<ndash/>42; <pubtitle>Math. és Phys. Lapok</pubtitle>, 10, 1902, 28<ndash/>33.</fn> proved that, if <m>f(x)=0</m> is an irreducible equation with integral coefficients and leading coefficient unity, <m>w</m> a root, <m>D</m> its discriminant, <m>d=D/k^2</m> that of the domain defined by <m>w</m>, <m>p</m> a prime not dividing <m>k</m>, <m>x\gt 1</m>,<!-- As printed (600 dpi): an italic x, though the exponent of the modulus below is a different letter. -->
+M. Bauer<!-- Original: footnote 103 --><fn xml:id="ch8-fn-103"><pubtitle>Math. Naturw. Berichte aus Ungarn</pubtitle>, 20, 1902, 39<ndash/>42; <pubtitle>Math. és Phys. Lapok</pubtitle>, 10, 1902, 28<ndash/>33.</fn> proved that, if <m>f(x)=0</m> is an irreducible equation with integral coefficients and leading coefficient unity, <m>w</m> a root, <m>D</m> its discriminant, <m>d=D/k^2</m> that of the domain defined by <m>w</m>, <m>p</m> a prime not dividing <m>k</m>, <m>\alpha\gt 1</m><fn xml:id="ch8-corrected-5">The original prints <m>x\gt 1</m>, an apparent misprint. The modulus is <m>p^\alpha</m>.</fn>,
 <!-- page 250 (PDF 268) -->
 then <m>f(x)</m> is congruent modulo <m>p^\alpha</m><!-- The exponent (here and in "irreducible modulo p^alpha") is small and could be read as a or alpha; read as alpha by its shape at 1200 dpi. --> to a product of <m>F_1(x), \dots, F_s(x)</m>, each irreducible modulo <m>p^\alpha</m>, such that <m>F_i(x)\equiv f_i(x)^{e_i} \pmod{p}</m>, where <m>f(x)\equiv\Pi f_i(x)^{e_i} \pmod{p}</m>, and <m>f_i(x)</m> is irreducible modulo <m>p</m>. There is an example of an irreducible cyclotomic function reducible with respect to every prime power modulus.
 </p>
@@ -1385,12 +1385,12 @@ Hoëné de Wronski<!-- Original: footnote 151 --><fn xml:id="ch8-fn-151"><pubtit
 </p>
 
 <p>
-Let <m>(n_1\dots n_\omega)_m</m> be the sum of the products of <m>n_1, \dots, n_\omega</m> taken <m>m</m> at a time. Then (p. 143), if <m>A[N_\omega]^0=1</m>,
+Let <m>(n_1\dots n_\omega)_m</m> be the sum of the products of <m>n_1, \dots, n_\omega</m> taken <m>m</m> at a time. Then (p. 143), if <m>A[N_\omega]^0=1</m>,<fn xml:id="ch8-corrected-6">The original prints <m>n_w</m>, an apparent misprint.</fn>
 <!-- Original: (2) -->
 <md>
-<mrow xml:id="ch8-eq-wronski-2" number="yes">A[N_\omega]^\mu=(n_1\dots n_w)_1A[N_\omega]^{\mu-1}-(n_1\dots n_\omega)_2A[N_\omega]^{\mu-2}</mrow>
+<mrow xml:id="ch8-eq-wronski-2" number="yes">A[N_\omega]^\mu=(n_1\dots n_\omega)_1A[N_\omega]^{\mu-1}-(n_1\dots n_\omega)_2A[N_\omega]^{\mu-2}</mrow>
 <mrow>\qquad +(n_1\dots n_\omega)_3A[N_\omega]^{\mu-3}-\dots+(-1)^{\mu+1}(n_1\dots n_\omega)_\mu A[N_\omega]^0.</mrow>
-</md><!-- As printed (600 dpi): the first subscript is a Latin w, n_w, where the rest have omega. -->
+</md>
 </p>
 
 <p>

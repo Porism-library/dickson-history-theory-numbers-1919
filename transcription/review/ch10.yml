@@ -21,4 +21,77 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the subscript in the defining display is a Latin r: a stem with an arm, not the v-shape of D_v(n) in the list above. Now D_r(n), kept as printed, with a comment saying D_v is meant."
+  - pdf_page: 300
+    where: 'p. 282'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\log\{1-x)'
+    corrected: '\log\{(1-x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 303
+    where: 'p. 285'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Sigma''\tau(D^{2\mu})\tau=\left(\frac{m}{D^2}\right)'
+    corrected: '=\Sigma''\tau(D^{2\mu})\tau\left(\frac{m}{D^2}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 302'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{(p-1!\}'
+    corrected: '\{(p-1)!\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 329
+    where: 'p. 311'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\begin{matrix}-d+2\\'
+    corrected: '\begin{matrix}d+2\\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 331
+    where: 'p. 313'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Sigma\psi(m-\rho-\rho n, \sigma)'
+    corrected: '\Sigma\psi(m-\rho-\sigma n, \sigma)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 334
+    where: 'p. 316'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'T\equiv\sum_{\omega=1}^{n}'
+    corrected: 'T\equiv\sum_{\omega=1}^{\infty}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 338
+    where: 'p. 320, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Nank.'
+    corrected: 'Nauk.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 342
+    where: 'p. 324'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{=1}^{n}\tau^s(j)'
+    corrected: '\sum_{j=1}^{n}\tau^s(j)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All three findings hold up on the page. In each case a misprint (a missing parenthesis, 'yψ(y)', and D_r for D_v) had been silently corrected. Each is now kept as printed, with an XML comment giving the intended reading."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

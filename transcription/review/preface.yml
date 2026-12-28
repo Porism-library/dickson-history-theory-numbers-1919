@@ -1,3 +1,31 @@
 entry: preface
-decisions: []
+decisions:
+  - pdf_page: 13
+    where: 'p. vii'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'this maximum exponent <m>\phi(n)</m>'
+    corrected: 'this maximum exponent <m>\phi(m)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 15
+    where: 'p. ix'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'to be base 2'
+    corrected: 'to the base 2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. xi'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Enclyclopédie'
+    corrected: 'Encyclopédie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 9-18 and reported no findings; there was nothing to settle, and the transcription is left unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

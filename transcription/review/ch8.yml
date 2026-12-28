@@ -15,4 +15,59 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page plainly prints 'of order p^n' after GF[p^r]. This is a misprint for p^r, but the transcription had silently corrected it. It is now kept as printed, with an XML comment."
+  - pdf_page: 247
+    where: 'p. 229, (5)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha_rz_\lambda^k'
+    corrected: '\alpha_\lambda z_\lambda^k'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 264
+    where: 'p. 246'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the degree of <m>(x)</m>'
+    corrected: 'the degree of <m>f(x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 267
+    where: 'p. 249, (4)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^iy}{dx_i}'
+    corrected: '\frac{d^iy}{dx^i}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 267
+    where: 'p. 249'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>GF[p^r]</m> of order <m>p^n</m>'
+    corrected: '<m>GF[p^r]</m> of order <m>p^r</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 267
+    where: 'p. 249'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'not dividing <m>k</m>, <m>x\gt 1</m>'
+    corrected: 'not dividing <m>k</m>, <m>\alpha\gt 1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 275
+    where: 'p. 257, (2)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(n_1\dots n_w)_1'
+    corrected: '(n_1\dots n_\omega)_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were confirmed on the scan and fixed. On PDF 241 two roots written as Latin a are now α, as printed. On PDF 267 the printed misprint 'of order p^n' is restored with a comment."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

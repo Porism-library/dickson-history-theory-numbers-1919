@@ -304,7 +304,7 @@ To test <m>N=a_0+a_1B+\dots+a_nB^n</m> for the divisor <m>D</m> prime to <m>B</m
 <md>
 <mrow>N=BN'-Da_0x, \qquad N'=a_0d+(a_1+a_2B+\dots+a_nB^{n-1})B.</mrow>
 </md>
-Hence <m>N</m> is divisible by <m>D</m> if and only if <m>N'</m> is divisible by <m>D</m>. Now, <m>N'</m> is derived from <m>N</m> by supressing<!-- As printed: "supressing". --> the units digit <m>a_0</m> and adding to the result the product <m>a_0d</m>. Next operate with <m>N'</m> as we did with <m>N</m>.
+Hence <m>N</m> is divisible by <m>D</m> if and only if <m>N'</m> is divisible by <m>D</m>. Now, <m>N'</m> is derived from <m>N</m> by suppressing<fn xml:id="ch12-corrected-1">The original prints <q>supressing</q>, an apparent typo.</fn> the units digit <m>a_0</m> and adding to the result the product <m>a_0d</m>. Next operate with <m>N'</m> as we did with <m>N</m>.
 </p>
 
 <p>

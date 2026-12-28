@@ -243,7 +243,7 @@ Then the divisors of <m>A</m> are included among these linear forms. When <m>\sq
 </p>
 
 <p>
-C. F. Gauss<!-- Original: footnote 47 --><fn xml:id="ch14-fn-47"><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 303.</fn> stated that the 65 idoneal numbers <m>n</m> of Euler and no other numbers have the two properties that all classes of quadratic forms of determinant <m>-n</m> are ambiguous and that any two forms in the same genus (Geschlecht) are both properly and improperly equivalent.
+C. F. Gauss<!-- Original: footnote 47 --><fn xml:id="ch14-fn-47"><url href="https://porism-library.org/gauss-disquisitiones-1801/sectio5-art-303.html" visual=""><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 303</url>.</fn> stated that the 65 idoneal numbers <m>n</m> of Euler and no other numbers have the two properties that all classes of quadratic forms of determinant <m>-n</m> are ambiguous and that any two forms in the same genus (Geschlecht) are both properly and improperly equivalent.
 </p>
 
 <p>
@@ -531,7 +531,7 @@ in view of the theorem of Lagrange: If <m>x^2-Ry^2=\pm D</m> has relatively prim
 
 <!-- The printed footnote numbers go from 106 to 110; there are no footnotes 107-109. -->
 <p>
-C. F. Gauss<!-- Original: footnote 110 --><fn xml:id="ch14-fn-110"><pubtitle>Disq. Arith.</pubtitle>, 1801, Arts. 323<ndash/>6.</fn> gave a <q>method of exclusion,</q> based on the use of various small moduli, to express a given number in a given form <m>mx^2+ny^2</m>.
+C. F. Gauss<!-- Original: footnote 110 --><fn xml:id="ch14-fn-110"><url href="https://porism-library.org/gauss-disquisitiones-1801/sectio6-art-323.html" visual=""><pubtitle>Disq. Arith.</pubtitle>, 1801, Arts. 323</url><ndash/>6.</fn> gave a <q>method of exclusion,</q> based on the use of various small moduli, to express a given number in a given form <m>mx^2+ny^2</m>.
 </p>
 
 <p>

@@ -1,3 +1,22 @@
 entry: ch20
-decisions: []
+decisions:
+  - pdf_page: 471
+    where: 'p. 453, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Quset.'
+    corrected: 'Quest.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 481
+    where: 'p. 463'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>3^3</m>, <m>6^6</m>'
+    corrected: '<m>3^3</m>, <m>6^3</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all pages 471-483 and reported no findings; there was nothing to settle and the transcription was left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

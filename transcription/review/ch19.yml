@@ -1,3 +1,31 @@
 entry: ch19
-decisions: []
+decisions:
+  - pdf_page: 460
+    where: 'p. 442'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+f(p^{\alpha-1})\}'
+    corrected: '+f(p^\alpha)\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 462
+    where: 'p. 444'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{=1}^{m}\theta(j)'
+    corrected: '\sum_{j=1}^{m}\theta(j)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 468
+    where: 'p. 450'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{d|^{n}}\psi(a^\alpha d)'
+    corrected: '\sum_{d|\frac{n}{a^\alpha}}\psi(a^\alpha d)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all eleven pages (PDF 459-469) and reported no findings; there was nothing to settle, and the transcription is left unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

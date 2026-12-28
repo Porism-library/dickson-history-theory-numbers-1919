@@ -14,7 +14,7 @@
 
 <!-- page 159 (PDF 177) -->
 <p>
-Ibn-el-Banna<!-- Original: footnote 1 --><fn xml:id="ch6-fn-1">Cf. E. Lucas, <pubtitle>Arithmétique amusante</pubtitle>, 1895, 63<ndash/>9; Brocard.<xref ref="ch6-fn-103" text="custom"><m>{}^{103}</m></xref></fn> (Albanna) in the thirteenth century factored <m>10^n-1</m> for small values of <m>n</m>. The Arab Sibt el-Mâridini<!-- Original: footnote 1a --><fn xml:id="ch6-fn-1a">Carra de Vaux, <pubtitle>Bibliotheca Matb.</pubtitle><!-- As printed: "Matb." with a closed b (footnote 2 prints "Math."). -->, (2), 13, 1899, 33<ndash/>4.</fn> in the fifteenth century noted that in the sexagesimal division of <m>47^\circ\ 50'</m> by <m>1^\circ\ 25'</m> the quotient has a period of eight terms.
+Ibn-el-Banna<!-- Original: footnote 1 --><fn xml:id="ch6-fn-1">Cf. E. Lucas, <pubtitle>Arithmétique amusante</pubtitle>, 1895, 63<ndash/>9; Brocard.<xref ref="ch6-fn-103" text="custom"><m>{}^{103}</m></xref></fn> (Albanna) in the thirteenth century factored <m>10^n-1</m> for small values of <m>n</m>. The Arab Sibt el-Mâridini<!-- Original: footnote 1a --><fn xml:id="ch6-fn-1a">Carra de Vaux, <pubtitle>Bibliotheca Math.</pubtitle>, (2), 13, 1899, 33<ndash/>4.</fn><fn xml:id="ch6-corrected-1">The original prints <q>Matb.</q>, an apparent typo.</fn> in the fifteenth century noted that in the sexagesimal division of <m>47^\circ\ 50'</m> by <m>1^\circ\ 25'</m> the quotient has a period of eight terms.
 </p>
 
 <p>
@@ -281,7 +281,7 @@ Suffield<!-- Original: footnote 47 --><fn xml:id="ch6-fn-47"><pubtitle>Synthetic
 </p>
 
 <p>
-W. H. H. Hudson<!-- Original: footnote 48 --><fn xml:id="ch6-fn-48"><pubtitle>Oxford, Cambridge and Dublin Messenger of Math.</pubtitle>, 2, 1864, 1<ndash/>6. Glaisher<xref ref="ch6-fn-78" text="custom"><m>{}^{78}</m></xref> atrributed<!-- As printed: "atrributed". --> this useful anonymous paper to Hudson.</fn> called <m>d</m> a proper prime if the period for <m>n/d</m> has <m>d-1</m> digits. If the period for <m>r/p</m> has <m>n=(p-1)/\lambda</m> digits, there are <m>\lambda</m> periods for <m>p</m>. The sum of the digits in the period for a proper prime <m>p</m> is <m>9(p-1)/2</m>. If <m>1/p</m> has a period of <m>2n</m> digits, the sum of corresponding digits in the two half periods is 9, and this holds also if <m>p</m> is composite but has no factor dividing <m>10^n-1</m> [Midy<xref ref="ch6-fn-27" text="custom"><m>{}^{27}</m></xref>]. If <m>10p+1</m> is a proper prime, each digit <m>0, 1, \dots, 9</m> occurs <m>p</m> times in its period. If <m>a</m>, <m>b</m> are distinct primes with periods of <m>\alpha</m>, <m>\beta</m> digits, the number of digits in the period for <m>ab</m> is the l. c. m. of <m>\alpha</m>, <m>\beta</m> [Bernoulli<xref ref="ch6-fn-8" text="custom"><m>{}^{8}</m></xref>]. Let <m>p</m> have a period of <m>n</m> digits and <m>1/p=k/(10^n-1)</m>. Let <m>m</m> be the least integer for which
+W. H. H. Hudson<!-- Original: footnote 48 --><fn xml:id="ch6-fn-48"><pubtitle>Oxford, Cambridge and Dublin Messenger of Math.</pubtitle>, 2, 1864, 1<ndash/>6. Glaisher<xref ref="ch6-fn-78" text="custom"><m>{}^{78}</m></xref> attributed this useful anonymous paper to Hudson.</fn><fn xml:id="ch6-corrected-2">The original prints <q>atrributed</q>, an apparent typo.</fn> called <m>d</m> a proper prime if the period for <m>n/d</m> has <m>d-1</m> digits. If the period for <m>r/p</m> has <m>n=(p-1)/\lambda</m> digits, there are <m>\lambda</m> periods for <m>p</m>. The sum of the digits in the period for a proper prime <m>p</m> is <m>9(p-1)/2</m>. If <m>1/p</m> has a period of <m>2n</m> digits, the sum of corresponding digits in the two half periods is 9, and this holds also if <m>p</m> is composite but has no factor dividing <m>10^n-1</m> [Midy<xref ref="ch6-fn-27" text="custom"><m>{}^{27}</m></xref>]. If <m>10p+1</m> is a proper prime, each digit <m>0, 1, \dots, 9</m> occurs <m>p</m> times in its period. If <m>a</m>, <m>b</m> are distinct primes with periods of <m>\alpha</m>, <m>\beta</m> digits, the number of digits in the period for <m>ab</m> is the l. c. m. of <m>\alpha</m>, <m>\beta</m> [Bernoulli<xref ref="ch6-fn-8" text="custom"><m>{}^{8}</m></xref>]. Let <m>p</m> have a period of <m>n</m> digits and <m>1/p=k/(10^n-1)</m>. Let <m>m</m> be the least integer for which
 <md>
 <mrow>\binom{m}{1}\frac{k}{p^{x-1}}+\binom{m}{2}\frac{k^2}{p^{x-2}}+\dots+\binom{m}{x-1}\frac{k^{x-1}}{p}</mrow>
 </md>
@@ -575,10 +575,9 @@ whence
 <md>
 <mrow>r_\lambda(a_1g^{k-1}+\dots+a_k)=r_1(a_\lambda g^{k-1}+\dots+a_{\lambda-1}).</mrow>
 </md>
-In particular, let <m>n</m> be such that it has a primitive root <m>g</m>, and take <m>r_1=1</m>. Then
+In particular, let <m>n</m> be such that it has a primitive root <m>g</m>, and take <m>r_1=1</m>. Then<fn xml:id="ch6-corrected-3">The original prints the exponent <m>\phi(n-2)</m>, an apparent misprint.</fn>
 <md>
-<!-- As printed: the exponent of the second term is phi(n-2). -->
-<mrow>\frac{g^{\phi(n)}-1}{n}=Q=a_1g^{\phi(n)-1}+a_2g^{\phi(n-2)}+\dots+a_{\phi(n)},</mrow>
+<mrow>\frac{g^{\phi(n)}-1}{n}=Q=a_1g^{\phi(n)-1}+a_2g^{\phi(n)-2}+\dots+a_{\phi(n)},</mrow>
 </md>
 and if <m>r_\lambda</m> is prime to <m>n</m>, the product <m>r_\lambda Q</m> has the same digits as <m>Q</m> permuted cyclically and beginning with <m>a_\lambda</m>.
 </p>

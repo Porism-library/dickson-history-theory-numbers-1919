@@ -158,10 +158,10 @@ A complicated recursion formula for <m>\tau(n)</m> is derived from
 </p>
 
 <p>
-Complicated recursion formulas are found for the number of integers <m>\lt m</m> not factors of <m>m</m>, and for the sum of these integers. A recursion formula for the sum <m>s_r(n)</m> of the divisors <m>\leqq r</m> of <m>n</m> is obtained by expanding
+Complicated recursion formulas are found for the number of integers <m>\lt m</m> not factors of <m>m</m>, and for the sum of these integers. A recursion formula for the sum <m>s_r(n)</m> of the divisors <m>\leqq r</m> of <m>n</m> is obtained by expanding<fn xml:id="ch10-corrected-1">The original prints no opening parenthesis, an apparent typo.</fn>
 <md>
-<mrow>\log\{1-x)(1-x^2)\dots(1-x^r)\}=-\sum_{n=1}^{\infty}\frac{1}{n}s_r(n)x^n.</mrow>
-</md><!-- As printed: the opening parenthesis of (1-x) is missing. -->
+<mrow>\log\{(1-x)(1-x^2)\dots(1-x^r)\}=-\sum_{n=1}^{\infty}\frac{1}{n}s_r(n)x^n.</mrow>
+</md>
 </p>
 
 <p>
@@ -324,15 +324,15 @@ The number of square divisors <m>D^2</m> of <m>m</m> is <m>\Sigma\lambda(d)\tau(
 </p>
 
 <p>
-Liouville<!-- Original: footnote 27 --><fn xml:id="ch10-fn-27"><em>Ibid.</em>, 377<ndash/>384, third article of his series.</fn> gave the formulas, numbered I<ndash/>XVIII by him:
+Liouville<!-- Original: footnote 27 --><fn xml:id="ch10-fn-27"><em>Ibid.</em>, 377<ndash/>384, third article of his series.</fn> gave the formulas, numbered I<ndash/>XVIII by him:<fn xml:id="ch10-corrected-2">The original prints the sign of equality after the second <m>\tau</m>, an apparent misprint.</fn>
 <md>
 <mrow>\amp \Sigma\tau(\delta^2)\phi(d)=\Sigma\delta\theta(d), \amp \amp \Sigma d\tau(\delta^2)=\Sigma\theta(\delta)\sigma(d),</mrow>
 <mrow>\amp \Sigma\tau(\delta^2)\lambda(d)=\tau(m), \amp \amp \Sigma\{\tau(\delta)\}^2\lambda(d)\theta(d)=\tau(m),</mrow>
 <mrow>\amp \Sigma\phi(d)\tau(\delta)\tau(\delta^{\mu})=\Sigma d\tau(\delta^{2\mu}), \amp \amp \Sigma\theta(\delta)\tau(d)\tau(d^{\mu})=\Sigma\tau(\delta^2)\tau(d^{2\mu}),</mrow>
 <mrow>\amp \Sigma\tau(\delta^{2\mu})\sigma(d)=\Sigma\delta\tau(d)\tau(d^{\mu}), \amp \amp \Sigma'\phi(D)\tau\left(\frac{m}{D^2}\right)=\Sigma'D\,\theta\left(\frac{m}{D^2}\right),</mrow>
-<mrow>\amp \Sigma'\theta(D)\tau\left(\frac{m}{D^2}\right)=\Sigma'\tau(D^2)\theta\left(\frac{m}{D^2}\right), \amp \amp \Sigma'\tau(D)\tau(D^{\mu})\theta\left(\frac{m}{D^2}\right)\Sigma'\tau(D^{2\mu})\tau=\left(\frac{m}{D^2}\right),</mrow>
+<mrow>\amp \Sigma'\theta(D)\tau\left(\frac{m}{D^2}\right)=\Sigma'\tau(D^2)\theta\left(\frac{m}{D^2}\right), \amp \amp \Sigma'\tau(D)\tau(D^{\mu})\theta\left(\frac{m}{D^2}\right)=\Sigma'\tau(D^{2\mu})\tau\left(\frac{m}{D^2}\right),</mrow>
 <mrow>\amp \Sigma\lambda(\delta)\tau(d)\tau(d^{\mu})=\Sigma'\tau\left(\frac{m^{2\mu}}{D^{4\mu}}\right), \amp \amp \Sigma\lambda(d)\sigma(d)=m\lambda(m)\Sigma'\frac{1}{D^2},</mrow>
-</md><!-- As printed (zoomed at 500 dpi): "theta(m/D^2) Sigma' tau(D^{2mu}) tau = (m/D^2)", the "=" standing after tau instead of before Sigma'. A speck under the d of lambda(d) in the last formula is not transcribed. -->
+</md>
 <!-- page 286 (PDF 304) -->
 <md>
 <mrow>\amp \Sigma'\lambda(D)\tau\left(\frac{m}{D^2}\right)=\Sigma''\theta\left(\frac{m}{e^4}\right), \amp \amp \Sigma\{\theta(d)\}^{\mu}=\tau(m^{2\mu}),</mrow>
@@ -1052,11 +1052,11 @@ C. Runge<!-- Original: footnote 81 --><fn xml:id="ch10-fn-81"><pubtitle>Acta Mat
 </p>
 
 <p>
-E. Catalan<!-- Original: footnote 82 --><fn xml:id="ch10-fn-82"><pubtitle>Mém. soc. roy. sc. Liège</pubtitle>, (2), 12, 1885, 18<ndash/>20; <pubtitle>Mélanges Math.</pubtitle>, 1868, 18.</fn> noted that, if <m>x_{np}</m> is the number of ways of decomposing a product of <m>n</m> distinct primes into <m>p</m> factors <m>\gt 1</m>, order being immaterial,
+E. Catalan<!-- Original: footnote 82 --><fn xml:id="ch10-fn-82"><pubtitle>Mém. soc. roy. sc. Liège</pubtitle>, (2), 12, 1885, 18<ndash/>20; <pubtitle>Mélanges Math.</pubtitle>, 1868, 18.</fn> noted that, if <m>x_{np}</m> is the number of ways of decomposing a product of <m>n</m> distinct primes into <m>p</m> factors <m>\gt 1</m>, order being immaterial,<fn xml:id="ch10-corrected-3">The original prints no closing parenthesis, an apparent typo.</fn>
 <md>
 <mrow>x_{np}=px_{n-1\,p}+x_{n-1\,p-1}\amp =\left\{p^{n-1}-\binom{p-1}{1}(p-1)^{n-1}+\binom{p-1}{2}(p-2)^{n-1}-\dots\pm 1\right\}</mrow>
-<mrow>\amp \qquad \div\{(p-1!\}.</mrow>
-</md><!-- Misprint kept as printed: the page has "(p-1!" without the closing parenthesis; (p-1)! is meant. -->
+<mrow>\amp \qquad \div\{(p-1)!\}.</mrow>
+</md>
 </p>
 
 <p>
@@ -1440,11 +1440,11 @@ Taking <m>\chi(k)=k^{m+1}</m>, where <m>k</m> and <m>m</m> are odd, we get Glais
 
 <!-- page 311 (PDF 329) -->
 <p>
-He proved two theorems relating to the divisors of <m>1, 2, \dots, n</m>:
+He proved two theorems relating to the divisors of <m>1, 2, \dots, n</m>:<fn xml:id="ch10-corrected-4">The original prints <m>-d+2</m>, an apparent misprint.</fn>
 <md>
-<mrow>\amp G_n\left(\begin{matrix}d+1\\-[d-1]\end{matrix}\right)-(G_{n-1}+G_{n-2})\left(\begin{matrix}-d+2\\-[d-2]\end{matrix}\right)</mrow>
+<mrow>\amp G_n\left(\begin{matrix}d+1\\-[d-1]\end{matrix}\right)-(G_{n-1}+G_{n-2})\left(\begin{matrix}d+2\\-[d-2]\end{matrix}\right)</mrow>
 <mrow>\amp \qquad +(G_{n-3}+G_{n-4}+G_{n-5})\left(\begin{matrix}d+3\\-[d-3]\end{matrix}\right)-\dots</mrow>
-</md><!-- The upper entry of the second argument is printed "-d+2" (checked at 433 dpi), against d+1, d+3 in the others; kept as printed. -->
+</md>
 all cancel with the exception of <m>-2, -4, \dots, -(p-2)</m>, each taken twice, <m>p</m> taken <m>p-1</m> times and <m>-0</m>, if <m>p</m> be even; but with the exception of <m>1, 3, \dots, p-2</m>, each taken twice, and <m>-p</m> taken <m>p-1</m> times, if <m>p</m> be odd, where <m>p(p+1)/2</m> is the triangular number next <m>\gt n</m>;
 <md>
 <mrow>\amp G_n(d)-(G_{n-1}+G_{n-2})(d\pm 1)+(G_{n-3}+G_{n-4}+G_{n-5})(d, d\pm 2)</mrow>
@@ -1574,11 +1574,11 @@ He quoted (p. 8)<!-- page of the memoir, not of this book --> from a letter to h
 </p>
 
 <p>
-M. Lerch<!-- Original: footnote 122 --><fn xml:id="ch10-fn-122"><em>Ibid.</em>, No. 32.</fn> proved that
+M. Lerch<!-- Original: footnote 122 --><fn xml:id="ch10-fn-122"><em>Ibid.</em>, No. 32.</fn> proved that<fn xml:id="ch10-corrected-5">The original prints <m>m-\rho-\rho n</m>, an apparent misprint. The right-hand side has it.</fn>
 <md>
 <mrow>\amp \Sigma\psi(m+\rho-\sigma n, \sigma)=\Sigma\chi(m+\rho-\sigma n, n)-\Sigma\left[\frac{m+\rho}{n}-\rho\right],</mrow>
-<mrow>\amp \Sigma\psi(m-\rho-\rho n, \sigma)=\Sigma\chi(m-\rho-\sigma n, n)-\frac{1}{2}\left[\frac{m-1}{n+1}\right]\cdot\left[\frac{m+n}{n+1}\right],</mrow>
-</md><!-- The left member of the second line prints "m-rho-rho n" (checked at 325 dpi), against "m-rho-sigma n" on the right; kept as printed. -->
+<mrow>\amp \Sigma\psi(m-\rho-\sigma n, \sigma)=\Sigma\chi(m-\rho-\sigma n, n)-\frac{1}{2}\left[\frac{m-1}{n+1}\right]\cdot\left[\frac{m+n}{n+1}\right],</mrow>
+</md>
 <!-- page 314 (PDF 332) -->
 summed for <m>\rho, \sigma=0, 1, \dots</m>, with <m>\rho\leqq\sigma</m>. Also,
 <md>
@@ -1704,10 +1704,10 @@ L. Gegenbauer<!-- Original: footnote 132a --><fn xml:id="ch10-fn-132a"><pubtitle
 </p>
 
 <p>
-F. Rogel<!-- Original: footnote 133 --><fn xml:id="ch10-fn-133"><pubtitle>Sitzungsber. Gesell. Wiss.</pubtitle> (Math.), Prag, 1897, No. 7, 9 pp.</fn> differentiated repeatedly the relation
+F. Rogel<!-- Original: footnote 133 --><fn xml:id="ch10-fn-133"><pubtitle>Sitzungsber. Gesell. Wiss.</pubtitle> (Math.), Prag, 1897, No. 7, 9 pp.</fn> differentiated repeatedly the relation<fn xml:id="ch10-corrected-6">The original prints the upper limit <m>n</m>, an apparent misprint. It is the logarithm of the infinite product.</fn>
 <md>
-<mrow>\prod_{\omega=1}^{\infty}(1-x^{\omega})^{\omega^{n-1}}=e^{-T}, \qquad T\equiv\sum_{\omega=1}^{n}\sigma_n(\omega)\frac{x^{\omega}}{\omega}, \qquad |x|\lt 1,</mrow>
-</md><!-- The upper limit of the sum for T is printed n (checked at 500 dpi); kept as printed. -->
+<mrow>\prod_{\omega=1}^{\infty}(1-x^{\omega})^{\omega^{n-1}}=e^{-T}, \qquad T\equiv\sum_{\omega=1}^{\infty}\sigma_n(\omega)\frac{x^{\omega}}{\omega}, \qquad |x|\lt 1,</mrow>
+</md>
 then set <m>x=0</m> and found that
 <md>
 <mrow>\Sigma\sum_{i=1}^{r}\frac{(-1)^i}{\alpha_1!\dots\alpha_r!}\left\{\frac{\sigma_n(2)}{2}\right\}^{\alpha_2}\dots\left\{\frac{\sigma_n(r)}{r}\right\}^{\alpha_r}=\Sigma\sum_{i=1}^{r}(-1)^i\binom{1}{\alpha_1}\binom{2^{n-1}}{\alpha_2}\dots\binom{r^{n-1}}{\alpha_r},</mrow>
@@ -1909,7 +1909,7 @@ where <m>G</m> is finite and independent of <m>m</m>. If <m>k\gt 1</m>, <m>\sigm
 </p>
 
 <p>
-W. Sierpinski<!-- Original: footnote 152 --><fn xml:id="ch10-fn-152"><pubtitle>Sprawozdania Tow. Nank.</pubtitle> (<pubtitle>Proc. Sc. Soc. Warsaw</pubtitle>), 1, 1908, 215<ndash/>226 (Polish).<!-- "Nank." as printed (checked at 433 dpi). --></fn> proved that the mean of the number of integers whose squares divide <m>n</m>, of their sum, and of the greatest of them, are
+W. Sierpinski<!-- Original: footnote 152 --><fn xml:id="ch10-fn-152"><pubtitle>Sprawozdania Tow. Nauk.</pubtitle> (<pubtitle>Proc. Sc. Soc. Warsaw</pubtitle>), 1, 1908, 215<ndash/>226 (Polish).</fn><fn xml:id="ch10-corrected-7">The original prints <q>Nank.</q>, an apparent typo.</fn> proved that the mean of the number of integers whose squares divide <m>n</m>, of their sum, and of the greatest of them, are
 <md>
 <mrow>\frac{\pi^2}{6}, \qquad \frac{1}{2}\log n+\frac{3}{2}C, \qquad \frac{3}{\pi^2}\log n+\frac{9C}{\pi^2}+\frac{36}{\pi^4}\sum_{s=1}^{\infty}\frac{\log s}{s^2},</mrow>
 </md>
@@ -2097,14 +2097,14 @@ Ramanujan<!-- Original: footnote 177 --><fn xml:id="ch10-fn-177"><pubtitle>Messe
 <md>
 <mrow>\frac{\zeta(s)\zeta(s-a)\zeta(s-b)\zeta(s-a-b)}{\zeta(2s-a-b)}=\sum_{j=1}^{\infty}j^{-s}\sigma_a(j)\sigma_b(j),</mrow>
 </md>
-and found asymptotic formulæ for
+and found asymptotic formulæ for<fn xml:id="ch10-corrected-8">The original prints the lower limit <m>=1</m>, an apparent misprint.</fn>
 <md>
-<mrow>\sum_{=1}^{n}\tau^s(j), \qquad \sum_{j=1}^{n}\tau(jv+c), \qquad \prod_{j=1}^{n}\sigma_s(j), \qquad \sum_{j=1}^{n}\sigma_a(j)\sigma_1(j), \qquad D_v(n),</mrow>
-</md><!-- The lower limit of the first sum is printed "=1" with no j (checked at 600 dpi); kept as printed. -->
+<mrow>\sum_{j=1}^{n}\tau^s(j), \qquad \sum_{j=1}^{n}\tau(jv+c), \qquad \prod_{j=1}^{n}\sigma_s(j), \qquad \sum_{j=1}^{n}\sigma_a(j)\sigma_1(j), \qquad D_v(n),</mrow>
+</md>
 for <m>a=0</m> or 1, where
 <md>
-<mrow>D_r(n)=\sum_{j=1}^{n}\tau(jv)=\Sigma\mu(d)\tau\left(\frac{v}{d}\right)D_1\left(\frac{n}{d}\right),</mrow>
-</md><!-- Misprint kept as printed: the subscript of D here is a Latin r (D_r(n)), where the list above prints D_v(n); D_v is meant. -->
+<mrow>D_v(n)=\sum_{j=1}^{n}\tau(jv)=\Sigma\mu(d)\tau\left(\frac{v}{d}\right)D_1\left(\frac{n}{d}\right),</mrow>
+</md>
 summed for the divisors <m>d</m> of <m>v</m>. If <m>\delta</m> is a common divisor of <m>u</m>, <m>v</m>,
 <md>
 <mrow>\tau(uv)=\sum_{1}^{\infty}\mu(n)\tau\left(\frac{u}{n}\right)\tau\left(\frac{v}{n}\right)=\Sigma\mu(\delta)\tau\left(\frac{u}{\delta}\right)\tau\left(\frac{v}{\delta}\right).</mrow>

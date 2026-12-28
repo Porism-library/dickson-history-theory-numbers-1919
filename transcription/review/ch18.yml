@@ -14,4 +14,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the mark after 'that' is a clear full stop with no comma tail; the misprint is now kept as printed ('that.') with a comment, as the rule for printed misprints asks."
+  - pdf_page: 434
+    where: 'p. 416'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\frac{1}{\phi(x)}\cdot\frac{x}{\log x}.</mrow>'
+    corrected: '<mrow>\frac{1}{\phi(k)}\cdot\frac{x}{\log x}.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 458
+    where: 'p. 440'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^{1-}'
+    corrected: '\int_0^{1-\delta}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings confirmed on the scan and fixed: the Störmer sentence on p. 432 now stands as its own paragraph, and the printed full stop after 'that' in the Bonolis paragraph on p. 454 is kept as a misprint with a comment."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

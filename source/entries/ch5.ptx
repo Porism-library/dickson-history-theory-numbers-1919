@@ -632,10 +632,9 @@ E. Cesàro<!-- Original: footnote 57 --><fn xml:id="ch5-fn-57"><pubtitle>Mém. S
 <md>
 <mrow>\sum_{n=1}\frac{x^nf(n)}{1-x^n}=\sum_{n=1}^{\infty}x^nF(n), \qquad F(n)\equiv\Sigma f(d),</mrow>
 </md>
-where <m>d</m> ranges over the divisors of <m>n</m>. For <m>f=\phi</m>, we have <m>F(x)=x</m> and obtain Liouville's<xref ref="ch5-fn-29" text="custom"><m>{}^{29}</m></xref> first formula. By the same specialization (p. 64) of another formula (given in <xref ref="ch10" text="custom">Chapter X</xref> on sums of divisors<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref>), Cesàro derived the final formula of Liouville.<xref ref="ch5-fn-29" text="custom"><m>{}^{29}</m></xref> If <m>(n, j)</m> is the g. c. d. of <m>n</m> and <m>j</m>, then (p. 77, p. 80)
+where <m>d</m> ranges over the divisors of <m>n</m>. For <m>f=\phi</m>, we have <m>F(x)=x</m> and obtain Liouville's<xref ref="ch5-fn-29" text="custom"><m>{}^{29}</m></xref> first formula. By the same specialization (p. 64) of another formula (given in <xref ref="ch10" text="custom">Chapter X</xref> on sums of divisors<xref ref="ch10-fn-61" text="custom"><m>{}^{61}</m></xref>), Cesàro derived the final formula of Liouville.<xref ref="ch5-fn-29" text="custom"><m>{}^{29}</m></xref> If <m>(n, j)</m> is the g. c. d. of <m>n</m> and <m>j</m>, then (p. 77, p. 80)<fn xml:id="ch5-corrected-1">The original prints the last fraction without its denominator, an apparent typo.</fn>
 <md>
-<!-- Misprint kept as printed: the page prints the last fraction as n over a blank (its denominator, d, is not printed); the mathematics requires phi(n/d). -->
-<mrow>\sum_{j=1}^{n}(n, j)=\Sigma d\phi\left(\frac{n}{d}\right), \qquad \Sigma\frac{1}{(n, j)}=\frac{1}{n}\Sigma d\phi(d), \qquad \Sigma\phi(n, j)=\Sigma\phi(d)\phi\left(\frac{n}{\phantom{d}}\right).</mrow>
+<mrow>\sum_{j=1}^{n}(n, j)=\Sigma d\phi\left(\frac{n}{d}\right), \qquad \Sigma\frac{1}{(n, j)}=\frac{1}{n}\Sigma d\phi(d), \qquad \Sigma\phi(n, j)=\Sigma\phi(d)\phi\left(\frac{n}{d}\right).</mrow>
 </md>
 If (p. 94) <m>p</m> is one of the integers <m>\alpha, \beta, \dots \leqq n</m> and prime to <m>n</m>,
 <md>
@@ -1633,9 +1632,9 @@ where <m>w(n)</m> denotes the number of distinct prime factors of <m>n</m>. By m
 <mrow>\Sigma F(d)d^{2k}=r^k, \qquad \Sigma F(d)d^{3k}=r^k\Sigma d^kJ_k(d),</mrow>
 <mrow>\Sigma F(d)J_k(d)d^k=0, \qquad \Sigma(-1)^{(k+1)w(r/d)}d^k\pi^k\left(\frac{r}{d}\right)=0,</mrow>
 </md>
-the last holding if <m>r</m> has no square factor and following from the third in view of <xref ref="ch5-eq-11" text="custom">(11)</xref>,
+the last holding if <m>r</m> has no square factor and following from the third in view of <xref ref="ch5-eq-11" text="custom">(11)</xref>,<fn xml:id="ch5-corrected-2">The original prints <m>d</m> without the exponent, an apparent misprint.</fn>
 <md>
-<mrow>J_k(r)=\Sigma d\mu\left(\frac{r}{d}\right), \quad \Sigma F(d)d^k\mu(d)=r^{2k}\mu(r), \quad \Sigma\lambda(d)J_k(d)J_k\left(\frac{r}{d}\right)=0 \text{ or } J_{2k}(\sqrt{r}),</mrow>
+<mrow>J_k(r)=\Sigma d^k\mu\left(\frac{r}{d}\right), \quad \Sigma F(d)d^k\mu(d)=r^{2k}\mu(r), \quad \Sigma\lambda(d)J_k(d)J_k\left(\frac{r}{d}\right)=0 \text{ or } J_{2k}(\sqrt{r}),</mrow>
 </md>
 according as <m>r</m> is or is not a square,
 <md>

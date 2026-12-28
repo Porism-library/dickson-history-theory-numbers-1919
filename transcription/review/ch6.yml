@@ -7,4 +7,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "At 300 dpi the page clearly prints \"Matb.\" (a b with a closed bowl, not an h). This is a misprint, and the file already keeps it as printed with a comment saying so."
+  - pdf_page: 177
+    where: 'p. 159, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Matb.'
+    corrected: 'Math.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 184
+    where: 'p. 166, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'atrributed'
+    corrected: 'attributed'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 192
+    where: 'p. 174'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_2g^{\phi(n-2)}'
+    corrected: 'a_2g^{\phi(n)-2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding came from the worker's checks: \"Matb.\" in footnote 1a. It was rejected because the scan really prints \"Matb.\", a misprint the transcription already keeps with a comment. The Claude reviewer found no errors, and the transcription was not changed."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

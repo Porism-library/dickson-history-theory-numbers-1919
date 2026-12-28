@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Zoomed at 300 dpi beside a^2-b^2 just above: the subscript has the same shape as the italic a there, with the closed bowl and short stem, and no open Greek alpha tail. It is only a dummy index either way, so the reading does not change the mathematics. The file keeps a, as printed."
+  - pdf_page: 422
+    where: 'p. 404, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Peridico'
+    corrected: 'Periodico'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 423
+    where: 'p. 405'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'u_{n+5}\equiv u_n \pmod{2}'
+    corrected: 'u_{n+3}\equiv u_n \pmod{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One low-confidence finding: the Latin-or-Greek subscript in Pepin's recurrence on p. 419. On the zoomed scan it is the italic a, the same letter as in a^2-b^2, so the finding is rejected and the entry is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

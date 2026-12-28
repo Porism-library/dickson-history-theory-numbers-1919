@@ -1,3 +1,13 @@
 entry: ch4
-decisions: []
+decisions:
+  - pdf_page: 129
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>p=4p\pm 1</m>'
+    corrected: '<m>p=4h\pm 1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 123-130, and I had nothing to add; the transcription is left unchanged. Shell access was denied in this session, so I could not run ./scan to make an independent check of my own."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

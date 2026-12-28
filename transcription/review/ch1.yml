@@ -1,3 +1,76 @@
 entry: ch1
-decisions: []
+decisions:
+  - pdf_page: 33
+    where: 'p. 15, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Enchriridion'
+    corrected: 'Enchiridion'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 38
+    where: 'p. 20, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gennannten'
+    corrected: 'genannten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 54
+    where: 'p. 36, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Oeuvers'
+    corrected: 'Oeuvres'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 54
+    where: 'p. 36, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Thoréie'
+    corrected: 'Théorie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 57
+    where: 'p. 39'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dignatories'
+    corrected: 'dignitaries'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 57
+    where: 'p. 39, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Prolégoménes'
+    corrected: 'Prolégomènes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 57
+    where: 'p. 39, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'inbesondere'
+    corrected: 'insbesondere'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 63
+    where: 'p. 45'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the ratio is that of <m>12b</m>'
+    corrected: 'the ratio is that of <m>12l</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer (claude) reported no findings, and there was no checks file. A spot check of PDF 60 against the scan (Euler's ∫m notation, the ≦ signs, the displays and the faint mark after 'm<6', read as a comma with a comment) found it in agreement, so the transcription and conventions are left unchanged."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

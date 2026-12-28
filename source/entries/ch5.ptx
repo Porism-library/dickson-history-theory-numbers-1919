@@ -67,7 +67,7 @@ A. M. Legendre<!-- Original: footnote 4 --><fn xml:id="ch5-fn-4"><pubtitle>Essai
 </p>
 
 <p>
-C. F. Gauss<!-- Original: footnote 5 --><fn xml:id="ch5-fn-5"><pubtitle>Disquisitiones Arithmeticæ</pubtitle>, 1801, Arts. 38, 39.</fn> introduced the symbol <m>\phi(N)</m>. He expressed Euler's<xref ref="ch5-fn-1" text="custom"><m>{}^{1}</m></xref> proof of <xref ref="ch5-eq-1" text="custom">(1)</xref> in a different form. Let <m>\alpha</m> be any one of the <m>\phi(A)</m> integers <m>\lt A</m> and prime to <m>A</m>, while <m>\beta</m> is any one of the <m>\phi(B)</m> integers <m>\lt B</m> and prime to <m>B</m>. There is one and but one positive integer <m>x\lt AB</m> such that <m>x\equiv\alpha \pmod{A}</m>, <m>x\equiv\beta \pmod{B}</m>. Since this <m>x</m> is prime to <m>A</m> and to <m>B</m>, it is prime to <m>AB</m>.
+C. F. Gauss<!-- Original: footnote 5 --><fn xml:id="ch5-fn-5"><url href="https://porism-library.org/gauss-disquisitiones-1801/sectio2-art-38.html" visual=""><pubtitle>Disquisitiones Arithmeticæ</pubtitle>, 1801, Arts. 38</url>, 39.</fn> introduced the symbol <m>\phi(N)</m>. He expressed Euler's<xref ref="ch5-fn-1" text="custom"><m>{}^{1}</m></xref> proof of <xref ref="ch5-eq-1" text="custom">(1)</xref> in a different form. Let <m>\alpha</m> be any one of the <m>\phi(A)</m> integers <m>\lt A</m> and prime to <m>A</m>, while <m>\beta</m> is any one of the <m>\phi(B)</m> integers <m>\lt B</m> and prime to <m>B</m>. There is one and but one positive integer <m>x\lt AB</m> such that <m>x\equiv\alpha \pmod{A}</m>, <m>x\equiv\beta \pmod{B}</m>. Since this <m>x</m> is prime to <m>A</m> and to <m>B</m>, it is prime to <m>AB</m>.
 </p>
 
 <p>

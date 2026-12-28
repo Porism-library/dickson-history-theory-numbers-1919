@@ -48,7 +48,7 @@ A. M. Legendre<!-- Original: footnote 7 --><fn xml:id="ch17-fn-7"><pubtitle>Thé
 </p>
 
 <p>
-C. F. Gauss<!-- Original: footnote 8 --><fn xml:id="ch17-fn-8"><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 123.</fn> proved [Lagrange's<xref ref="ch17-fn-6" text="custom"><m>{}^{6}</m></xref> result] that, if <m>b</m> is a quadratic non-residue of the prime <m>p</m>, then <m>B_{p+1}</m> is divisible by <m>p</m> for every integral value of <m>a</m>. If <m>e</m> is a divisor of <m>p+1</m>, then <m>B_e</m> is divisible by <m>p</m> for <m>e-1</m> values of <m>a</m>, being a factor of <m>B_{p+1}</m>.
+C. F. Gauss<!-- Original: footnote 8 --><fn xml:id="ch17-fn-8"><url href="https://porism-library.org/gauss-disquisitiones-1801/sectio4-art-123.html" visual=""><pubtitle>Disq. Arith.</pubtitle>, 1801, Art. 123</url>.</fn> proved [Lagrange's<xref ref="ch17-fn-6" text="custom"><m>{}^{6}</m></xref> result] that, if <m>b</m> is a quadratic non-residue of the prime <m>p</m>, then <m>B_{p+1}</m> is divisible by <m>p</m> for every integral value of <m>a</m>. If <m>e</m> is a divisor of <m>p+1</m>, then <m>B_e</m> is divisible by <m>p</m> for <m>e-1</m> values of <m>a</m>, being a factor of <m>B_{p+1}</m>.
 </p>
 
 <p>

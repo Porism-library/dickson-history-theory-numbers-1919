@@ -89,7 +89,7 @@ where <m>d</m> ranges over the divisors of <m>m</m>. Let
 <md>
 <mrow>\sum_{n=1}^{\infty}f(n)\frac{x^n}{1-x^n}=\sum_{n=1}^{\infty}F(n)x^n,</mrow>
 </md>
-whence <m>F(m)=\sum f(d)</m>. For <m>m=\prod p^\alpha</m>, where the <m>p</m>'s are distinct primes, let <m>f(m)=\prod f(p^\alpha)</m>, and <m>f(p^n)=p^{n-1}(p-1)</m>. Then<fn xml:id="ch19-corrected-1">The original prints <m>f(p^{\alpha-1})</m>, an apparent misprint. The sum up to it is <m>p^\alpha</m>.</fn>
+whence <m>F(m)=\sum f(d)</m>. For <m>m=\prod p^\alpha</m>, where the <m>p</m>'s are distinct primes, let <m>f(m)=\prod f(p^\alpha)</m>, and <m>f(p^n)=p^{n-1}(p-1)</m>. Then<fn xml:id="ch19-corrected-1">The original prints <m>f(p^{\alpha-1})</m>, an apparent misprint for <m>f(p^\alpha)</m>. The sum up to it is <m>p^\alpha</m>.</fn>
 <md>
 <mrow>F(m)=\prod\{1+f(p)+\dots+f(p^\alpha)\}=\prod p^\alpha=m.</mrow>
 </md>
@@ -190,7 +190,7 @@ where the summation indices <m>n, n', \dots</m> range over the combinations of <
 </p>
 
 <p>
-R. D. von Sterneck<!-- Original: footnote 19 --><fn xml:id="ch19-fn-19"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 4, 1893, 53<ndash/>6.</fn> noted that, if <m>d</m> ranges over the divisors of <m>n</m> <m>\sum\theta(d)=\psi(n)</m> implies that<fn xml:id="ch19-corrected-2">The original prints the lower limit <m>=1</m>, an apparent misprint.</fn>
+R. D. von Sterneck<!-- Original: footnote 19 --><fn xml:id="ch19-fn-19"><pubtitle>Monatshefte Math. Phys.</pubtitle>, 4, 1893, 53<ndash/>6.</fn> noted that, if <m>d</m> ranges over the divisors of <m>n</m> <m>\sum\theta(d)=\psi(n)</m> implies that<fn xml:id="ch19-corrected-2">The original prints the lower limit <m>=1</m>, an apparent misprint for <m>j=1</m>.</fn>
 <md>
 <mrow>F(m)\equiv\psi(1)+\dots+\psi(m)=\sum_{j=1}^{m}\theta(j)\left[\frac{m}{j}\right].</mrow>
 </md>
@@ -476,7 +476,7 @@ Bougaief<!-- Original: footnote 57 --><fn xml:id="ch19-fn-57"><pubtitle>Mat. Sbo
 <md>
 <mrow>\sum_{d|n}\xi\left(\frac{n}{d}\right)\psi(d)=\sum_{d|\frac{n}{a}}\psi(d)+\sum_{d|\frac{n}{b}}\psi(d)+\dots,</mrow>
 </md>
-where <m>\xi(n)</m> is the number of prime factors <m>a, b, \dots</m> of <m>n=a^\alpha b^\beta\dots</m>,<fn xml:id="ch19-corrected-3">The original prints <m>n</m> without a denominator under the second sum, an apparent misprint. The last sum has it.</fn>
+where <m>\xi(n)</m> is the number of prime factors <m>a, b, \dots</m> of <m>n=a^\alpha b^\beta\dots</m>,<fn xml:id="ch19-corrected-3">The original prints <m>n</m> without a denominator under the second sum, an apparent misprint for <m>\frac{n}{a^\alpha}</m>. The last sum has it.</fn>
 <md>
 <mrow>\sum_{d|n}\psi(d)=\sum_{d|\frac{n}{a}}\psi(d)+\sum_{d|\frac{n}{a^\alpha}}\psi(a^\alpha d)=\sum_{d|\frac{n}{a}}\psi(ad)+\sum_{d|\frac{n}{a^\alpha}}\psi(d).</mrow>
 </md>

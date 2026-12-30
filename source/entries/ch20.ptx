@@ -21,7 +21,7 @@ W. Saint<!-- Original: footnote 1b --><fn xml:id="ch20-fn-1b"><pubtitle>Jour. Na
 </p>
 
 <p>
-P. Barlow<!-- Original: footnote 1c --><fn xml:id="ch20-fn-1c"><pubtitle>The Gentleman's Diary, or Math. Repository</pubtitle>, London, 1810, 38<ndash/>9, Quest. 952.</fn> stated, and several gave inadequate proofs, that no square has all its digits alike. He<!-- Original: footnote 1d --><fn xml:id="ch20-fn-1d"><em>Ibid.</em>, 1810, 39<ndash/>40, Quest. 953.</fn><fn xml:id="ch20-corrected-1">The original prints <q>Quset.</q>, an apparent typo.</fn> stated and proved that <m>111111111^2=12345678987654321</m> is the largest square such that if unity be subtracted from each of its digits and again from each digit of the remainder, etc., all zeros being suppressed, each remainder is a square. Denote <m>(10^k-1)/(10-1)</m> by <m>\{k\}</m>. Then <m>\{\frac{1}{2}(x+1)\}^2</m> has <m>x</m> digits and exceeds <m>\{x\}</m> by <m>10\{\frac{1}{2}(x-1)\}^2</m>. Since zeros are suppressed we have a square as remainder, and the process can be repeated. It is stated that therefore the property holds only for <m>1^2</m>, <m>11^2</m>, <m>111^2, \dots</m>.
+P. Barlow<!-- Original: footnote 1c --><fn xml:id="ch20-fn-1c"><pubtitle>The Gentleman's Diary, or Math. Repository</pubtitle>, London, 1810, 38<ndash/>9, Quest. 952.</fn> stated, and several gave inadequate proofs, that no square has all its digits alike. He<!-- Original: footnote 1d --><fn xml:id="ch20-fn-1d"><em>Ibid.</em>, 1810, 39<ndash/>40, Quest. 953.</fn><fn xml:id="ch20-corrected-1">The original prints <q>Quset.</q>, an apparent typo for <q>Quest.</q>.</fn> stated and proved that <m>111111111^2=12345678987654321</m> is the largest square such that if unity be subtracted from each of its digits and again from each digit of the remainder, etc., all zeros being suppressed, each remainder is a square. Denote <m>(10^k-1)/(10-1)</m> by <m>\{k\}</m>. Then <m>\{\frac{1}{2}(x+1)\}^2</m> has <m>x</m> digits and exceeds <m>\{x\}</m> by <m>10\{\frac{1}{2}(x-1)\}^2</m>. Since zeros are suppressed we have a square as remainder, and the process can be repeated. It is stated that therefore the property holds only for <m>1^2</m>, <m>11^2</m>, <m>111^2, \dots</m>.
 </p>
 
 <p>
@@ -487,7 +487,7 @@ M. Thié,<!-- Original: footnote 62a --><fn xml:id="ch20-fn-62a"><pubtitle>Nouv.
 </p>
 
 <p>
-Pairs<!-- Original: footnote 62b --><fn xml:id="ch20-fn-62b"><pubtitle>Sphinx-Oedipe</pubtitle>, 6, 1911, 62.</fn> of cubes <m>3^3</m>, <m>6^3</m><fn xml:id="ch20-corrected-2">The original prints <m>6^6</m>, an apparent misprint. They are cubes.</fn> and <m>375^3</m>, <m>387^3</m> whose sums of digits are squares, <m>3^2</m> and <m>6^2</m>.
+Pairs<!-- Original: footnote 62b --><fn xml:id="ch20-fn-62b"><pubtitle>Sphinx-Oedipe</pubtitle>, 6, 1911, 62.</fn> of cubes <m>3^3</m>, <m>6^3</m><fn xml:id="ch20-corrected-2">The original prints <m>6^6</m>, an apparent misprint for <m>6^3</m>. They are cubes.</fn> and <m>375^3</m>, <m>387^3</m> whose sums of digits are squares, <m>3^2</m> and <m>6^2</m>.
 </p>
 
 <p>

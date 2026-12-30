@@ -625,7 +625,7 @@ A. Tagiuri<!-- Original: footnote 68 --><fn xml:id="ch17-fn-68"><pubtitle>Period
 </p>
 
 <p>
-Tagiuri<!-- Original: footnote 69 --><fn xml:id="ch17-fn-69"><pubtitle>Periodico di Mat.</pubtitle>, 97<ndash/>114.</fn><fn xml:id="ch17-corrected-1">The original prints <q>Peridico</q>, an apparent typo.</fn> obtained analogous results for the series defined by <m>V_n=hV_{n-1}+lV_{n-2}</m>, and the particular series <m>v_n</m> obtained by taking <m>v_1=1</m>, <m>v_2=h</m>. If <m>h</m> and <m>l</m> are relatively prime, <m>v_r</m> is a multiple of <m>v_s</m> if and only if <m>r</m> is a multiple of <m>s</m>. Let <m>\Phi(v_i)</m> be the number of terms of the series of <m>v</m>'s which are <m>\leqq v_i</m> and prime to it; if <m>h\gt 1</m>, <m>\Phi(v_i)</m> is Euler's <m>\phi(i)</m>; but, if <m>h=1</m>, <m>\Phi(v_i)=\phi(i)+\phi(i/2)</m>, the last term being zero if <m>i</m> is odd. If <m>i</m> and <m>j</m> are relatively prime, <m>\Phi(v_{ij})=\Phi(v_i)\Phi(v_j)</m>.
+Tagiuri<!-- Original: footnote 69 --><fn xml:id="ch17-fn-69"><pubtitle>Periodico di Mat.</pubtitle>, 97<ndash/>114.</fn><fn xml:id="ch17-corrected-1">The original prints <q>Peridico</q>, an apparent typo for <q>Periodico</q>.</fn> obtained analogous results for the series defined by <m>V_n=hV_{n-1}+lV_{n-2}</m>, and the particular series <m>v_n</m> obtained by taking <m>v_1=1</m>, <m>v_2=h</m>. If <m>h</m> and <m>l</m> are relatively prime, <m>v_r</m> is a multiple of <m>v_s</m> if and only if <m>r</m> is a multiple of <m>s</m>. Let <m>\Phi(v_i)</m> be the number of terms of the series of <m>v</m>'s which are <m>\leqq v_i</m> and prime to it; if <m>h\gt 1</m>, <m>\Phi(v_i)</m> is Euler's <m>\phi(i)</m>; but, if <m>h=1</m>, <m>\Phi(v_i)=\phi(i)+\phi(i/2)</m>, the last term being zero if <m>i</m> is odd. If <m>i</m> and <m>j</m> are relatively prime, <m>\Phi(v_{ij})=\Phi(v_i)\Phi(v_j)</m>.
 </p>
 
 <p>
@@ -637,7 +637,7 @@ If <m>\mu</m> is not divisible by <m>k</m>, and <m>k</m> is odd, and <m>\epsilon
 </p>
 
 <p>
-A. Emmerich<!-- Original: footnote 71 --><fn xml:id="ch17-fn-71"><pubtitle>Mathesis</pubtitle>, (3), 1, 1901, 98<ndash/>9.</fn> proved that, in the series of Pisano,<fn xml:id="ch17-corrected-2">The original prints <m>u_{n+5}</m>, an apparent misprint. The next line has <m>u_0, u_3, u_6, \dots</m> even.</fn>
+A. Emmerich<!-- Original: footnote 71 --><fn xml:id="ch17-fn-71"><pubtitle>Mathesis</pubtitle>, (3), 1, 1901, 98<ndash/>9.</fn> proved that, in the series of Pisano,<fn xml:id="ch17-corrected-2">The original prints <m>u_{n+5}</m>, an apparent misprint for <m>u_{n+3}</m>. The next line has <m>u_0, u_3, u_6, \dots</m> even.</fn>
 <!-- page 405 (PDF 423) -->
 <md>
 <mrow>u_{n+3}\equiv u_n \pmod{2}, \qquad u_{n+5}\equiv 3u_n \pmod{5}, \qquad u_{n+60}\equiv u_n \pmod{10},</mrow>

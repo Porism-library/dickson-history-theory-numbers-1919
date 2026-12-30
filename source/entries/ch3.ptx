@@ -1304,7 +1304,7 @@ where <m>\phi(x)=(x^p-x)^p-p^{p-1}(x^p-x)</m>, and the <m>f</m>'s, <m>g</m>'s ar
 </p>
 
 <p>
-E. H. Moore<!-- Original: footnote 181 --><fn xml:id="ch3-fn-181"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 2, 1896, 189; cf. 13, 1906<ndash/>7, 280.</fn> proved the generalization of Fermat's theorem:<fn xml:id="ch3-corrected-1">The original prints <m>x_1^{pm-1}</m>, an apparent misprint. The other entries of the row have this exponent.</fn>
+E. H. Moore<!-- Original: footnote 181 --><fn xml:id="ch3-fn-181"><pubtitle>Bull. Amer. Math. Soc.</pubtitle>, 2, 1896, 189; cf. 13, 1906<ndash/>7, 280.</fn> proved the generalization of Fermat's theorem:<fn xml:id="ch3-corrected-1">The original prints <m>x_1^{pm-1}</m>, an apparent misprint for <m>x_1^{p^{m-1}}</m>. The other entries of the row have this exponent.</fn>
 <md>
 <mrow>\left|\begin{array}{ll} x_1^{p^{m-1}} \amp \dots x_m^{p^{m-1}}\\ \dots\dots \amp \dots\dots\\ x_1^p \amp \dots x_m^p\\ x_1 \amp \dots x_m\end{array}\right| \equiv\prod_{k=1}^{m}\prod_{c_{k+1}=0}^{p-1}\dots\prod_{c_m=0}^{p-1}(x_k+c_{k+1}x_{k+1}+\dots+c_mx_m) \pmod{p}.</mrow>
 </md>

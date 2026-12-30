@@ -565,7 +565,7 @@ Wertheim<!-- Original: footnote 91 --><fn xml:id="ch7-fn-91"><em>Ibid.</em>, 153
 
 <!-- page 198 (PDF 216) -->
 <p>
-F. Mertens<!-- Original: footnote 92 --><fn xml:id="ch7-fn-92"><pubtitle>Sitzungsber. Ak. Wien</pubtitle> (Math.), 106, II a, 1897, 259.</fn> called <m>i_1, \dots, i_\rho</m> the system of indices of <m>n</m> modulo <m>k</m> if <m>n\equiv g_1{}^{i_1}\dots g_\rho{}^{i_\rho} \pmod{k}</m><fn xml:id="ch7-corrected-1">The original prints <m>q_\rho</m>, an apparent misprint.</fn> for the <m>g</m>'s of Kronecker.<xref ref="ch7-fn-60" text="custom"><m>{}^{60}</m></xref> Such systems of indices differ from Dirichlet's.
+F. Mertens<!-- Original: footnote 92 --><fn xml:id="ch7-fn-92"><pubtitle>Sitzungsber. Ak. Wien</pubtitle> (Math.), 106, II a, 1897, 259.</fn> called <m>i_1, \dots, i_\rho</m> the system of indices of <m>n</m> modulo <m>k</m> if <m>n\equiv g_1{}^{i_1}\dots g_\rho{}^{i_\rho} \pmod{k}</m><fn xml:id="ch7-corrected-1">The original prints <m>q_\rho</m>, an apparent misprint for <m>g_\rho</m>.</fn> for the <m>g</m>'s of Kronecker.<xref ref="ch7-fn-60" text="custom"><m>{}^{60}</m></xref> Such systems of indices differ from Dirichlet's.
 </p>
 
 <p>
@@ -581,7 +581,7 @@ A. Cunningham<!-- Original: footnote 95 --><fn xml:id="ch7-fn-95"><pubtitle>A Bi
 </p>
 
 <p>
-E. Cahen<!-- Original: footnote 96 --><fn xml:id="ch7-fn-96"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 335<ndash/>9, 375<ndash/>390.</fn> proved that if <m>p</m> is a prime <m>\gt(3^{2^{m+1}}-1)/2^{m+3}</m> and if <m>q=2^{m+2}p+1</m> <m>(m\gt 0)</m> is a prime, then 3 is a primitive root of <m>q</m>, whereas Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref> had the less advantageous condition <m>p\gt 3^{2^{m+1}}/2^{m+2}</m><fn xml:id="ch7-corrected-2">The original prints the exponent <m>2m+1</m>, an apparent misprint. The condition with which it is compared has this exponent.</fn>. Other related theorems by Tchebychef are proved. There are companion tables of indices for primes <m>\lt 200</m>.
+E. Cahen<!-- Original: footnote 96 --><fn xml:id="ch7-fn-96"><pubtitle>Éléments de la théorie des nombres</pubtitle>, 1900, 335<ndash/>9, 375<ndash/>390.</fn> proved that if <m>p</m> is a prime <m>\gt(3^{2^{m+1}}-1)/2^{m+3}</m> and if <m>q=2^{m+2}p+1</m> <m>(m\gt 0)</m> is a prime, then 3 is a primitive root of <m>q</m>, whereas Tchebychef<xref ref="ch7-fn-34" text="custom"><m>{}^{34}</m></xref> had the less advantageous condition <m>p\gt 3^{2^{m+1}}/2^{m+2}</m><fn xml:id="ch7-corrected-2">The original prints the exponent <m>2m+1</m>, an apparent misprint for <m>2^{m+1}</m>. The condition with which it is compared has this exponent.</fn>. Other related theorems by Tchebychef are proved. There are companion tables of indices for primes <m>\lt 200</m>.
 </p>
 
 <p>
@@ -962,7 +962,7 @@ V. A. Lebesgue<xref ref="ch7-fn-13" text="custom"><m>{}^{13}</m></xref> applied 
 </p>
 
 <p>
-Erlerus<xref ref="ch7-fn-25" text="custom"><m>{}^{25}</m></xref> (pp. 9<ndash/>13) proved that, if <m>p_1, \dots, p_\mu</m> are distinct odd primes,<fn xml:id="ch7-corrected-3">The original prints the exponent <m>e</m>, an apparent misprint.</fn>
+Erlerus<xref ref="ch7-fn-25" text="custom"><m>{}^{25}</m></xref> (pp. 9<ndash/>13) proved that, if <m>p_1, \dots, p_\mu</m> are distinct odd primes,<fn xml:id="ch7-corrected-3">The original prints the exponent <m>e</m>, an apparent misprint for <m>e_\mu</m>.</fn>
 <md>
 <mrow>x^2\equiv 1 \pmod{2^\nu p_1{}^{e_1}\dots p_\mu{}^{e_\mu}}</mrow>
 </md>

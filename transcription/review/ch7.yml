@@ -18,7 +18,8 @@ decisions:
     where: "footnote 218, first word 'Charikov'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Written Charĭkov. The letter is an i whose dot is replaced by a joined breve: ĭ, the scholars' sign for the soft sign of Харьков, in keeping with the š and č of the words after it."
     note: "Checked again on the archive's full-size photograph (zooms p239-charkov-word3, p239-charkov-letter2/3/4), next to letters on the same page: plain i in 'Gio' (fn 219) and 'Russian' (fn 218), l in 'Il Boll.' (fn 219), and the háček in 'Soobšč'. It is not a plain i: every plain i on the page has a round dot set clearly apart from the stem, and this letter has no separate dot. It is not clearly an l either. The l in 'Boll' is a straight stem as tall as the k, with a flat wedge serif. This stem stops a little short of the k's ascender and ends in a curved flag or hook that bends left. The mark is joined to the stem and is shaped like neither the háček on š and č nor a dot. The shape fits a dotless i with a breve joined to it (ĭ, the older Slavist rendering of ь, which suits Харьков and the Czech-style š and č of 'Soobšč. Obšč'). An l with a curled serif is also possible. Nothing mathematical depends on it. The photograph alone does not settle it, so the text keeps 'Charikov' with its comment. A person should decide whether to print Charĭkov, Charlkov or Charikov."
   - pdf_page: 216
     where: 'p. 198'

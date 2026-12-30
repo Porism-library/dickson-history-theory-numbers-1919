@@ -198,7 +198,7 @@ P. Bachmann<!-- Original: footnote 34 --><fn xml:id="ch18-fn-34"><pubtitle>Die a
 </p>
 
 <p>
-Ch. de la Vallée-Poussin<!-- Original: footnote 35 --><fn xml:id="ch18-fn-35"><pubtitle>Mém. couronnés<ellipsis/>acad. roy. sc. Belgique</pubtitle>, 53, 1895<ndash/>6, No. 6, 24<ndash/>9.</fn> obtained without computations, by use of the theory of functions of a complex variable, a proof of the difficult point in Dirichlet's<xref ref="ch18-fn-23" text="custom"><m>{}^{23}</m></xref> proof. He<!-- Original: footnote 36 --><fn xml:id="ch18-fn-36"><pubtitle>Annales de la soc. sc. de Bruxelles</pubtitle>, 20, 1896, II, 281<ndash/>361. Cf. 183<ndash/>256, 361<ndash/>397; 21, 1897, I, 1<ndash/>13, 60<ndash/>72; II, 251<ndash/>368.</fn> proved that the sum of the logarithms of the primes <m>hk+l\leqq x</m> equals <m>x/\phi(k)</m> asymptotically and concluded readily that the number of primes <m>hk+l\leqq x</m> equals, asymptotically,<fn xml:id="ch18-corrected-1">The original prints <m>\phi(x)</m>, an apparent misprint.</fn>
+Ch. de la Vallée-Poussin<!-- Original: footnote 35 --><fn xml:id="ch18-fn-35"><pubtitle>Mém. couronnés<ellipsis/>acad. roy. sc. Belgique</pubtitle>, 53, 1895<ndash/>6, No. 6, 24<ndash/>9.</fn> obtained without computations, by use of the theory of functions of a complex variable, a proof of the difficult point in Dirichlet's<xref ref="ch18-fn-23" text="custom"><m>{}^{23}</m></xref> proof. He<!-- Original: footnote 36 --><fn xml:id="ch18-fn-36"><pubtitle>Annales de la soc. sc. de Bruxelles</pubtitle>, 20, 1896, II, 281<ndash/>361. Cf. 183<ndash/>256, 361<ndash/>397; 21, 1897, I, 1<ndash/>13, 60<ndash/>72; II, 251<ndash/>368.</fn> proved that the sum of the logarithms of the primes <m>hk+l\leqq x</m> equals <m>x/\phi(k)</m> asymptotically and concluded readily that the number of primes <m>hk+l\leqq x</m> equals, asymptotically,<fn xml:id="ch18-corrected-1">The original prints <m>\phi(x)</m>, an apparent misprint for <m>\phi(k)</m>.</fn>
 <md>
     <mrow>\frac{1}{\phi(k)}\cdot\frac{x}{\log x}.</mrow>
 </md>
@@ -1441,7 +1441,7 @@ By use of the function <m>\zeta(s)=\Sigma_{n=1}^{n=\infty}n^{-s}</m> of Riemann,
 
 <!-- page 440 (PDF 458) -->
 <p>
-Now <m>Q</m> is asymptotic to the <q>integral logarithm of <m>x</m></q>:<fn xml:id="ch18-corrected-2">The original prints the upper limit <m>1-</m>, an apparent misprint.</fn>
+Now <m>Q</m> is asymptotic to the <q>integral logarithm of <m>x</m></q>:<fn xml:id="ch18-corrected-2">The original prints the upper limit <m>1-</m>, an apparent misprint for <m>1-\delta</m>.</fn>
 <md>
     <mrow>Li\,x=\lim_{\delta=0}\left(\int_0^{1-\delta}\frac{du}{\log u}+\int_{1+\delta}^{x}\frac{du}{\log u}\right),</mrow>
 </md>

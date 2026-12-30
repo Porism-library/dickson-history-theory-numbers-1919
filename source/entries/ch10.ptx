@@ -1440,7 +1440,7 @@ Taking <m>\chi(k)=k^{m+1}</m>, where <m>k</m> and <m>m</m> are odd, we get Glais
 
 <!-- page 311 (PDF 329) -->
 <p>
-He proved two theorems relating to the divisors of <m>1, 2, \dots, n</m>:<fn xml:id="ch10-corrected-4">The original prints <m>-d+2</m>, an apparent misprint.</fn>
+He proved two theorems relating to the divisors of <m>1, 2, \dots, n</m>:<fn xml:id="ch10-corrected-4">The original prints <m>-d+2</m>, an apparent misprint for <m>d+2</m>.</fn>
 <md>
 <mrow>\amp G_n\left(\begin{matrix}d+1\\-[d-1]\end{matrix}\right)-(G_{n-1}+G_{n-2})\left(\begin{matrix}d+2\\-[d-2]\end{matrix}\right)</mrow>
 <mrow>\amp \qquad +(G_{n-3}+G_{n-4}+G_{n-5})\left(\begin{matrix}d+3\\-[d-3]\end{matrix}\right)-\dots</mrow>
@@ -1574,7 +1574,7 @@ He quoted (p. 8)<!-- page of the memoir, not of this book --> from a letter to h
 </p>
 
 <p>
-M. Lerch<!-- Original: footnote 122 --><fn xml:id="ch10-fn-122"><em>Ibid.</em>, No. 32.</fn> proved that<fn xml:id="ch10-corrected-5">The original prints <m>m-\rho-\rho n</m>, an apparent misprint. The right-hand side has it.</fn>
+M. Lerch<!-- Original: footnote 122 --><fn xml:id="ch10-fn-122"><em>Ibid.</em>, No. 32.</fn> proved that<fn xml:id="ch10-corrected-5">The original prints <m>m-\rho-\rho n</m>, an apparent misprint for <m>m-\rho-\sigma n</m>. The right-hand side has it.</fn>
 <md>
 <mrow>\amp \Sigma\psi(m+\rho-\sigma n, \sigma)=\Sigma\chi(m+\rho-\sigma n, n)-\Sigma\left[\frac{m+\rho}{n}-\rho\right],</mrow>
 <mrow>\amp \Sigma\psi(m-\rho-\sigma n, \sigma)=\Sigma\chi(m-\rho-\sigma n, n)-\frac{1}{2}\left[\frac{m-1}{n+1}\right]\cdot\left[\frac{m+n}{n+1}\right],</mrow>
@@ -1704,7 +1704,7 @@ L. Gegenbauer<!-- Original: footnote 132a --><fn xml:id="ch10-fn-132a"><pubtitle
 </p>
 
 <p>
-F. Rogel<!-- Original: footnote 133 --><fn xml:id="ch10-fn-133"><pubtitle>Sitzungsber. Gesell. Wiss.</pubtitle> (Math.), Prag, 1897, No. 7, 9 pp.</fn> differentiated repeatedly the relation<fn xml:id="ch10-corrected-6">The original prints the upper limit <m>n</m>, an apparent misprint. It is the logarithm of the infinite product.</fn>
+F. Rogel<!-- Original: footnote 133 --><fn xml:id="ch10-fn-133"><pubtitle>Sitzungsber. Gesell. Wiss.</pubtitle> (Math.), Prag, 1897, No. 7, 9 pp.</fn> differentiated repeatedly the relation<fn xml:id="ch10-corrected-6">The original prints the upper limit <m>n</m>, an apparent misprint for <m>\infty</m>. It is the logarithm of the infinite product.</fn>
 <md>
 <mrow>\prod_{\omega=1}^{\infty}(1-x^{\omega})^{\omega^{n-1}}=e^{-T}, \qquad T\equiv\sum_{\omega=1}^{\infty}\sigma_n(\omega)\frac{x^{\omega}}{\omega}, \qquad |x|\lt 1,</mrow>
 </md>
@@ -1909,7 +1909,7 @@ where <m>G</m> is finite and independent of <m>m</m>. If <m>k\gt 1</m>, <m>\sigm
 </p>
 
 <p>
-W. Sierpinski<!-- Original: footnote 152 --><fn xml:id="ch10-fn-152"><pubtitle>Sprawozdania Tow. Nauk.</pubtitle> (<pubtitle>Proc. Sc. Soc. Warsaw</pubtitle>), 1, 1908, 215<ndash/>226 (Polish).</fn><fn xml:id="ch10-corrected-7">The original prints <q>Nank.</q>, an apparent typo.</fn> proved that the mean of the number of integers whose squares divide <m>n</m>, of their sum, and of the greatest of them, are
+W. Sierpinski<!-- Original: footnote 152 --><fn xml:id="ch10-fn-152"><pubtitle>Sprawozdania Tow. Nauk.</pubtitle> (<pubtitle>Proc. Sc. Soc. Warsaw</pubtitle>), 1, 1908, 215<ndash/>226 (Polish).</fn><fn xml:id="ch10-corrected-7">The original prints <q>Nank.</q>, an apparent typo for <q>Nauk.</q>.</fn> proved that the mean of the number of integers whose squares divide <m>n</m>, of their sum, and of the greatest of them, are
 <md>
 <mrow>\frac{\pi^2}{6}, \qquad \frac{1}{2}\log n+\frac{3}{2}C, \qquad \frac{3}{\pi^2}\log n+\frac{9C}{\pi^2}+\frac{36}{\pi^4}\sum_{s=1}^{\infty}\frac{\log s}{s^2},</mrow>
 </md>
@@ -2097,7 +2097,7 @@ Ramanujan<!-- Original: footnote 177 --><fn xml:id="ch10-fn-177"><pubtitle>Messe
 <md>
 <mrow>\frac{\zeta(s)\zeta(s-a)\zeta(s-b)\zeta(s-a-b)}{\zeta(2s-a-b)}=\sum_{j=1}^{\infty}j^{-s}\sigma_a(j)\sigma_b(j),</mrow>
 </md>
-and found asymptotic formulæ for<fn xml:id="ch10-corrected-8">The original prints the lower limit <m>=1</m>, an apparent misprint.</fn>
+and found asymptotic formulæ for<fn xml:id="ch10-corrected-8">The original prints the lower limit <m>=1</m>, an apparent misprint for <m>j=1</m>.</fn>
 <md>
 <mrow>\sum_{j=1}^{n}\tau^s(j), \qquad \sum_{j=1}^{n}\tau(jv+c), \qquad \prod_{j=1}^{n}\sigma_s(j), \qquad \sum_{j=1}^{n}\sigma_a(j)\sigma_1(j), \qquad D_v(n),</mrow>
 </md>
